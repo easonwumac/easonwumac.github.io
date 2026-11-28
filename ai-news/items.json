@@ -143,5 +143,18 @@
   "source_title": "AI 會安慰人不是天性，研究指聊天機器人的同理心是刻意設計",
   "date": "2026-11-28",
   "id": "2026-11-28-8"
+ },
+ {
+  "title": "三星測試事後調整照片拍攝角度功能",
+  "what": "三星正在測試名為 Recompose 的新功能，可讓使用者在拍照後調整照片的拍攝角度。該功能於 Samsung Photo Editor 的 One UI 9.5 測試版程式碼中被發現，目前尚未正式推出。Recompose 是在現有的「移動」工具上擴充而來，使用者可在兩者之間切換。",
+  "impact": "此功能尚未正式推出，一般使用者目前無法使用。正式推出後，使用者可在拍完照片後再調整視角。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet desk with a smartphone standing upright beside a small potted plant and soft morning light.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "source_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "date": "2026-11-29",
+  "id": "2026-11-29-1"
  }
 ]
