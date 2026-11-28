@@ -4,7 +4,7 @@
 
 AutoCombo 幫你規劃轉珠路徑。在遊戲裡截圖，回到 AutoCombo 點一下，它會找出盤面、認出每顆珠子，再畫出可以跟著拖的轉珠路線。
 
-- iOS 18.0+ · v2.1.1 · 2026-11-25 · 10.8 MB
+- iOS 18.0+ · v2.1.2 · 2026-11-28 · 10.8 MB
 - [App Store](https://apps.apple.com/app/id909354644?pt=102436810&ct=llms_autocombo&mt=8)
 - [Support](https://agentmesh.uk/autocombo/support.html)
 

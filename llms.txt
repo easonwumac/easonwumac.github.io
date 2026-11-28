@@ -65,6 +65,20 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Roomory: Plans de maison](https://agentmesh.uk/roomory/fr/)
 - [Deutsch: Roomory: Räume planen](https://agentmesh.uk/roomory/de/)
 
+## Siteward: AI Web Agent / 巡站 Siteward－AI 網頁代理
+- [Page](https://agentmesh.uk/autotap/en/)
+- [中文頁面](https://agentmesh.uk/autotap/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- [Support and FAQ](https://agentmesh.uk/autotap/support.html)
+- Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.
+- 巡站是在你 iPhone 本機瀏覽器裡工作的 AI 網頁代理：說出目標，它就以你自己的登入身分替你點按、輸入、讀取網頁；登入狀態與 Cookie 都留在裝置上。巡站 AI 也能把做法寫成一般流程，之後由 iPhone 自己重複執行，盯著降價、補貨和預約空位。
+- [简体中文: 巡站 Siteward－AI 网页代理](https://agentmesh.uk/autotap/zh-Hans/)
+- [日本語: Siteward: AIウェブエージェント](https://agentmesh.uk/autotap/ja/)
+- [한국어: Siteward: AI 웹 에이전트](https://agentmesh.uk/autotap/ko/)
+- [Español: Siteward: Agente web con IA](https://agentmesh.uk/autotap/es/)
+- [Français: Siteward: Agent web IA](https://agentmesh.uk/autotap/fr/)
+- [Deutsch: Siteward: KI-Web-Agent](https://agentmesh.uk/autotap/de/)
+
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
 - [中文頁面](https://agentmesh.uk/daikon/)

@@ -4,7 +4,7 @@
 
 聲跡把手機變成聲音雷達和噪音紀錄器。
 
-- iOS 18.0+ · v1.0.1 · 2026-11-25 · 8.6 MB
+- iOS 18.0+ · v1.1.0 · 2026-11-28 · 9.3 MB
 - [App Store](https://apps.apple.com/app/id6836749497?pt=102436810&ct=llms_hearscape&mt=8)
 - [Support](https://agentmesh.uk/hearscape/support.html)
 

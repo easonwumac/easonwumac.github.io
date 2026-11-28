@@ -4,11 +4,51 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-11-27T17:50:05Z</updated>
+  <updated>2026-11-28T20:29:07Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>Inside: Phone Check 1.21.2</title><id>https://agentmesh.uk/inside/#1.21.2</id><link href="https://agentmesh.uk/inside/"/><updated>2026-11-27T17:50:05Z</updated><summary>After a check, the results can set the charging clock to open when you plug in. No charger at hand? Choose “record it when I plug in” and the charging item is recorded the next time you connect one with Inside open. Bug fixes.
+  <entry><title>Lockwater: Canal Puzzle 1.4.0</title><id>https://agentmesh.uk/lockwater/#1.4.0</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-28T20:29:07Z</updated><summary>Levels 6–10 are new and more challenging. A loss now tells you after which move the level could not be won, and after a retry a red cross marks the gate that went wrong; losing within the first two moves costs no retry. Running aground says the water was too shallow. Bug fixes.
 
-兩分鐘檢查跑完後的結果頁，可設定接上充電器就開啟充電時鐘。手邊沒有充電器時可選「之後接上時自動記錄」，下次接上充電器並開著機況時就會記錄。另修正了一些問題。</summary></entry>
+第 6–10 關換成更有挑戰的新關卡。失敗時會告訴你是第幾步之後就過不去了，重來後會用紅色叉號標出出錯的閘門；前兩步內失敗重來不扣次數。船擱淺時會提示水太淺。另修正了一些問題。</summary></entry>
+  <entry><title>Inside: Phone Check 1.22.0</title><id>https://agentmesh.uk/inside/#1.22.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-11-28T20:15:05Z</updated><summary>Battery health now has the monthly reminder right on the page: it comes on the 1st of each month, plus once a week after you turn it on. The automatic check no longer asks for the microphone as soon as it opens: the first time, tap “Test speaker and microphone with a tone”. Bug fixes.
+
+電池健康度頁可直接開啟「每月提醒我記錄電池健康度」，每月 1 日提醒，開啟一週後也會再提醒一次。自動檢查不再一開始就詢問麥克風，初次使用請按「用測試音檢查揚聲器與麥克風」。另修正了一些問題。</summary></entry>
+  <entry><title>Nightvane: Star Guide 1.4.0</title><id>https://agentmesh.uk/starplace/#1.4.0</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-11-28T19:33:42Z</updated><summary>• Stargazing score for tonight, from moonlight, darkness and clouds.
+• Sky calendar: meteor peaks, eclipses, oppositions and the Moon meeting planets, with reminders.
+• Photo helper: camera tips and constellation lines over your own photo.
+• Apple Watch: tonight&#x27;s list and taps on your wrist that lead you to the target.
+
+• 今晚觀星指數：綜合月光、天黑時間與雲量。
+• 天象日曆：流星雨、日月食、行星衝日、月亮伴行星，可設提醒。
+• 拍照助手：拍攝建議，並把星座線疊到你的照片上。
+• Apple Watch：今晚清單，手腕震動引導你找到目標。</summary></entry>
+  <entry><title>Folkline: Forum Reader 1.1.7</title><id>https://agentmesh.uk/folkline/#1.1.7</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-11-28T18:09:26Z</updated><summary>• When PTT’s website can’t be reached, a logged-in reader gets posts through the BBS, marked above the post
+• The colour style page stays on the group you picked from instead of jumping to the top
+• Same-title search finds the thread again, and a long whole thread now lists the original post
+• Summary and Board today are now one page: a quick read of the titles first, then the hot posts’ topics and takes
+• A post’s long press now holds following the author, marking older posts read, sharing and blocking; the swipe keeps follow, the author’s posts and same thread
+
+・PTT 網頁版連不上時，已登入可改從 BBS 讀文章，並在文章上方註明
+・挑選配色後回到原本的配色分組，不再跳回最上面
+・修正同標題搜尋找不到文章；長串的整串回文也會列出原 PO
+・「重點整理」併入「看板重點」：先看標題摘要，再看熱門文的話題與風向
+・列表長按改為追蹤作者、這篇以前都標為已讀、分享與封鎖作者，左滑維持追蹤本文、作者文章、同標題</summary></entry>
+  <entry><title>Hearscape: Sound Locator 1.1.0</title><id>https://agentmesh.uk/hearscape/#1.1.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-11-28T18:02:02Z</updated><summary>• Live Activity and Dynamic Island while monitoring.
+• Noise calendar and a multi-night complaint PDF.
+• Home Screen widget for last night.
+• Weekly hearing dose with an optional reminder.
+
+• 監測時的即時動態與動態島。
+• 噪音日曆與多晚申訴 PDF。
+• 昨晚結果的主畫面小工具。
+• 本週聽力暴露量與提醒。</summary></entry>
+  <entry><title>Siteward: AI Web Agent 1.0.12</title><id>https://agentmesh.uk/autotap/#1.0.12</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-11-28T17:57:39Z</updated><summary>• Send feedback from Settings, or tap Report a problem on a failed run: the form starts with the flow’s name and last lines of its log, and you can add screenshots.
+• Fixes and improvements.
+
+• 可以在「設定 → 意見回饋」傳送意見，執行失敗時也能直接點「回報問題」：表單會先帶入流程名稱與最後幾行紀錄，還能附上截圖。
+• 錯誤修正與改進。</summary></entry>
+  <entry><title>AutoCombo 2.1.2</title><id>https://agentmesh.uk/autocombo/#2.1.2</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-11-28T17:03:48Z</updated><summary>When no route found meets every condition, the result now says so and shows the closest one found. Adding a combo count replaces the previous one. Bug fixes and improvements.
+
+找不到符合全部條件的路徑時，結果會說明並先顯示找到最接近的一條；新增連擊數條件會取代原本的那一個。修正問題並改善穩定性。</summary></entry>
   <entry><title>Roomory: Floor Plans 2.5.0</title><id>https://agentmesh.uk/roomory/#2.5.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-11-27T17:49:14Z</updated><summary>Roomory 2.5
 • Draft a room from photos: pick 1–3 photos of a room and AI draws its walls, doors, windows and furniture for you to correct (3 free a month)
 • Box select: drag a box over furniture to move or delete it all at once
@@ -27,35 +67,14 @@
 • 刪除物件不再跳確認，可直接復原
 • 設計書：目錄、報價逐房間小計、逐迴路的線材，照明圖連出開關與燈</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.0</title><id>https://agentmesh.uk/autopgo/#1.0.0</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-11-27T13:11:59Z</updated><summary></summary></entry>
-  <entry><title>Folkline: Forum Reader 1.1.5</title><id>https://agentmesh.uk/folkline/#1.1.5</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-11-27T10:34:28Z</updated><summary>• Fixed posting, replying and editing getting stuck after PTT changed its save screen
-• Signed in, a board&#x27;s newest page refreshes from PTT about every 45 seconds, so new and deleted posts show before the website catches up
-• Delete your own post with a left swipe or from the post&#x27;s ⋯ menu
-• Fixed the app getting slower the longer it stayed open
-
-・修正發文、回文、修改文章會卡住（PTT 更新了存檔畫面）
-・登入後，看板最新一頁約每 45 秒直接從 PTT 更新，新文章和刪文不用等網頁版
-・左滑自己的文章或在文章 ⋯ 選單即可刪除
-・修正開著很久會越用越慢的問題</summary></entry>
   <entry><title>Tuck: AI Screenshot Organizer 3.7.0</title><id>https://agentmesh.uk/tuck/#3.7.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-11-26T16:52:52Z</updated><summary>After swiping through your screenshots, Tuck shows how much space the deleted ones took up, and you can share the result as a card. The Upcoming in Tuck widget shows how many screenshots are waiting. New users can start swiping right from the intro.
 Sorting is smarter too: receipts, tickets, warranty cards, restaurants, recipes and product pages are recognized more reliably, with better reading of screenshots in other languages such as Korean.
 
 滑卡整理截圖後，會顯示刪掉的截圖有多大，還能把成果做成圖卡分享；「收好近期事項」小工具會顯示待整理的截圖數；首次使用可以直接從引導進入滑卡整理。
 截圖分類也更準了：收據、票券、保固卡、餐廳、食譜和商品頁更能分對，韓文等外語截圖也讀得更準。</summary></entry>
-  <entry><title>Hearscape: Sound Locator 1.0.1</title><id>https://agentmesh.uk/hearscape/#1.0.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-11-25T23:15:09Z</updated><summary>When no ad is available, the ad space now shows one of our other apps. Bug fixes.
-
-沒有廣告可顯示時，廣告位置會改為介紹我們的其他 App。另修正了一些問題。</summary></entry>
   <entry><title>Daikon: Period Tracker 1.9.0</title><id>https://agentmesh.uk/daikon/#1.9.0</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-25T22:44:42Z</updated><summary>New: your own tags, with pain relief and the pill built in; a daily pill reminder; and a little card of your next period to share with your partner from Today. Full-screen ads now appear at most once a day, never when you open the app. A small banner sits at the bottom of Diary and History.
 
 新增：自訂標籤，止痛藥和避孕藥也能記；每日吃藥提醒；在「今天」把下次經期做成小卡分享給伴侶。全螢幕廣告改為每天最多一次，打開 App 時不會出現。「日記」與「你的記錄」底部新增一則小橫幅。</summary></entry>
-  <entry><title>Lockwater: Canal Puzzle 1.3.0</title><id>https://agentmesh.uk/lockwater/#1.3.0</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-25T22:22:50Z</updated><summary>New level map: sail your tug along a 3D canal through all 12 chapters, from sunny locks to night water, and watch it chug to each lock you open. When no ad is available, the ad space shows one of our other apps. Bug fixes.
-
-全新關卡地圖：拖船沿著 3D 運河穿過全部 12 章，從陽光水閘到夜色水道，每開啟一道新水閘就開過去。沒有廣告可顯示時，廣告位置會改為介紹我們的其他 App。另修正了一些問題。</summary></entry>
-  <entry><title>AutoCombo 2.1.1</title><id>https://agentmesh.uk/autocombo/#2.1.1</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-11-25T22:13:55Z</updated><summary>Bug fixes and improvements.
-
-修正問題並改善穩定性。</summary></entry>
-  <entry><title>Nightvane: Star Guide 1.3.1</title><id>https://agentmesh.uk/starplace/#1.3.1</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-11-25T16:08:23Z</updated><summary>Bug fixes and improvements.
-
-修正問題並改善穩定性。</summary></entry>
   <entry><title>Pow3 2.0.0</title><id>https://agentmesh.uk/pow3/#2.0.0</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-11-25T10:58:07Z</updated><summary>POW³ 2.0 is an all-new game.
 • Swap gems to dig down a mine, level by level
 • Dig through rock, mine gold and smash cores that fight back

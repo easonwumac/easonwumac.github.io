@@ -4,7 +4,7 @@
 
 鄉民是一款支援 PTT 的論壇閱讀器：AI 幫你看懂一串推文的風向，文章、推文與發文畫面永遠零廣告。
 
-- iOS 18.0+ · v1.1.5 · 2026-11-27 · 14.0 MB
+- iOS 18.0+ · v1.1.7 · 2026-11-28 · 14.4 MB
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - [Support](https://agentmesh.uk/folkline/support.html)
 

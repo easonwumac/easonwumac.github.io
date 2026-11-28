@@ -204,6 +204,36 @@
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
 
+### 巡站 Siteward－AI 网页代理 (简体中文)
+- [Page](https://agentmesh.uk/autotap/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- 巡站是在你 iPhone 本机浏览器里工作的 AI 网页代理：说出目标，它就以你自己的登录身份替你点按、输入、读取网页；登录状态与 Cookie 都留在设备上。巡站 AI 也能把做法写成普通流程，之后由 iPhone 自己重复运行，盯着降价、补货和预约空位。
+
+### Siteward: AIウェブエージェント (日本語)
+- [Page](https://agentmesh.uk/autotap/ja/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Sitewardは、iPhone上で動くブラウザの中で働くAIウェブエージェントです。目標を伝えると、あなた自身のログインのままページのタップ、入力、読み取りを代わりに行います。セッションとCookieは端末から出ません。Siteward AIは手順を通常のフローとして書き出すこともでき、その後はiPhoneが自分で繰り返し、値下がりや再入荷、予約の空きを見守ります。
+
+### Siteward: AI 웹 에이전트 (한국어)
+- [Page](https://agentmesh.uk/autotap/ko/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward는 iPhone에서 실행되는 브라우저 안에서 일하는 AI 웹 에이전트예요. 목표를 말하면 내 로그인 그대로 페이지를 대신 탭하고 입력하고 읽어요. 세션과 쿠키는 기기 밖으로 나가지 않아요. Siteward AI가 단계를 일반 플로우로 한 번 써 두면 이후에는 iPhone이 스스로 반복하며 가격 하락과 재입고, 예약 빈자리를 지켜봐요.
+
+### Siteward: Agente web con IA (Español)
+- [Page](https://agentmesh.uk/autotap/es/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward es un agente web con IA que trabaja en un navegador que se ejecuta en tu iPhone. Dile tu objetivo y toca, escribe y lee las páginas por ti con tu propia sesión, porque tus sesiones y cookies nunca salen del dispositivo. Siteward AI también puede escribir los pasos una vez como un flujo normal que tu iPhone repite por sí solo, vigilando precios, existencias y horarios.
+
+### Siteward: Agent web IA (Français)
+- [Page](https://agentmesh.uk/autotap/fr/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward est un agent web IA qui travaille dans un navigateur exécuté sur votre iPhone. Donnez-lui un objectif : il touche, saisit et lit les pages pour vous, connecté comme vous, car vos sessions et cookies ne quittent jamais l’appareil. Siteward AI peut aussi écrire les étapes une fois sous forme de flux ordinaire que votre iPhone répète seul, en surveillant prix, stock et créneaux.
+
+### Siteward: KI-Web-Agent (Deutsch)
+- [Page](https://agentmesh.uk/autotap/de/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward ist ein KI-Web-Agent, der in einem Browser auf deinem iPhone arbeitet. Nenne ein Ziel, und er tippt, schreibt und liest Seiten für dich – mit deiner eigenen Anmeldung, denn Sitzungen und Cookies verlassen das Gerät nie. Siteward AI kann die Schritte auch einmal als normalen Ablauf schreiben, den dein iPhone danach selbst wiederholt und dabei Preise, Bestand und Termine im Blick behält.
+
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6822485511?pt=102436810&ct=llms_daikon&mt=8)
