@@ -169,5 +169,35 @@
   "source_title": "AI治理從制度走向安全驗證，BSI解析ISO/IEC 27090與42119新進展，強調企業須跨部門管理AI風險",
   "date": "2026-11-29",
   "id": "2026-11-29-2"
+ },
+ {
+  "title": "AI 協助整理焦慮的五種做法",
+  "what": "文章介紹多種利用 ChatGPT 處理憂慮的方法，包括將擔憂分為三類、分析最壞與最好結果，以及把念頭轉為待辦清單。文章指出，人們對憂慮的預測常高於實際發生機率，釐清情境有助減輕焦慮。",
+  "impact": "一般使用者可以用 AI 整理煩惱並規劃行動，但文章提醒 AI 只能作為學習輔助，不能取代專業治療師。部分個案曾用 AI 打造心理諮商師分身，專家警告可能混淆療程並延誤治療。",
+  "steps": [
+   "將煩惱分成兩分鐘內能處理、本週可完成與超出控制範圍三類",
+   "請 AI 協助列出能控制事項的具體步驟",
+   "列出最壞、最可能與最好的結果並規劃應對方式",
+   "有需要時尋求專業治療師的協助"
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a notebook, a cup of tea, a sprig of green leaves and a window with soft morning light",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+  "source_title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+  "date": "2026-11-30",
+  "id": "2026-11-30-1"
+ },
+ {
+  "title": "Anthropic 上市股價跌破發行價",
+  "what": "Anthropic 於 11 月 20 日首次公開發行股票，募資 813 億美元，估值達 1.5 兆美元。上市後股價於 11 月 24 日收在 81.90 美元，跌破 83 美元發行價，市值蒸發近 2,000 億美元。",
+  "impact": "對一般使用者而言，此事件並未直接改變 Claude 的使用方式或費用；相關資訊僅顯示其股票市場的表現。",
+  "steps": [],
+  "company": "Anthropic",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+  "source_title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+  "date": "2026-11-30",
+  "id": "2026-11-30-2"
  }
 ]
