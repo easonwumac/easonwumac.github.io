@@ -212,5 +212,49 @@
   "source_title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
   "date": "2026-11-30",
   "id": "2026-11-30-3"
+ },
+ {
+  "title": "亞馬遜推出 AI 辦公應用程式 Quick 系列",
+  "what": "亞馬遜旗下 AWS 宣布推出三款 AI 辦公應用程式，分別為 Quick Docs、Quick Sheets 與 Quick Slides，設計目的是讓人類與 AI 代理在雲端協作，並與微軟 Microsoft 365 及 Google Workspace 競爭。Quick Docs 預計 12 月開放預覽，Quick Sheets 與 Quick Slides 則預計 2027 年 1 月開放預覽。",
+  "impact": "一般使用者可匯入 Word、Excel、PowerPoint 檔案，並匯出為微軟格式；應用程式將以網頁版提供，並規劃推出適用於 HP 裝置的原生版本。目前尚不清楚預覽結束後是否僅限 AWS 客戶使用。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet desk with a stack of paper sheets, a small glass cube, and soft blue light over a wooden surface.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+  "source_title": "Amazon launches AI office apps to challenge Microsoft and Google",
+  "date": "2026-12-01",
+  "id": "2026-12-01-1"
+ },
+ {
+  "title": "Vercel 發布 Workflow SDK 5.8 加快步驟執行",
+  "what": "Vercel 發布 Workflow SDK 5.8，採用重新設計的執行引擎並導入推測執行機制。新引擎在前一步驟完成後，不必等待執行紀錄寫入即可繼續執行，紀錄則於背景寫入。",
+  "impact": "對開發者而言，步驟間延遲與平行執行的額外耗時明顯降低，AI 代理人的執行測試也更快完成。採用推測執行的步驟需具備冪等性，寄送電子郵件等難以保證冪等性的步驟可停用推測執行與重試。",
+  "steps": [],
+  "company": "其他",
+  "scene": "a row of glowing glass tubes carrying light pulses between smooth stone blocks on a plain desk",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180903",
+  "source_title": "Vercel Workflow SDK 5.8重建工作流程引擎，步驟間延遲縮短至7毫秒",
+  "date": "2026-12-01",
+  "id": "2026-12-01-2"
+ },
+ {
+  "title": "英國試驗 AI 代理以銀行帳戶完成零售付款",
+  "what": "英國金融行為監理局的 Supercharged Sandbox 計畫已取得 AI 代理支付的試驗成果，試驗結果將作為監理研議的參考。金融科技業者 TrueLayer 宣布，AI 代理首次在英國透過銀行帳戶直接付款完成零售交易，合作對象為連鎖披薩業者 Papa Johns。",
+  "impact": "消費者授權一次後，AI 代理可在設定範圍內多次發起不同金額付款，並可設定支出上限，超額付款會被銀行拒絕，也能隨時撤銷授權。整個過程無須提供銀行登入憑證、密碼或信用卡資料。",
+  "steps": [
+   "透過開放銀行技術連結銀行帳戶與 Papa Johns 會員帳號",
+   "在銀行 App 中完成付款授權",
+   "設定支出上限",
+   "需要時可在銀行 App 中撤銷授權"
+  ],
+  "company": "其他",
+  "scene": "A quiet desk with a smartphone, a pizza box, a small padlock, and a stack of coins under soft daylight.",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180901",
+  "source_title": "英國金融監理沙盒試驗AI代理直接付款，銀行負責控管支出上限",
+  "date": "2026-12-01",
+  "id": "2026-12-01-3"
  }
 ]
