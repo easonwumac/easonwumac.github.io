@@ -1,0 +1,29 @@
+# Stillreel: Film Still Camera / 劇照機 Stillreel－電影劇照
+
+> Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.
+
+劇照機把相機變成片場。每張照片都會拍成一格電影劇照：套上電影色調、裁成電影畫面比例，下方再加一句字幕台詞。
+
+- iOS 18.0+ · v1.0.1 · 2026-11-30 · 16.0 MB
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- [Support](https://agentmesh.uk/stillreel/support.html)
+
+## FAQ
+
+### How do I turn a photo into a film still with a subtitle?
+Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.
+
+### 怎麼把照片拍成有字幕的電影劇照？
+打開劇照機 Stillreel，選一種以電影類型命名的片種（例如日系夏日、黑色電影、公路電影），按快門拍下，照片就會套上電影色調、裁成 1.37 到 2.39 的電影比例；再從建議台詞挑一句或自己寫，放在畫面下方當字幕。相簿裡的舊照片也能匯入重新沖洗。
+
+### Can I cut my phone photos into a movie trailer?
+Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.
+
+### 可以用手機拍的照片剪成電影預告片嗎？
+可以。劇照機會依拍攝日把劇照分成一部部作品，一鍵剪出有片名卡、配樂與節奏的預告片；「本週預告片」會把最近七天剪成一支，也能做多種風格的電影海報。
+
+### Is Stillreel free, and what does Pro add?
+The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.
+
+### 劇照機免費嗎？Pro 多了什麼？
+相機、12 種片種、台詞、預告片與海報都免費，拍攝時沒有廣告。劇照機 Pro 按月或按年訂閱，解鎖全部片種、海報與預告片風格、3D 景深預告片、無廣告，以及經你同意後由 Anthropic 的 Claude 依畫面撰寫台詞的 AI 功能。

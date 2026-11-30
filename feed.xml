@@ -4,8 +4,23 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-11-28T20:29:07Z</updated>
+  <updated>2026-11-30T08:14:57Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Stillreel: Film Still Camera 1.0.1</title><id>https://agentmesh.uk/stillreel/#1.0.1</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-11-30T08:14:57Z</updated><summary>Stability and compatibility improvements.
+
+穩定性與相容性改進。</summary></entry>
+  <entry><title>Folkline: Forum Reader 1.1.8</title><id>https://agentmesh.uk/folkline/#1.1.8</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-11-29T12:42:02Z</updated><summary>• When PTT’s website is busy or out of reach, a post read through the BBS shows its text first and the pushes follow, instead of a long loading screen
+• Leaving a post stops the BBS read, so the next post doesn’t wait behind it
+• A 500 from PTT’s website now says the site isn’t responding
+• When PTT can’t be reached, list pages show it in a small bar at the bottom with a countdown to the next try, without covering the page; pages that failed reload once PTT is back
+
+・PTT 網頁版忙線或連不上時，改從 BBS 讀的文章先顯示內文，推文隨後補上，不再長時間停在載入畫面
+・離開文章後停止從 BBS 讀取，下一篇不必排隊等候
+・網頁版回應 500 時，改為說明 PTT 網站暫時沒有回應
+・PTT 連不上時，列表頁底部顯示連線狀態與下次重試倒數，不擋畫面；載入失敗的頁面在 PTT 恢復後自動重新載入</summary></entry>
+  <entry><title>Daikon: Period Tracker 1.9.1</title><id>https://agentmesh.uk/daikon/#1.9.1</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-28T22:12:36Z</updated><summary>Simpler wording: the daily reminder is now just “Daily reminder”, new users see only their period by default (more can be turned on in Settings), and the built-in tags are trimmed. Plus small fixes.
+
+用詞更簡潔：新使用者預設只顯示經期（其他資訊可在設定中開啟），內建標籤也更精簡。另有一些小修正。</summary></entry>
   <entry><title>Lockwater: Canal Puzzle 1.4.0</title><id>https://agentmesh.uk/lockwater/#1.4.0</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-28T20:29:07Z</updated><summary>Levels 6–10 are new and more challenging. A loss now tells you after which move the level could not be won, and after a retry a red cross marks the gate that went wrong; losing within the first two moves costs no retry. Running aground says the water was too shallow. Bug fixes.
 
 第 6–10 關換成更有挑戰的新關卡。失敗時會告訴你是第幾步之後就過不去了，重來後會用紅色叉號標出出錯的閘門；前兩步內失敗重來不扣次數。船擱淺時會提示水太淺。另修正了一些問題。</summary></entry>
@@ -21,17 +36,6 @@
 • 天象日曆：流星雨、日月食、行星衝日、月亮伴行星，可設提醒。
 • 拍照助手：拍攝建議，並把星座線疊到你的照片上。
 • Apple Watch：今晚清單，手腕震動引導你找到目標。</summary></entry>
-  <entry><title>Folkline: Forum Reader 1.1.7</title><id>https://agentmesh.uk/folkline/#1.1.7</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-11-28T18:09:26Z</updated><summary>• When PTT’s website can’t be reached, a logged-in reader gets posts through the BBS, marked above the post
-• The colour style page stays on the group you picked from instead of jumping to the top
-• Same-title search finds the thread again, and a long whole thread now lists the original post
-• Summary and Board today are now one page: a quick read of the titles first, then the hot posts’ topics and takes
-• A post’s long press now holds following the author, marking older posts read, sharing and blocking; the swipe keeps follow, the author’s posts and same thread
-
-・PTT 網頁版連不上時，已登入可改從 BBS 讀文章，並在文章上方註明
-・挑選配色後回到原本的配色分組，不再跳回最上面
-・修正同標題搜尋找不到文章；長串的整串回文也會列出原 PO
-・「重點整理」併入「看板重點」：先看標題摘要，再看熱門文的話題與風向
-・列表長按改為追蹤作者、這篇以前都標為已讀、分享與封鎖作者，左滑維持追蹤本文、作者文章、同標題</summary></entry>
   <entry><title>Hearscape: Sound Locator 1.1.0</title><id>https://agentmesh.uk/hearscape/#1.1.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-11-28T18:02:02Z</updated><summary>• Live Activity and Dynamic Island while monitoring.
 • Noise calendar and a multi-night complaint PDF.
 • Home Screen widget for last night.
@@ -72,9 +76,6 @@ Sorting is smarter too: receipts, tickets, warranty cards, restaurants, recipes 
 
 滑卡整理截圖後，會顯示刪掉的截圖有多大，還能把成果做成圖卡分享；「收好近期事項」小工具會顯示待整理的截圖數；首次使用可以直接從引導進入滑卡整理。
 截圖分類也更準了：收據、票券、保固卡、餐廳、食譜和商品頁更能分對，韓文等外語截圖也讀得更準。</summary></entry>
-  <entry><title>Daikon: Period Tracker 1.9.0</title><id>https://agentmesh.uk/daikon/#1.9.0</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-25T22:44:42Z</updated><summary>New: your own tags, with pain relief and the pill built in; a daily pill reminder; and a little card of your next period to share with your partner from Today. Full-screen ads now appear at most once a day, never when you open the app. A small banner sits at the bottom of Diary and History.
-
-新增：自訂標籤，止痛藥和避孕藥也能記；每日吃藥提醒；在「今天」把下次經期做成小卡分享給伴侶。全螢幕廣告改為每天最多一次，打開 App 時不會出現。「日記」與「你的記錄」底部新增一則小橫幅。</summary></entry>
   <entry><title>Pow3 2.0.0</title><id>https://agentmesh.uk/pow3/#2.0.0</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-11-25T10:58:07Z</updated><summary>POW³ 2.0 is an all-new game.
 • Swap gems to dig down a mine, level by level
 • Dig through rock, mine gold and smash cores that fight back
