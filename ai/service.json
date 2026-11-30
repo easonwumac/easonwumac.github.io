@@ -5,7 +5,6 @@
   "Tuck: AI Screenshot Organizer: Screenshots piling up? Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.",
   "Inside: Phone Check: A warm, clear look at your whole phone: checks, hardware, battery, performance, charging.",
   "Roomory: Floor Plans: From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D.",
-  "Stillreel: Film Still Camera: Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.",
   "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
@@ -37,12 +36,6 @@
    "category": "Productivity",
    "url": "https://agentmesh.uk/roomory/",
    "description": "From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D."
-  },
-  {
-   "name": "Stillreel: Film Still Camera",
-   "category": "Photo & Video",
-   "url": "https://agentmesh.uk/stillreel/",
-   "description": "Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom."
   },
   {
    "name": "Siteward: AI Web Agent",
