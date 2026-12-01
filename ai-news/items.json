@@ -256,5 +256,53 @@
   "source_title": "英國金融監理沙盒試驗AI代理直接付款，銀行負責控管支出上限",
   "date": "2026-12-01",
   "id": "2026-12-01-3"
+ },
+ {
+  "title": "Google 將推出可拒絕 AI 訓練的隱私設定",
+  "what": "Google 將推出新的隱私設定，讓使用者可以保留搜尋服務紀錄，同時拒絕其資料用於訓練生成式 AI 模型。此設定將於未來幾個月陸續推出，並逐步向全球使用者開放。過去 Google 未提供獨立的 AI 訓練退出選項，使用者須關閉搜尋紀錄才能避免資料被使用。",
+  "impact": "新設定上線後，使用者無須在保留搜尋紀錄與拒絕 AI 訓練之間二選一。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a closed notebook, a small glass lamp, and a pair of scissors resting on a folded paper sheet.",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/01/google-search-services-history-model-training/",
+  "source_title": "Google 將開放使用者拒絕搜尋紀錄用於 AI 訓練",
+  "date": "2026-12-01",
+  "id": "2026-12-01-4"
+ },
+ {
+  "title": "Google 推出搜尋資料 AI 訓練選擇新設定",
+  "what": "Google 推出 Search Services History 的新設定，讓使用者能更細緻地控制自己的資料。使用者可以保持 Search Services History 開啟，同時選擇不讓未來在搜尋服務中的活動用於訓練生成式 AI 模型。",
+  "impact": "適用範圍包括 Google 搜尋、地圖與購物等搜尋服務的活動，此新設定將在未來幾個月內於全球陸續推出。",
+  "steps": [
+   "前往 Search Services History 頁面",
+   "查看相關設定",
+   "管理是否允許未來搜尋活動用於訓練生成式 AI 模型"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a closed notebook, a small brass key, and a folded paper sitting beside a glass of water.",
+  "source": "Google",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "source_title": "We're rolling out a new model training control for Search Services History.",
+  "date": "2026-12-01",
+  "id": "2026-12-01-5"
+ },
+ {
+  "title": "Apple 與多家媒體合作 新聞可見於 Siri AI 回覆",
+  "what": "Apple 宣布與多家新聞出版商建立商業合作，讓新聞內容可出現在 Siri AI 的回覆中。合作夥伴包括美聯社、大西洋月刊、BBC、CNN、華盛頓郵報及 USA TODAY 等媒體。Siri AI 回覆會附上所引用來源的連結，方便用戶前往出版商平台閱讀更多內容。",
+  "impact": "用戶可透過 Siri AI 看到新聞內容並連至原出版商閱讀，但 Siri AI 目前為測試版，且在歐盟地區的 iOS、iPadOS 及 watchOS 上無法使用，13 歲以下用戶也無法使用。部分功能設有每日使用上限，未來擴充存取權限將收費。",
+  "steps": [
+   "確認裝置搭載 Apple Intelligence 並設定為支援的語言",
+   "確認系統為 iOS 27.2 或更新版本",
+   "在支援的語言與地區中使用 Siri AI",
+   "點擊回覆中附上的來源連結前往出版商平台閱讀"
+  ],
+  "company": "Apple",
+  "scene": "A stack of folded newspapers beside a smartphone and a small glowing orb on a wooden desk",
+  "source": "Apple",
+  "source_url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+  "source_title": "Apple partnerships expand access to news content in Siri AI responses",
+  "date": "2026-12-01",
+  "id": "2026-12-01-6"
  }
 ]
