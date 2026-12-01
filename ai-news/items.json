@@ -317,5 +317,51 @@
   "source_title": "How agents are reshaping software engineering",
   "date": "2026-12-01",
   "id": "2026-12-01-7"
+ },
+ {
+  "title": "亞馬遜發布開放權重模型 Ergo",
+  "what": "亞馬遜發布開放權重模型 Ergo，定位為適用於軟體工程與代理式工作流程的快速、低成本前沿模型。文中稱其在 AI SWE（FMR-Bench）比較中，速度與成本優於 Kimi K3.1 Pro，每項任務耗時快約 50%，成本低約 10%。",
+  "impact": "Ergo 可在自有硬體上以 SGLang 或 vLLM 部署，並可於 Amazon SageMaker AI 上微調與託管，也支援 Claude Code、Codex、OpenCode 與 Kiro 等編程工具。",
+  "steps": [
+   "在自有硬體上以 SGLang 或 vLLM 部署 Ergo",
+   "於 Amazon SageMaker AI 上進行微調與託管",
+   "搭配 Claude Code、Codex、OpenCode 或 Kiro 等編程工具使用"
+  ],
+  "company": "Amazon",
+  "scene": "A row of quiet server racks beside a wooden desk holding a small glass cube, soft daylight, minimal abstract shapes.",
+  "source": "aboutamazon.com",
+  "source_url": "https://www.aboutamazon.com/amazon-ergo",
+  "source_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+  "date": "2026-12-02",
+  "id": "2026-12-02-1"
+ },
+ {
+  "title": "Google 新增選項，可不讓 AI 訓練使用搜尋活動資料",
+  "what": "Google 推出新設定，讓使用者在保留搜尋服務紀錄的同時，選擇不讓 AI 訓練使用其活動資料。此設定適用於 Google 搜尋、地圖與購物等搜尋服務的未來活動，並預計在未來幾個月陸續推出。",
+  "impact": "過去必須關閉搜尋服務紀錄才能阻止 AI 訓練，新設定讓使用者可更細緻地控制資料是否用於生成式 AI 模型訓練。開啟後，自動完成與查看過去搜尋紀錄等功能仍可正常使用。",
+  "steps": [
+   "預計在未來幾個月陸續推出新設定",
+   "之後可從 Google 的「搜尋服務紀錄」頁面進行調整"
+  ],
+  "company": "Google",
+  "scene": "A row of smooth white paper cards stacked beside a glowing lamp on a quiet wooden desk",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+  "source_title": "Google will allow you to opt out of AI training without losing your search history",
+  "date": "2026-12-02",
+  "id": "2026-12-02-2"
+ },
+ {
+  "title": "Google 推出 Favorites 功能優先顯示常看媒體",
+  "what": "Google 推出名為 Favorites 的功能，整合搜尋中的偏好來源與 Discover 的追蹤。使用者可在搜尋、Discover 與 Google 新聞中，優先看到常看的媒體。Google 表示，此功能今年使用量成長超過七倍。",
+  "impact": "一般使用者在相關服務中，較容易看到自己常看的媒體內容。Google 表示，點擊偏好來源的機率是一般情況的兩倍。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a stack of folded newspapers, a small glowing lamp, and a single open notebook beside a coffee cup.",
+  "source": "techcrunch.com",
+  "source_url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+  "source_title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
+  "date": "2026-12-02",
+  "id": "2026-12-02-3"
  }
 ]
