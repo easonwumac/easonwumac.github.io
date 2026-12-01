@@ -304,5 +304,18 @@
   "source_title": "Apple partnerships expand access to news content in Siri AI responses",
   "date": "2026-12-01",
   "id": "2026-12-01-6"
+ },
+ {
+  "title": "Google Antigravity 推出多代理與雲端執行新功能",
+  "what": "Google Antigravity 團隊推出 Orchestrator、/swarm 與 Remote Agents 等新代理功能。Orchestrator 可在單一任務中依進展在 Carbon 與 Hydrogen 兩個模型間動態切換，/swarm 能協調多個平行代理於隔離工作區作業以避免編輯衝突。Remote Agents 則可在雲端虛擬機獨立執行任務。",
+  "impact": "使用者可用手機或桌面瀏覽器查看任務進度，Antigravity 也能透過外掛市集連接超過 50 種開發工具、雲端服務與 MCP 伺服器。據文中數據，Orchestrator 成功率接近 Carbon，速度快 19%，配額用量少 24%。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with several small glowing cubes arranged in a row, a cloud-shaped lamp above, and a folded paper map",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "source_title": "How agents are reshaping software engineering",
+  "date": "2026-12-01",
+  "id": "2026-12-01-7"
  }
 ]
