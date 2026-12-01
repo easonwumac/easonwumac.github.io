@@ -4,8 +4,38 @@
 
 巡站是在你 iPhone 本機瀏覽器裡工作的 AI 網頁代理：說出目標，它就以你自己的登入身分替你點按、輸入、讀取網頁；登入狀態與 Cookie 都留在裝置上。巡站 AI 也能把做法寫成一般流程，之後由 iPhone 自己重複執行，盯著降價、補貨和預約空位。
 
-- iOS 18.0+ · v1.0.12 · 2026-11-28 · 12.2 MB
+- iOS 18.0+ · v1.0.13 · 2026-11-30 · 12.2 MB
 - [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
 - [Support](https://agentmesh.uk/autotap/support.html)
 
 ## FAQ
+
+### Is there an AI agent that can use websites for me on iPhone?
+Siteward is an AI web agent that works in a browser on your iPhone. Write a goal such as “find the earliest Saturday slot” and Siteward AI taps, types and reads the page one step at a time, signed in as you. It never sees your passwords and asks you before anything that pays.
+
+### iPhone 上有可以替我操作網頁的 AI 代理嗎？
+巡站 Siteward 是在 iPhone 本機瀏覽器裡工作的 AI 網頁代理：寫一句目標，例如「找最早的星期六空位」，巡站 AI 會一步步點按、輸入、讀取頁面，並以你自己的登入身分操作；它看不到你的密碼，遇到付款會先停下來問你。
+
+### Can Shortcuts or Siri run a web flow on a schedule?
+Yes. Create a Time of Day personal automation in Apple Shortcuts, add Run Siteward flow and choose your flow, or ask Siri “Run Price check with Siteward” and Siri reads back the value it found. Background refresh runs when iOS decides, so fixed intervals are not guaranteed.
+
+### 可以用捷徑或 Siri 定時執行網頁流程嗎？
+可以。在 Apple「捷徑」建立特定時間的個人自動化，加入「執行巡站流程」並選擇流程；也可以問 Siri「用巡站執行降價通知」，Siri 會唸出讀到的值。背景重新整理由 iOS 決定何時執行，無法保證固定間隔。
+
+### How can I track a price drop, restock or open booking slot on a website?
+In Siteward's built-in browser, pick the price, stock text or slot on the page and set a condition. Every value read is kept and drawn as a chart, with conditions like “lowest so far” or “dropped by 5% or more” and CSV export. Eight templates cover price drop, back in stock, open slot, daily check-in and more.
+
+### 怎麼追蹤網頁上的降價、補貨或預約空位？
+在巡站的內建瀏覽器點選價格、庫存字樣或預約時段，設好條件就會替你查看，登入後的頁面也做得到。讀到的值會畫成走勢圖，可以設「創新低」「比上次跌 5% 以上」等條件並匯出 CSV；降價、補貨、預約空位、每日簽到等八種範本可直接套用。
+
+### Can an app check in on a website for me every day?
+Yes. Save the site’s sign-in in Siteward and it signs in again when needed and taps check-in every day. When a site needs human verification the flow stops and asks you to handle it; please follow each website’s terms.
+
+### 可以每天自動幫我在網站上簽到嗎？
+可以。在巡站存好網站的登入資料，登入過期時會自己重新登入，每天幫你按簽到。網站要求人工驗證時，流程會停止並提醒你親自處理；請遵守各網站的使用條款。
+
+### Does Siteward upload my data, and is it free?
+No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.
+
+### 巡站會把我的資料上傳嗎？要付費嗎？
+不需要註冊，流程、執行紀錄、截圖與瀏覽資料都留在裝置上。只有巡站 AI 會把頁面網址、文字與元素、你的目標及必要時的截圖送到巡站伺服器與 Anthropic 的 Claude，伺服器不保存內容，密碼欄位不會送出。每月有 100 步免費 AI 額度；巡站 Plus 訂閱每月 2,500 步並移除廣告。

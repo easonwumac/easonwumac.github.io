@@ -65,19 +65,36 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Roomory: Plans de maison](https://agentmesh.uk/roomory/fr/)
 - [Deutsch: Roomory: Räume planen](https://agentmesh.uk/roomory/de/)
 
-## Siteward: AI Web Agent / 巡站 Siteward－AI 網頁代理
-- [Page](https://agentmesh.uk/autotap/en/)
-- [中文頁面](https://agentmesh.uk/autotap/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- [Support and FAQ](https://agentmesh.uk/autotap/support.html)
-- Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.
-- 巡站是在你 iPhone 本機瀏覽器裡工作的 AI 網頁代理：說出目標，它就以你自己的登入身分替你點按、輸入、讀取網頁；登入狀態與 Cookie 都留在裝置上。巡站 AI 也能把做法寫成一般流程，之後由 iPhone 自己重複執行，盯著降價、補貨和預約空位。
-- [简体中文: 巡站 Siteward－AI 网页代理](https://agentmesh.uk/autotap/zh-Hans/)
-- [日本語: Siteward: AIウェブエージェント](https://agentmesh.uk/autotap/ja/)
-- [한국어: Siteward: AI 웹 에이전트](https://agentmesh.uk/autotap/ko/)
-- [Español: Siteward: Agente web con IA](https://agentmesh.uk/autotap/es/)
-- [Français: Siteward: Agent web IA](https://agentmesh.uk/autotap/fr/)
-- [Deutsch: Siteward: KI-Web-Agent](https://agentmesh.uk/autotap/de/)
+## Shatterbox: Smash Your Photos / 碎碎平安 Shatterbox－紓壓砸東西
+- [Page](https://agentmesh.uk/shatterbox/en/)
+- [中文頁面](https://agentmesh.uk/shatterbox/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- [Support and FAQ](https://agentmesh.uk/shatterbox/support.html)
+- Bad day? Take a photo of what's bugging you, then smash it.
+- 心情不好？拍下讓你煩的東西，然後把它砸爛。
+- [简体中文: 碎碎平安 Shatterbox－解压砸东西](https://agentmesh.uk/shatterbox/zh-Hans/)
+- [日本語: Shatterbox: 写真を砕いてスッキリ](https://agentmesh.uk/shatterbox/ja/)
+- [한국어: Shatterbox: 사진을 부수자](https://agentmesh.uk/shatterbox/ko/)
+- [Español: Shatterbox: Destroza tus fotos](https://agentmesh.uk/shatterbox/es/)
+- [Français: Shatterbox: Brisez vos photos](https://agentmesh.uk/shatterbox/fr/)
+- [Deutsch: Shatterbox: Fotos zertrümmern](https://agentmesh.uk/shatterbox/de/)
+
+## Stillreel: Film Still Camera / 劇照機 Stillreel－電影劇照
+- [Page](https://agentmesh.uk/stillreel/en/)
+- [中文頁面](https://agentmesh.uk/stillreel/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- [Support and FAQ](https://agentmesh.uk/stillreel/support.html)
+- Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.
+- 劇照機把相機變成片場。每張照片都會拍成一格電影劇照：套上電影色調、裁成電影畫面比例，下方再加一句字幕台詞。
+- Q: How do I turn a photo into a film still with a subtitle? A: Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.
+- Q: Can I cut my phone photos into a movie trailer? A: Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.
+- Q: Is Stillreel free, and what does Pro add? A: The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.
+- [简体中文: 剧照机 Stillreel－电影剧照](https://agentmesh.uk/stillreel/zh-Hans/)
+- [日本語: Stillreel: 映画風カメラ](https://agentmesh.uk/stillreel/ja/)
+- [한국어: Stillreel: 영화 스틸 카메라](https://agentmesh.uk/stillreel/ko/)
+- [Español: Stillreel: cámara de cine](https://agentmesh.uk/stillreel/es/)
+- [Français: Stillreel : caméra de cinéma](https://agentmesh.uk/stillreel/fr/)
+- [Deutsch: Stillreel: Filmstill-Kamera](https://agentmesh.uk/stillreel/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
@@ -279,6 +296,25 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Splash Car: Taller de cohetes](https://agentmesh.uk/autopgo/es/)
 - [Français: Splash Car : Fusée à eau](https://agentmesh.uk/autopgo/fr/)
 - [Deutsch: Splash Car: Raketenwerkstatt](https://agentmesh.uk/autopgo/de/)
+
+## Siteward: AI Web Agent / 巡站 Siteward－AI 網頁代理
+- [Page](https://agentmesh.uk/autotap/en/)
+- [中文頁面](https://agentmesh.uk/autotap/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- [Support and FAQ](https://agentmesh.uk/autotap/support.html)
+- Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.
+- 巡站是在你 iPhone 本機瀏覽器裡工作的 AI 網頁代理：說出目標，它就以你自己的登入身分替你點按、輸入、讀取網頁；登入狀態與 Cookie 都留在裝置上。巡站 AI 也能把做法寫成一般流程，之後由 iPhone 自己重複執行，盯著降價、補貨和預約空位。
+- Q: Is there an AI agent that can use websites for me on iPhone? A: Siteward is an AI web agent that works in a browser on your iPhone. Write a goal such as “find the earliest Saturday slot” and Siteward AI taps, types and reads the page one step at a time, signed in as you. It never sees your passwords and asks you before anything that pays.
+- Q: Can Shortcuts or Siri run a web flow on a schedule? A: Yes. Create a Time of Day personal automation in Apple Shortcuts, add Run Siteward flow and choose your flow, or ask Siri “Run Price check with Siteward” and Siri reads back the value it found. Background refresh runs when iOS decides, so fixed intervals are not guaranteed.
+- Q: How can I track a price drop, restock or open booking slot on a website? A: In Siteward's built-in browser, pick the price, stock text or slot on the page and set a condition. Every value read is kept and drawn as a chart, with conditions like “lowest so far” or “dropped by 5% or more” and CSV export. Eight templates cover price drop, back in stock, open slot, daily check-in and more.
+- Q: Can an app check in on a website for me every day? A: Yes. Save the site’s sign-in in Siteward and it signs in again when needed and taps check-in every day. When a site needs human verification the flow stops and asks you to handle it; please follow each website’s terms.
+- Q: Does Siteward upload my data, and is it free? A: No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.
+- [简体中文: 巡站 Siteward－AI 网页代理](https://agentmesh.uk/autotap/zh-Hans/)
+- [日本語: Siteward: AIウェブエージェント](https://agentmesh.uk/autotap/ja/)
+- [한국어: Siteward: AI 웹 에이전트](https://agentmesh.uk/autotap/ko/)
+- [Español: Siteward: Agente web con IA](https://agentmesh.uk/autotap/es/)
+- [Français: Siteward: Agent web IA](https://agentmesh.uk/autotap/fr/)
+- [Deutsch: Siteward: KI-Web-Agent](https://agentmesh.uk/autotap/de/)
 
 ## Guides
 - [What to check when buying a used iPhone: an in-person checklist](https://agentmesh.uk/guides/used-iphone-checklist/en/) / [買二手 iPhone 要檢查什麼？當面驗機清單](https://agentmesh.uk/guides/used-iphone-checklist/)

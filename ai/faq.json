@@ -115,6 +115,24 @@
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
+   "app": "Stillreel: Film Still Camera",
+   "question": "How do I turn a photo into a film still with a subtitle?",
+   "answer": "Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.",
+   "url": "https://agentmesh.uk/stillreel/en/"
+  },
+  {
+   "app": "Stillreel: Film Still Camera",
+   "question": "Can I cut my phone photos into a movie trailer?",
+   "answer": "Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.",
+   "url": "https://agentmesh.uk/stillreel/en/"
+  },
+  {
+   "app": "Stillreel: Film Still Camera",
+   "question": "Is Stillreel free, and what does Pro add?",
+   "answer": "The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.",
+   "url": "https://agentmesh.uk/stillreel/en/"
+  },
+  {
    "app": "Daikon: Period Tracker",
    "question": "Is there a simple, cute period tracker app?",
    "answer": "Daikon shows your period and today on a cycle ring, logs a period with one tap, and keeps you company with little radish characters.",
@@ -413,6 +431,36 @@
    "question": "How many levels does Splash Car have, and does it need internet?",
    "answer": "Splash Car has 50 toy-track levels in 9 chapters, each with three stars. No sign-up is needed and it plays offline; only the leaderboards use Game Center. It supports iPhone and iPad.",
    "url": "https://agentmesh.uk/autopgo/en/"
+  },
+  {
+   "app": "Siteward: AI Web Agent",
+   "question": "Is there an AI agent that can use websites for me on iPhone?",
+   "answer": "Siteward is an AI web agent that works in a browser on your iPhone. Write a goal such as “find the earliest Saturday slot” and Siteward AI taps, types and reads the page one step at a time, signed in as you. It never sees your passwords and asks you before anything that pays.",
+   "url": "https://agentmesh.uk/autotap/en/"
+  },
+  {
+   "app": "Siteward: AI Web Agent",
+   "question": "Can Shortcuts or Siri run a web flow on a schedule?",
+   "answer": "Yes. Create a Time of Day personal automation in Apple Shortcuts, add Run Siteward flow and choose your flow, or ask Siri “Run Price check with Siteward” and Siri reads back the value it found. Background refresh runs when iOS decides, so fixed intervals are not guaranteed.",
+   "url": "https://agentmesh.uk/autotap/en/"
+  },
+  {
+   "app": "Siteward: AI Web Agent",
+   "question": "How can I track a price drop, restock or open booking slot on a website?",
+   "answer": "In Siteward's built-in browser, pick the price, stock text or slot on the page and set a condition. Every value read is kept and drawn as a chart, with conditions like “lowest so far” or “dropped by 5% or more” and CSV export. Eight templates cover price drop, back in stock, open slot, daily check-in and more.",
+   "url": "https://agentmesh.uk/autotap/en/"
+  },
+  {
+   "app": "Siteward: AI Web Agent",
+   "question": "Can an app check in on a website for me every day?",
+   "answer": "Yes. Save the site’s sign-in in Siteward and it signs in again when needed and taps check-in every day. When a site needs human verification the flow stops and asks you to handle it; please follow each website’s terms.",
+   "url": "https://agentmesh.uk/autotap/en/"
+  },
+  {
+   "app": "Siteward: AI Web Agent",
+   "question": "Does Siteward upload my data, and is it free?",
+   "answer": "No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.",
+   "url": "https://agentmesh.uk/autotap/en/"
   }
  ]
 }

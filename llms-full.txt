@@ -204,35 +204,65 @@
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
 
-### 巡站 Siteward－AI 网页代理 (简体中文)
-- [Page](https://agentmesh.uk/autotap/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- 巡站是在你 iPhone 本机浏览器里工作的 AI 网页代理：说出目标，它就以你自己的登录身份替你点按、输入、读取网页；登录状态与 Cookie 都留在设备上。巡站 AI 也能把做法写成普通流程，之后由 iPhone 自己重复运行，盯着降价、补货和预约空位。
+### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
+- [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- 心情不好？拍下让你烦的东西，然后把它砸烂。
 
-### Siteward: AIウェブエージェント (日本語)
-- [Page](https://agentmesh.uk/autotap/ja/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- Sitewardは、iPhone上で動くブラウザの中で働くAIウェブエージェントです。目標を伝えると、あなた自身のログインのままページのタップ、入力、読み取りを代わりに行います。セッションとCookieは端末から出ません。Siteward AIは手順を通常のフローとして書き出すこともでき、その後はiPhoneが自分で繰り返し、値下がりや再入荷、予約の空きを見守ります。
+### Shatterbox: 写真を砕いてスッキリ (日本語)
+- [Page](https://agentmesh.uk/shatterbox/ja/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- 嫌なことがあった日は、イラッとするものを撮影して、砕いてしまいましょう。
 
-### Siteward: AI 웹 에이전트 (한국어)
-- [Page](https://agentmesh.uk/autotap/ko/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- Siteward는 iPhone에서 실행되는 브라우저 안에서 일하는 AI 웹 에이전트예요. 목표를 말하면 내 로그인 그대로 페이지를 대신 탭하고 입력하고 읽어요. 세션과 쿠키는 기기 밖으로 나가지 않아요. Siteward AI가 단계를 일반 플로우로 한 번 써 두면 이후에는 iPhone이 스스로 반복하며 가격 하락과 재입고, 예약 빈자리를 지켜봐요.
+### Shatterbox: 사진을 부수자 (한국어)
+- [Page](https://agentmesh.uk/shatterbox/ko/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- 오늘 기분이 별로인가요? 짜증 나게 하는 물건을 사진으로 찍고, 부숴 버리세요.
 
-### Siteward: Agente web con IA (Español)
-- [Page](https://agentmesh.uk/autotap/es/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- Siteward es un agente web con IA que trabaja en un navegador que se ejecuta en tu iPhone. Dile tu objetivo y toca, escribe y lee las páginas por ti con tu propia sesión, porque tus sesiones y cookies nunca salen del dispositivo. Siteward AI también puede escribir los pasos una vez como un flujo normal que tu iPhone repite por sí solo, vigilando precios, existencias y horarios.
+### Shatterbox: Destroza tus fotos (Español)
+- [Page](https://agentmesh.uk/shatterbox/es/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- ¿Mal día? Toma una foto de lo que te molesta y destrózalo.
 
-### Siteward: Agent web IA (Français)
-- [Page](https://agentmesh.uk/autotap/fr/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- Siteward est un agent web IA qui travaille dans un navigateur exécuté sur votre iPhone. Donnez-lui un objectif : il touche, saisit et lit les pages pour vous, connecté comme vous, car vos sessions et cookies ne quittent jamais l’appareil. Siteward AI peut aussi écrire les étapes une fois sous forme de flux ordinaire que votre iPhone répète seul, en surveillant prix, stock et créneaux.
+### Shatterbox: Brisez vos photos (Français)
+- [Page](https://agentmesh.uk/shatterbox/fr/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- Mauvaise journée ? Prenez en photo ce qui vous agace, puis brisez-le.
 
-### Siteward: KI-Web-Agent (Deutsch)
-- [Page](https://agentmesh.uk/autotap/de/)
-- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
-- Siteward ist ein KI-Web-Agent, der in einem Browser auf deinem iPhone arbeitet. Nenne ein Ziel, und er tippt, schreibt und liest Seiten für dich – mit deiner eigenen Anmeldung, denn Sitzungen und Cookies verlassen das Gerät nie. Siteward AI kann die Schritte auch einmal als normalen Ablauf schreiben, den dein iPhone danach selbst wiederholt und dabei Preise, Bestand und Termine im Blick behält.
+### Shatterbox: Fotos zertrümmern (Deutsch)
+- [Page](https://agentmesh.uk/shatterbox/de/)
+- [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
+- Schlechter Tag? Mach ein Foto von dem, was dich nervt, und zertrümmere es.
+
+### 剧照机 Stillreel－电影剧照 (简体中文)
+- [Page](https://agentmesh.uk/stillreel/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- 剧照机把相机变成片场。每张照片都会拍成一帧电影剧照：套上电影色调、裁成电影画面比例，下方再加一句字幕台词。
+
+### Stillreel: 映画風カメラ (日本語)
+- [Page](https://agentmesh.uk/stillreel/ja/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreelはカメラを映画のセットに変えます。撮影したすべての写真が映画の劇照になります。フィルムの色調で仕上げ、シネマのアスペクト比で切り取り、下部に字幕の一行を加えます。
+
+### Stillreel: 영화 스틸 카메라 (한국어)
+- [Page](https://agentmesh.uk/stillreel/ko/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel은 카메라를 영화 촬영장으로 바꿔 줍니다. 모든 사진이 영화의 스틸컷으로 완성됩니다. 필름 룩으로 색을 입히고, 시네마 화면비로 프레임을 잡고, 하단에 자막 한 줄을 더합니다.
+
+### Stillreel: cámara de cine (Español)
+- [Page](https://agentmesh.uk/stillreel/es/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel convierte la cámara en un set de filmación. Cada foto sale como un fotograma de película: con color de cine, en una relación de aspecto cinematográfica y con una línea de subtítulo abajo.
+
+### Stillreel : caméra de cinéma (Français)
+- [Page](https://agentmesh.uk/stillreel/fr/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel transforme l’appareil photo en plateau de tournage. Chaque photo devient un plan de film : étalonnée dans un style cinéma, cadrée au format cinéma, avec une ligne de sous-titre en bas.
+
+### Stillreel: Filmstill-Kamera (Deutsch)
+- [Page](https://agentmesh.uk/stillreel/de/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel verwandelt die Kamera in ein Filmset. Jedes Foto wird zu einem Standbild aus einem Film: im Filmlook abgestimmt, in einem Kino-Seitenverhältnis gerahmt und unten mit einer Untertitelzeile versehen.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -839,6 +869,64 @@
 - Q: Gibt es ein Spiel, mit dem Kinder Physik spielerisch lernen können? A: Splash Car: Raketenwerkstatt lässt dich ein Wasserraketen-Auto umbauen, das in 50 Level einer Spielzeugbahn bestehen muss: Dasselbe Teil wirkt je nach Position unterschiedlich, der Fehlerbildschirm sagt dir, warum ein Versuch gescheitert ist, und nach jedem Sieg erklärt ein Satz die Idee dahinter, etwa Schwerpunkt, Auftrieb, Haftung oder Luftwiderstand. Eine Anmeldung ist nicht nötig, das Spiel kann offline gespielt werden.
 - Q: Wie spielt man Splash Car: Raketenwerkstatt? A: Dein Wasserraketen-Auto startet immer mit voller Kraft. Ob es die Bahn schafft, hängt von deinem Umbau ab: Zieh Teile an Nase, Dach, Heck, Seiten, Unterboden oder Anhängerkupplung, denn dasselbe Teil wirkt je nach Position unterschiedlich. Tippe dann auf GO und sieh, ob es an der Zielflagge vorbeifährt.
 - Q: Wie viele Level hat Splash Car: Raketenwerkstatt, und braucht man eine Internetverbindung? A: Splash Car: Raketenwerkstatt hat 50 Spielzeugbahn-Level in 9 Kapiteln, jedes mit drei Sternen. Eine Anmeldung ist nicht nötig, und das Spiel ist offline spielbar; nur die Rangliste nutzt Game Center. Das Spiel unterstützt iPhone und iPad.
+
+### 巡站 Siteward－AI 网页代理 (简体中文)
+- [Page](https://agentmesh.uk/autotap/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- 巡站是在你 iPhone 本机浏览器里工作的 AI 网页代理：说出目标，它就以你自己的登录身份替你点按、输入、读取网页；登录状态与 Cookie 都留在设备上。巡站 AI 也能把做法写成普通流程，之后由 iPhone 自己重复运行，盯着降价、补货和预约空位。
+- Q: iPhone 上有可以替我操作网页的 AI 代理吗？ A: 巡站 Siteward 是在 iPhone 本机浏览器里工作的 AI 网页代理：写一句目标，例如“找最早的星期六空位”，巡站 AI 会一步步点按、输入、读取页面，并以你自己的登录身份操作；它看不到你的密码，遇到付款会先停下来问你。
+- Q: 怎么追踪网页上的降价、补货或预约空位？ A: 在巡站的内置浏览器中点选价格、库存字样或预约时段，设好条件就会替你查看，登录后的页面也能做到。读到的值会画成走势图，可以设“创新低”“比上次跌 5% 以上”等条件并导出 CSV；降价、补货、预约空位、每日签到等八种模板可直接套用。
+- Q: 可以每天自动帮我在网站上签到吗？ A: 可以。在巡站存好网站的登录信息，登录过期时会自己重新登录，每天帮你按签到。网站要求人工验证时，流程会停止并提醒你亲自处理；请遵守各网站的使用条款。
+- Q: 巡站会把我的数据上传吗？要付费吗？ A: 不需要注册，流程、运行记录、截图与浏览数据都留在设备上。只有巡站 AI 会把页面网址、文字与元素、你的目标及必要时的截图发送到巡站服务器与 Anthropic 的 Claude，服务器不保存内容，密码栏位不会发送。每月有 100 步免费 AI 额度；巡站 Plus 订阅每月 2,500 步并移除广告。
+
+### Siteward: AIウェブエージェント (日本語)
+- [Page](https://agentmesh.uk/autotap/ja/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Sitewardは、iPhone上で動くブラウザの中で働くAIウェブエージェントです。目標を伝えると、あなた自身のログインのままページのタップ、入力、読み取りを代わりに行います。セッションとCookieは端末から出ません。Siteward AIは手順を通常のフローとして書き出すこともでき、その後はiPhoneが自分で繰り返し、値下がりや再入荷、予約の空きを見守ります。
+- Q: iPhoneでウェブサイトを代わりに操作してくれるAIエージェントはありますか？ A: Siteward（巡站）は、iPhoneの端末内ブラウザで動くAIウェブエージェントです。「いちばん早い土曜日の空き枠を探す」のように目標を一文で書くと、Siteward AIがタップ、入力、読み取りを一歩ずつ行い、あなた自身のログインのままページを操作します。パスワードは見ることがなく、支払いが発生する操作の前には必ず確認を求めます。
+- Q: ショートカットやSiriで、ウェブの操作フローを定期的に実行できますか？ A: はい。「ショートカット」アプリで時刻を指定した個人用オートメーションを作成し、「Sitewardフローを実行」を追加してフローを選択してください。Siriに「Sitewardで値下がりチェックを実行」と話しかければ、見つけた値を読み上げてくれます。バックグラウンドでの更新はiOSが実行タイミングを決めるため、一定間隔や正確な時刻は保証されません。
+- Q: 毎日、ウェブサイトのチェックインを自動で代わりに行ってくれるアプリはありますか？ A: はい。Sitewardにサイトのログイン情報を保存しておくと、ログインの期限が切れた場合は自動で再ログインし、毎日チェックインボタンを押します。サイトで人間による確認が求められた場合は、フローを停止して通知しますので、ご自身で対応してください。各サイトの利用規約を守ってご利用ください。
+- Q: Siteward は私のデータをアップロードしますか？料金はかかりますか？ A: 会員登録は不要です。フロー、実行履歴、スクリーンショット、閲覧データはデバイスに保存されます。Siteward AI のみが、ページのアドレス、テキストと要素、目標、必要に応じてスクリーンショットを Siteward のサーバーと Anthropic の Claude に送信します。サーバーには内容が保存されず、パスワード欄は送信されません。AI ステップは毎月100回まで無料です。Siteward Plus は月額2,500回のAIステップと広告なしを提供します。
+
+### Siteward: AI 웹 에이전트 (한국어)
+- [Page](https://agentmesh.uk/autotap/ko/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward는 iPhone에서 실행되는 브라우저 안에서 일하는 AI 웹 에이전트예요. 목표를 말하면 내 로그인 그대로 페이지를 대신 탭하고 입력하고 읽어요. 세션과 쿠키는 기기 밖으로 나가지 않아요. Siteward AI가 단계를 일반 플로우로 한 번 써 두면 이후에는 iPhone이 스스로 반복하며 가격 하락과 재입고, 예약 빈자리를 지켜봐요.
+- Q: iPhone에서 웹사이트를 대신 조작해 줄 수 있는 AI 에이전트가 있나요? A: Siteward(巡站)는 iPhone 기기 안의 브라우저에서 작동하는 AI 웹 에이전트입니다. “가장 이른 토요일 빈 자리 찾기”처럼 목표를 한 문장으로 적으면, Siteward AI가 페이지를 한 단계씩 탭하고, 입력하고, 읽어 나갑니다. 사용자 본인의 로그인 상태로 작업하며, 비밀번호는 보지 못하고, 결제가 필요한 단계에 이르면 먼저 멈추고 확인을 요청합니다.
+- Q: 단축어나 Siri로 웹 작업을 예약 실행할 수 있나요? A: 네. Apple 단축어에서 특정 시간에 실행되는 개인용 자동화를 만들고 ‘Siteward 플로우 실행’을 추가한 뒤 플로우를 선택하면 됩니다. Siri에게 “Siteward로 가격 확인 실행”이라고 말하면 Siri가 찾은 값을 소리 내어 읽어 줍니다. 백그라운드 새로 고침은 iOS가 실행 시점을 결정하므로 일정한 간격은 보장되지 않습니다.
+- Q: 웹사이트의 가격 인하, 재입고, 예약 빈 자리를 어떻게 추적하나요? A: Siteward의 내장 브라우저에서 가격, 재고 표시 문구 또는 예약 시간대를 선택하고 조건을 설정하면 자동으로 확인해 줍니다. 로그인한 후의 페이지에서도 가능합니다. 읽은 값은 모두 기록되어 차트로 표시되며, ‘지금까지 최저가’, ‘지난번보다 5% 이상 하락’ 같은 조건을 쓸 수 있고 CSV로 내보낼 수 있습니다. 가격 인하, 재입고, 빈 자리, 매일 출석 체크 등 8가지 템플릿을 바로 사용할 수 있습니다.
+- Q: 매일 웹사이트 출석 체크를 자동으로 해 줄 수 있나요? A: 네. Siteward에 사이트 로그인 정보를 저장해 두면, 로그인이 만료되었을 때 자동으로 다시 로그인하고 매일 출석 버튼을 눌러 줍니다. 사이트에서 사람 인증을 요구하면 플로우가 중단되고 직접 처리하라고 알려 줍니다. 각 웹사이트의 이용약관을 준수해 주세요.
+- Q: Siteward가 내 데이터를 업로드하나요? 무료인가요? A: 회원가입은 필요 없으며, 플로우, 실행 기록, 스크린샷, 브라우징 데이터는 모두 기기에 보관됩니다. Siteward AI만 페이지 주소, 텍스트와 요소, 목표, 필요할 때의 스크린샷을 Siteward 서버와 Anthropic의 Claude로 전송하며, 서버에는 내용이 저장되지 않고 비밀번호 입력란은 전송되지 않습니다. 매월 AI 100단계가 무료로 제공되며, Siteward Plus 구독은 매월 2,500단계를 제공하고 광고가 없습니다.
+
+### Siteward: Agente web con IA (Español)
+- [Page](https://agentmesh.uk/autotap/es/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward es un agente web con IA que trabaja en un navegador que se ejecuta en tu iPhone. Dile tu objetivo y toca, escribe y lee las páginas por ti con tu propia sesión, porque tus sesiones y cookies nunca salen del dispositivo. Siteward AI también puede escribir los pasos una vez como un flujo normal que tu iPhone repite por sí solo, vigilando precios, existencias y horarios.
+- Q: ¿Hay algún agente de IA en el iPhone que pueda usar páginas web por mí? A: Siteward es un agente web con IA que funciona en el navegador de tu iPhone: escribes un objetivo, como «encuentra el primer hueco disponible del sábado», y Siteward AI hace clic, escribe y lee la página paso a paso, con tu propia sesión iniciada. Nunca ve tus contraseñas y te pregunta antes de cualquier pago.
+- Q: ¿Puedo usar Atajos o Siri para ejecutar un flujo web de forma programada? A: Sí. En Atajos de Apple crea una automatización personal de hora del día, añade «Ejecutar flujo de Siteward» y elige tu flujo; o pídele a Siri «Ejecuta Comprobar precio con Siteward» y Siri te dirá el valor que encontró. La actualización en segundo plano la decide iOS cuándo ocurre, así que no se garantizan intervalos fijos.
+- Q: ¿Cómo puedo hacer seguimiento de una bajada de precio, la reposición de stock o un hueco de reserva en una web? A: En el navegador integrado de Siteward, toca el precio, el texto de existencias o el hueco en la página y define una condición. Siteward revisa el valor por ti, incluso en páginas en las que has iniciado sesión. Cada valor leído se guarda y se muestra en un gráfico, con condiciones como «el más bajo hasta ahora» o «bajó un 5 % o más», y puedes exportar el historial en CSV. Hay ocho plantillas para bajada de precio, reposición, hueco disponible, registro diario y más.
+- Q: ¿Puede una app hacer el check-in en una página web por mí todos los días? A: Sí. Guarda el inicio de sesión del sitio en Siteward y la app vuelve a iniciar sesión cuando sea necesario y pulsa el botón de check-in todos los días. Cuando un sitio pide verificación humana, el flujo se detiene y te pide que lo gestiones tú; por favor, respeta los términos de cada sitio web.
+- Q: ¿Siteward sube mis datos y cuesta dinero? A: No necesitas registrarte. Los flujos, el historial de ejecuciones, las capturas y los datos de navegación se quedan en tu dispositivo. Solo Siteward AI envía la dirección de la página, su texto y elementos, tu objetivo y, cuando hace falta, una captura a nuestro servidor y a Claude de Anthropic; el servidor no guarda nada de ello y los campos de contraseña nunca se envían. Incluye 100 pasos de IA gratis al mes; Siteward Plus ofrece 2.500 pasos al mes y sin anuncios.
+
+### Siteward: Agent web IA (Français)
+- [Page](https://agentmesh.uk/autotap/fr/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward est un agent web IA qui travaille dans un navigateur exécuté sur votre iPhone. Donnez-lui un objectif : il touche, saisit et lit les pages pour vous, connecté comme vous, car vos sessions et cookies ne quittent jamais l’appareil. Siteward AI peut aussi écrire les étapes une fois sous forme de flux ordinaire que votre iPhone répète seul, en surveillant prix, stock et créneaux.
+- Q: Existe-t-il un agent IA qui peut utiliser des sites web à ma place sur iPhone ? A: Siteward est un agent web IA qui fonctionne dans un navigateur sur votre iPhone : indiquez un objectif, par exemple « trouver le premier créneau libre un samedi », et Siteward AI clique, saisit et lit la page étape par étape, connecté comme vous. Il ne voit jamais vos mots de passe et vous demande confirmation avant tout paiement.
+- Q: Peut-on exécuter un flux web à heure fixe avec Raccourcis ou Siri ? A: Oui. Créez une automatisation personnelle « Heure de la journée » dans l’app Raccourcis, ajoutez « Exécuter un flux Siteward » et choisissez votre flux ; vous pouvez aussi demander à Siri « Exécuter Baisse de prix avec Siteward », et Siri vous lit la valeur trouvée. L’actualisation en arrière-plan est déclenchée par iOS selon ses propres règles, donc des intervalles fixes ne sont pas garantis.
+- Q: Comment suivre une baisse de prix, un réapprovisionnement ou un créneau de réservation sur un site ? A: Dans le navigateur intégré de Siteward, touchez le prix, le texte de stock ou le créneau sur la page et définissez une condition. Siteward vérifie pour vous, y compris sur les pages où vous êtes connecté. Chaque valeur lue est conservée et tracée en graphique, avec des conditions comme « au plus bas » ou « baisse de 5 % ou plus », et vous pouvez exporter en CSV. Huit modèles sont prêts à l’emploi : baisse de prix, retour en stock, créneau libre, pointage quotidien et plus.
+- Q: Est-ce qu'une application peut pointer chaque jour sur un site web à ma place ? A: Oui. Enregistrez l'accès au site dans Siteward ; l'application se reconnecte au besoin et clique chaque jour sur le bouton de pointage à votre place. Lorsqu'un site exige une vérification humaine, le processus s'arrête et vous demande de la faire vous-même ; veuillez respecter les conditions d'utilisation de chaque site web.
+- Q: Est-ce que Siteward téléverse mes données ? Est-ce payant ? A: Aucune inscription n'est nécessaire ; les flux, l'historique des exécutions, les captures d'écran et les données de navigation restent sur votre appareil. Seul Siteward AI envoie l'adresse de la page, son texte et ses éléments, votre objectif et, au besoin, une capture d'écran au serveur de Siteward et à Claude d'Anthropic ; le serveur ne conserve rien, et les champs de mot de passe ne sont jamais envoyés. Vous disposez de 100 étapes IA gratuites par mois ; l'abonnement Siteward Plus en offre 2 500 par mois et supprime les publicités.
+
+### Siteward: KI-Web-Agent (Deutsch)
+- [Page](https://agentmesh.uk/autotap/de/)
+- [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
+- Siteward ist ein KI-Web-Agent, der in einem Browser auf deinem iPhone arbeitet. Nenne ein Ziel, und er tippt, schreibt und liest Seiten für dich – mit deiner eigenen Anmeldung, denn Sitzungen und Cookies verlassen das Gerät nie. Siteward AI kann die Schritte auch einmal als normalen Ablauf schreiben, den dein iPhone danach selbst wiederholt und dabei Preise, Bestand und Termine im Blick behält.
+- Q: Gibt es auf dem iPhone einen KI-Agenten, der Websites für mich bedienen kann? A: Siteward ist ein KI-Web-Agent, der in einem Browser auf deinem iPhone arbeitet. Schreibe ein Ziel wie „Finde den frühesten freien Samstagstermin“, und Siteward AI tippt, schreibt und liest die Seite Schritt für Schritt, angemeldet als du selbst. Sie sieht nie dein Passwort und fragt dich, bevor etwas Kostenpflichtiges passiert.
+- Q: Kann ich Webabläufe per Kurzbefehle oder Siri zeitgesteuert ausführen lassen? A: Ja. Erstelle in der Kurzbefehle-App eine persönliche Automatisierung für eine bestimmte Uhrzeit, füge „Siteward-Ablauf ausführen“ hinzu und wähle deinen Ablauf aus, oder frage Siri: „Preischeck mit Siteward ausführen“, und Siri liest dir den gefundenen Wert vor. Die Hintergrundaktualisierung läuft, wann iOS es entscheidet, daher sind feste Intervalle nicht garantiert.
+- Q: Wie kann ich auf einer Website eine Preissenkung, Wiederverfügbarkeit oder einen freien Buchungstermin verfolgen? A: Wähle im integrierten Browser von Siteward den Preis, den Lagerbestandstext oder den Termin auf der Seite aus und lege eine Bedingung fest. Jeder abgelesene Wert wird gespeichert und als Diagramm dargestellt, mit Bedingungen wie „so niedrig wie nie“ oder „um 5 % oder mehr gefallen“ sowie CSV-Export. Acht Vorlagen decken Preissenkung, Wieder-auf-Lager, freier Termin, tägliches Einchecken und mehr ab.
+- Q: Kann eine App für mich jeden Tag automatisch auf einer Website einchecken? A: Ja. Speichere die Anmeldung der Website in Siteward. Wird die Sitzung ungültig, meldet Siteward sich selbst neu an und tippt jeden Tag auf den Check-in-Button. Verlangt eine Website eine menschliche Verifizierung, hält der Ablauf an und fordert dich auf, sie selbst zu erledigen. Bitte halte dich an die Nutzungsbedingungen der jeweiligen Website.
+- Q: Lädt Siteward meine Daten hoch, und kostet die App etwas? A: Eine Registrierung ist nicht nötig. Abläufe, Ausführungsverlauf, Screenshots und Browserdaten bleiben auf deinem Gerät. Nur Siteward AI sendet die Adresse, den Text und die Elemente der Seite, dein Ziel und bei Bedarf einen Screenshot an den Server von Siteward und an Claude von Anthropic. Der Server speichert nichts davon, und Passwortfelder werden nie übertragen. Du erhältst monatlich 100 kostenlose KI-Schritte; Siteward Plus bietet 2.500 Schritte pro Monat und ist werbefrei.
 
 ## Guides
 - [简体中文: 买二手 iPhone 要检查什么？当面验机清单](https://agentmesh.uk/guides/used-iphone-checklist/zh-Hans/)
