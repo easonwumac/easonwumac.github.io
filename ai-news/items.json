@@ -406,5 +406,23 @@
   "source_title": "Ask Family Link makes managing parental controls easier",
   "date": "2026-12-02",
   "id": "2026-12-02-6"
+ },
+ {
+  "title": "Google 推出 Favorites 功能整合偏好來源",
+  "what": "Google 推出名為 Favorites 的功能，整合搜尋中的偏好來源與 Discover 的追蹤功能。使用者可在搜尋的 Top Stories、Discover、AI 模式與 AI 概覽中看到自己偏好的網站內容。",
+  "impact": "使用者登入 Google 帳戶後，可在來源偏好設定頁面新增 Favorites 網站，既有的偏好來源與追蹤的發布者會自動轉換。在 AI 模式與 AI 概覽中，Favorites 網站會顯示藍色勾勾標章。",
+  "steps": [
+   "登入 Google 帳戶",
+   "前往來源偏好設定頁面",
+   "新增想要的 Favorites 網站",
+   "在搜尋結果中查看 Favorites 網站內容"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a folded paper map, a glass of water, and a small potted plant near a window.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+  "source_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+  "date": "2026-12-03",
+  "id": "2026-12-03-1"
  }
 ]
