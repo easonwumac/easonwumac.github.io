@@ -4,7 +4,7 @@
 
 劇照機把相機變成片場。每張照片都會拍成一格電影劇照：套上電影色調、裁成電影畫面比例，下方再加一句字幕台詞。
 
-- iOS 18.0+ · v1.0.2 · 2026-11-30 · 16.0 MB
+- iOS 18.0+ · v1.0.3 · 2026-12-02 · 16.0 MB
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - [Support](https://agentmesh.uk/stillreel/support.html)
 

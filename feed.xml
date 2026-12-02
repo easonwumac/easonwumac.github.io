@@ -4,52 +4,46 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-01T20:26:30Z</updated>
+  <updated>2026-12-02T21:15:46Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>AutoCombo 2.1.4</title><id>https://agentmesh.uk/autocombo/#2.1.4</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-01T20:26:30Z</updated><summary>Boards read more reliably: whole columns of one colour, locked side columns and pale shielded orbs are now found. A position you placed on part of a board no longer cuts later boards. Routes are easier to follow: once your conditions are met, the simplest drag wins, and the default limit is now 20 steps. “Orbs in the first clear” now needs exactly that many orbs. The clear summary shows as soon as the path is found, and each add menu lists its own recent conditions. Reports now carry a sharper image and your corrected board.
+  <entry><title>Hearscape: Sound Locator 1.3.0</title><id>https://agentmesh.uk/hearscape/#1.3.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-02T21:15:46Z</updated><summary>New morning summary: turn it on in Monitor and set a stop time; the overnight monitor stops by itself and sends last night&#x27;s average, maximum and times over the limit, compared with your previous night when there is one.
 
-盤面辨識更穩：整排同色、兩側鎖住的珠子和盾牌下顏色偏淡的珠子都讀得到；只框到部分盤面的手動位置不會再影響之後的截圖。路線更好走：條件達成時優先選最簡單的路線，預設步數改為 20 步。「珠子護盾」改為首批剛好消除 N 粒。算完路線就顯示首批與全部的連擊和消除顆數；三個新增選單各自列出最近用過的條件。回報會附上較清晰的截圖和你改好的盤面。</summary></entry>
+新增「早晨摘要」：在「監測」開啟並設定停止時間，整夜監測會自動停止，早上收到昨晚的平均、最大分貝與超標次數；有前一晚的紀錄時也會一起比較。</summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.8.0</title><id>https://agentmesh.uk/tuck/#3.8.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-02T20:12:22Z</updated><summary>The Warranties list now puts the one about to end on top, so you can claim a repair in time.
+
+保固清單改成快到期的排最上面，方便及時申請維修。</summary></entry>
+  <entry><title>AutoCombo 2.1.6</title><id>https://agentmesh.uk/autocombo/#2.1.6</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-02T18:10:52Z</updated><summary>Bomb orbs: set a cell to Bomb and the route clears the bombs too. Group size with “Exactly this shape” now counts only groups of exactly that many, so 5 connected no longer meets “exactly 4”. Boards with a row of pale orbs at the edge now read at their full 7×6 or 6×5 size.
+
+支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.6.1</title><id>https://agentmesh.uk/roomory/#2.6.1</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-02T18:02:47Z</updated><summary>Roomory 2.6.1
+• About 70 MB smaller download
+• Office Desk, White Bar Stool, Plant Stand and Wall Clock show their surface detail again
+
+居圖 2.6.1
+• 安裝檔縮小約 70 MB，下載更快
+• 修正辦公桌、白色吧台椅、高花架與掛鐘的表面質感沒有顯示</summary></entry>
+  <entry><title>Folkline: Forum Reader 1.1.10</title><id>https://agentmesh.uk/folkline/#1.1.10</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-02T01:38:20Z</updated><summary>Small improvements and fixes.
+
+小幅改善與修正。</summary></entry>
+  <entry><title>Stillreel: Film Still Camera 1.0.3</title><id>https://agentmesh.uk/stillreel/#1.0.3</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-02T00:48:02Z</updated><summary>Bug fixes and small improvements.
+
+錯誤修正與小幅改善。</summary></entry>
+  <entry><title>Inside: Phone Check 1.23.1</title><id>https://agentmesh.uk/inside/#1.23.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-01T23:53:26Z</updated><summary>Minor fixes and improvements.
+
+一些小修正與改進。</summary></entry>
   <entry><title>Daikon: Period Tracker 1.9.2</title><id>https://agentmesh.uk/daikon/#1.9.2</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-30T23:33:39Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
 
 設定新增「寫評價」，並修正一些小問題。</summary></entry>
   <entry><title>Nightvane: Star Guide 1.4.1</title><id>https://agentmesh.uk/starplace/#1.4.1</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-11-30T23:23:17Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
 
 設定新增「寫評價」，並修正一些小問題。</summary></entry>
-  <entry><title>Hearscape: Sound Locator 1.1.1</title><id>https://agentmesh.uk/hearscape/#1.1.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-11-30T23:17:00Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
-
-設定新增「寫評價」，並修正一些小問題。</summary></entry>
   <entry><title>Shatterbox: Smash Your Photos 1.0.0</title><id>https://agentmesh.uk/shatterbox/#1.0.0</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-11-30T20:50:20Z</updated><summary></summary></entry>
-  <entry><title>Tuck: AI Screenshot Organizer 3.7.1</title><id>https://agentmesh.uk/tuck/#3.7.1</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-11-30T20:15:11Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
-
-設定新增「寫評價」，並修正一些小問題。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.6.0</title><id>https://agentmesh.uk/roomory/#2.6.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-11-30T19:46:39Z</updated><summary>Roomory 2.6
-• Orientation &amp; Sun: LiDAR scans record north from the compass when its readings are steady; you can also align it with the compass or set it by hand
-• With north and the address set, see each window’s direct sun at the solstices and equinox with afternoon sun marked, and the 3D morning, noon and evening sun follows the real sky
-• Then pick the front door to see which way the home faces
-• Once north is set, a north arrow shows on the plan
-• Level &amp; Plumb: when adding an inspection issue, measure the tilt of floors, door frames and sills with your device; the reading goes into the report
-
-居圖 2.6
-• 方位與日照：LiDAR 掃描時用指南針記下北方（讀數穩定時），也能用指南針對準或手動設定
-• 設定北方與地址後，列出每扇窗在夏至、春秋分、冬至的直射時段並標出西曬，3D 的早晨、正午、傍晚太陽也照當地真實方位
-• 再選定大門，顯示「坐北朝南」這類坐向
-• 設定北方後，平面圖右上角顯示指北
-• 水平與垂直：現場驗收新增缺失時，用裝置量地板、門框和窗台的傾斜，讀數寫進報告</summary></entry>
-  <entry><title>Stillreel: Film Still Camera 1.0.2</title><id>https://agentmesh.uk/stillreel/#1.0.2</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-11-30T19:19:02Z</updated><summary>New “Write a review” row in Settings.
-
-設定新增「寫評價」。</summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.1</title><id>https://agentmesh.uk/prawnlight/#1.1.1</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-11-30T19:13:32Z</updated><summary>Write a Review: in the shop, tap © at the top left of the sign to rate Prawnlight on the App Store. Purchases and Restore Purchases no longer go through twice while one is in progress.
 
 新增「寫評價」：在商店點招牌左上角的 ©，就能到 App Store 留下評價。購買與恢復購買進行中時不會重複送出。</summary></entry>
   <entry><title>Lockwater: Canal Puzzle 1.4.1</title><id>https://agentmesh.uk/lockwater/#1.4.1</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-30T18:22:37Z</updated><summary>Write a Review in Settings takes you straight to the App Store; Restore Purchases is now in the shop.
 
 設定裡新增「寫評價」，可直接到 App Store 留下評價；恢復購買改在商店裡。</summary></entry>
-  <entry><title>Folkline: Forum Reader 1.1.9</title><id>https://agentmesh.uk/folkline/#1.1.9</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-11-30T17:54:21Z</updated><summary>New “Write a review” row in Settings.
-
-設定新增「寫評價」。</summary></entry>
-  <entry><title>Inside: Phone Check 1.23.0</title><id>https://agentmesh.uk/inside/#1.23.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-11-30T17:10:41Z</updated><summary>Photo cleanup adds month-by-month review: swipe left to delete, right to keep, up to decide later. Deleting is free with no daily limit. On This Day shows photos from this day in earlier years, with an optional evening reminder and a widget. After a check, set a reminder to charge with Inside tonight and see in the morning how much and how fast it charged. The first time you plug in, Inside offers the charging clock. Bug fixes.
-
-照片清理新增「按月整理」：左滑刪除、右滑保留、上滑稍後再決定，刪多少都免費、沒有每日上限。「那年今日」可看歷年今天的照片，還能開啟晚間提醒、加入小工具。檢查完可設定「今晚用機況充電」提醒，早上拔掉就看到整晚充了多少、多快。接上充電器時會提示一次打開充電時鐘。另修正了一些問題。</summary></entry>
   <entry><title>Siteward: AI Web Agent 1.0.13</title><id>https://agentmesh.uk/autotap/#1.0.13</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-11-30T17:07:19Z</updated><summary>New “Write a review” row in Settings.
 
 設定新增「寫評價」。</summary></entry>

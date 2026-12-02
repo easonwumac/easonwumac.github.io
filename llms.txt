@@ -4,21 +4,21 @@
 Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French and German: [llms-full.txt](https://agentmesh.uk/llms-full.txt)
 
 
-## Tuck: AI Screenshot Organizer / 收好 Tuck－AI 截圖整理
+## Tuck: Warranty Tracker / 收好 Tuck－收據保固整理
 - [Page](https://agentmesh.uk/tuck/en/)
 - [中文頁面](https://agentmesh.uk/tuck/)
 - [App Store](https://apps.apple.com/app/id6821961896?pt=102436810&ct=llms_tuck&mt=8)
 - [Support and FAQ](https://agentmesh.uk/tuck/support.html)
-- Screenshots piling up? Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.
-- 截圖越存越多、要用時找不到？收好的 AI 會讀懂你存下的每張截圖與檔案：訂位、收據、保固，還有截下來的餐廳、食譜和想買的東西。自動分好類，之後搜幾個字就找回。辨識在手機上完成，支援 Apple Intelligence；也可以選用 Claude 高階辨識。
+- Know when your warranties end and returns are due. Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.
+- 買了什麼、保固到哪天、退貨期限，一眼看到。收好的 AI 會讀懂你存下的每張截圖與檔案：訂位、收據、保固，還有截下來的餐廳、食譜和想買的東西。自動分好類，之後搜幾個字就找回。辨識在手機上完成，支援 Apple Intelligence；也可以選用 Claude 高階辨識。
 - Q: What app organizes the screenshots piling up on my iPhone? A: Tuck reads screenshots and files on the device with AI, recognises bookings, tickets, receipts, warranties and documents, files them automatically, and finds them again from a few words.
 - Q: How do I keep receipts organised on an iPhone? A: Save receipt photos or screenshots in Tuck: receipts are grouped by month with totals, and a month of receipts exports as CSV and PDF for expenses.
 - Q: Is there an app that reminds me of warranty and return deadlines? A: Tuck finds expiry, renewal and return deadlines in what you save and suggests reminders; warranties show their end date and remind you a month before.
 - Q: Does Tuck upload my screenshots to the cloud? A: Recognition is done on the iPhone by default, with Apple Intelligence support; a screenshot’s content is sent for reading only when you yourself choose Claude advanced recognition for it.
 - Q: Does Tuck need an account or a subscription? A: No sign-in is needed. Tuck is free with ads, and a one-time purchase removes them. Advanced recognition is free once a day; the optional Tuck Pro and Tuck Max subscriptions add more uses and no ads.
 - Q: How can I keep flight, hotel and booking screenshots for a trip together? A: Save them to Tuck and the trip folder lists flights, stays and booking codes by date, and reminds you before a document expires; bookings and tickets can also be added to Calendar.
-- [简体中文: 收好 Tuck－截图整理](https://agentmesh.uk/tuck/zh-Hans/)
-- [日本語: Tuck: AIスクショ整理とレシート](https://agentmesh.uk/tuck/ja/)
+- [简体中文: 收好 Tuck－发票收据整理](https://agentmesh.uk/tuck/zh-Hans/)
+- [日本語: Tuck: 保証書とレシートの整理](https://agentmesh.uk/tuck/ja/)
 - [한국어: Tuck: 영수증 보관함](https://agentmesh.uk/tuck/ko/)
 - [Español: Tuck: Guarda tus recibos](https://agentmesh.uk/tuck/es/)
 - [Français: Tuck: Gardez vos reçus](https://agentmesh.uk/tuck/fr/)
