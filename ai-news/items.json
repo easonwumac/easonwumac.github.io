@@ -363,5 +363,48 @@
   "source_title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
   "date": "2026-12-02",
   "id": "2026-12-02-3"
+ },
+ {
+  "title": "Meta 推出 Muse Charm 個人 AI 代理裝置",
+  "what": "Meta 於 12 月 1 日宣布，個人 AI 代理裝置 Muse Charm 在美國正式開賣。裝置定位為不想戴智慧眼鏡、也不想頻繁滑手機的使用者的選擇，可透過聲控與 AI 代理互動。",
+  "impact": "目前僅在美國以 299 美元販售，購買即附贈 12 個月的 Verizon 5G 服務；尚未公布其他地區的發售計畫。",
+  "steps": [],
+  "company": "Meta",
+  "scene": "A small palm-sized gadget with a tiny round screen resting on a wooden table beside a glass of water and a notebook",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180938",
+  "source_title": "Meta Muse Charm正式在美發售，售價299美元",
+  "date": "2026-12-02",
+  "id": "2026-12-02-4"
+ },
+ {
+  "title": "亞馬遜發表開放權重推理模型 Ergo",
+  "what": "亞馬遜於 AWS re:Invent 2026 大會（12/1）發表開放權重推理模型 Ergo，參數達 1.1 兆。Ergo 專為軟體工程與 AI 代理人工作流程設計，強調高速推論與低成本。",
+  "impact": "開發者可於 Amazon Bedrock 及 Hugging Face 取得 Ergo 使用，每百萬輸入及輸出 Token 分別收費 1 美元及 3 美元；高速模式目前僅開放有限預覽。",
+  "steps": [
+   "於 Amazon Bedrock 取得 Ergo 使用",
+   "於 Hugging Face 取得 Ergo 權重",
+   "依使用政策，可免費部署、微調與商業使用"
+  ],
+  "company": "Amazon",
+  "scene": "a row of glowing server racks beside a quiet ceramic bowl of stones, soft blue light, minimal composition",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180937",
+  "source_title": "Amazon推出1.1兆參數開放權重模型Ergo，鎖定軟體開發及AI代理人市場",
+  "date": "2026-12-02",
+  "id": "2026-12-02-5"
+ },
+ {
+  "title": "Google 推出 Family Link 對話式助理",
+  "what": "Google 在 Family Link 應用程式中推出 Ask Family Link，這是以 Gemini 驅動的對話式助理。家長可以透過聊天了解孩子的螢幕使用習慣與數位行為模式，並直接在對話中修改設定。",
+  "impact": "家長能以聊天方式鎖定手機、調整停用時間或加發額外螢幕時間，功能目前先在美國推出且僅提供英文版本，之後將擴展至更多市場與語言。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A small wooden desk with a closed tablet, a stack of books, and a glass of water beside a window with soft morning light",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+  "source_title": "Ask Family Link makes managing parental controls easier",
+  "date": "2026-12-02",
+  "id": "2026-12-02-6"
  }
 ]
