@@ -510,14 +510,6 @@
 - Q: Wie spielt man Lockwater? A: Tippe auf ein Tor, und das Wasser auf beiden Seiten gleicht sich auf einer Höhe an; tippe auf ein Boot, und es fährt durch die offenen Tore zu seiner Flagge in derselben Farbe. Wasser fließt nie zurück, daher ist die Reihenfolge, in der du die Tore öffnest, das ganze Rätsel. Jedes Level wurde von einem Löser geprüft, und ein Level endet sofort, wenn der Kanal nicht mehr gewonnen werden kann.
 - Q: Ist Lockwater kostenlos? A: Ja. Ein Banner und gelegentlich Werbung zwischen den Leveln finanzieren das Spiel, sodass es kostenlos bleibt. Ein einmaliger Kauf entfernt die Werbung. Hinweispakete sind ebenfalls erhältlich.
 
-### 夜釣蝦場 Prawnlight－釣蝦場大亨 (简体中文)
-- [Page](https://agentmesh.uk/prawnlight/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
-- 夜釣蝦場是一款台灣室內釣蝦場的經營遊戲。你是老闆，不用自己下竿：叫貨、放蝦、擺設場地、請人顧店，讓客人一路釣到深夜。
-- Q: 有没有台湾钓虾场的经营游戏？ A: 夜钓虾场 Prawnlight 让你当台湾室内钓虾场的老板：选址、叫货放虾、摆设场地、请员工、办比赛，背着贷款把店经营到深夜，免费游玩。
-- Q: 夜钓虾场要付费吗？ A: 可免费游玩。广告只在你选择观看、换取奖励时播放；另有可选购的 App 内购买。
-- Q: 夜钓虾场可以做什么？ A: 你是钓虾场老板：在台湾地图上选址，摆放虾池和烤肉架、聘请员工、办钓虾比赛和整点放虾，再扩建或开分店；开店就背着贷款，扩张太快现金会断。
-
 ### Prawnlight: エビ釣り堀経営 (日本語)
 - [Page](https://agentmesh.uk/prawnlight/ja/)
 - [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
@@ -1364,7 +1356,6 @@
 - [Español: ¿Cómo funcionan las esclusas de canal? Subir y bajar barcos entre niveles de agua](https://agentmesh.uk/guides/canal-lock-how-it-works/es/)
 - [Français: Fonctionnement des écluses : faire monter et descendre les bateaux entre des niveaux d'eau](https://agentmesh.uk/guides/canal-lock-how-it-works/fr/)
 - [Deutsch: Wie funktionieren Schleusen? Boote heben und senken zwischen Wasserständen](https://agentmesh.uk/guides/canal-lock-how-it-works/de/)
-- [简体中文: 如何开始夜钓虾场：进货、现金流与扩张](https://agentmesh.uk/guides/prawnlight-management-beginners/zh-Hans/)
 - [日本語: Prawnlightの始め方：仕入れ、資金繰り、拡張](https://agentmesh.uk/guides/prawnlight-management-beginners/ja/)
 - [한국어: Prawnlight 시작하기: 재고, 현금 흐름, 확장](https://agentmesh.uk/guides/prawnlight-management-beginners/ko/)
 - [Español: Cómo empezar en Prawnlight: inventario, flujo de caja y expansión](https://agentmesh.uk/guides/prawnlight-management-beginners/es/)

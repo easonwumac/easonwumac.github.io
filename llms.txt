@@ -183,7 +183,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Is there a game about running a Taiwanese prawn-fishing hall? A: Prawnlight puts you in charge of an indoor prawn-fishing hall in Taiwan: choose a site, stock prawns, lay out the hall, hire staff and run contests while paying off a loan. Free to play.
 - Q: Is Prawnlight free? A: Yes. Ads play only when you choose to watch one for a reward; optional in-app purchases are available.
 - Q: What do you do in Prawnlight? A: You run a Taiwanese indoor prawn-fishing hall: pick a site on the map of Taiwan, place pools and grills, hire staff, hold contests and hourly prawn releases, then expand or open branches. You start with a loan, so growing too fast runs you out of cash.
-- [简体中文: 夜釣蝦場 Prawnlight－釣蝦場大亨](https://agentmesh.uk/prawnlight/zh-Hans/)
 - [日本語: Prawnlight: エビ釣り堀経営](https://agentmesh.uk/prawnlight/ja/)
 - [한국어: Prawnlight: 새우낚시터 타이쿤](https://agentmesh.uk/prawnlight/ko/)
 - [Español: Prawnlight: Rey del camarón](https://agentmesh.uk/prawnlight/es/)
