@@ -468,5 +468,54 @@
   "source_title": "OpenAI just dropped the cost of Dots by 80 a month",
   "date": "2026-12-03",
   "id": "2026-12-03-4"
+ },
+ {
+  "title": "Google 推出 Gemini 4 Live 即時語音模型",
+  "what": "Google 發布 Gemini 4 Live 與 Gemini 4 Live Translate 兩款即時語音模型。Gemini 4 Live 的首次音訊延遲比 Gemini 3.8 Live 縮短三倍以上，約 0.39 秒，並可調整思考層級以處理複雜任務。Gemini 4 Live Translate 支援 70 多種語言的即時語音翻譯，起始等待時間縮短近一半。",
+  "impact": "一般使用者可在 Gemini 應用程式體驗 Gemini 4 Live，並將於 Search 陸續開放；Gemini 4 Live Translate 已在 Google 翻譯與 Google Meet 推出。開發者則可在 Google AI Studio 與 Gemini Live API 使用超過 2,000 種預設語音。",
+  "steps": [
+   "在 Gemini 應用程式中使用 Gemini 4 Live",
+   "在 Google 翻譯中使用即時語音翻譯功能",
+   "在 Google Meet 中使用 Gemini 4 Live Translate",
+   "開發者可於 Google AI Studio 或 Gemini Live API 選用預設語音"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a smartphone, a pair of earbuds, and a glass of water beside a window.",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "source_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "date": "2026-12-03",
+  "id": "2026-12-03-5"
+ },
+ {
+  "title": "OpenAI 與 Salesforce 擴大合作，工作流程進入 ChatGPT",
+  "what": "OpenAI 與 Salesforce 擴大合作，把 Salesforce 的工作流程帶進 ChatGPT 與 dots。Salesforce 可在 ChatGPT 中使用銷售、行銷與營收營運相關的新工作流程，增強版 Salesforce 外掛目前為測試版。dots 是 OpenAI 的主動式 AI 代理，可在對話之間持續處理工作，團隊可透過 ChatGPT 或 Slack 指派任務。",
+  "impact": "Salesforce 的權限、業務規則與核准流程仍然適用，使用者需在畫面上審核並批准記錄更新。ChatGPT Business 與 Enterprise 的管理員可在管理主控台的外掛設定中，為團隊開放 Salesforce 外掛。",
+  "steps": [
+   "ChatGPT Business 或 Enterprise 管理員進入管理主控台",
+   "在外掛設定中開放 Salesforce 外掛給團隊",
+   "團隊成員在 ChatGPT 中使用 Salesforce 工作流程",
+   "在畫面上審核並批准記錄更新"
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a stack of folded paper, a brass key, and a small potted plant beside a window.",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+  "source_title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+  "date": "2026-12-03",
+  "id": "2026-12-03-6"
+ },
+ {
+  "title": "OpenAI 報告：企業用戶使用前沿推理模型大幅成長",
+  "what": "OpenAI 經濟研究團隊發布新報告，分析企業用戶如何使用其前沿推理模型。研究涵蓋 GPT-5.5、GPT-5.6 與 GPT-6 三個模型系列發布前後的變化。自 4 月 20 日至 11 月 22 日，每週每位活躍企業用戶發送給前沿模型的請求增加 3.5 倍，同期所有模型的整體請求量僅增加 1.4 倍。",
+  "impact": "報告顯示企業使用前沿模型的成長遠高於整體使用量，工程與 IT 等技術部門的使用頻率高於行政與銷售部門。報告指出基準測試有助於預測使用趨勢，但無法完全解釋所有影響因素。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a stack of paper charts, a pencil, a small potted plant, and a glass of water in soft morning light",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "source_title": "The demand for frontier intelligence",
+  "date": "2026-12-03",
+  "id": "2026-12-03-7"
  }
 ]
