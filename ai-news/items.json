@@ -517,5 +517,35 @@
   "source_title": "The demand for frontier intelligence",
   "date": "2026-12-03",
   "id": "2026-12-03-7"
+ },
+ {
+  "title": "Google 為發布者新增 AI 功能流量數據",
+  "what": "Google 自 12 月 1 日起，在 Search Console 為全球網站提供 AI 摘要與 AI 模式的點擊數與點閱率。這些數據會與曝光次數並列顯示，讓發布者看到 AI 功能帶來的流量。",
+  "impact": "網站經營者可以更清楚掌握 AI 功能對流量的影響，判斷內容的成效。一般使用者的使用方式則沒有直接改變。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a stack of paper charts, a glass of water, and a small potted plant beside a window",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/03/googles-search-console-now-shows-clicks-from-ai-overviews-and-ai-mode/",
+  "source_title": "Google Search Console 開放 AI 摘要與 AI 模式點擊數據，全球網站都能看到",
+  "date": "2026-12-04",
+  "id": "2026-12-04-1"
+ },
+ {
+  "title": "Muse Charm AI 裝置開賣 售價 299 美元",
+  "what": "Muse 推出首款專用 AI 裝置 Muse Charm，已在 Muse 平台開賣，也可至 Meta Lab 門市購買。此次首批數量有限，售完為止。裝置配備 2 吋 OLED 螢幕、指紋感應器、5G、Wi-Fi 與藍牙。",
+  "impact": "售價為 299 美元，首批數量有限。使用者可以語音或展示影像，交由 Muse 處理預約、購物清單與航班比價等任務；前置與後置相機僅在使用者要求或點按螢幕時才會拍攝。",
+  "steps": [
+   "至 Muse 平台查看 Muse Charm 頁面",
+   "或前往 Meta Lab 門市購買",
+   "留意首批數量有限，售完為止"
+  ],
+  "company": "Meta",
+  "scene": "A small rounded charm device with a glowing tiny screen resting on a wooden table beside a pair of earbuds",
+  "source": "Meta",
+  "source_url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+  "source_title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+  "date": "2026-12-04",
+  "id": "2026-12-04-2"
  }
 ]
