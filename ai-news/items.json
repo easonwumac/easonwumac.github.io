@@ -424,5 +424,49 @@
   "source_title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
   "date": "2026-12-03",
   "id": "2026-12-03-1"
+ },
+ {
+  "title": "ChatGPT Dots 開放歐洲等地付費用戶使用",
+  "what": "ChatGPT Dots 是一款常駐運作的 AI 代理人，可代為執行用戶交代的工作，也會主動發現問題並提供協助。此功能已陸續在歐洲經濟區、英國和瑞士開放付費用戶使用，此前兩週已對部分 ChatGPT Plus 用戶進行測試。",
+  "impact": "付費用戶在上述地區可使用此功能，例如尋找符合預算的公寓、找出更低價的車險方案，或協助調整衝突的志工排班。Enterprise 版已預設啟用這項功能。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a closed notebook, a small glowing lamp, a cup of tea, and a single paper calendar on a wooden table",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180989",
+  "source_title": "ChatGPT Dots在歐洲經濟區、英國等市場上線",
+  "date": "2026-12-03",
+  "id": "2026-12-03-2"
+ },
+ {
+  "title": "Google 免費開放常駐 AI 代理人 Gemini Tasks",
+  "what": "Google 宣布，常駐 AI 代理人 Gemini Tasks 將於 12 月 2 日起免費開放給全球 190 個國家及地區的用戶。該功能原名 Gemini Spark，今年 5 月首次公布，7 月先對美國 Pro 方案及全球 Ultra 方案用戶開放。",
+  "impact": "符合條件的用戶可免費使用，它能整理收件匣、取消電子報訂閱、追蹤特定主題新聞並彙整附引用來源的研究資料。企業版及學校版帳號目前無法使用，歐洲經濟區、奈及利亞、瑞士及英國也尚未開放。",
+  "steps": [
+   "確認年滿 18 歲並已登入 Google 帳號",
+   "在 Google 帳號中啟用活動紀錄",
+   "使用企業版或學校版帳號以外的個人帳號",
+   "確認所在地區不在歐洲經濟區、奈及利亞、瑞士及英國之列"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a closed notebook, a steaming cup, and a small glowing lamp beside a window.",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/180982",
+  "source_title": "Google Gemini Tasks常駐AI代理人擴大免費開放",
+  "date": "2026-12-03",
+  "id": "2026-12-03-3"
+ },
+ {
+  "title": "OpenAI 的 Dots 代理人開放給 Plus 訂閱用戶",
+  "what": "OpenAI 的 Dots AI 代理人功能現已開放給 ChatGPT Plus 訂閱用戶。Dots 去年 9 月推出時，僅提供給 ChatGPT Pro 與企業版用戶，現在範圍擴大。Dots 是可長時間運作的個人 AI 助理，可代為執行交付的任務。",
+  "impact": "Plus 方案月費為 20 美元，Pro 方案則為每月 100 美元起，Plus 用戶現在可以使用 Dots。OpenAI 將新增活動追蹤器，讓用戶了解 Dots 的執行狀況。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a closed notebook, a small glowing lamp, and a single paper airplane resting on a wooden surface.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+  "source_title": "OpenAI just dropped the cost of Dots by 80 a month",
+  "date": "2026-12-03",
+  "id": "2026-12-03-4"
  }
 ]
