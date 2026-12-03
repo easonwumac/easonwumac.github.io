@@ -166,6 +166,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Is there a calm puzzle game that makes you think? A: Lockwater is a clay-style canal puzzle where every opened gate levels the water for good, so the order is the puzzle; over 100 levels, free to play.
 - Q: How do you play Lockwater? A: Tap a gate and the water on both sides settles at one level; tap a boat and it sails through the open gates to its flag. Water never comes back, so the order you open the gates in is the whole puzzle. A solver checks every level, and a level ends at once when the canal can no longer be won.
 - Q: Is Lockwater free? A: Yes. A banner and an occasional ad between levels keep it free; a one-time purchase removes them. Hint packs are also available.
+- Q: How many levels does Lockwater have, and what if I get stuck? A: 120 levels in 12 chapters, plus a daily level. Hints show the next move: you start with 3, get one back every 5 minutes up to 10, and can watch an optional video for 6 more.
+- Q: Can I play Lockwater on iPad? A: Yes. It plays in landscape on iPhone and iPad, and on iPhone Duo folded or unfolded.
+- Q: How do I get three stars in Lockwater? A: A solver checks that every level can be won in the number of moves shown; match it for three stars.
 - [简体中文: 水闸 Lockwater－运河解谜](https://agentmesh.uk/lockwater/zh-Hans/)
 - [日本語: Lockwater: 運河パズル](https://agentmesh.uk/lockwater/ja/)
 - [한국어: Lockwater: 운하 퍼즐](https://agentmesh.uk/lockwater/ko/)
@@ -183,6 +186,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Is there a game about running a Taiwanese prawn-fishing hall? A: Prawnlight puts you in charge of an indoor prawn-fishing hall in Taiwan: choose a site, stock prawns, lay out the hall, hire staff and run contests while paying off a loan. Free to play.
 - Q: Is Prawnlight free? A: Yes. Ads play only when you choose to watch one for a reward; optional in-app purchases are available.
 - Q: What do you do in Prawnlight? A: You run a Taiwanese indoor prawn-fishing hall: pick a site on the map of Taiwan, place pools and grills, hire staff, hold contests and hourly prawn releases, then expand or open branches. You start with a loan, so growing too fast runs you out of cash.
+- Q: How do you play Prawnlight? Do I fish myself? A: You are the boss, not the angler: order stock, release prawns, lay out the floor and hire staff to keep guests fishing until closing. The hall opens on a loan, and stock, rent and every Sunday's repayment come due before the takings, so growing too fast can empty the till.
+- Q: Can I open more halls in Prawnlight? A: Yes. Rent or buy up to 10 neighboring lots to enlarge the hall or build a parking lot, a stir-fry restaurant, a tackle shop or a pavilion, then open branches as you level up.
+- Q: Does Prawnlight have ads? A: Ads play only when you choose to watch one for a reward. Optional in-app purchases include bundles, a monthly card, diamonds, double earnings while you're away and 5× speed.
 - [日本語: Prawnlight: エビ釣り堀経営](https://agentmesh.uk/prawnlight/ja/)
 - [한국어: Prawnlight: 새우낚시터 타이쿤](https://agentmesh.uk/prawnlight/ko/)
 - [Español: Prawnlight: Rey del camarón](https://agentmesh.uk/prawnlight/es/)
@@ -199,6 +205,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Is there a phone game for practising parking? A: Precision Parking 3D has three tutorial levels and 40 levels in five chapters to practise steering, pedals and gears, playable offline.
 - Q: Can Precision Parking 3D be played offline? A: All core levels work offline, and progress and achievements stay on your device; advertising and privacy services need a connection.
 - Q: Is there a parking game with a steering wheel control? A: Precision Parking 3D lets you choose left/right buttons, sliding steering or a rotating wheel, and switch between third-person and overhead views; each level has three objectives: park, avoid collisions and an extra challenge.
+- Q: How many levels does Precision Parking 3D have? A: Three introductory levels teach steering, pedals and gear changes, then 40 fixed challenges across five chapters, with 120 stars to collect.
+- Q: How do the three stars work in Precision Parking 3D? A: Each level has three objectives: park successfully, finish without a collision and complete an extra challenge. Replay to earn missing objectives across separate attempts.
+- Q: Which languages does Precision Parking 3D support? A: English, Traditional Chinese, Simplified Chinese, Japanese and Korean.
 - [简体中文: 极限停车场：都市挑战](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
 - [日本語: Precision Parking 3D](https://agentmesh.uk/precision-parking-3d/ja/)
 - [한국어: Precision Parking 3D](https://agentmesh.uk/precision-parking-3d/ko/)
@@ -289,6 +298,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Is there a game that teaches physics through play? A: Splash Car has you build a water-rocket car for 50 toy-track levels: the same part works differently in different places, a crash screen says why it failed, and each win explains the idea behind it, such as center of mass, lift, grip or drag. No sign-up, plays offline.
 - Q: How do you play Splash Car? A: Your water-rocket car always launches at full power; whether it finishes the track is down to your build. Drag parts onto the nose, roof, tail, sides, belly or tow hitch, where the same part works differently, then press GO and see if it crosses the finish flag.
 - Q: How many levels does Splash Car have, and does it need internet? A: Splash Car has 50 toy-track levels in 9 chapters, each with three stars. No sign-up is needed and it plays offline; only the leaderboards use Game Center. It supports iPhone and iPad.
+- Q: What physics ideas does Splash Car teach? A: After each win, one line explains the idea behind it: center of mass, lift, grip, air drag, thrust and weight. The same part works differently in different places: a wing on the tail presses the car down, on the roof it lifts the car.
+- Q: What if I get stuck in Splash Car? A: The failure screen says why, such as too fast into a bend or too slow for the loop, and lights up the spot worth changing; after two tries the hint bulb walks you to a three-star build, one step at a time.
+- Q: What is the Splash Car flight contest? A: Build within the week's rules, fly the furthest and land safely; the ramp and wind change every week, with a weekly Game Center leaderboard.
 - [简体中文: 喷喷车 Splash Car－改装水火箭](https://agentmesh.uk/autopgo/zh-Hans/)
 - [日本語: Splash Car－水ロケットカー](https://agentmesh.uk/autopgo/ja/)
 - [한국어: Splash Car: 물로켓 자동차](https://agentmesh.uk/autopgo/ko/)
@@ -394,3 +406,25 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to play Pow3: match gems, break rock, and meet the level goal](https://agentmesh.uk/guides/pow3-match-three-how-to-play/en/) / [三消遊戲怎麼玩？Pow3 換寶石挖礦入門](https://agentmesh.uk/guides/pow3-match-three-how-to-play/)
 - [How to study orb-puzzle routes with an iPhone screenshot](https://agentmesh.uk/guides/orb-puzzle-screenshot-route-study/en/) / [轉珠技巧怎麼練？先用截圖研究盤面路徑](https://agentmesh.uk/guides/orb-puzzle-screenshot-route-study/)
 - [How to build a water-rocket car: a Splash Car beginner’s guide](https://agentmesh.uk/guides/splash-car-build-guide/en/) / [水火箭車怎麼改裝？噴噴車新手入門](https://agentmesh.uk/guides/splash-car-build-guide/)
+- [How to check if an iPhone is genuine: serial number, model number and service history](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/en/) / [如何檢查 iPhone 真假？用序號、型號與維修紀錄查證](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/)
+- [How to check a new iPhone: six things to confirm after unboxing](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/en/) / [如何檢查新 iPhone？開箱後 6 件事先確認](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/)
+- [How to check if your iPhone has a virus: six checks based on Apple's guidance](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/en/) / [如何檢查 iPhone 是否中毒？依 Apple 建議確認這 6 項](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/)
+- [How to check an iPhone screen: touch, brightness, True Tone and repair history](https://agentmesh.uk/guides/check-iphone-screen-touch-display/en/) / [如何檢查 iPhone 螢幕？觸控、亮度、True Tone 與維修紀錄](https://agentmesh.uk/guides/check-iphone-screen-touch-display/)
+- [How to take a screenshot on iPhone: Face ID and Home button models, and where screenshots go](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/en/) / [iPhone 如何截圖？Face ID、Home 鍵機型按法與存放位置](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/)
+- [How to turn off the iPhone screenshot sound, and what to check when screenshots will not work](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/en/) / [iPhone 截圖聲音怎麼關？為什麼 iPhone 不能截圖也一併檢查](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/)
+- [Is the iPhone Measure app accurate? Units, LiDAR models and ruler view](https://agentmesh.uk/guides/iphone-measure-accuracy-lidar-units/en/) / [iPhone 測距儀準嗎？Measure 的單位、LiDAR 機型與尺標怎麼看](https://agentmesh.uk/guides/iphone-measure-accuracy-lidar-units/)
+- [How to draw a floor plan on iPad: scan a room or measure each wall](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/en/) / [iPad 平面圖 app 怎麼用？掃描房間或逐面量牆](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/)
+- [Do you need a permit to plan your own renovation in Taiwan? Key points of the interior renovation rules](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/en/) / [自己規劃裝潢要申請許可嗎？室內裝修管理辦法重點](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/)
+- [How to water succulents in summer and winter: what Taiwan's agricultural stations say](https://agentmesh.uk/guides/succulent-watering-summer-winter-taiwan/en/) / [多肉澆水怎麼調？夏天悶濕、冬天低溫的照顧重點](https://agentmesh.uk/guides/succulent-watering-summer-winter-taiwan/)
+- [Caring for potted orange jasmine (七里香): sun, watering, pruning and pests](https://agentmesh.uk/guides/orange-jasmine-pot-care-taiwan/en/) / [七里香盆栽照顧：日照、澆水、修剪與病蟲害](https://agentmesh.uk/guides/orange-jasmine-pot-care-taiwan/)
+- [Where to stargaze in Taiwan: Hehuanshan Dark Sky Park and its lighting etiquette](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/en/) / [台灣觀星推薦：合歡山暗空公園怎麼看？燈光禮儀先看懂](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/)
+- [When to view the Moon and when to stargaze: moon phases and rise times explained](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/en/) / [觀星賞月怎麼安排？月相與月亮升落時間一次看懂](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/)
+- [What to look for in a stargazing app: a checklist before you head out](https://agentmesh.uk/guides/stargazing-app-features-checklist/en/) / [觀星 app 要看哪些功能？用手機認星前的檢查清單](https://agentmesh.uk/guides/stargazing-app-features-checklist/)
+- [How is noise measured officially? Distance, height and duration under Taiwan's rules](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/en/) / [噪音測量方式怎麼量？官方規定的距離、高度與時間](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/)
+- [Noise decibel standards in Hong Kong: neighbourhood, construction and commercial noise](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/en/) / [噪音分貝標準在香港怎麼算？鄰里噪音、施工時間與商業噪音](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/)
+- [How a water rocket works: water, air pressure and thrust](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/en/) / [水火箭原理是什麼？水、空氣壓力與推力怎麼讓它飛起來](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/)
+- [Making a water rocket: materials and launch safety from NASA](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/en/) / [水火箭製作要準備什麼？材料與發射安全重點（NASA 教材）](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/)
+- [How to pay roadside parking fees in Taiwan: lookup, auto-debit, and online payment](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/en/) / [路邊停車怎麼繳費？查詢、自動扣繳與線上繳費整理](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/)
+- [What lights to use when parking roadside in Taiwan, and what double yellow, yellow, and red lines mean](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/en/) / [路邊停車要打什麼燈？雙黃線、黃線、紅線一次看懂](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/)
+- [Where you can and cannot park a scooter in Taiwan](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/en/) / [機車停車規定：哪裡可以停、哪裡不能停？](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/)
+- [How the Panama Canal locks work: where the water comes from and how ships are moved](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/en/) / [巴拿馬運河船閘怎麼運作？水從哪來、船怎麼被拉進去](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/)

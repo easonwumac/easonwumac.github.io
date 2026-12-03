@@ -27,3 +27,21 @@ Precision Parking 3D lets you choose left/right buttons, sliding steering or a r
 
 ### 有沒有可以用方向盤操作的停車遊戲？
 極限停車場可以選擇左右按鈕、滑動轉向或旋轉方向盤，並切換第三人稱與俯視視角；每關有完成停車、零碰撞與額外挑戰三個目標。
+
+### How many levels does Precision Parking 3D have?
+Three introductory levels teach steering, pedals and gear changes, then 40 fixed challenges across five chapters, with 120 stars to collect.
+
+### 極限停車場有幾關？
+先有三個教學關卡練習轉向、踏板與換檔，再挑戰五章共 40 個固定關卡，累積最多 120 顆星。
+
+### How do the three stars work in Precision Parking 3D?
+Each level has three objectives: park successfully, finish without a collision and complete an extra challenge. Replay to earn missing objectives across separate attempts.
+
+### 極限停車場每關的三顆星怎麼拿？
+每關有三個目標：完成停車、零碰撞，以及該關額外挑戰。重玩可以分次補齊目標，不必一次全部完成。
+
+### Which languages does Precision Parking 3D support?
+English, Traditional Chinese, Simplified Chinese, Japanese and Korean.
+
+### 極限停車場支援哪些語言？
+支援繁體中文、簡體中文、英文、日文與韓文。

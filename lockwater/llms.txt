@@ -27,3 +27,21 @@ Yes. A banner and an occasional ad between levels keep it free; a one-time purch
 
 ### 水閘要付費嗎？
 免費遊玩。有橫幅廣告與偶爾出現在關卡之間的廣告，一次性購買即可移除；另有提示包可購買。
+
+### How many levels does Lockwater have, and what if I get stuck?
+120 levels in 12 chapters, plus a daily level. Hints show the next move: you start with 3, get one back every 5 minutes up to 10, and can watch an optional video for 6 more.
+
+### 水閘 Lockwater 有幾關？卡關怎麼辦？
+共 12 章 120 關，另有每日一關。提示會告訴你下一步：一開始有 3 個，每 5 分鐘回復 1 個、最多 10 個，也可以選擇看影片多拿 6 個。
+
+### Can I play Lockwater on iPad?
+Yes. It plays in landscape on iPhone and iPad, and on iPhone Duo folded or unfolded.
+
+### 水閘 Lockwater 可以在 iPad 上玩嗎？
+可以。iPhone 與 iPad 都以橫向遊玩，iPhone Duo 摺起或展開也都能玩。
+
+### How do I get three stars in Lockwater?
+A solver checks that every level can be won in the number of moves shown; match it for three stars.
+
+### 水閘 Lockwater 的三顆星怎麼拿？
+每一關都經過求解器驗證，能在標示的步數內過關；達到標準步數就拿三顆星。

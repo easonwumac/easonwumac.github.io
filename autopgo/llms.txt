@@ -27,3 +27,21 @@ Splash Car has 50 toy-track levels in 9 chapters, each with three stars. No sign
 
 ### 噴噴車有幾關？需要網路嗎？
 噴噴車有 9 章共 50 關玩具軌道，每關三顆星。不需註冊，可離線遊玩，只有排行榜使用 Game Center；支援 iPhone 與 iPad。
+
+### What physics ideas does Splash Car teach?
+After each win, one line explains the idea behind it: center of mass, lift, grip, air drag, thrust and weight. The same part works differently in different places: a wing on the tail presses the car down, on the roof it lifts the car.
+
+### 噴噴車可以學到哪些物理觀念？
+過關後的「學到了」用一句話說清背後的道理：重心、升力、抓地力、空氣阻力、推力和重量。同一個零件放在不同位置效果不同，例如翼片放車尾把車往下壓、放車頂則把車托起來。
+
+### What if I get stuck in Splash Car?
+The failure screen says why, such as too fast into a bend or too slow for the loop, and lights up the spot worth changing; after two tries the hint bulb walks you to a three-star build, one step at a time.
+
+### 噴噴車卡關怎麼辦？
+失敗畫面會說出原因，例如太快衝出彎道或速度不足繞不過迴圈，並亮起值得改的位置；卡關兩次後，提示燈泡會一步一步帶你做出三星的車。
+
+### What is the Splash Car flight contest?
+Build within the week's rules, fly the furthest and land safely; the ramp and wind change every week, with a weekly Game Center leaderboard.
+
+### 噴噴車的飛行大賽是什麼？
+依本週規則組裝，飛最遠又平安落地；跳台與風向每週更換，成績上 Game Center 每週排行榜。

@@ -259,6 +259,24 @@
    "url": "https://agentmesh.uk/lockwater/en/"
   },
   {
+   "app": "Lockwater: Canal Puzzle",
+   "question": "How many levels does Lockwater have, and what if I get stuck?",
+   "answer": "120 levels in 12 chapters, plus a daily level. Hints show the next move: you start with 3, get one back every 5 minutes up to 10, and can watch an optional video for 6 more.",
+   "url": "https://agentmesh.uk/lockwater/en/"
+  },
+  {
+   "app": "Lockwater: Canal Puzzle",
+   "question": "Can I play Lockwater on iPad?",
+   "answer": "Yes. It plays in landscape on iPhone and iPad, and on iPhone Duo folded or unfolded.",
+   "url": "https://agentmesh.uk/lockwater/en/"
+  },
+  {
+   "app": "Lockwater: Canal Puzzle",
+   "question": "How do I get three stars in Lockwater?",
+   "answer": "A solver checks that every level can be won in the number of moves shown; match it for three stars.",
+   "url": "https://agentmesh.uk/lockwater/en/"
+  },
+  {
    "app": "Prawnlight: Prawn Hall Tycoon",
    "question": "Is there a game about running a Taiwanese prawn-fishing hall?",
    "answer": "Prawnlight puts you in charge of an indoor prawn-fishing hall in Taiwan: choose a site, stock prawns, lay out the hall, hire staff and run contests while paying off a loan. Free to play.",
@@ -277,6 +295,24 @@
    "url": "https://agentmesh.uk/prawnlight/en/"
   },
   {
+   "app": "Prawnlight: Prawn Hall Tycoon",
+   "question": "How do you play Prawnlight? Do I fish myself?",
+   "answer": "You are the boss, not the angler: order stock, release prawns, lay out the floor and hire staff to keep guests fishing until closing. The hall opens on a loan, and stock, rent and every Sunday's repayment come due before the takings, so growing too fast can empty the till.",
+   "url": "https://agentmesh.uk/prawnlight/en/"
+  },
+  {
+   "app": "Prawnlight: Prawn Hall Tycoon",
+   "question": "Can I open more halls in Prawnlight?",
+   "answer": "Yes. Rent or buy up to 10 neighboring lots to enlarge the hall or build a parking lot, a stir-fry restaurant, a tackle shop or a pavilion, then open branches as you level up.",
+   "url": "https://agentmesh.uk/prawnlight/en/"
+  },
+  {
+   "app": "Prawnlight: Prawn Hall Tycoon",
+   "question": "Does Prawnlight have ads?",
+   "answer": "Ads play only when you choose to watch one for a reward. Optional in-app purchases include bundles, a monthly card, diamonds, double earnings while you're away and 5× speed.",
+   "url": "https://agentmesh.uk/prawnlight/en/"
+  },
+  {
    "app": "Precision Parking 3D",
    "question": "Is there a phone game for practising parking?",
    "answer": "Precision Parking 3D has three tutorial levels and 40 levels in five chapters to practise steering, pedals and gears, playable offline.",
@@ -292,6 +328,24 @@
    "app": "Precision Parking 3D",
    "question": "Is there a parking game with a steering wheel control?",
    "answer": "Precision Parking 3D lets you choose left/right buttons, sliding steering or a rotating wheel, and switch between third-person and overhead views; each level has three objectives: park, avoid collisions and an extra challenge.",
+   "url": "https://agentmesh.uk/precision-parking-3d/en/"
+  },
+  {
+   "app": "Precision Parking 3D",
+   "question": "How many levels does Precision Parking 3D have?",
+   "answer": "Three introductory levels teach steering, pedals and gear changes, then 40 fixed challenges across five chapters, with 120 stars to collect.",
+   "url": "https://agentmesh.uk/precision-parking-3d/en/"
+  },
+  {
+   "app": "Precision Parking 3D",
+   "question": "How do the three stars work in Precision Parking 3D?",
+   "answer": "Each level has three objectives: park successfully, finish without a collision and complete an extra challenge. Replay to earn missing objectives across separate attempts.",
+   "url": "https://agentmesh.uk/precision-parking-3d/en/"
+  },
+  {
+   "app": "Precision Parking 3D",
+   "question": "Which languages does Precision Parking 3D support?",
+   "answer": "English, Traditional Chinese, Simplified Chinese, Japanese and Korean.",
    "url": "https://agentmesh.uk/precision-parking-3d/en/"
   },
   {
@@ -430,6 +484,24 @@
    "app": "Splash Car: Rocket Garage",
    "question": "How many levels does Splash Car have, and does it need internet?",
    "answer": "Splash Car has 50 toy-track levels in 9 chapters, each with three stars. No sign-up is needed and it plays offline; only the leaderboards use Game Center. It supports iPhone and iPad.",
+   "url": "https://agentmesh.uk/autopgo/en/"
+  },
+  {
+   "app": "Splash Car: Rocket Garage",
+   "question": "What physics ideas does Splash Car teach?",
+   "answer": "After each win, one line explains the idea behind it: center of mass, lift, grip, air drag, thrust and weight. The same part works differently in different places: a wing on the tail presses the car down, on the roof it lifts the car.",
+   "url": "https://agentmesh.uk/autopgo/en/"
+  },
+  {
+   "app": "Splash Car: Rocket Garage",
+   "question": "What if I get stuck in Splash Car?",
+   "answer": "The failure screen says why, such as too fast into a bend or too slow for the loop, and lights up the spot worth changing; after two tries the hint bulb walks you to a three-star build, one step at a time.",
+   "url": "https://agentmesh.uk/autopgo/en/"
+  },
+  {
+   "app": "Splash Car: Rocket Garage",
+   "question": "What is the Splash Car flight contest?",
+   "answer": "Build within the week's rules, fly the furthest and land safely; the ramp and wind change every week, with a weekly Game Center leaderboard.",
    "url": "https://agentmesh.uk/autopgo/en/"
   },
   {

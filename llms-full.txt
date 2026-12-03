@@ -238,31 +238,49 @@
 - [Page](https://agentmesh.uk/stillreel/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - 剧照机把相机变成片场。每张照片都会拍成一帧电影剧照：套上电影色调、裁成电影画面比例，下方再加一句字幕台词。
+- Q: 怎样把照片拍成带字幕的电影剧照？ A: 打开剧照机 Stillreel，选择一种以电影类型命名的片种（例如日系夏日、黑色电影、公路电影），按下快门，照片就会套上电影色调，并裁成 1.37 到 2.39 的电影比例；再从推荐台词中挑一句，或自己写一句，放在画面下方作为字幕。相册里的旧照片也可以导入后重新冲洗。
+- Q: 手机拍的照片可以剪成电影预告片吗？ A: 可以。剧照机会按拍摄日期把剧照分成一部部作品，一键剪出带片名卡、配乐和节奏的预告片；“本周预告片”会把最近七天的剧照剪成一支，还能制作多种风格的电影海报。
+- Q: 剧照机免费吗？Pro 版增加了什么？ A: 相机、12 种片种、台词、预告片和海报都免费，拍摄时没有广告。剧照机 Pro 提供按月或按年订阅，可解锁全部片种、海报和预告片风格、3D 景深预告片、无广告，以及经你同意后由 Anthropic 的 Claude 根据画面撰写台词的 AI 功能。
 
 ### Stillreel: 映画風カメラ (日本語)
 - [Page](https://agentmesh.uk/stillreel/ja/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - Stillreelはカメラを映画のセットに変えます。撮影したすべての写真が映画の劇照になります。フィルムの色調で仕上げ、シネマのアスペクト比で切り取り、下部に字幕の一行を加えます。
+- Q: 写真を字幕付きの映画のスチルにするにはどうすればいいですか？ A: Stillreelを開き、ジャンル名にちなんだルック（夏のドラマ、ノワール、ロードムービーなど）を選んでシャッターを押してください。写真はそのルックの色調で仕上げられ、1.37から2.39までのシネマ比率で切り取られます。提案されたセリフから一行を選ぶか、自分で書いたセリフを画面下部に字幕として入れられます。すでに持っている写真も読み込んで現像できます。
+- Q: スマホで撮った写真を映画の予告編に編集できますか？ A: はい、できます。Stillreelは撮影日ごとにスチルを作品にまとめ、タイトルカード、音楽、テンポを合わせた予告編をワンタップで作成します。「今週の予告編」は過去7日間を1本にまとめ、ポスターもさまざまなスタイルで作れます。
+- Q: Stillreelは無料で使えますか？Proでは何が追加されますか？ A: カメラ、12種のルック、セリフ、予告編、ポスターは無料で使えます。撮影中の広告もありません。Stillreel Proは月額または年額の定期購読で、すべてのルック、ポスターと予告編のスタイル、3Dの奥行きのある予告編、広告なしに加え、同意のもとでAnthropicのClaudeが画面からセリフを書くAI機能が利用できるようになります。
 
 ### Stillreel: 영화 스틸 카메라 (한국어)
 - [Page](https://agentmesh.uk/stillreel/ko/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - Stillreel은 카메라를 영화 촬영장으로 바꿔 줍니다. 모든 사진이 영화의 스틸컷으로 완성됩니다. 필름 룩으로 색을 입히고, 시네마 화면비로 프레임을 잡고, 하단에 자막 한 줄을 더합니다.
+- Q: 사진을 자막이 있는 영화 스틸컷으로 바꾸려면 어떻게 하나요? A: Stillreel을 열고 여름 드라마, 누아르, 로드 무비처럼 영화 장르 이름을 딴 룩을 고른 뒤 셔터를 누르세요. 사진은 그 룩으로 색이 입혀지고 1.37에서 2.39 사이의 시네마 비율로 프레임이 잡힙니다. 추천 대사 중 하나를 고르거나 직접 작성한 대사를 화면 하단에 자막으로 넣을 수 있습니다. 이미 가지고 있는 사진도 가져와서 현상할 수 있습니다.
+- Q: 휴대폰으로 찍은 사진을 영화 예고편으로 편집할 수 있나요? A: 네, 가능합니다. Stillreel은 촬영한 날짜별로 스틸컷을 영화 단위로 묶고, 한 번의 탭으로 타이틀 카드, 음악, 리듬이 담긴 예고편을 만들어 줍니다. '이번 주 예고편'은 최근 7일의 스틸컷을 하나의 영상으로 모아 주며, 여러 스타일의 포스터도 만들 수 있습니다.
+- Q: Stillreel은 무료인가요? Pro에는 무엇이 추가되나요? A: 카메라, 12가지 룩, 대사, 예고편, 포스터는 무료이며 촬영 중에는 광고가 없습니다. Stillreel Pro는 월간 또는 연간 구독으로, 모든 룩과 포스터 및 예고편 스타일, 3D 심도 예고편, 광고 없음 기능을 제공합니다. 또한 동의하신 경우 프레임을 바탕으로 Anthropic의 Claude가 대사를 작성하는 AI 기능이 포함됩니다.
 
 ### Stillreel: cámara de cine (Español)
 - [Page](https://agentmesh.uk/stillreel/es/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - Stillreel convierte la cámara en un set de filmación. Cada foto sale como un fotograma de película: con color de cine, en una relación de aspecto cinematográfica y con una línea de subtítulo abajo.
+- Q: ¿Cómo convierto una foto en un fotograma de película con subtítulo? A: Abre Stillreel, elige un estilo con nombre de género cinematográfico (drama de verano, cine negro, road movie y más) y presiona el obturador: la foto recibe el color de ese estilo y se encuadra en una proporción de cine de 1.37 a 2.39. Elige una línea sugerida o escribe la tuya para colocarla en la parte inferior como subtítulo. También puedes importar fotos que ya tienes y revelarlas.
+- Q: ¿Puedo convertir mis fotos del celular en un tráiler de película? A: Sí. Stillreel agrupa los fotogramas en películas por día y crea un tráiler con tarjetas de título, música y ritmo con un solo toque; «El tráiler de esta semana» reúne los últimos siete días en un solo corte, y los pósters vienen en muchos estilos.
+- Q: ¿Stillreel es gratis y qué incluye Pro? A: La cámara, 12 estilos, líneas, tráileres y pósters son gratuitos, y no hay anuncios mientras tomas fotos. Stillreel Pro, con suscripción mensual o anual, añade todos los estilos, pósters y formatos de tráiler, tráileres con profundidad 3D, sin anuncios, y líneas de IA escritas a partir del cuadro por Claude de Anthropic, con tu consentimiento.
 
 ### Stillreel : caméra de cinéma (Français)
 - [Page](https://agentmesh.uk/stillreel/fr/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - Stillreel transforme l’appareil photo en plateau de tournage. Chaque photo devient un plan de film : étalonnée dans un style cinéma, cadrée au format cinéma, avec une ligne de sous-titre en bas.
+- Q: Comment transformer une photo en plan de film avec un sous-titre ? A: Ouvrez Stillreel, choisissez un style nommé d’après un genre de film (chronique estivale, film noir, road movie et plus) et appuyez sur le déclencheur : la photo reçoit l’étalonnage de ce style et est recadrée dans un format cinéma de 1,37 à 2,39. Choisissez une réplique suggérée ou rédigez la vôtre pour la placer en bas de l’image comme sous-titre. Vos photos existantes peuvent aussi être importées et développées.
+- Q: Puis-je monter mes photos prises avec le téléphone en bande-annonce de film? A: Oui. Stillreel regroupe les images en films selon le jour de prise de vue et monte une bande-annonce avec cartons de titre, musique et rythme en une seule pression; la bande-annonce de la semaine rassemble les sept derniers jours en un seul montage, et les affiches existent dans de nombreux styles.
+- Q: Stillreel est-il gratuit, et qu’apporte Pro? A: L’appareil photo, les 12 styles, les répliques, les bandes-annonces et les affiches sont gratuits, sans publicité pendant la prise de vue. Stillreel Pro, en abonnement mensuel ou annuel, ajoute tous les styles, affiches et styles de bande-annonce, les bandes-annonces en profondeur 3D, l’absence de publicité, et des répliques IA rédigées à partir de l’image par Claude d’Anthropic, avec votre consentement.
 
 ### Stillreel: Filmstill-Kamera (Deutsch)
 - [Page](https://agentmesh.uk/stillreel/de/)
 - [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
 - Stillreel verwandelt die Kamera in ein Filmset. Jedes Foto wird zu einem Standbild aus einem Film: im Filmlook abgestimmt, in einem Kino-Seitenverhältnis gerahmt und unten mit einer Untertitelzeile versehen.
+- Q: Wie verwandle ich ein Foto in ein Filmstill mit Untertitel? A: Öffne Stillreel, wähle einen Look, der nach einem Filmgenre benannt ist (Sommerdrama, Film noir, Roadmovie und mehr), und drücke den Auslöser: Das Foto wird im gewählten Look abgestimmt und in einem Kinoformat von 1,37 bis 2,39 gerahmt. Wähle eine vorgeschlagene Zeile oder schreibe eine eigene, die als Untertitel unten im Bild erscheint. Vorhandene Fotos kannst du ebenfalls importieren und in einem Look entwickeln.
+- Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
+- Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -469,6 +487,9 @@
 - Q: 有没有安静、需要思考的解谜游戏？ A: 水闸 Lockwater 是黏土质感的运河解谜：开闸会永久拉平水位，开闸顺序就是谜题，上百个关卡，免费游玩。
 - Q: 水闸 Lockwater 怎么玩？ A: 点一下闸门，两侧的水会流到同一个水位；点一下船，它会穿过打开的闸门驶向同色旗子。水不会回来，所以开闸的顺序就是整个谜题。每一关都经过求解器验证，运河无解时关卡会立刻结束。
 - Q: 水闸要付费吗？ A: 免费游玩。有横幅广告与偶尔出现在关卡之间的广告，一次性购买即可移除；另有提示包可购买。
+- Q: 水闸 Lockwater 有多少关？卡关了怎么办？ A: 共 12 章 120 关，另有每日一关。提示会告诉你下一步：一开始有 3 个，每 5 分钟恢复 1 个、最多 10 个，也可以选择观看视频多获得 6 个。
+- Q: 水闸 Lockwater 可以在 iPad 上玩吗？ A: 可以。iPhone 和 iPad 都以横向游玩，iPhone Duo 折叠或展开也都能玩。
+- Q: 水闸 Lockwater 的三颗星怎么拿？ A: 每一关都经过求解器验证，能在标示的步数内通关；达到标准步数即可获得三颗星。
 
 ### Lockwater: 運河パズル (日本語)
 - [Page](https://agentmesh.uk/lockwater/ja/)
@@ -477,6 +498,9 @@
 - Q: 落ち着いて考えられるパズルゲームはありますか？ A: 「水閘 Lockwater」は粘土風の運河パズルです。水門を開けると水位が永久に平らになるため、開ける順番そのものがパズルになります。100以上のレベルがあり、無料で遊べます。
 - Q: 「水閘 Lockwater」はどうやって遊ぶのですか？ A: 水門をタップすると、両側の水が同じ水位に落ち着きます。船をタップすると、開いた水門を通って同じ色の旗まで進みます。水は元に戻らないため、水門を開ける順番がそのままパズルの全体になります。すべてのレベルはソルバーで検証されており、運河がもう解けない状態になると、そのレベルはすぐに終了します。
 - Q: 「水閘 Lockwater」は有料ですか？ A: 無料で遊べます。バナー広告と、レベルの合間にときどき表示される広告がありますが、一度の購入で広告を削除できます。ヒントパックも購入できます。
+- Q: 水閘 Lockwaterは何レベルありますか？詰まったらどうすればいいですか？ A: 全12章120レベルに加え、毎日の一問があります。ヒントは次の一手を示します。最初は3つ、5分ごとに1つ回復して最大10まで。任意の動画を見ると6つもらえます。
+- Q: 水閘 LockwaterはiPadでプレイできますか？ A: はい。iPhoneとiPadの両方で横向きにプレイでき、iPhone Duoは閉じても開いても遊べます。
+- Q: 水閘 Lockwaterで三つ星を獲得するにはどうすればいいですか？ A: ソルバーで、すべてのレベルが表示された手数でクリアできることを確認しています。その手数に合わせるとスター3つです。
 
 ### Lockwater: 운하 퍼즐 (한국어)
 - [Page](https://agentmesh.uk/lockwater/ko/)
@@ -485,6 +509,9 @@
 - Q: 차분하게 생각하게 만드는 퍼즐 게임 있나요? A: Lockwater는 점토 질감의 운하 퍼즐입니다. 수문을 열 때마다 물의 높이가 영영 평평해지므로, 수문을 여는 순서 자체가 퍼즐입니다. 레벨은 100개 이상이며 무료로 즐길 수 있습니다.
 - Q: Lockwater 수문 퍼즐은 어떻게 플레이하나요? A: 수문을 탭하면 양쪽의 물이 같은 수위에서 멈춥니다. 배를 탭하면 열린 수문을 지나 같은 색 깃발로 나아갑니다. 물은 다시 돌아오지 않으므로, 수문을 여는 순서가 곧 퍼즐입니다. 모든 레벨은 솔버로 검증되었으며, 운하를 더 이상 풀 수 없게 되면 레벨이 즉시 끝납니다.
 - Q: Lockwater는 유료인가요? A: 무료로 플레이할 수 있습니다. 배너 광고와 레벨 사이에 가끔 나오는 광고가 있으며, 한 번 구매하면 광고를 제거할 수 있습니다. 힌트 팩도 따로 구매할 수 있습니다.
+- Q: Lockwater에는 레벨이 몇 개 있고, 막히면 어떻게 하나요? A: 12개 장, 총 120개 레벨이 있으며 매일 하나씩 제공되는 오늘의 레벨도 있습니다. 힌트는 다음 수를 알려 줍니다. 처음에는 3개로 시작하고, 5분마다 1개씩 회복되어 최대 10개까지 쌓입니다. 원하면 동영상을 보고 6개를 추가로 받을 수 있습니다.
+- Q: Lockwater를 iPad에서 할 수 있나요? A: 네, 가능합니다. iPhone과 iPad 모두 가로 방향으로 플레이하며, iPhone Duo는 접은 상태와 펼친 상태 모두에서 즐길 수 있습니다.
+- Q: Lockwater에서 별 3개는 어떻게 받나요? A: 모든 레벨은 솔버로 표시된 횟수 안에 클리어할 수 있는지 검증되어 있습니다. 표시된 기준 횟수에 맞춰 클리어하면 별 3개를 받습니다.
 
 ### Lockwater: Acertijo de canales (Español)
 - [Page](https://agentmesh.uk/lockwater/es/)
@@ -493,6 +520,9 @@
 - Q: ¿Hay algún juego de rompecabezas tranquilo que me haga pensar? A: Lockwater: Acertijo de canales es un rompecabezas de canales con textura de arcilla: cada compuerta que abres iguala el nivel del agua para siempre, así que el orden en que las abres es el acertijo; más de 100 niveles, gratis para jugar.
 - Q: ¿Cómo se juega Lockwater? A: Toca una compuerta y el agua de ambos lados se asienta al mismo nivel; toca un barco y navegará por las compuertas abiertas hasta su bandera. El agua nunca regresa, así que el orden en que abres las compuertas es todo el rompecabezas. Un solucionador verifica cada nivel, y el nivel termina de inmediato cuando el canal ya no tiene solución.
 - Q: ¿Lockwater: Acertijo de canales cuesta dinero? A: Sí, es gratis. Tiene un banner y algún anuncio ocasional entre niveles; una compra única los quita. También hay paquetes de pistas disponibles.
+- Q: ¿Cuántos niveles tiene Lockwater y qué hago si me atoro? A: 120 niveles en 12 capítulos, además de un nivel diario. Las pistas te indican el siguiente movimiento: al principio tienes 3, recuperas una cada 5 minutos hasta llegar a 10, y puedes ver un video opcional para obtener 6 más.
+- Q: ¿Puedo jugar Lockwater en iPad? A: Sí. Se juega en horizontal en iPhone y iPad, y en iPhone Duo plegado o desplegado.
+- Q: ¿Cómo consigo las tres estrellas en Lockwater? A: Un solucionador verifica que cada nivel se puede ganar en los movimientos indicados; iguálalos para obtener tres estrellas.
 
 ### Lockwater : Puzzle d'écluses (Français)
 - [Page](https://agentmesh.uk/lockwater/fr/)
@@ -501,6 +531,9 @@
 - Q: Y a-t-il un jeu de réflexion calme qui fait réfléchir ? A: Lockwater est un jeu de canaux inspiré de la pâte à modeler : chaque écluse ouverte égalise l'eau pour de bon, donc l'ordre est le puzzle; plus de 100 niveaux, gratuit.
 - Q: Comment jouer à Lockwater ? A: Touchez une porte et l'eau des deux côtés s'écoule jusqu'à se stabiliser au même niveau; touchez un bateau et il navigue par les portes ouvertes vers son drapeau. L'eau ne revient jamais, donc l'ordre dans lequel vous ouvrez les portes fait tout le puzzle. Chaque niveau est vérifié par un solveur, et un niveau s'arrête aussitôt si le canal ne peut plus être gagné.
 - Q: Lockwater est-il payant ? A: Non, il est gratuit. Une bannière et une publicité occasionnelle entre les niveaux le financent ; un achat unique les supprime. Des packs d'indices sont aussi disponibles.
+- Q: Combien de niveaux comporte Lockwater, et que faire si je suis bloqué? A: 120 niveaux répartis en 12 chapitres, plus un niveau du jour. Les indices montrent le coup suivant : vous en avez 3 au départ, un revient toutes les 5 minutes jusqu'à 10, et une vidéo facultative en donne 6 de plus.
+- Q: Peut-on jouer à Lockwater sur iPad? A: Oui. Il se joue à l'horizontale sur iPhone et iPad, ainsi que sur iPhone Duo plié ou déplié.
+- Q: Comment obtenir trois étoiles dans Lockwater? A: Un solveur vérifie que chaque niveau se gagne dans le nombre de coups affiché; égalez ce nombre pour obtenir trois étoiles.
 
 ### Lockwater: Schleusen-Rätsel (Deutsch)
 - [Page](https://agentmesh.uk/lockwater/de/)
@@ -509,6 +542,9 @@
 - Q: Gibt es ein ruhiges Rätselspiel, das zum Nachdenken anregt? A: Lockwater ist ein Kanal-Rätsel im Stil von weichem Ton: Jedes geöffnete Tor gleicht den Wasserstand dauerhaft aus, sodass die Reihenfolge das Rätsel ist. Über 100 Level, kostenlos spielbar.
 - Q: Wie spielt man Lockwater? A: Tippe auf ein Tor, und das Wasser auf beiden Seiten gleicht sich auf einer Höhe an; tippe auf ein Boot, und es fährt durch die offenen Tore zu seiner Flagge in derselben Farbe. Wasser fließt nie zurück, daher ist die Reihenfolge, in der du die Tore öffnest, das ganze Rätsel. Jedes Level wurde von einem Löser geprüft, und ein Level endet sofort, wenn der Kanal nicht mehr gewonnen werden kann.
 - Q: Ist Lockwater kostenlos? A: Ja. Ein Banner und gelegentlich Werbung zwischen den Leveln finanzieren das Spiel, sodass es kostenlos bleibt. Ein einmaliger Kauf entfernt die Werbung. Hinweispakete sind ebenfalls erhältlich.
+- Q: Wie viele Level hat Lockwater, und was mache ich, wenn ich festhänge? A: 120 Level in 12 Kapiteln, dazu ein Tageslevel. Hinweise zeigen dir den nächsten Zug: Du startest mit 3, alle 5 Minuten kommt einer hinzu, bis maximal 10, und du kannst dir optional ein Video ansehen, um 6 weitere zu erhalten.
+- Q: Kann ich Lockwater auf dem iPad spielen? A: Ja. Gespielt wird im Querformat auf iPhone und iPad, auf dem iPhone Duo zugeklappt oder aufgeklappt.
+- Q: Wie bekomme ich in Lockwater drei Sterne? A: Ein Löser prüft, dass jedes Level in der angezeigten Zugzahl lösbar ist; schaffst du diese Zugzahl, gibt es drei Sterne.
 
 ### Prawnlight: エビ釣り堀経営 (日本語)
 - [Page](https://agentmesh.uk/prawnlight/ja/)
@@ -517,6 +553,8 @@
 - Q: 台湾の釣りエビ園の経営ゲームはありますか？ A: 夜釣りエビ園「Prawnlight」では、台湾の屋内釣りエビ園のオーナーになれます。立地選び、エビの仕入れと放流、店内のレイアウト、スタッフの採用、大会の開催をこなしながら、借金を返して夜遅くまで店を経営します。無料で遊べます。
 - Q: Prawnlight は無料ですか？ A: はい、無料で遊べます。広告は、報酬と引き換えに自分で選んで見たときだけ流れます。任意のアプリ内課金もあります。
 - Q: Prawnlight では何ができますか？ A: 台湾の屋内エビ釣り堀のオーナーとして、台湾の地図から出店場所を選び、エビの池や焼き台を配置し、スタッフを雇い、釣り大会や毎正時のエビの放流を開催します。その後、店舗を拡張したり支店を開いたりできます。開店時には借金があるため、急速に拡大しすぎると資金が尽きてしまいます。
+- Q: Prawnlightはどうやって遊ぶの？自分でエビを釣るの？ A: いいえ、竿は握りません。あなたはオーナーです。仕入れ、エビの放流、店内のレイアウト、スタッフの手配をこなし、お客さんが深夜まで釣りを楽しめるようにします。開店は借金つきで、仕入れ代、家賃、毎週日曜の返済は売上より先にやってきます。広げすぎると、お金がすぐに尽きてしまいます。
+- Q: Prawnlightには広告はありますか？ A: 広告は、報酬と引き換えに自分で選んで見るときだけ流れます。任意のアプリ内課金として、パック、月間パス、ダイヤ、留守収入2倍、5倍速があります。
 
 ### Prawnlight: 새우낚시터 타이쿤 (한국어)
 - [Page](https://agentmesh.uk/prawnlight/ko/)
@@ -525,6 +563,9 @@
 - Q: 대만 낚시 새우 가게를 운영하는 경영 게임이 있나요? A: 야간 새우낚시터 Prawnlight에서는 대만 실내 새우낚시터의 사장이 되어 입지 선정, 새우 주문과 방류, 매장 배치, 직원 고용, 대회 개최를 맡으며 대출을 갚아 가면서 밤늦게까지 가게를 운영합니다. 무료로 플레이할 수 있습니다.
 - Q: Prawnlight는 무료인가요? A: 네, 무료로 플레이할 수 있습니다. 광고는 보상을 받기 위해 직접 선택했을 때만 재생되며, 선택 사항인 앱 내 구매도 있습니다.
 - Q: Prawnlight에서는 무엇을 할 수 있나요? A: 대만 실내 새우낚시터를 운영하게 됩니다. 대만 지도에서 입지를 고르고, 새우 연못과 그릴을 배치하고, 직원을 고용하고, 낚시 대회와 정각 방류를 열며, 이후 확장하거나 지점을 열 수 있습니다. 대출을 안고 시작하므로 너무 빨리 확장하면 현금이 바닥날 수 있습니다.
+- Q: Prawnlight 어떻게 플레이하나요? 직접 새우 낚시를 하나요? A: 아니요, 직접 낚싯대를 드리우지 않습니다. 당신은 낚시꾼이 아니라 사장님입니다. 새우를 주문하고, 풀어놓고, 홀을 꾸미고, 직원을 고용해 손님들이 문 닫을 때까지 낚시를 즐기도록 합니다. 가게는 대출을 안고 문을 열며, 물건값, 임대료, 매주 일요일 상환금이 매출보다 먼저 나가기 때문에 너무 빨리 키우면 현금이 바닥날 수 있습니다.
+- Q: Prawnlight에서 낚시터를 여러 개 열 수 있나요? A: 네. 옆 부지를 최대 10개까지 임대하거나 구매해 본관을 넓히거나, 주차장, 볶음요리점, 낚시용품점, 정자를 지을 수 있습니다. 레벨이 오르면 지점도 열 수 있습니다.
+- Q: Prawnlight에 광고가 있나요? A: 광고는 보상을 받기 위해 직접 선택해서 볼 때만 재생됩니다. 선택 사항인 인앱 구매도 있습니다. 패키지, 월간 패스, 다이아, 부재 중 수익 2배, 5배속이 있습니다.
 
 ### Prawnlight: Rey del camarón (Español)
 - [Page](https://agentmesh.uk/prawnlight/es/)
@@ -533,6 +574,8 @@
 - Q: ¿Existe un juego de administrar un salón de pesca de camarones de Taiwán? A: Prawnlight: Rey del camarón te pone a cargo de un salón de pesca de camarones bajo techo en Taiwán: elige la ubicación, compra camarones para soltar, distribuye el local, contrata personal y organiza concursos mientras pagas un préstamo. Es gratis.
 - Q: ¿Prawnlight es gratis? A: Sí. Los anuncios solo aparecen cuando decides ver uno a cambio de una recompensa; también hay compras opcionales dentro de la app.
 - Q: ¿Qué se puede hacer en Prawnlight? A: Eres el dueño de un local cubierto de pesca de camarones en Taiwán: eliges un lugar en el mapa de Taiwán, colocas estanques y parrillas, contratas personal, organizas concursos y sueltas de camarones cada hora, y luego amplías el local o abres sucursales. Empiezas con un préstamo, así que si creces demasiado rápido te quedas sin efectivo.
+- Q: ¿Cómo se juega a Prawnlight? ¿Tengo que pescar yo mismo? A: No, tú no pescas. Eres el jefe: pides mercancía, sueltas camarones, organizas el local, contratas personal y mantienes a los clientes pescando hasta la hora de cierre. El local abre con un préstamo, y la mercancía, la renta y la cuota de cada domingo se pagan antes que los ingresos, así que crecer demasiado rápido puede dejar la caja vacía.
+- Q: ¿Prawnlight tiene anuncios? A: Los anuncios solo se reproducen cuando eliges ver uno a cambio de una recompensa. También hay compras opcionales dentro de la app: packs, tarjeta mensual, diamantes, ingresos ×2 mientras no juegas y velocidad ×5.
 
 ### Prawnlight : Roi des crevettes (Français)
 - [Page](https://agentmesh.uk/prawnlight/fr/)
@@ -541,6 +584,9 @@
 - Q: Existe-t-il un jeu de gestion d'une salle de pêche à la crevette taïwanaise ? A: Prawnlight vous met à la tête d'une salle de pêche à la crevette couverte à Taïwan : choisissez un emplacement, commandez des crevettes, aménagez la salle, embauchez du personnel et organisez des concours tout en remboursant un prêt. Gratuit.
 - Q: Prawnlight est-il gratuit ? A: Oui. Les publicités ne passent que lorsque vous choisissez d'en regarder une pour obtenir une récompense ; des achats intégrés facultatifs sont également disponibles.
 - Q: Que peut-on faire dans Prawnlight ? A: Vous dirigez une salle de pêche à la crevette couverte à Taïwan : choisissez un emplacement sur la carte de Taïwan, installez bassins et barbecues, embauchez du personnel, organisez des concours et des lâchers de crevettes à chaque heure pile, puis agrandissez la salle ou ouvrez des succursales. Vous commencez avec un prêt, donc une expansion trop rapide peut vider votre caisse.
+- Q: Comment joue-t-on à Prawnlight ? Dois-je pêcher moi-même ? A: Non, vous ne pêchez pas vous-même. Vous êtes le patron : vous commandez le stock, relâchez les crevettes, aménagez la salle, embauchez du personnel et gardez les clients à la pêche jusqu'à la fermeture. La salle ouvre avec un prêt, et le stock, le loyer ainsi que le remboursement de chaque dimanche arrivent avant les recettes, si bien qu'une expansion trop rapide peut vider la caisse.
+- Q: Puis-je ouvrir d'autres salles dans Prawnlight ? A: Oui. Vous pouvez louer ou acheter jusqu'à 10 terrains voisins pour agrandir la salle principale ou construire un parking, un restaurant de sautés, un magasin de pêche ou un pavillon, puis ouvrir des succursales à mesure que vous montez de niveau.
+- Q: Prawnlight contient-il des publicités ? A: Les publicités ne s'affichent que si vous choisissez d'en regarder une pour obtenir une récompense. Des achats intégrés facultatifs sont aussi proposés : lots, carte mensuelle, diamants, gains doublés pendant votre absence et vitesse 5×.
 
 ### Prawnlight: Garnelen-Tycoon (Deutsch)
 - [Page](https://agentmesh.uk/prawnlight/de/)
@@ -549,6 +595,9 @@
 - Q: Gibt es ein Aufbauspiel über eine taiwanesische Garnelen-Angelhalle? A: In Prawnlight: Garnelen-Tycoon leitest du eine Garnelen-Angelhalle in Taiwan: Wähle einen Standort, bestelle Garnelen, richte die Halle ein, stelle Personal ein und veranstalte Wettbewerbe, während du einen Kredit abbezahlst. Kostenlos spielbar.
 - Q: Ist Prawnlight: Garnelen-Tycoon kostenlos? A: Ja. Werbung wird nur abgespielt, wenn du dir für eine Belohnung selbst eine ansiehst; optionale In-App-Käufe sind verfügbar.
 - Q: Was kann man in Prawnlight: Garnelen-Tycoon machen? A: Du führst eine taiwanische Garnelen-Angelhalle in Innenräumen: Wähle einen Standort auf der Karte von Taiwan, platziere Becken und Grills, stelle Personal ein, veranstalte Wettbewerbe und stündliche Garnelen-Aussetzungen und erweitere die Halle oder eröffne Filialen. Du startest mit einem Kredit, deshalb hast du bei zu schnellem Wachstum schnell kein Geld mehr.
+- Q: Wie spielt man Prawnlight? Muss ich selbst angeln? A: Nein, du angelst nicht selbst. Du bist der Chef: Du bestellst Ware, setzt Garnelen ein, richtest die Halle ein und stellst Personal ein, damit die Gäste bis zur Sperrstunde angeln. Die Halle startet mit einem Kredit, und Ware, Miete sowie die Rate an jedem Sonntag werden fällig, bevor die Einnahmen kommen. Wenn du zu schnell wächst, kann dir schnell das Geld ausgehen.
+- Q: Kann ich in Prawnlight weitere Hallen eröffnen? A: Ja. Du kannst bis zu 10 Nachbargrundstücke pachten oder kaufen, um die Halle zu vergrößern oder einen Parkplatz, ein Wok-Restaurant, einen Angelshop oder einen Pavillon zu bauen, und mit steigendem Level Filialen eröffnen.
+- Q: Gibt es in Prawnlight Werbung? A: Werbung läuft nur, wenn du dir für eine Belohnung selbst eine ansiehst. Optionale In-App-Käufe sind Pakete, eine Monatskarte, Diamanten, doppelte Erträge während deiner Abwesenheit und 5-fach-Tempo.
 
 ### 极限停车场：都市挑战 (简体中文)
 - [Page](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
@@ -557,6 +606,9 @@
 - Q: 有没有练习停车的手机游戏？ A: 《极限停车场：都市挑战》有三个教学关卡和五章共 40 关，可练习转向、踏板与换挡，支持离线游玩。
 - Q: 极限停车场可以离线玩吗？ A: 所有核心关卡都可以离线游玩，进度与成就保存在设备上；广告与隐私服务需要网络连接。
 - Q: 有没有可以用方向盘操作的停车游戏？ A: 《极限停车场：都市挑战》可以选择左右按钮、滑动转向或旋转方向盘，并切换第三人称与俯视视角；每关有完成停车、零碰撞与额外挑战三个目标。
+- Q: 极限停车场有几关？ A: 先有三个教学关卡练习转向、踏板与换挡，再挑战五章共 40 个固定关卡，累计最多 120 颗星。
+- Q: 极限停车场每关的三颗星怎么拿？ A: 每关有三个目标：完成停车、零碰撞，以及该关的额外挑战。重玩时可以分次补齐目标，不必一次全部完成。
+- Q: 极限停车场支持哪些语言？ A: 支持繁体中文、简体中文、英语、日语和韩语。
 
 ### Precision Parking 3D (日本語)
 - [Page](https://agentmesh.uk/precision-parking-3d/ja/)
@@ -565,6 +617,9 @@
 - Q: 練習できる駐車ゲームはスマホにありますか？ A: 「極限停車場」には、ステアリング・ペダル・ギアの操作を練習できる3つのチュートリアルステージと、全5章・40ステージの都市チャレンジがあり、オフラインでも遊べます。
 - Q: 「Precision Parking 3D」はオフラインで遊べますか？ A: すべての基本ステージはオフラインで遊べ、進行状況と実績は端末に保存されます。広告とプライバシー関連のサービスにはネット接続が必要です。
 - Q: ステアリングホイールで操作できる駐車ゲームはありますか？ A: Precision Parking 3Dでは、左右ボタン、スライド式ステアリング、回転するハンドルから操作方法を選べ、三人称視点と俯瞰視点も切り替えられます。各ステージには、駐車の成功、無接触でのクリア、追加チャレンジの3つの目標があります。
+- Q: Precision Parking 3Dにはステージがいくつありますか？ A: まず操作を練習する3つのチュートリアルステージがあり、その後、5つの章にわたる40の固定チャレンジに挑戦できます。集められる星は最大120個です。
+- Q: Precision Parking 3Dで各ステージの3つの星はどうやって獲得しますか？ A: 各ステージには3つの目標があります。駐車を成功させること、無接触でクリアすること、そしてそのステージの追加チャレンジを達成することです。リプレイで別々の挑戦に分けて、足りない目標を補うこともできます。
+- Q: Precision Parking 3Dはどの言語に対応していますか？ A: 英語、繁体字中国語、簡体字中国語、日本語、韓国語に対応しています。
 
 ### Precision Parking 3D (한국어)
 - [Page](https://agentmesh.uk/precision-parking-3d/ko/)
@@ -573,6 +628,9 @@
 - Q: 연습할 수 있는 주차 모바일 게임이 있나요? A: Precision Parking 3D에는 튜토리얼 스테이지 3개와 5개 챕터로 구성된 40개 스테이지가 있어 조향, 페달, 기어 조작을 연습할 수 있으며, 오프라인에서도 플레이할 수 있습니다.
 - Q: Precision Parking 3D를 오프라인으로 플레이할 수 있나요? A: 모든 핵심 스테이지는 오프라인으로 플레이할 수 있으며, 진행 상황과 업적은 기기에 저장됩니다. 광고와 개인정보 관련 서비스는 인터넷 연결이 필요합니다.
 - Q: 운전대로 조작하는 주차 게임이 있나요? A: Precision Parking 3D에서는 좌우 버튼, 슬라이드 조향, 회전식 운전대 중에서 선택할 수 있으며, 후방 시점과 탑다운 시점을 전환할 수 있습니다. 각 스테이지에는 주차 성공, 무충돌 완료, 추가 도전이라는 세 가지 목표가 있습니다.
+- Q: Precision Parking 3D에는 스테이지가 몇 개 있나요? A: 처음 세 개의 튜토리얼 스테이지에서 조향, 페달, 기어 변경을 연습한 뒤, 5개 챕터에 걸친 고정된 40개의 도전 스테이지에 도전할 수 있으며, 최대 120개의 별을 모을 수 있습니다.
+- Q: Precision Parking 3D에서 스테이지별 세 개의 별은 어떻게 얻나요? A: 각 스테이지에는 세 가지 목표가 있습니다: 주차 성공, 충돌 없이 완료, 그리고 해당 스테이지의 추가 도전 과제 완료. 다시 플레이하면 여러 번에 나누어 남은 목표를 달성할 수 있으며, 한 번에 모두 완료할 필요는 없습니다.
+- Q: Precision Parking 3D는 어떤 언어를 지원하나요? A: 영어, 번체 중국어, 간체 중국어, 일본어, 한국어를 지원합니다.
 
 ### 声迹 Hearscape－噪音分贝仪 (简体中文)
 - [Page](https://agentmesh.uk/hearscape/zh-Hans/)
@@ -821,6 +879,9 @@
 - Q: 有没有能学到物理的儿童游戏？ A: 《喷喷车 Splash Car》让你改装水火箭车，在 50 关玩具轨道上冲刺：同一个零件放在不同位置效果不同，失败画面会说明原因，过关后用一句话讲清重心、升力、抓地力、空气阻力等道理。无需注册，可离线游玩。
 - Q: 喷喷车怎么玩？ A: 水火箭车每次都全力冲出去，能不能跑完赛道取决于你怎么改装：把零件拖到车头、车顶、车尾、两侧、底盘或拖钩上，同一个零件放在不同位置效果也不同，然后按 GO，看它能不能冲过终点旗。
 - Q: 喷喷车有几关？需要联网吗？ A: 喷喷车有 9 章共 50 关玩具赛道，每关三颗星。无需注册，可离线游玩，只有排行榜使用 Game Center；支持 iPhone 和 iPad。
+- Q: 喷喷车能学到哪些物理知识？ A: 每过一关后，会用一句话说明背后的道理：重心、升力、抓地力、空气阻力、推力和重量。同一个零件放在不同位置效果也不同，例如翼片装在车尾会把车压向地面，装在车顶则会把车托起来。
+- Q: 喷喷车卡关了怎么办？ A: 失败画面会说明原因，比如转弯太快冲出弯道，或速度不够过不了环形轨道，并标出值得修改的位置；卡关两次后，提示灯泡会一步一步带你做出三星级的车。
+- Q: 喷喷车的飞行大赛是什么？ A: 按本周规则组装，飞得最远并安全落地即可；跳台和风向每周更换，成绩会上传到 Game Center 每周排行榜。
 
 ### Splash Car－水ロケットカー (日本語)
 - [Page](https://agentmesh.uk/autopgo/ja/)
@@ -829,6 +890,9 @@
 - Q: 物理が学べる子ども向けゲームはありますか？ A: 「噴噴車 Splash Car」では、水ロケットカーを改造して、おもちゃのコース50ステージを走り抜けます。同じパーツでも取り付ける場所によって効果が変わり、失敗画面にはその理由が表示され、クリア後には重心、揚力、グリップ、空気抵抗などの原理が一言で説明されます。登録は不要で、オフラインでも遊べます。
 - Q: Splash Carはどうやって遊ぶの？ A: 水ロケットカーはいつも全力で飛び出します。コースを走りきれるかは、あなたの改造しだいです。パーツを先端・屋根・後ろ・両側・車体下・牽引フックにドラッグし、同じパーツでも付ける場所によって効き方が変わります。そのあとGOを押して、ゴール旗を越えられるか確かめましょう。
 - Q: Splash Carは何ステージあるの？インターネットは必要？ A: Splash Carには9章・全50ステージのおもちゃコースがあり、各ステージに星が3つあります。登録は不要で、オフラインでも遊べます。Game Centerを使うのはランキングだけです。iPhoneとiPadに対応しています。
+- Q: 噴噴車で学べる物理の考え方は何ですか？ A: 各ステージをクリアするたびに、その背後にある考え方を一行で説明します：重心、揚力、グリップ、空気抵抗、推力、重さ。同じパーツでも取り付ける場所によって効果が変わります。たとえば、翼を後ろに付けると車を下に押さえつけ、屋根に付けると車を持ち上げます。
+- Q: 噴噴車でステージに詰まったらどうすればいいですか？ A: 失敗画面に原因が表示されます。たとえば、カーブに速すぎた、ループで速度が足りなかったなどです。また、直すべき場所が光ります。2回失敗すると、ヒント電球が星3つの車の組み立てを一歩ずつ案内します。
+- Q: 噴噴車のフライト大会とは何ですか？ A: その週のルールに従って組み立て、いちばん遠くへ飛んで安全に着地する大会です。ジャンプ台と風向きは毎週変わります。成績はGame Centerの週間ランキングに掲載されます。
 
 ### Splash Car: 물로켓 자동차 (한국어)
 - [Page](https://agentmesh.uk/autopgo/ko/)
@@ -837,6 +901,9 @@
 - Q: 물리를 배울 수 있는 어린이 게임이 있나요? A: Splash Car(噴噴車)는 물로켓 자동차를 개조해 50개의 장난감 트랙 스테이지를 통과하는 게임이에요. 같은 부품도 다는 위치에 따라 효과가 달라지고, 실패 화면에 실패 이유가 표시되며, 클리어할 때마다 무게중심, 양력, 접지력, 공기 저항 등의 원리를 한 문장으로 설명해 줘요. 회원 가입이 필요 없고 오프라인으로도 플레이할 수 있어요.
 - Q: 스플래시 카 게임은 어떻게 하나요? A: 물로켓 자동차는 언제나 전력으로 튀어 나가요. 트랙을 완주할지는 개조에 달려 있어요. 부품을 앞, 지붕, 뒤, 양옆, 바닥, 견인 고리로 끌어다 놓으세요. 같은 부품도 놓는 위치에 따라 효과가 달라요. 그다음 GO를 눌러 결승 깃발을 통과할 수 있는지 확인하세요.
 - Q: 스플래시 카에는 스테이지가 몇 개 있고, 인터넷이 필요한가요? A: 스플래시 카에는 9개 챕터에 걸쳐 총 50개의 장난감 트랙 스테이지가 있으며, 각 스테이지마다 별 3개가 있습니다. 가입은 필요 없고 오프라인으로 즐길 수 있습니다. 순위표만 Game Center를 사용합니다. iPhone과 iPad를 지원합니다.
+- Q: 噴噴車 앱에서 어떤 물리 개념을 배울 수 있나요? A: 각 스테이지를 클리어할 때마다 그 뒤에 숨은 원리를 한 줄로 알려 줍니다: 무게중심, 양력, 접지력, 공기 저항, 추력, 무게. 같은 부품이라도 다는 위치에 따라 효과가 달라요. 예를 들어 날개를 뒤에 달면 차를 아래로 눌러 주고, 지붕에 달면 차를 띄워 올립니다.
+- Q: 스플래시 카에서 막히면 어떻게 하나요? A: 실패 화면에서 이유를 알려 주는데, 예를 들어 커브에 너무 빨리 들어갔거나 루프를 넘기에 속도가 부족했다고 표시하고, 고쳐 볼 부분을 밝게 표시해 줍니다. 두 번 실패하면 힌트 전구가 별 세 개 차를 만드는 방법을 한 단계씩 안내해 줍니다.
+- Q: 스플래시 카 비행 대회는 무엇인가요? A: 그 주의 규칙에 맞춰 차를 조립해 가장 멀리 날리고 무사히 착지하는 대회입니다. 점프대와 바람은 매주 바뀌며, 성적은 Game Center 주간 순위표에 올라갑니다.
 
 ### Splash Car: Taller de cohetes (Español)
 - [Page](https://agentmesh.uk/autopgo/es/)
@@ -845,6 +912,9 @@
 - Q: ¿Hay algún juego para niños que enseñe física? A: Splash Car: Taller de cohetes te deja modificar un carro cohete de agua para que recorra 50 niveles de pistas de juguete: la misma pieza funciona de forma distinta según dónde la coloques, una pantalla de fallo te dice por qué perdiste y, al ganar, una frase explica la idea detrás, como el centro de masa, la sustentación, el agarre o la resistencia del aire. No requiere registro y se puede jugar sin conexión.
 - Q: ¿Cómo se juega Splash Car? A: Tu carro cohete de agua siempre sale a toda potencia; si termina la pista depende de cómo lo armes. Arrastra piezas a la nariz, el techo, la cola, los lados, la parte inferior o el enganche, donde la misma pieza funciona de forma distinta. Luego toca GO y mira si cruza la bandera de meta.
 - Q: ¿Cuántos niveles tiene Splash Car y necesita internet? A: Splash Car tiene 50 niveles de pista de juguete distribuidos en 9 capítulos, cada uno con tres estrellas. No necesitas registrarte y se puede jugar sin conexión; solo las tablas de clasificación usan Game Center. Es compatible con iPhone y iPad.
+- Q: ¿Qué ideas de física enseña Splash Car? A: Después de cada victoria, una frase explica la idea detrás: centro de masa, sustentación, agarre, resistencia del aire, empuje y peso. La misma pieza funciona de forma distinta según dónde se coloque: un alerón en la cola presiona el carro hacia abajo, y en el techo lo levanta.
+- Q: ¿Qué hago si me atasco en Splash Car? A: La pantalla de fallo indica el motivo, por ejemplo que entraste a la curva demasiado rápido o que vas muy lento para pasar el rizo, y resalta la parte que conviene cambiar. Después de dos intentos, la bombilla de pistas te guía paso a paso para construir un carro de tres estrellas.
+- Q: ¿En qué consiste el concurso de vuelo de Splash Car? A: Armas tu carro según las reglas de la semana, vuelas lo más lejos posible y aterrizas con seguridad. La rampa y el viento cambian cada semana, y tus resultados se suben a la clasificación semanal de Game Center.
 
 ### Splash Car : Fusée à eau (Français)
 - [Page](https://agentmesh.uk/autopgo/fr/)
@@ -853,6 +923,9 @@
 - Q: Existe-t-il un jeu pour enfants qui permet d'apprendre la physique ? A: Splash Car : Fusée à eau vous permet de transformer une voiture-fusée à eau et de la faire rouler sur 50 circuits de jouets : la même pièce n'a pas le même effet selon son emplacement, un écran d'échec explique la raison de l'échec, et chaque victoire vous explique le principe en une phrase, comme le centre de gravité, la portance, l'adhérence ou la résistance de l'air. Aucune inscription requise, jouable hors ligne.
 - Q: Comment joue-t-on à Splash Car ? A: Ta voiture-fusée à eau part toujours à pleine puissance; qu'elle termine le circuit dépend de ton montage. Glisse les pièces sur le nez, le toit, l'arrière, les côtés, le dessous ou l'attelage, car une même pièce agit différemment selon son emplacement. Appuie ensuite sur GO et vois si elle franchit le drapeau d'arrivée.
 - Q: Combien de niveaux compte Splash Car, et faut-il être connecté à Internet ? A: Splash Car propose 50 niveaux de circuits jouets répartis en 9 chapitres, chacun avec trois étoiles. Aucune inscription n'est requise et le jeu fonctionne hors ligne; seul le classement utilise Game Center. L'application est compatible avec l'iPhone et l'iPad.
+- Q: Quelles notions de physique Splash Car enseigne-t-elle? A: Après chaque victoire, une phrase explique l’idée derrière : centre de gravité, portance, adhérence, résistance de l’air, poussée et poids. Une même pièce agit différemment selon son emplacement : un aileron à l’arrière plaque la voiture au sol, tandis que sur le toit, il la soulève.
+- Q: Que faire si je suis bloqué dans Splash Car? A: L’écran d’échec indique la cause, par exemple une entrée trop rapide dans le virage ou une vitesse insuffisante pour passer la boucle, et allume l’emplacement à améliorer. Après deux essais, l’ampoule d’indice vous guide pas à pas vers une voiture à trois étoiles.
+- Q: En quoi consiste le concours de vol de Splash Car? A: Construisez selon les règles de la semaine, volez le plus loin possible et atterrissez en toute sécurité. Le tremplin et le vent changent chaque semaine, et un classement hebdomadaire Game Center est disponible.
 
 ### Splash Car: Raketenwerkstatt (Deutsch)
 - [Page](https://agentmesh.uk/autopgo/de/)
@@ -861,6 +934,9 @@
 - Q: Gibt es ein Spiel, mit dem Kinder Physik spielerisch lernen können? A: Splash Car: Raketenwerkstatt lässt dich ein Wasserraketen-Auto umbauen, das in 50 Level einer Spielzeugbahn bestehen muss: Dasselbe Teil wirkt je nach Position unterschiedlich, der Fehlerbildschirm sagt dir, warum ein Versuch gescheitert ist, und nach jedem Sieg erklärt ein Satz die Idee dahinter, etwa Schwerpunkt, Auftrieb, Haftung oder Luftwiderstand. Eine Anmeldung ist nicht nötig, das Spiel kann offline gespielt werden.
 - Q: Wie spielt man Splash Car: Raketenwerkstatt? A: Dein Wasserraketen-Auto startet immer mit voller Kraft. Ob es die Bahn schafft, hängt von deinem Umbau ab: Zieh Teile an Nase, Dach, Heck, Seiten, Unterboden oder Anhängerkupplung, denn dasselbe Teil wirkt je nach Position unterschiedlich. Tippe dann auf GO und sieh, ob es an der Zielflagge vorbeifährt.
 - Q: Wie viele Level hat Splash Car: Raketenwerkstatt, und braucht man eine Internetverbindung? A: Splash Car: Raketenwerkstatt hat 50 Spielzeugbahn-Level in 9 Kapiteln, jedes mit drei Sternen. Eine Anmeldung ist nicht nötig, und das Spiel ist offline spielbar; nur die Rangliste nutzt Game Center. Das Spiel unterstützt iPhone und iPad.
+- Q: Welche Physikkonzepte vermittelt Splash Car? A: Nach jedem Sieg erklärt ein Satz die Idee dahinter: Schwerpunkt, Auftrieb, Haftung, Luftwiderstand, Schub und Gewicht. Dasselbe Teil wirkt je nach Platz anders: Ein Flügel am Heck drückt das Auto nach unten, auf dem Dach hebt er es an.
+- Q: Was tun, wenn ich in Splash Car: Raketenwerkstatt nicht weiterkomme? A: Der Fehlerbildschirm sagt dir, warum es nicht geklappt hat, zum Beispiel zu schnell in die Kurve oder zu langsam für die Schleife, und markiert die Stelle, die du ändern solltest. Nach zwei Versuchen führt dich die Tipp-Glühbirne Schritt für Schritt zu einem Drei-Sterne-Auto.
+- Q: Was ist der Flugwettbewerb in Splash Car: Raketenwerkstatt? A: Du baust nach den Regeln der Woche, fliegst so weit wie möglich und landest sicher. Rampe und Wind wechseln jede Woche, und deine Ergebnisse erscheinen in der wöchentlichen Game-Center-Rangliste.
 
 ### 巡站 Siteward－AI 网页代理 (简体中文)
 - [Page](https://agentmesh.uk/autotap/zh-Hans/)
@@ -877,6 +953,7 @@
 - Sitewardは、iPhone上で動くブラウザの中で働くAIウェブエージェントです。目標を伝えると、あなた自身のログインのままページのタップ、入力、読み取りを代わりに行います。セッションとCookieは端末から出ません。Siteward AIは手順を通常のフローとして書き出すこともでき、その後はiPhoneが自分で繰り返し、値下がりや再入荷、予約の空きを見守ります。
 - Q: iPhoneでウェブサイトを代わりに操作してくれるAIエージェントはありますか？ A: Siteward（巡站）は、iPhoneの端末内ブラウザで動くAIウェブエージェントです。「いちばん早い土曜日の空き枠を探す」のように目標を一文で書くと、Siteward AIがタップ、入力、読み取りを一歩ずつ行い、あなた自身のログインのままページを操作します。パスワードは見ることがなく、支払いが発生する操作の前には必ず確認を求めます。
 - Q: ショートカットやSiriで、ウェブの操作フローを定期的に実行できますか？ A: はい。「ショートカット」アプリで時刻を指定した個人用オートメーションを作成し、「Sitewardフローを実行」を追加してフローを選択してください。Siriに「Sitewardで値下がりチェックを実行」と話しかければ、見つけた値を読み上げてくれます。バックグラウンドでの更新はiOSが実行タイミングを決めるため、一定間隔や正確な時刻は保証されません。
+- Q: ウェブサイトの値下げ、再入荷、予約の空き枠を追跡するにはどうすればいいですか？ A: Sitewardの内蔵ブラウザで、ページ上の価格、在庫の表示、または予約枠を選び、条件を設定してください。ログインが必要なページでも確認できます。読み取った値はすべて記録されてグラフで表示され、「過去最安」「前回より5%以上下落」などの条件を設定でき、CSVで書き出せます。値下げ、再入荷、予約の空き枠、毎日のチェックインなど8種類のテンプレートがすぐに使えます。
 - Q: 毎日、ウェブサイトのチェックインを自動で代わりに行ってくれるアプリはありますか？ A: はい。Sitewardにサイトのログイン情報を保存しておくと、ログインの期限が切れた場合は自動で再ログインし、毎日チェックインボタンを押します。サイトで人間による確認が求められた場合は、フローを停止して通知しますので、ご自身で対応してください。各サイトの利用規約を守ってご利用ください。
 - Q: Siteward は私のデータをアップロードしますか？料金はかかりますか？ A: 会員登録は不要です。フロー、実行履歴、スクリーンショット、閲覧データはデバイスに保存されます。Siteward AI のみが、ページのアドレス、テキストと要素、目標、必要に応じてスクリーンショットを Siteward のサーバーと Anthropic の Claude に送信します。サーバーには内容が保存されず、パスワード欄は送信されません。AI ステップは毎月100回まで無料です。Siteward Plus は月額2,500回のAIステップと広告なしを提供します。
 
@@ -1379,3 +1456,101 @@
 - [Español: ¿Cómo se modifica un carro cohete de agua? Guía para principiantes de Splash Car](https://agentmesh.uk/guides/splash-car-build-guide/es/)
 - [Français: Comment construire une voiture-fusée à eau : guide du débutant pour Splash Car](https://agentmesh.uk/guides/splash-car-build-guide/fr/)
 - [Deutsch: Wie baut man ein Wasserraketen-Auto? Einsteigerleitfaden für Splash Car](https://agentmesh.uk/guides/splash-car-build-guide/de/)
+- [简体中文: 如何检查 iPhone 真假？用序列号、型号和维修记录查证](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/zh-Hans/)
+- [日本語: iPhoneが本物かどうかを確認するには？シリアル番号、モデル番号、修理履歴で確かめる](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/ja/)
+- [한국어: iPhone이 정품인지 확인하는 방법: 일련번호, 모델 번호 및 서비스 기록](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/ko/)
+- [Español: ¿Cómo verificar si un iPhone es original? Usa el número de serie, el número de modelo y el historial de reparaciones](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/es/)
+- [Français: Comment vérifier si un iPhone est authentique : numéro de série, numéro de modèle et historique de service](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/fr/)
+- [Deutsch: Wie prüft man, ob ein iPhone echt ist? Mit Seriennummer, Modellnummer und Reparaturverlauf](https://agentmesh.uk/guides/check-real-iphone-serial-coverage/de/)
+- [简体中文: 如何检查新 iPhone？开箱后 6 件事先确认](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/zh-Hans/)
+- [日本語: 新しいiPhoneの確認方法：開封後に確認すべき6つのこと](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/ja/)
+- [한국어: 어떻게 새 iPhone을 점검할까요? 개봉 후 확인할 6가지](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/ko/)
+- [Español: ¿Cómo revisar un iPhone nuevo? 6 cosas que debes confirmar después de desempacarlo](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/es/)
+- [Français: Comment vérifier un nouvel iPhone ? 6 choses à confirmer après le déballage](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/fr/)
+- [Deutsch: Wie prüft man ein neues iPhone? 6 Dinge, die man nach dem Auspacken bestätigen sollte](https://agentmesh.uk/guides/check-new-iphone-after-unboxing/de/)
+- [简体中文: 如何检查 iPhone 是否中毒？依 Apple 建议确认这 6 项](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/zh-Hans/)
+- [日本語: iPhoneにウイルスがあるか確認する方法：Appleのガイダンスに基づく6つのチェック](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/ja/)
+- [한국어: iPhone이 바이러스에 감염되었는지 확인하는 방법: Apple의 안내에 따른 여섯 가지 점검](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/ko/)
+- [Español: ¿Cómo revisar si tu iPhone tiene un virus? Seis verificaciones basadas en las recomendaciones de Apple](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/es/)
+- [Français: Comment vérifier si votre iPhone contient un virus : six contrôles basés sur les recommandations d’Apple](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/fr/)
+- [Deutsch: Wie prüft man, ob ein iPhone einen Virus hat? Sechs Kontrollen nach Apples Empfehlungen](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/de/)
+- [简体中文: 如何检查 iPhone 屏幕？触控、亮度、原彩显示与维修记录](https://agentmesh.uk/guides/check-iphone-screen-touch-display/zh-Hans/)
+- [日本語: iPhoneの画面をチェックする方法：タッチ、明るさ、True Tone、修理履歴](https://agentmesh.uk/guides/check-iphone-screen-touch-display/ja/)
+- [Deutsch: Wie prüft man einen iPhone-Bildschirm? Touch, Helligkeit, True Tone und Reparaturverlauf](https://agentmesh.uk/guides/check-iphone-screen-touch-display/de/)
+- [简体中文: iPhone 如何截图？Face ID、Home 键机型按法与存放位置](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/zh-Hans/)
+- [日本語: iPhoneでスクリーンショットを撮るには？Face ID搭載機種とホームボタン搭載機種の操作方法、保存場所](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/ja/)
+- [한국어: iPhone에서 스크린샷을 찍는 방법: Face ID 및 홈 버튼 모델, 그리고 스크린샷이 저장되는 위치](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/ko/)
+- [Español: ¿Cómo tomar una captura de pantalla en iPhone? Face ID, modelos con botón Home y dónde se guardan](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/es/)
+- [Français: Comment prendre une capture d'écran sur iPhone : modèles avec Face ID et avec bouton Principal, et où les captures sont enregistrées](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/fr/)
+- [Deutsch: Wie macht man einen Screenshot auf dem iPhone? Face-ID- und Home-Tasten-Modelle sowie der Speicherort der Screenshots](https://agentmesh.uk/guides/how-to-screenshot-iphone-face-id-home-button/de/)
+- [简体中文: iPhone 截屏声音怎么关？为什么 iPhone 不能截屏也要一并检查](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/zh-Hans/)
+- [日本語: iPhoneのスクリーンショット音を消す方法と、スクショが撮れないときに確認すること](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/ja/)
+- [한국어: iPhone 스크린샷 소리 끄는 방법, 그리고 스크린샷이 안 될 때 확인할 사항](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/ko/)
+- [Español: ¿Cómo desactivo el sonido de captura de pantalla del iPhone y qué revisar cuando las capturas no funcionan?](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/es/)
+- [Français: Comment désactiver le son de capture d'écran sur iPhone, et que vérifier lorsque les captures d'écran ne fonctionnent pas](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/fr/)
+- [Deutsch: Wie schalte ich das iPhone-Screenshot-Geräusch aus, und was prüfen, wenn Screenshots nicht funktionieren?](https://agentmesh.uk/guides/iphone-screenshot-sound-silent-mode/de/)
+- [简体中文: iPhone测距仪准吗？Measure的单位、LiDAR机型与标尺怎么看](https://agentmesh.uk/guides/iphone-measure-accuracy-lidar-units/zh-Hans/)
+- [日本語: iPhoneの測距儀は正確？単位、LiDAR搭載機種、スケール表示の見方](https://agentmesh.uk/guides/iphone-measure-accuracy-lidar-units/ja/)
+- [한국어: iPhone 측정 앱은 정확한가요? 단위, LiDAR 모델, 눈금자 보기](https://agentmesh.uk/guides/iphone-measure-accuracy-lidar-units/ko/)
+- [简体中文: iPad 平面图 app 怎么用？扫描房间或逐面量墙](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/zh-Hans/)
+- [日本語: iPadで間取り図を作る方法：部屋をスキャンするか、壁を一面ずつ測る](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/ja/)
+- [한국어: iPad 평면도는 어떻게 사용하나요? 방 스캔 또는 벽별 측정](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/ko/)
+- [Español: ¿Cómo dibujar un plano de planta en iPad: escanear una habitación o medir cada pared](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/es/)
+- [Français: Comment dessiner un plan d'étage sur iPad : scanner une pièce ou mesurer chaque mur](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/fr/)
+- [Deutsch: Wie zeichnet man einen Grundriss auf dem iPad: Raum scannen oder jede Wand ausmessen](https://agentmesh.uk/guides/ipad-floor-plan-draw-room/de/)
+- [简体中文: 在台湾规划自己的装修需要许可证吗？室内装修规定要点](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/zh-Hans/)
+- [日本語: 自分で内装の計画を立てる場合、許可申請は必要ですか？台湾の室内装修管理規則の要点](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/ja/)
+- [Español: ¿Necesitas un permiso para planear tu propia remodelación en Taiwán? Puntos clave de las reglas para remodelaciones interiores](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/es/)
+- [Français: Faut-il un permis pour planifier vous-même une rénovation à Taïwan? Points clés des règles sur la rénovation intérieure](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/fr/)
+- [Deutsch: Brauche ich eine Genehmigung, um meine Renovierung in Taiwan selbst zu planen? Die wichtigsten Punkte der Vorschriften zur Innenrenovierung](https://agentmesh.uk/guides/interior-renovation-permit-taiwan/de/)
+- [日本語: 夏と冬の多肉植物の水やり：台湾の農業試験場が語るポイント](https://agentmesh.uk/guides/succulent-watering-summer-winter-taiwan/ja/)
+- [简体中文: 七里香盆栽养护：日照、浇水、修剪与病虫害](https://agentmesh.uk/guides/orange-jasmine-pot-care-taiwan/zh-Hans/)
+- [日本語: 七里香の鉢植えの管理：日当たり、水やり、剪定と害虫](https://agentmesh.uk/guides/orange-jasmine-pot-care-taiwan/ja/)
+- [简体中文: 台湾观星推荐：合欢山暗空公园怎么看？灯光礼仪先看懂](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/zh-Hans/)
+- [日本語: 台湾の観星おすすめスポット：合歓山暗空公園の見どころと、ライトのマナーをまず確認](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/ja/)
+- [한국어: 대만 별 관측 추천: 합환산 암흑 하늘 공원은 어떻게 볼까? 조명 예절부터 알아 두세요](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/ko/)
+- [Español: Recomendaciones para observar estrellas en Taiwán: ¿cómo ver el Parque de Cielo Oscuro Hehuanshan? Primero conoce la etiqueta de iluminación](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/es/)
+- [Français: Recommandations d’observation des étoiles à Taïwan : comment observer au parc de ciel noir Hehuanshan? Comprendre d’abord l’étiquette de l’éclairage](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/fr/)
+- [Deutsch: Wo man in Taiwan Sterne beobachten kann: Der Hehuanshan Dark Sky Park und seine Beleuchtungsetikette](https://agentmesh.uk/guides/taiwan-stargazing-places-dark-sky/de/)
+- [简体中文: 观星赏月怎么安排？月相与月亮升落时间一看就懂](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/zh-Hans/)
+- [日本語: 観星と月の観賞はどう計画する？月相と月の出・月の入り時刻が一目でわかる](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/ja/)
+- [简体中文: 观星 App 要看哪些功能？用手机认星前的检查清单](https://agentmesh.uk/guides/stargazing-app-features-checklist/zh-Hans/)
+- [日本語: 星空アプリで確認すべきこと：出かける前のチェックリスト](https://agentmesh.uk/guides/stargazing-app-features-checklist/ja/)
+- [한국어: 별 보기 앱에서 확인할 기능은? 별을 보러 나가기 전 체크리스트](https://agentmesh.uk/guides/stargazing-app-features-checklist/ko/)
+- [Español: ¿Qué funciones debe tener una app para observar estrellas? Lista de verificación antes de salir con el teléfono](https://agentmesh.uk/guides/stargazing-app-features-checklist/es/)
+- [Français: Quels critères vérifier dans une application d’observation des étoiles : une liste de contrôle avant de partir](https://agentmesh.uk/guides/stargazing-app-features-checklist/fr/)
+- [Deutsch: Welche Funktionen sollte eine Stargazing-App haben? Eine Checkliste, bevor du mit dem Handy den Himmel erkundest](https://agentmesh.uk/guides/stargazing-app-features-checklist/de/)
+- [简体中文: 噪音如何被官方测量？台湾规定下的距离、高度与时长](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/zh-Hans/)
+- [日本語: 騒音は公式にはどのように測定されるのか？台湾の規定における距離、高さ、継続時間](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/ja/)
+- [한국어: 소음은 공식적으로 어떻게 측정합니까? 대만 규정에 따른 거리, 높이, 시간](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/ko/)
+- [Español: ¿Cómo se mide oficialmente el ruido? Distancia, altura y duración según las normas de Taiwán](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/es/)
+- [Français: Comment mesure-t-on officiellement le bruit ? Distance, hauteur et durée selon les règles de Taïwan](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/fr/)
+- [Deutsch: Wie wird Lärm offiziell gemessen? Abstand, Höhe und Dauer nach Taiwans Vorschriften](https://agentmesh.uk/guides/noise-measurement-method-distance-taiwan/de/)
+- [简体中文: 香港的噪音标准如何计算？邻里噪音、施工时间与商业噪音](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/zh-Hans/)
+- [日本語: 香港では騒音の分貝基準はどのように計算されるのか？近所の騒音、工事時間、商業騒音](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/ja/)
+- [한국어: 홍콩의 소음 데시벨 기준은 어떻게 적용될까요? 이웃 소음, 공사 시간, 상업 소음](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/ko/)
+- [Español: ¿Cómo se calculan los estándares de decibeles de ruido en Hong Kong? Ruido vecinal, horario de obras y ruido comercial](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/es/)
+- [Français: Quelles sont les normes de décibels pour le bruit à Hong Kong ? Bruit de voisinage, heures de travaux et bruit commercial](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/fr/)
+- [Deutsch: Wie werden die Lärmgrenzwerte in Hongkong berechnet? Nachbarschaftslärm, Bauzeiten und Gewerbelärm](https://agentmesh.uk/guides/hong-kong-noise-rules-decibel-standards/de/)
+- [简体中文: 水火箭原理是什么？水、空气压力与推力怎么让它飞起来](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/zh-Hans/)
+- [日本語: 水ロケットの原理とは？水、空気圧、推力でどう飛ぶのか](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/ja/)
+- [한국어: 물로켓이란 무엇일까요? 물, 공기 압력, 추력이 어떻게 로켓을 날아오르게 하는지](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/ko/)
+- [Español: ¿Cómo funciona un cohete de agua? Agua, presión del aire y empuje para que despegue](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/es/)
+- [Français: Qu'est-ce qu'une fusée à eau ? Eau, pression de l'air et poussée qui la font décoller](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/fr/)
+- [Deutsch: Wie funktioniert eine Wasserrakete? Wasser, Luftdruck und Schub](https://agentmesh.uk/guides/water-rocket-principle-how-it-works/de/)
+- [简体中文: 水火箭制作要准备什么？材料与发射安全重点（NASA 教材）](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/zh-Hans/)
+- [日本語: 水ロケットを作るには何が必要？材料と発射の安全ポイント（NASA教材）](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/ja/)
+- [한국어: 물로켓 만들기에 무엇이 필요할까요? 재료와 발사 안전 핵심 (NASA 교재)](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/ko/)
+- [Español: Fabricar un cohete de agua: materiales y seguridad en el lanzamiento según NASA](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/es/)
+- [Français: Fabriquer une fusée à eau : que faut-il préparer ? Points clés sur les matériaux et la sécurité au lancement (matériel didactique de la NASA)](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/fr/)
+- [Deutsch: Was braucht man für eine Wasserrakete? Materialien und Sicherheitshinweise zum Start (NASA-Lehrmaterial)](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/de/)
+- [简体中文: 在台湾路边停车时该开什么灯，以及双黄线、黄线和红线分别代表什么](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/zh-Hans/)
+- [日本語: 路上駐車時にどのライトを点けるべきか？台湾での駐車ルールと、二重黄線・黄線・赤線の意味](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ja/)
+- [한국어: 대만에서 노상 주차 시 사용해야 하는 조명과 쌍황선, 황선, 적선의 의미](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ko/)
+- [简体中文: 机车停车规定：哪里可以停、哪里不能停？](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/zh-Hans/)
+- [日本語: バイクの駐車ルール：どこに停められて、どこに停められないか？](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/ja/)
+- [한국어: 스쿠터 주차 규정: 어디에 주차할 수 있고 어디에는 주차할 수 없나요? 대만에서 스쿠터를 주차할 수 있는 곳과 없는 곳](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/ko/)
+- [简体中文: 巴拿马运河船闸如何运作？水从哪里来，船如何被拉进去](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/zh-Hans/)
+- [日本語: パナマ運河の閘門はどのように機能するのか：水はどこから来て、船はどのように引き込まれるのか](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ja/)
+- [한국어: 파나마 운하 갑문은 어떻게 작동할까? 물은 어디서 오고, 배는 어떻게 끌려 들어갈까](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ko/)
+- [Español: ¿Cómo funcionan las esclusas del canal de Panamá? De dónde viene el agua y cómo se mueven los barcos](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/es/)
