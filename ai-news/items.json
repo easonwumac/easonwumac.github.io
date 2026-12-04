@@ -547,5 +547,58 @@
   "source_title": "Meet Muse Charm, the First Device Made Just for Your Muse",
   "date": "2026-12-04",
   "id": "2026-12-04-2"
+ },
+ {
+  "title": "Google 公布 Gemini 4 三款新模型",
+  "what": "Google 於 2026 年 11 月公布 Gemini 4 Neon、Carbon 與 Hydrogen 三款新模型。Neon 具備 100 萬 token 上下文視窗，已透過 Gemini API 等管道推出；Carbon 為最強模型，開發者可於 Google AI Studio 與 Android Studio 使用。Hydrogen 已在全球推出於 Google 搜尋，並提供更豐富的圖表與表格回應。",
+  "impact": "一般使用者可在 Google 搜尋中體驗 Hydrogen 帶來更豐富的圖表與表格回應。Gemini 任務功能於美國、日本、韓國、加拿大、澳洲與印度免費推出。",
+  "steps": [
+   "開啟 Google 搜尋",
+   "輸入需要比較資料的問題，例如數據比較",
+   "查看回應中的圖表與表格內容"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a smooth stone, a glass of water, and three glowing geometric blocks in soft light",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "source_title": "The latest AI news we announced in November 2026",
+  "date": "2026-12-04",
+  "id": "2026-12-04-3"
+ },
+ {
+  "title": "Rex 終端機全面開放下載，免費且無需帳號",
+  "what": "Rex 現已向所有人開放，不再需要邀請碼或帳號即可下載使用。這款結合終端機前端與多工後端的工具，官方稱之為「魔法」終端機，公開測試始於 10 月 5 日，已寄出約 14 萬份邀請。",
+  "impact": "一般使用者現在可直接下載並免費使用 Rex，且官方表示不含任何遙測或追蹤。Windows 版目前仍為 alpha 版，預計 2027 年初公開發布。",
+  "steps": [
+   "前往官方網站或來源頁面下載 Rex",
+   "在 macOS 上安裝 Rex 原生應用",
+   "如需自行運行，可在 Linux、Windows 或 FreeBSD 架設 Rex Server",
+   "iPhone 或 iPad 可連接任一 Rex 伺服器查看任務"
+  ],
+  "company": "其他",
+  "scene": "A row of dark wooden desks with glowing ceramic cups, a potted fern, and a single brass key on a linen cloth",
+  "source": "superlogical.com",
+  "source_url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+  "source_title": "Rex is now available to everyone",
+  "date": "2026-12-04",
+  "id": "2026-12-04-4"
+ },
+ {
+  "title": "Qwen4-35B-A3B 模型權重與設定檔釋出",
+  "what": "Qwen4-35B-A3B 的模型權重與設定檔已以 Hugging Face Transformers 格式釋出。此模型可與 Hugging Face Transformers、vLLM、SGLang、TokenSpeed 等框架相容。文中提供 Tokenizer/Processor 參考實作，需安裝 tiktoken，並須設定 trust_remote_code=True。",
+  "impact": "想使用免維護託管服務者，可透過 Qwen Cloud 的官方 API 使用，模型名稱為 qwen4-35b-a3b。官方建議生產環境使用 SGLang、vLLM 或 TokenSpeed 等專用推論引擎進行部署。",
+  "steps": [
+   "安裝 tiktoken 套件",
+   "在程式中設定 trust_remote_code=True",
+   "使用 Hugging Face Transformers 或 vLLM、SGLang、TokenSpeed 載入模型",
+   "想免維護者可改用 Qwen Cloud 官方 API，模型名稱為 qwen4-35b-a3b"
+  ],
+  "company": "其他",
+  "scene": "Stacks of server racks and glowing cables arranged in a quiet data room, with abstract blue light beams",
+  "source": "huggingface.co",
+  "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "source_title": "Qwen4-35B-A3B",
+  "date": "2026-12-04",
+  "id": "2026-12-04-5"
  }
 ]
