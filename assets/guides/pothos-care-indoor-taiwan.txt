@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide pothos-care-indoor-taiwan
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden windowsill with a golden pothos in a terracotta pot, a small watering can, pruning shears, and a glass jar of cuttings in water. Soft textured shading, warm palette with sage green accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
