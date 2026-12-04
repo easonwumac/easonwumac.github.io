@@ -600,5 +600,31 @@
   "source_title": "Qwen4-35B-A3B",
   "date": "2026-12-04",
   "id": "2026-12-04-5"
+ },
+ {
+  "title": "Google 推出實驗性 AI 遊戲製作工具 Pillowfort",
+  "what": "Google 推出名為 Pillowfort 的實驗性 AI 遊戲製作工具，主打與 AI 共同創作。創作者可從幾個引導問題、手繪草圖或自有素材開始，製作、迭代並發布 2D 與 3D 遊戲。使用者也能直接在畫面上圈選、塗寫或釘選註解來修改正在運行的遊戲。",
+  "impact": "遊戲可分享為瀏覽器連結供他人遊玩與重混，也可匯出為 ZIP 檔案；未來數月將可直接發布到 Google 的 Playground 平台。初期僅開放 18 歲以上使用者，地區包括美國、印度、日本、墨西哥、奈及利亞、巴基斯坦與菲律賓。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a sketchbook, colored pencils, and a small glowing cube floating above a wooden table",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "source_title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "date": "2026-12-04",
+  "id": "2026-12-04-6"
+ },
+ {
+  "title": "OpenEuroLLM 聯盟推出首個模型 Prelude 9B",
+  "what": "OpenEuroLLM 聯盟推出首個正式模型 Prelude 9B，為密集式純文字基礎模型。本次釋出採 Apache 2.0 授權，包含基礎模型、訓練檢查點、訓練資料與程式碼。模型在義大利 CINECA 的 Leonardo 超級電腦上，以 1,024 張 GPU 訓練約 10 兆個詞元。",
+  "impact": "Prelude 尚未經指令微調與安全過濾，不適合直接當聊天機器人使用，需另行微調。一般使用者目前難以直接拿來聊天，須由開發者進一步調整後才能應用。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet row of server racks glowing softly beside an open book and a stack of colorful building blocks",
+  "source": "openeurollm.eu",
+  "source_url": "https://openeurollm.eu/blog/prelude-announcement",
+  "source_title": "Prelude 9B open European model",
+  "date": "2026-12-04",
+  "id": "2026-12-04-7"
  }
 ]
