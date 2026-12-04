@@ -626,5 +626,36 @@
   "source_title": "Prelude 9B open European model",
   "date": "2026-12-04",
   "id": "2026-12-04-7"
+ },
+ {
+  "title": "OpenAI 與加州政府達成 AI 工具合作",
+  "what": "美國 OpenAI 宣布與加州州政府達成合作，讓加州州級及地方政府員工可使用其 AI 工具。此為全州性協議，適用於州級機關、縣市政府及地方公務機關。",
+  "impact": "符合資格的加州政府機關可使用 ChatGPT Enterprise，無需每位使用者每月平台費，使用費用可享五折優惠，且沒有最低席位數或消費承諾。",
+  "steps": [
+   "透過加州 OpenAI 採購頁面查看協議內容與採購說明",
+   "依指示索取報價",
+   "提交 Form 20A 表格",
+   "報名 12 月 10 日舉行的資訊說明網路研討會"
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet government office desk with a stack of folders, a closed notebook, a coffee cup and a sunlit window",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+  "source_title": "Expanding AI access for California’s public servants",
+  "date": "2026-12-05",
+  "id": "2026-12-05-1"
+ },
+ {
+  "title": "Sierra 以 Codex 三個月內建成內部 AI 平台",
+  "what": "Sierra 使用 Codex 在約 3 個月內完成內部 AI 平台 Pinecone 的建置與擴展。Pinecone 協助員工查詢答案、準備會議與提交程式碼等日常工作，正式推出三個月後，超過 90% 的員工都在使用。Sierra 也利用 Codex 在兩天內完成涵蓋 80 項權限的角色權限控管改版。",
+  "impact": "對一般使用者而言，這顯示企業內部工具可以更快開發與推出。Sierra 認為角色權限改版原本至少需要一個季度，此例說明 AI 程式開發工具可大幅縮短工期。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "Rows of empty wooden desks in a sunlit office, a single glowing white sphere resting on a table, soft shadows.",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "source_title": "Sierra completes 3 months of work in 2 days with Codex",
+  "date": "2026-12-05",
+  "id": "2026-12-05-2"
  }
 ]
