@@ -1,10 +1,10 @@
 # Inside: Phone Check / 機況 Inside－手機健檢
 
-> A warm, clear look at your whole phone: checks, hardware, battery, performance, charging.
+> Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.
 
-用溫暖、清楚的方式看看手機現在的狀態；從功能、硬體、電池到效能，一次全面檢查。
+螢幕壞點、殘影、觸控、喇叭一步步檢查，接上充電器就知道充電快慢；從功能、硬體、電池到效能，一次全面檢查。
 
-- iOS 18.0+ · v1.23.1 · 2026-12-01 · 31.7 MB
+- iOS 18.0+ · v1.25.0 · 2026-12-04 · 32.0 MB
 - [App Store](https://apps.apple.com/app/id6816782363?pt=102436810&ct=llms_inside&mt=8)
 - [Support](https://agentmesh.uk/inside/support.html)
 

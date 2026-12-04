@@ -4,33 +4,41 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-02T21:15:46Z</updated>
+  <updated>2026-12-04T20:36:51Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>Hearscape: Sound Locator 1.3.0</title><id>https://agentmesh.uk/hearscape/#1.3.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-02T21:15:46Z</updated><summary>New morning summary: turn it on in Monitor and set a stop time; the overnight monitor stops by itself and sends last night&#x27;s average, maximum and times over the limit, compared with your previous night when there is one.
+  <entry><title>Inside: Phone Check 1.25.0</title><id>https://agentmesh.uk/inside/#1.25.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-04T20:36:51Z</updated><summary>New: Ask Inside. Tap the sparkles on the overview to ask about this phone&#x27;s checks, battery, charging and storage. AI uses points: 100 a month free, 4,000 with Inside Pro.
 
-新增「早晨摘要」：在「監測」開啟並設定停止時間，整夜監測會自動停止，早上收到昨晚的平均、最大分貝與超標次數；有前一晚的紀錄時也會一起比較。</summary></entry>
-  <entry><title>Tuck: Warranty Tracker 3.8.0</title><id>https://agentmesh.uk/tuck/#3.8.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-02T20:12:22Z</updated><summary>The Warranties list now puts the one about to end on top, so you can claim a repair in time.
+新增「問機況」：點總覽上的星星按鈕，直接問這支手機的檢查結果、電池、充電與儲存空間。AI 依用量扣點：每月免費 100 點，機況 Pro 每月 4,000 點。</summary></entry>
+  <entry><title>PuzzSpot: Jigsaw Finder 1.0.1</title><id>https://agentmesh.uk/puzzspot/#1.0.1</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-04T08:03:16Z</updated><summary></summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.9.0</title><id>https://agentmesh.uk/tuck/#3.9.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-03T20:43:30Z</updated><summary>New: Ask Tuck. Tap the sparkle beside the search field and chat about your receipts, warranties and spending, like &quot;Which warranties end soon?&quot;. It finds items and drafts repair emails; reminders and folder moves happen only when you tap. AI now uses monthly points: 100 free, 4,500 with Pro, 7,500 with Max.
 
-保固清單改成快到期的排最上面，方便及時申請維修。</summary></entry>
+新增「問收好」：點搜尋欄旁的星星按鈕，直接用聊天問收據、保固和花費，例如「哪些保固快到期？」。它會幫你找出項目、擬好維修信，提醒與搬移都要你點一下才會執行。AI 改為每月點數：免費 100 點，Pro 4,500 點，Max 7,500 點。</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.7.0</title><id>https://agentmesh.uk/roomory/#2.7.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-03T20:11:16Z</updated><summary>Roomory 2.7.0
+• Design Assistant: tap the sparkles at the top of the editor and ask it to place furniture, change materials or adjust the room; Undo takes back anything you don’t like
+• AI features now use monthly points by how much they read: 100 without a subscription, 4,500 with Roomory Pro
+
+居圖 2.7.0
+• 設計助理：點編輯畫面上方的星星按鈕，直接請它擺家具、換材質或調整房間，不喜歡可以復原
+• AI 功能改為每月點數，依用量扣點：未訂閱 100 點，居圖 Pro 4,500 點</summary></entry>
+  <entry><title>Siteward: AI Web Agent 1.1.0</title><id>https://agentmesh.uk/autotap/#1.1.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-03T20:09:50Z</updated><summary>New “Make it a flow”: write one sentence on Home and Siteward AI finds the page, builds the steps and rules, and test-runs them for you. Change anything by chatting. Flows made of plain steps run without AI once saved.
+
+新增「做成流程」：在首頁寫一句話，巡站 AI 會找網頁、建好步驟和規則並先試跑給你看，用聊天就能修改。只用固定步驟的流程，存好後執行不必用 AI。</summary></entry>
+  <entry><title>Folkline: Forum Reader 1.2.0</title><id>https://agentmesh.uk/folkline/#1.2.0</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-03T17:45:32Z</updated><summary>Meet Bao, your AI butler: just chat to have it read PTT, sum up threads, find boards and take you to posts. It drafts pushes, posts and mail for you, and nothing is sent until you confirm.
+Follows and mail are merged into Inbox.
+AI now uses points: 3,000 a month with Pro, 100 a month free.
+
+全新 AI 管家 Bao：直接用聊天叫它看 PTT、整理討論、找看板、帶你到文章；推文、發文、寄信都由它擬好草稿，你確認後才送出。
+追蹤與站內信合併成「收件匣」。
+AI 改用點數計算：Pro 每月 3,000 點，免費每月 100 點。</summary></entry>
+  <entry><title>Hearscape: Sound Locator 1.4.0</title><id>https://agentmesh.uk/hearscape/#1.4.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-03T16:56:32Z</updated><summary>New: a dog barking log (number of spells and an hourly chart of minutes, in the PDF too), Find a beep at the top of Radar with a room-by-room check that helps find the chirping smoke alarm, and noise limits by time of day for Houston, San Diego, Seattle, Denver, Boston and Portland on Monitor.
+
+新功能：狗叫紀錄（統計段數，並逐小時畫出分鐘數，PDF 也有）；找嗶嗶聲移到雷達最上方，可逐房比較，幫你找出是哪顆煙霧偵測器在叫；監測頁新增美國城市噪音標準。</summary></entry>
   <entry><title>AutoCombo 2.1.6</title><id>https://agentmesh.uk/autocombo/#2.1.6</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-02T18:10:52Z</updated><summary>Bomb orbs: set a cell to Bomb and the route clears the bombs too. Group size with “Exactly this shape” now counts only groups of exactly that many, so 5 connected no longer meets “exactly 4”. Boards with a row of pale orbs at the edge now read at their full 7×6 or 6×5 size.
 
 支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.6.1</title><id>https://agentmesh.uk/roomory/#2.6.1</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-02T18:02:47Z</updated><summary>Roomory 2.6.1
-• About 70 MB smaller download
-• Office Desk, White Bar Stool, Plant Stand and Wall Clock show their surface detail again
-
-居圖 2.6.1
-• 安裝檔縮小約 70 MB，下載更快
-• 修正辦公桌、白色吧台椅、高花架與掛鐘的表面質感沒有顯示</summary></entry>
-  <entry><title>Folkline: Forum Reader 1.1.10</title><id>https://agentmesh.uk/folkline/#1.1.10</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-02T01:38:20Z</updated><summary>Small improvements and fixes.
-
-小幅改善與修正。</summary></entry>
   <entry><title>Stillreel: Film Still Camera 1.0.3</title><id>https://agentmesh.uk/stillreel/#1.0.3</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-02T00:48:02Z</updated><summary>Bug fixes and small improvements.
 
 錯誤修正與小幅改善。</summary></entry>
-  <entry><title>Inside: Phone Check 1.23.1</title><id>https://agentmesh.uk/inside/#1.23.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-01T23:53:26Z</updated><summary>Minor fixes and improvements.
-
-一些小修正與改進。</summary></entry>
   <entry><title>Daikon: Period Tracker 1.9.2</title><id>https://agentmesh.uk/daikon/#1.9.2</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-30T23:33:39Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
 
 設定新增「寫評價」，並修正一些小問題。</summary></entry>
@@ -44,9 +52,6 @@
   <entry><title>Lockwater: Canal Puzzle 1.4.1</title><id>https://agentmesh.uk/lockwater/#1.4.1</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-30T18:22:37Z</updated><summary>Write a Review in Settings takes you straight to the App Store; Restore Purchases is now in the shop.
 
 設定裡新增「寫評價」，可直接到 App Store 留下評價；恢復購買改在商店裡。</summary></entry>
-  <entry><title>Siteward: AI Web Agent 1.0.13</title><id>https://agentmesh.uk/autotap/#1.0.13</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-11-30T17:07:19Z</updated><summary>New “Write a review” row in Settings.
-
-設定新增「寫評價」。</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.0</title><id>https://agentmesh.uk/autopgo/#1.0.0</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-11-27T13:11:59Z</updated><summary></summary></entry>
   <entry><title>Pow3 2.0.0</title><id>https://agentmesh.uk/pow3/#2.0.0</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-11-25T10:58:07Z</updated><summary>POW³ 2.0 is an all-new game.
 • Swap gems to dig down a mine, level by level

@@ -1,0 +1,11 @@
+# PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
+
+> Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
+
+拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
+
+- iOS 18.0+ · v1.0.1 · 2026-12-04 · 11.0 MB
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- [Support](https://agentmesh.uk/puzzspot/support.html)
+
+## FAQ

@@ -18,7 +18,7 @@
    "url": "https://agentmesh.uk/inside/",
    "appStore": "https://apps.apple.com/app/id6816782363",
    "category": "Utilities",
-   "description": "A warm, clear look at your whole phone: checks, hardware, battery, performance, charging."
+   "description": "Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is."
   },
   {
    "name": "Roomory: Floor Plans",
@@ -43,6 +43,14 @@
    "appStore": "https://apps.apple.com/app/id6840055328",
    "category": "Photo & Video",
    "description": "Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom."
+  },
+  {
+   "name": "PuzzSpot: Jigsaw Finder",
+   "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
+   "url": "https://agentmesh.uk/puzzspot/",
+   "appStore": "https://apps.apple.com/app/id6837792655",
+   "category": "Utilities",
+   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
   },
   {
    "name": "Daikon: Period Tracker",
