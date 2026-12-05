@@ -279,3 +279,6 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
   font-weight: 700; font-size: .9rem; text-decoration: none; transition: background .2s ease; }
 .get:hover { background: color-mix(in srgb, var(--accent) 16%, var(--sunk)); }
 @media (max-width: 760px) { .store-list { grid-template-columns: 1fr; padding: 4px 18px; } .sr-main img, .sr-main i { width: 56px; height: 56px; border-radius: 13px; } }
+
+/* No lone last character on short card and article text (2026-12-06). */
+p, li, h1, h2, h3, b { text-wrap: pretty; }

@@ -4,22 +4,21 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-04T20:36:51Z</updated>
+  <updated>2026-12-05T14:06:30Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>PuzzSpot: Jigsaw Finder 1.0.2</title><id>https://agentmesh.uk/puzzspot/#1.0.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-05T14:06:30Z</updated><summary>New: remove ads with a one-time purchase in Settings, plus a “Write a review” row and small fixes.
+
+新增：在設定一次購買即可移除廣告，另有「寫評價」與一些小修正。</summary></entry>
+  <entry><title>Eaveglow: Christmas Lights 1.0.0</title><id>https://agentmesh.uk/eaveglow/#1.0.0</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-05T08:13:36Z</updated><summary></summary></entry>
+  <entry><title>Roomory: Floor Plans 2.7.1</title><id>https://agentmesh.uk/roomory/#2.7.1</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-05T01:20:09Z</updated><summary>Improvements and fixes; AI requests are better protected.
+
+細節改進與問題修正，AI 功能的請求更安全。</summary></entry>
   <entry><title>Inside: Phone Check 1.25.0</title><id>https://agentmesh.uk/inside/#1.25.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-04T20:36:51Z</updated><summary>New: Ask Inside. Tap the sparkles on the overview to ask about this phone&#x27;s checks, battery, charging and storage. AI uses points: 100 a month free, 4,000 with Inside Pro.
 
 新增「問機況」：點總覽上的星星按鈕，直接問這支手機的檢查結果、電池、充電與儲存空間。AI 依用量扣點：每月免費 100 點，機況 Pro 每月 4,000 點。</summary></entry>
-  <entry><title>PuzzSpot: Jigsaw Finder 1.0.1</title><id>https://agentmesh.uk/puzzspot/#1.0.1</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-04T08:03:16Z</updated><summary></summary></entry>
   <entry><title>Tuck: Warranty Tracker 3.9.0</title><id>https://agentmesh.uk/tuck/#3.9.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-03T20:43:30Z</updated><summary>New: Ask Tuck. Tap the sparkle beside the search field and chat about your receipts, warranties and spending, like &quot;Which warranties end soon?&quot;. It finds items and drafts repair emails; reminders and folder moves happen only when you tap. AI now uses monthly points: 100 free, 4,500 with Pro, 7,500 with Max.
 
 新增「問收好」：點搜尋欄旁的星星按鈕，直接用聊天問收據、保固和花費，例如「哪些保固快到期？」。它會幫你找出項目、擬好維修信，提醒與搬移都要你點一下才會執行。AI 改為每月點數：免費 100 點，Pro 4,500 點，Max 7,500 點。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.7.0</title><id>https://agentmesh.uk/roomory/#2.7.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-03T20:11:16Z</updated><summary>Roomory 2.7.0
-• Design Assistant: tap the sparkles at the top of the editor and ask it to place furniture, change materials or adjust the room; Undo takes back anything you don’t like
-• AI features now use monthly points by how much they read: 100 without a subscription, 4,500 with Roomory Pro
-
-居圖 2.7.0
-• 設計助理：點編輯畫面上方的星星按鈕，直接請它擺家具、換材質或調整房間，不喜歡可以復原
-• AI 功能改為每月點數，依用量扣點：未訂閱 100 點，居圖 Pro 4,500 點</summary></entry>
   <entry><title>Siteward: AI Web Agent 1.1.0</title><id>https://agentmesh.uk/autotap/#1.1.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-03T20:09:50Z</updated><summary>New “Make it a flow”: write one sentence on Home and Siteward AI finds the page, builds the steps and rules, and test-runs them for you. Change anything by chatting. Flows made of plain steps run without AI once saved.
 
 新增「做成流程」：在首頁寫一句話，巡站 AI 會找網頁、建好步驟和規則並先試跑給你看，用聊天就能修改。只用固定步驟的流程，存好後執行不必用 AI。</summary></entry>

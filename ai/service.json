@@ -19,7 +19,8 @@
   "AutoCombo: AutoCombo plans your orb-matching moves. Take a screenshot in your game, come back and tap once: AutoCombo finds the board, reads every orb and draws a route you can follow with your finger.",
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
   "Splash Car: Rocket Garage: Your water-rocket car always launches at full power. Whether it finishes the track is down to your build.",
-  "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about."
+  "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.",
+  "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then buy exactly what you need."
  ],
  "services": [
   {
@@ -129,6 +130,12 @@
    "category": "Productivity",
    "url": "https://agentmesh.uk/autotap/",
    "description": "Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about."
+  },
+  {
+   "name": "Eaveglow: Christmas Lights",
+   "category": "Lifestyle",
+   "url": "https://agentmesh.uk/eaveglow/",
+   "description": "Plan your holiday lights on a photo of your own house, then buy exactly what you need."
   }
  ]
 }
