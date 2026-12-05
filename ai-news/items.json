@@ -709,5 +709,18 @@
   "source_title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
   "date": "2026-12-05",
   "id": "2026-12-05-6"
+ },
+ {
+  "title": "數產署修正 Taiwan Tongues 示範語料授權與來源",
+  "what": "數產署表示，Taiwan Tongues ASR CE 專案公開的國語、台語、英語示範語料取自 Mozilla Common Voice 22.0，客語示範語料則為專案自行合成。數產署證實這些示範語料並未用於語音辨識模型訓練，僅供開發者測試及參考格式。數產署已移除國語示範語料中的 zh-CN 音檔，並於 12 月 5 日重新公開，示範語料與客語合成語料統一改採 CC0-1.0 授權釋出。",
+  "impact": "一般使用者可見的變動是示範語料的授權與來源標示更明確，且重新公開後統一採 CC0-1.0 授權。專案程式碼與模型則依 TRAIL–Taiwan Responsible AI License v0.1 釋出。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet desk with a stack of neatly labeled folders, a small open notebook, and a single pen resting beside a soft shadow.",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181049",
+  "source_title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
+  "date": "2026-12-06",
+  "id": "2026-12-06-1"
  }
 ]
