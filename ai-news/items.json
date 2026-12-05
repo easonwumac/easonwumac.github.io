@@ -696,5 +696,18 @@
   "source_title": "OpenAI 公開 AI 對齊三大評測機制，模型越聰明越容易出現「評測感知」",
   "date": "2026-12-05",
   "id": "2026-12-05-5"
+ },
+ {
+  "title": "NVIDIA 談 AI 代理人如何補足醫療人力缺口",
+  "what": "NVIDIA 的 Rory Kelleher 在 GTC 華盛頓特區大會的醫療專題中表示，AI 代理人可協助因應 2030 年約 1,100 萬名醫療人力缺口。他指出醫療與生命科學領域需要針對特定任務設計的專用 AI 代理人，而非通用型工具。大會同時展示多項加速工具，包括 Parabricks 基因組分析工具包與 MONAI 醫學影像函式庫。",
+  "impact": "對一般民眾而言，這些內容說明 AI 可望用於醫療輔助工作，但文中並未說明其何時、以何種價格或在哪些地區可以使用。",
+  "steps": [],
+  "company": "NVIDIA",
+  "scene": "A row of small glowing medical instruments and a stethoscope resting on a wooden desk beside a potted plant near a window.",
+  "source": "NVIDIA",
+  "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+  "source_title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+  "date": "2026-12-05",
+  "id": "2026-12-05-6"
  }
 ]
