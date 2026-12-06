@@ -735,5 +735,31 @@
   "source_title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求",
   "date": "2026-12-06",
   "id": "2026-12-06-2"
+ },
+ {
+  "title": "蘋果研議讓 App 與 Siri AI 代理綁定",
+  "what": "彭博社記者 Mark Gurman 報導指出，蘋果可能把應用程式與其專屬 AI 代理綁定，供 Siri 串接，使 Siri 能整合第三方服務。外界先前推測第三方延伸功能可能在 App Store 中獨立設區。Gurman 認為此方向仍不足以讓蘋果追上競爭者，並批評其為舊式的軟體做法。",
+  "impact": "此做法可在保留 App Store 模式的同時更新 AI 產品形式，一般使用者未來可能透過 Siri 使用第三方服務，但目前資訊尚無具體上市時間與費用。",
+  "steps": [],
+  "company": "Apple",
+  "scene": "A quiet living room with a smart speaker on a wooden shelf beside a potted plant and soft window light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "source_title": "Apple could build an App Store for AI agents",
+  "date": "2026-12-07",
+  "id": "2026-12-07-1"
+ },
+ {
+  "title": "YouTube 不再為全 AI 生成音樂支付訂閱分潤",
+  "what": "YouTube 將不再對完全由 AI 生成的音樂支付訂閱分潤，並移除大部分全 AI 音樂的分潤池。此舉跟隨 Tidal、Deezer 等平台的腳步。同時 YouTube 推出 AI 聲音相似度偵測工具，原本只涵蓋影片的偵測功能現在擴及歌聲。",
+  "impact": "對一般使用者而言，全 AI 生成的音樂將不再參與訂閱分潤；藝人可選擇加入相似度偵測工具，標記並要求移除欺騙性的歌聲模仿。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A row of vinyl records and a microphone on a wooden table beside a small glass tuning fork, soft morning light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "source_title": "YouTube is demonetizing AI music",
+  "date": "2026-12-07",
+  "id": "2026-12-07-2"
  }
 ]
