@@ -722,5 +722,18 @@
   "source_title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
   "date": "2026-12-06",
   "id": "2026-12-06-1"
+ },
+ {
+  "title": "Mistral 發表車輛碰撞模擬模型 Crashtral",
+  "what": "法國 AI 公司 Mistral 發表首款物理模擬基礎模型 Crashtral，可在數秒內預測車輛正面碰撞時的結構變形。目前模型處於早期預覽階段，預計 2027 年 1 月開放模型權重。",
+  "impact": "Crashtral 可加速設計方案的評估，相較傳統有限元素分析每次高精度模擬需數小時運算，有助縮短車輛開發流程。",
+  "steps": [],
+  "company": "其他",
+  "scene": "Crash test dummy silhouettes beside a wireframe car body on a clean white studio table, soft light",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181042",
+  "source_title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求",
+  "date": "2026-12-06",
+  "id": "2026-12-06-2"
  }
 ]
