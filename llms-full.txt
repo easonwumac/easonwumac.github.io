@@ -208,31 +208,49 @@
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - 心情不好？拍下让你烦的东西，然后把它砸烂。
+- Q: 有没有能把照片里的东西砸碎的减压 App？ A: 碎碎平安 Shatterbox 会自动把你拍的照片抠图，变成可以砸的立体物件，并根据照片判断材质：玻璃碎成尖锐的碎片，陶瓷崩成大块，金属凹陷，布偶被压扁，木头裂开，纸箱撕破。每一下都有震动和音效，砸碎后还有慢动作回放。
+- Q: 碎碎平安有哪些工具和场景？ A: 有 10 种工具（锤子、大铁锤、剪刀、球棒、平底锅、电钻、电锯、液氮、保龄球和金锤子）、10 种材质和 4 个场景（发泄室、老厨房、办公室、废料场），还有每日目标材质、连续天数和收藏架。
+- Q: 照片会上传吗？有广告吗？ A: 照片只在你的手机上抠图和处理，除非你自己附在意见反馈里，否则不会上传。从第二次打开起，首页底部有横幅广告；砸完回到首页时偶尔会出现插屏广告，最多每四分钟一次；“移除广告”是一次性购买。
 
 ### Shatterbox: 写真を砕いてスッキリ (日本語)
 - [Page](https://agentmesh.uk/shatterbox/ja/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - 嫌なことがあった日は、イラッとするものを撮影して、砕いてしまいましょう。
+- Q: 写真の中のものを砕けるストレス解消アプリはありますか？ A: Shatterbox は、撮影した写真からオブジェクトを自動で切り抜き、砕ける立体物に変えます。素材も写真から判断し、ガラスは鋭い破片に砕け、陶器は大きな塊に割れ、金属はへこみ、ぬいぐるみはつぶれ、木はひび割れ、段ボールは裂けます。どの一撃にも振動と効果音がつき、砕けた後はスローモーションで再生されます。
+- Q: Shatterbox にはどんな道具やシーンがありますか？ A: 道具は10種類（ハンマー、大型ハンマー、ハサミ、バット、フライパン、ドリル、チェーンソー、液体窒素、ボウリング球、金のハンマー）、素材は10種類、シーンは4つ（ストレス発散ルーム、古いキッチン、オフィス、スクラップ置き場）あります。さらに、毎日のターゲット素材、連続日数、コレクション棚もあります。
+- Q: 写真はアップロードされますか？広告はありますか？ A: 写真の切り抜きと処理はお使いの端末上で行われ、ご自身でフィードバックに添付しない限り送信されることはありません。2回目の起動からホーム画面下部にバナー広告が表示され、砕いた後にホームへ戻るとインタースティシャル広告が表示されることがありますが、その頻度は最大4分に1回です。「広告を削除」は買い切りの購入です。
 
 ### Shatterbox: 사진을 부수자 (한국어)
 - [Page](https://agentmesh.uk/shatterbox/ko/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - 오늘 기분이 별로인가요? 짜증 나게 하는 물건을 사진으로 찍고, 부숴 버리세요.
+- Q: 사진 속 물건을 부숴 버릴 수 있는 스트레스 해소 앱이 있나요? A: Shatterbox: 사진을 부수자는 사진에서 물체를 자동으로 오려내 부술 수 있는 입체 물체로 바꾸고, 사진을 보고 재질을 판단합니다. 유리는 날카로운 파편으로 산산조각 나고, 도자기는 덩어리로 갈라지고, 금속은 찌그러지고, 봉제 인형은 납작해지고, 나무는 갈라지고, 골판지는 찢어집니다. 한 번 칠 때마다 진동과 효과음이 함께하고, 부서진 뒤에는 슬로모션 리플레이를 볼 수 있습니다.
+- Q: Shatterbox에는 어떤 도구와 장소가 있나요? A: 도구 10종(망치, 대형 망치, 가위, 배트, 프라이팬, 드릴, 전기톱, 액체 질소, 볼링공, 황금 망치), 재질 10종, 장소 4곳(분노의 방, 낡은 부엌, 사무실, 폐기물 처리장)이 있으며, 매일 바뀌는 목표 재질, 연속 일수, 컬렉션 선반도 제공됩니다.
+- Q: 사진이 업로드되나요? 광고가 있나요? A: 사진은 휴대폰에서만 오려내고 처리되며, 직접 의견에 첨부하지 않는 한 업로드되지 않습니다. 두 번째 실행부터 홈 화면 하단에 배너가 표시되고, 부순 뒤 홈으로 돌아올 때 전면 광고가 가끔 나타날 수 있으며 최대 4분에 한 번입니다. '광고 제거'는 1회성 구입입니다.
 
 ### Shatterbox: Destroza tus fotos (Español)
 - [Page](https://agentmesh.uk/shatterbox/es/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - ¿Mal día? Toma una foto de lo que te molesta y destrózalo.
+- Q: ¿Hay alguna app que me deje romper cosas de mis fotos? A: Shatterbox recorta el objeto de tu foto, lo convierte en algo que puedes romper y adivina su material: el vidrio se hace pedazos en fragmentos filosos, la cerámica se parte en trozos, el metal se abolla, los peluches se aplastan, la madera se agrieta y el cartón se rasga. Cada golpe llega con vibración y sonido, y con una repetición en cámara lenta cuando se rompe.
+- Q: ¿Qué herramientas y escenarios tiene Shatterbox? A: 10 herramientas (martillo, almádena, tijeras, bate, sartén, taladro, motosierra, nitrógeno líquido, bola de bolos y el martillo dorado), 10 materiales y 4 escenarios (sala de rabia, cocina vieja, oficina y chatarrería), además de un material objetivo diario, una racha y un estante de colección.
+- Q: ¿Se suben mis fotos? ¿Hay anuncios? A: Las fotos se recortan y se procesan en tu celular; solo salen de él si tú las adjuntas a un comentario. Desde la segunda vez que abres la app aparece un banner en la parte inferior de la pantalla de inicio, y al regresar al inicio después de romper algo puede mostrarse un anuncio intersticial, como máximo una vez cada cuatro minutos. Quitar anuncios es una compra única.
 
 ### Shatterbox: Brisez vos photos (Français)
 - [Page](https://agentmesh.uk/shatterbox/fr/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - Mauvaise journée ? Prenez en photo ce qui vous agace, puis brisez-le.
+- Q: Y a-t-il une application qui me permet de briser les objets de mes photos ? A: Shatterbox détoure l'objet de votre photo, le transforme en objet que vous pouvez briser et devine sa matière : le verre éclate en morceaux tranchants, la céramique se fend en gros fragments, le métal se cabosse, les peluches s'écrasent, le bois se fissure et le carton se déchire. Chaque coup s'accompagne de retours haptiques et de sons, ainsi que d'un replay au ralenti lorsque l'objet se brise.
+- Q: Quels outils et quels décors Shatterbox propose-t-il ? A: 10 outils (marteau, masse, ciseaux, batte, poêle, perceuse, tronçonneuse, azote liquide, boule de bowling et le marteau doré), 10 matières et 4 décors (salle de défoulement, vieille cuisine, bureau et casse), ainsi qu'une matière cible quotidienne, une série de jours et une étagère de collection.
+- Q: Mes photos sont-elles téléchargées ? Y a-t-il des publicités ? A: Les photos sont détourées et traitées sur votre téléphone ; elles n'en sortent que si vous les joignez vous-même à un avis. À partir du deuxième lancement, une bannière s'affiche en bas de l'écran d'accueil, et une publicité interstitielle peut apparaître lorsque vous revenez à l'accueil après un bris, au plus une fois toutes les quatre minutes. « Supprimer les publicités » est un achat unique.
 
 ### Shatterbox: Fotos zertrümmern (Deutsch)
 - [Page](https://agentmesh.uk/shatterbox/de/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
 - Schlechter Tag? Mach ein Foto von dem, was dich nervt, und zertrümmere es.
+- Q: Gibt es eine App, mit der ich die Dinge auf meinen Fotos zertrümmern kann? A: Shatterbox schneidet das Objekt aus deinem Foto aus, macht daraus etwas, das du zerbrechen kannst, und errät sein Material: Glas zerspringt in scharfe Scherben, Keramik bricht in Brocken, Metall verbeult, Plüschtiere werden zusammengedrückt, Holz splittert und Pappe reißt. Jeder Treffer kommt mit Haptik und Sound, und beim Zerbrechen gibt es eine Zeitlupen-Wiederholung.
+- Q: Welche Werkzeuge und Räume gibt es in Shatterbox? A: 10 Werkzeuge (Hammer, Vorschlaghammer, Schere, Schläger, Pfanne, Bohrmaschine, Kettensäge, Flüssigstickstoff, Bowlingkugel und der Goldhammer), 10 Materialien und 4 Räume (Wutraum, alte Küche, Büro und Schrottplatz), dazu ein tägliches Zielmaterial, eine Serie und ein Sammlungsregal.
+- Q: Werden meine Fotos hochgeladen? Gibt es Werbung? A: Fotos werden auf deinem Telefon ausgeschnitten und verarbeitet und nur hochgeladen, wenn du sie selbst an ein Feedback anhängst. Ab dem zweiten Start erscheint unten auf dem Startbildschirm ein Banner, und nach einem Zertrümmern kann beim Zurückkehren zum Start eine Interstitial-Anzeige erscheinen, höchstens einmal alle vier Minuten. „Werbung entfernen“ ist ein einmaliger Kauf.
 
 ### 剧照机 Stillreel－电影剧照 (简体中文)
 - [Page](https://agentmesh.uk/stillreel/zh-Hans/)
@@ -286,31 +304,49 @@
 - [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
+- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
+- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
+- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
 
 ### PuzzSpot：ジグソーパズル位置探し (日本語)
 - [Page](https://agentmesh.uk/puzzspot/ja/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
+- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
+- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
+- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
 
 ### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
 - [Page](https://agentmesh.uk/puzzspot/ko/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
+- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
+- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
+- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
 
 ### PuzzSpot: encuentra la pieza (Español)
 - [Page](https://agentmesh.uk/puzzspot/es/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
+- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
+- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
+- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
 
 ### PuzzSpot : trouver sa place (Français)
 - [Page](https://agentmesh.uk/puzzspot/fr/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
+- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
+- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
+- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
 
 ### PuzzSpot: Puzzleteile finden (Deutsch)
 - [Page](https://agentmesh.uk/puzzspot/de/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
 - Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
+- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
+- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
+- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -1033,31 +1069,49 @@
 - [Page](https://agentmesh.uk/eaveglow/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - 在你家的照片上规划节日灯饰，再照清单买刚好的量。
+- Q: 怎样计算房子要买多少圣诞灯？ A: 用檐光 Eaveglow 拍下房子正面，点击车库门或大门的两端设置比例尺，再沿屋檐、窗框、栏杆和灌木点出灯线。购物清单会列出每种样式的灯饰长度（已多算 10% 用于转角和松弛）、需要购买的灯串数量、灯泡数量和挂夹数量。长度是根据照片估算的，购买前请用卷尺测量较长的线段。
+- Q: 挂灯之前能先看到晚上点灯的效果吗？ A: 可以。切换到夜景即可查看蓝调时刻点灯后的样子，还能预览闪烁、流水、渐变和循环变色效果；也可以添加飘雪或深夜天色，或播放配有原创音乐的灯光秀。
+- Q: 檐光会计算延长线和用电量吗？需要注册账号吗？ A: 会。标出户外插座后，它会计算每条灯线所需的延长线长度、LED 的估计用电量、需要几个 15 A 回路，以及按开关灯时段计算的电费。规划只保存在你的设备上，无需注册账号。
 
 ### Eaveglow: クリスマスライト (日本語)
 - [Page](https://agentmesh.uk/eaveglow/ja/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - 自分の家の写真でホリデーライトを計画し、必要な分だけ買いましょう。
+- Q: クリスマスライトは家に何個必要か、どう計算すればいいですか？ A: Eaveglow（イーブグロー）で家の正面を撮影し、ガレージドアまたは玄関ドアの両端をタップしてスケールを設定してから、屋根のライン、窓、手すり、植え込みに沿ってタップしてください。買い物リストには、スタイルごとのライトの長さが表示されます（角やたるみ分として10%多めに計算済み）。さらに、必要な連数、電球の数、ガタークリップの数も表示されます。長さは写真からの推定値です。購入前に、長い区間はメジャーで測ってください。
+- Q: ライトを取り付ける前に、夜に点灯した様子を確認できますか？ A: はい。夜表示に切り替えると、ブルーアワーに点灯した家を確認でき、点滅、流れる、フェード、色の切り替えの効果もプレビューできます。雪や深夜の空を加えたり、オリジナル音楽に合わせたライトショーを再生したりすることもできます。
+- Q: Eaveglowで延長コードの長さや電力使用量を計算できますか？アカウントは必要ですか？ A: はい。屋外コンセントの位置を指定すると、各ライトラインに必要な延長コードの長さ、LEDの推定消費電力、必要な15A回路の数、点灯時間に基づく電気代が計算されます。プランは端末内にのみ保存され、アカウントは必要ありません。
 
 ### Eaveglow: 크리스마스 조명 (한국어)
 - [Page](https://agentmesh.uk/eaveglow/ko/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - 우리 집 사진 위에서 홀리데이 조명을 계획하고 딱 필요한 만큼 구매하세요.
+- Q: 우리 집에 크리스마스 조명이 몇 개나 필요한지 어떻게 계산하나요? A: Eaveglow에서 집 정면을 촬영한 뒤, 차고 문이나 현관문의 양 끝을 탭해 축척을 설정하세요. 이후 처마선, 창문, 난간, 관목을 따라 탭하며 조명 라인을 표시합니다. 쇼핑 목록에는 스타일별 조명 길이가 코너와 여유분으로 10%를 더해 표시되며, 필요한 줄 수, 전구 수, 클립 수도 함께 나옵니다. 길이는 사진을 바탕으로 추정한 값이므로, 구매 전에 긴 구간은 줄자로 직접 확인하세요.
+- Q: 조명을 달기 전에 밤에 어떻게 보일지 미리 볼 수 있나요? A: 네, 가능합니다. 밤 보기로 전환하면 해질녘(블루 아워)에 켜진 조명이 달린 집을 볼 수 있습니다. 반짝임, 흐르기, 페이드, 색상 순환 효과도 미리 볼 수 있어요. 눈 내리는 효과나 늦은 밤 하늘을 더할 수도 있고, 오리지널 음악에 맞춘 라이트 쇼를 재생할 수도 있습니다.
+- Q: Eaveglow에서 연장선 길이와 전력 사용량도 계산해 주나요? 계정이 필요한가요? A: 네, 계산해 줍니다. 실외 콘센트를 표시하면 각 조명 줄에 필요한 연장선 길이, LED 예상 전력, 필요한 15A 회로 수, 그리고 점등 시간에 따른 전기 요금을 알려 줍니다. 플랜은 기기에만 저장되며 계정은 필요하지 않습니다.
 
 ### Eaveglow: Luces navideñas (Español)
 - [Page](https://agentmesh.uk/eaveglow/es/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - Planea las luces navideñas sobre una foto de tu propia casa y compra justo lo que necesitas.
+- Q: ¿Cómo calculo cuántas luces navideñas tengo que comprar para mi casa? A: Fotografía la fachada de tu casa en Eaveglow, define la escala tocando ambos extremos de la puerta del garaje o de la entrada, y luego toca a lo largo de techos, ventanas, barandillas y arbustos. La lista de compras indica los pies de luces para cada estilo con un 10 % extra para esquinas y holgura, además de las tiras, las bombillas y los ganchos necesarios. Las longitudes se estiman a partir de la foto, así que mide con cinta métrica los tramos largos antes de comprar.
+- Q: ¿Puedo ver cómo se verán las luces de noche antes de colgarlas? A: Sí. La vista nocturna muestra tu casa iluminada en la hora azul, con efectos de destello, persecución, desvanecido y ciclo de color. También puedes añadir nieve que cae o un cielo de noche cerrada, o reproducir un espectáculo de luces con música original.
+- Q: ¿Eaveglow calcula los cables de extensión y el consumo eléctrico? ¿Necesito una cuenta? A: Sí. Marca tu enchufe exterior y la app calcula el cable de extensión de cada tramo de luces, el consumo estimado de los LED, cuántos circuitos de 15 A necesitas y el costo de la electricidad según tu horario de encendido y apagado. Tus planes se guardan solo en tu dispositivo y no necesitas cuenta.
 
 ### Eaveglow: Illuminations (Français)
 - [Page](https://agentmesh.uk/eaveglow/fr/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - Préparez vos illuminations de fêtes sur une photo de votre maison, puis achetez exactement ce qu’il faut.
+- Q: Comment calculer le nombre de guirlandes de Noël à acheter pour ma maison ? A: Photographiez la façade de votre maison dans Eaveglow, réglez l’échelle en touchant les deux extrémités de la porte de garage ou de la porte d’entrée, puis touchez le long des avant-toits, des fenêtres, des rambardes et des arbustes pour tracer les lignes de lumières. La liste d’achats indique la longueur de lumières pour chaque style, avec 10 % de plus pour les angles et le mou, ainsi que le nombre de guirlandes, d’ampoules et de clips de gouttière. Les longueurs sont estimées à partir de la photo ; mesurez les grandes portions au mètre ruban avant d’acheter.
+- Q: Puis-je voir à quoi ressembleront les lumières la nuit avant de les installer ? A: Oui. La vue nuit montre votre maison éclairée à l’heure bleue, avec les effets scintillement, chenillard, fondu et cycle de couleurs ; vous pouvez ajouter de la neige qui tombe ou un ciel de nuit noire, ou lancer un spectacle lumineux sur une musique originale.
+- Q: Eaveglow calcule-t-il les rallonges et la consommation électrique? Ai-je besoin d’un compte? A: Oui. Une fois votre prise extérieure indiquée, l’app calcule la longueur de rallonge nécessaire pour chaque guirlande, estime la puissance des DEL, le nombre de circuits de 15 A dont vous avez besoin et le coût d’électricité selon vos heures d’allumage et d’extinction. Vos plans restent sur votre appareil et aucun compte n’est requis.
 
 ### Eaveglow: Lichterketten (Deutsch)
 - [Page](https://agentmesh.uk/eaveglow/de/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - Plane deinen Lichterschmuck auf einem Foto deines eigenen Hauses und kaufe genau, was du brauchst.
+- Q: Wie berechne ich, wie viele Weihnachtslichter ich für mein Haus kaufen muss? A: Fotografiere die Vorderseite deines Hauses in Eaveglow, lege den Maßstab fest, indem du beide Enden des Garagentors oder der Haustür antippst, und tippe dann entlang der Dachkanten, Fenster, Geländer und Büsche. Die Einkaufsliste zeigt für jeden Stil die Länge der Lichterkette in Fuß, mit 10 % Zuschlag für Ecken und Durchhang, außerdem die Anzahl der Ketten, Lampen und Clips. Die Längen werden aus dem Foto geschätzt, daher miss lange Strecken vor dem Kauf mit einem Maßband nach.
+- Q: Kann ich vor dem Aufhängen sehen, wie die Lichter abends aussehen? A: Ja. Die Nachtansicht zeigt dein Haus zur blauen Stunde beleuchtet, mit Funkeln-, Lauflicht-, Dimm- und Farbwechseleffekten. Du kannst Schneefall oder eine späte Nacht hinzufügen oder eine Lichtshow mit eigens komponierter Musik abspielen.
+- Q: Berechnet Eaveglow Verlängerungskabel und Stromverbrauch? Brauche ich ein Konto? A: Ja. Wenn du die Außensteckdose markierst, bemisst die App jedes Verlängerungskabel und schätzt den LED-Stromverbrauch, die Anzahl der benötigten 15-A-Stromkreise sowie die Stromkosten für deine Ein- und Ausschaltzeiten. Deine Pläne bleiben auf deinem Gerät, und es ist kein Konto erforderlich.
 
 ## Guides
 - [简体中文: 买二手 iPhone 要检查什么？当面验机清单](https://agentmesh.uk/guides/used-iphone-checklist/zh-Hans/)
@@ -1735,6 +1789,7 @@
 - [简体中文: 坪数怎么算？1 坪等于多少平方米，看房屋面积的换算与组成](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/zh-Hans/)
 - [日本語: 台湾で坪数を計算する方法：ピンを平方メートルに換算](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/ja/)
 - [한국어: 평수는 어떻게 계산할까요? 1평이 몇 제곱미터인지, 집 면적의 환산과 구성](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/ko/)
+- [Español: Cómo calcular el ping en Taiwán: convertir ping a metros cuadrados](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/es/)
 - [Deutsch: Wie berechnet man Ping? 1 Ping entspricht wie viele Quadratmeter – Umrechnung und Zusammensetzung der Wohnfläche](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/de/)
 - [简体中文: 房间面积计算：用 iPhone 测量房间尺寸，换算成平方米和坪](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/zh-Hans/)
 - [日本語: 部屋の面積の計算方法：iPhone で部屋の寸法を測り、平方メートルと坪に換算します](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/ja/)
@@ -1834,6 +1889,7 @@
 - [简体中文: 汽车路考项目有哪些？小型车场考、道路驾驶考验与及格分数](https://agentmesh.uk/guides/car-road-test-items-taiwan/zh-Hans/)
 - [日本語: 自動車の路上試験にはどのような項目がありますか？小型車の場内試験、道路運転試験、合格点](https://agentmesh.uk/guides/car-road-test-items-taiwan/ja/)
 - [简体中文: 停车罚单怎么缴？30 天内缴纳、陈述意见与不服裁决整理](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/zh-Hans/)
+- [日本語: 駐車違反切符の支払い方法：30日以内の納付、意見陳述、裁決への不服申立てのまとめ](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ja/)
 - [한국어: 주차 위반 과태료 납부 방법: 30일 이내 납부, 의견 진술, 처분에 불복하는 방법 정리](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ko/)
 - [简体中文: 房子要挂多少圣诞灯？量屋檐长度再算串数](https://agentmesh.uk/guides/christmas-lights-how-many-house/zh-Hans/)
 - [日本語: 家にはクリスマスライトを何本必要？軒の長さを測って本数を計算](https://agentmesh.uk/guides/christmas-lights-how-many-house/ja/)

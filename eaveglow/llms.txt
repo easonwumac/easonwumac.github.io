@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/eaveglow/support.html)
 
 ## FAQ
+
+### How do I work out how many Christmas lights to buy for my house?
+Photograph the front of your house in Eaveglow, set the scale by tapping both ends of the garage door or front door, then tap along rooflines, windows, railings and shrubs. The shopping list gives the feet of lights for every style with 10% extra for corners and slack, plus strands, bulbs and gutter clips. Lengths are estimated from the photo, so measure long runs with a tape before you buy.
+
+### 怎麼算出房子要買多少聖誕燈？
+用簷光 Eaveglow 拍下房子正面，點車庫門或大門兩端設定比例尺，再沿屋簷、窗框、欄杆和灌木點出燈線。購物清單會列出每種樣式的燈飾長度（已多算 10% 給轉角與鬆弛）、要買幾串燈、燈泡數與掛勾數。長度是從照片估算，較長的線段購買前請用捲尺確認。
+
+### Can I see how the lights will look at night before hanging them?
+Yes. Night view shows your house lit at blue hour with twinkle, chase, fade and color-cycle effects; you can add falling snow or a late-night sky, or play a light show set to original music.
+
+### 掛燈前能先看到晚上點燈的樣子嗎？
+可以。切到夜景就能看藍調時刻點燈後的樣子，還能預覽閃爍、流水、漸變與循環變色效果，加上飄雪或深夜天色，或播放配上原創音樂的燈光秀。
+
+### Does Eaveglow size extension cords and power use? Do I need an account?
+Yes. Mark your outdoor outlet and it sizes each extension cord and estimates LED power, how many 15 A circuits you need and the electricity cost for your on/off hours. Plans stay on your device and no account is needed.
+
+### 簷光會算延長線和用電嗎？需要帳號嗎？
+會。標出戶外插座後，它會算出每條燈線需要的延長線長度、LED 估計用電、需要幾個 15 A 迴路，以及依開關燈時段算出的電費。規劃只存在你的裝置上，不需要帳號。

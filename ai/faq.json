@@ -115,6 +115,24 @@
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
+   "app": "Shatterbox: Smash Your Photos",
+   "question": "Is there an app that lets me smash things in my photos?",
+   "answer": "Shatterbox cuts the object out of your photo, turns it into something you can break and guesses its material: glass shatters into sharp shards, ceramic splits into chunks, metal dents, plush toys squash, wood cracks and cardboard tears. Every hit comes with haptics and sound, and a slow-motion replay when it breaks.",
+   "url": "https://agentmesh.uk/shatterbox/en/"
+  },
+  {
+   "app": "Shatterbox: Smash Your Photos",
+   "question": "What tools and rooms does Shatterbox have?",
+   "answer": "10 tools (hammer, sledgehammer, scissors, bat, pan, drill, chainsaw, liquid nitrogen, bowling ball and the golden hammer), 10 materials and 4 rooms (rage room, old kitchen, office and junkyard), plus a daily target material, a streak and a collection shelf.",
+   "url": "https://agentmesh.uk/shatterbox/en/"
+  },
+  {
+   "app": "Shatterbox: Smash Your Photos",
+   "question": "Are my photos uploaded? Are there ads?",
+   "answer": "Photos are cut out and processed on your phone; one leaves it only if you attach it to feedback yourself. From the second launch a banner sits at the bottom of the home screen, and an interstitial may appear when you return home after a smash, at most once every four minutes; Remove Ads is a one-time purchase.",
+   "url": "https://agentmesh.uk/shatterbox/en/"
+  },
+  {
    "app": "Stillreel: Film Still Camera",
    "question": "How do I turn a photo into a film still with a subtitle?",
    "answer": "Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.",
@@ -131,6 +149,24 @@
    "question": "Is Stillreel free, and what does Pro add?",
    "answer": "The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.",
    "url": "https://agentmesh.uk/stillreel/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Can my phone help me find where a jigsaw piece goes?",
+   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "How do I sort out the edge pieces quickly?",
+   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Does PuzzSpot upload my photos?",
+   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
   },
   {
    "app": "Daikon: Period Tracker",
@@ -533,6 +569,24 @@
    "question": "Does Siteward upload my data, and is it free?",
    "answer": "No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.",
    "url": "https://agentmesh.uk/autotap/en/"
+  },
+  {
+   "app": "Eaveglow: Christmas Lights",
+   "question": "How do I work out how many Christmas lights to buy for my house?",
+   "answer": "Photograph the front of your house in Eaveglow, set the scale by tapping both ends of the garage door or front door, then tap along rooflines, windows, railings and shrubs. The shopping list gives the feet of lights for every style with 10% extra for corners and slack, plus strands, bulbs and gutter clips. Lengths are estimated from the photo, so measure long runs with a tape before you buy.",
+   "url": "https://agentmesh.uk/eaveglow/en/"
+  },
+  {
+   "app": "Eaveglow: Christmas Lights",
+   "question": "Can I see how the lights will look at night before hanging them?",
+   "answer": "Yes. Night view shows your house lit at blue hour with twinkle, chase, fade and color-cycle effects; you can add falling snow or a late-night sky, or play a light show set to original music.",
+   "url": "https://agentmesh.uk/eaveglow/en/"
+  },
+  {
+   "app": "Eaveglow: Christmas Lights",
+   "question": "Does Eaveglow size extension cords and power use? Do I need an account?",
+   "answer": "Yes. Mark your outdoor outlet and it sizes each extension cord and estimates LED power, how many 15 A circuits you need and the electricity cost for your on/off hours. Plans stay on your device and no account is needed.",
+   "url": "https://agentmesh.uk/eaveglow/en/"
   }
  ]
 }

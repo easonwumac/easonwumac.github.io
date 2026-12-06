@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/puzzspot/support.html)
 
 ## FAQ
+
+### Can my phone help me find where a jigsaw piece goes?
+Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
+
+### 拼圖找不到某片的位置，手機可以幫忙嗎？
+可以。用拼哪裡 PuzzSpot 把盒蓋平放拍一張並選好片數，再把手上的拼圖片放到鏡頭下，盒蓋圖上會亮出它最可能的位置並框出那一格；找到的位置會記在進度裡，下次接著拼。
+
+### How do I sort out the edge pieces quickly?
+Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
+
+### 怎麼快速挑出邊框片？
+打開「找邊框片」，從正上方對著攤開的拼圖片，邊框片會亮青綠色、四個角亮黃色，不用一片片翻看。
+
+### Does PuzzSpot upload my photos?
+No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
+
+### 拼哪裡會上傳我的照片嗎？
+不會。不需要帳號，盒蓋照片與進度存在裝置上，所有辨識都在 iPhone 或 iPad 上完成，照片不會上傳。

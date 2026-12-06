@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/shatterbox/support.html)
 
 ## FAQ
+
+### Is there an app that lets me smash things in my photos?
+Shatterbox cuts the object out of your photo, turns it into something you can break and guesses its material: glass shatters into sharp shards, ceramic splits into chunks, metal dents, plush toys squash, wood cracks and cardboard tears. Every hit comes with haptics and sound, and a slow-motion replay when it breaks.
+
+### 有可以把照片裡的東西砸爛的紓壓 App 嗎？
+碎碎平安 Shatterbox 會把你拍的照片自動去背，變成能砸的立體物件，並依照片判斷材質：玻璃碎成尖銳碎片、陶瓷崩成大塊、金屬凹陷、布偶被壓扁、木頭裂開、紙箱撕破。每一下都有震動與音效，砸完還有慢動作重播。
+
+### What tools and rooms does Shatterbox have?
+10 tools (hammer, sledgehammer, scissors, bat, pan, drill, chainsaw, liquid nitrogen, bowling ball and the golden hammer), 10 materials and 4 rooms (rage room, old kitchen, office and junkyard), plus a daily target material, a streak and a collection shelf.
+
+### 碎碎平安有哪些工具和場景？
+有 10 種工具（槌子、大鐵鎚、剪刀、球棒、平底鍋、電鑽、電鋸、液態氮、保齡球和金槌子）、10 種材質和 4 個場景（憤怒室、老廚房、辦公室、廢車場），還有每日目標材質、連續天數與收藏架。
+
+### Are my photos uploaded? Are there ads?
+Photos are cut out and processed on your phone; one leaves it only if you attach it to feedback yourself. From the second launch a banner sits at the bottom of the home screen, and an interstitial may appear when you return home after a smash, at most once every four minutes; Remove Ads is a one-time purchase.
+
+### 照片會上傳嗎？有廣告嗎？
+照片只在你的手機上去背與處理，除非你自己附在意見回饋裡，否則不會上傳。從第二次開啟起首頁底部有橫幅廣告，砸完回首頁時偶爾有插頁廣告（最多每四分鐘一次）；「移除廣告」是一次性購買。

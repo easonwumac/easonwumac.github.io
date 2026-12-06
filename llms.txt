@@ -72,6 +72,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/shatterbox/support.html)
 - Bad day? Take a photo of what's bugging you, then smash it.
 - 心情不好？拍下讓你煩的東西，然後把它砸爛。
+- Q: Is there an app that lets me smash things in my photos? A: Shatterbox cuts the object out of your photo, turns it into something you can break and guesses its material: glass shatters into sharp shards, ceramic splits into chunks, metal dents, plush toys squash, wood cracks and cardboard tears. Every hit comes with haptics and sound, and a slow-motion replay when it breaks.
+- Q: What tools and rooms does Shatterbox have? A: 10 tools (hammer, sledgehammer, scissors, bat, pan, drill, chainsaw, liquid nitrogen, bowling ball and the golden hammer), 10 materials and 4 rooms (rage room, old kitchen, office and junkyard), plus a daily target material, a streak and a collection shelf.
+- Q: Are my photos uploaded? Are there ads? A: Photos are cut out and processed on your phone; one leaves it only if you attach it to feedback yourself. From the second launch a banner sits at the bottom of the home screen, and an interstitial may appear when you return home after a smash, at most once every four minutes; Remove Ads is a one-time purchase.
 - [简体中文: 碎碎平安 Shatterbox－解压砸东西](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [日本語: Shatterbox: 写真を砕いてスッキリ](https://agentmesh.uk/shatterbox/ja/)
 - [한국어: Shatterbox: 사진을 부수자](https://agentmesh.uk/shatterbox/ko/)
@@ -103,6 +106,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/puzzspot/support.html)
 - Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
 - 拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
+- Q: Can my phone help me find where a jigsaw piece goes? A: Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
+- Q: How do I sort out the edge pieces quickly? A: Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
+- Q: Does PuzzSpot upload my photos? A: No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
 - [简体中文: 拼哪里 PuzzSpot－拼图找位](https://agentmesh.uk/puzzspot/zh-Hans/)
 - [日本語: PuzzSpot：ジグソーパズル位置探し](https://agentmesh.uk/puzzspot/ja/)
 - [한국어: PuzzSpot: 직소 퍼즐 위치 찾기](https://agentmesh.uk/puzzspot/ko/)
@@ -348,6 +354,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/eaveglow/support.html)
 - Plan your holiday lights on a photo of your own house, then buy exactly what you need.
 - 在你家的照片上規劃節慶燈飾，再照清單買剛好的量。
+- Q: How do I work out how many Christmas lights to buy for my house? A: Photograph the front of your house in Eaveglow, set the scale by tapping both ends of the garage door or front door, then tap along rooflines, windows, railings and shrubs. The shopping list gives the feet of lights for every style with 10% extra for corners and slack, plus strands, bulbs and gutter clips. Lengths are estimated from the photo, so measure long runs with a tape before you buy.
+- Q: Can I see how the lights will look at night before hanging them? A: Yes. Night view shows your house lit at blue hour with twinkle, chase, fade and color-cycle effects; you can add falling snow or a late-night sky, or play a light show set to original music.
+- Q: Does Eaveglow size extension cords and power use? Do I need an account? A: Yes. Mark your outdoor outlet and it sizes each extension cord and estimates LED power, how many 15 A circuits you need and the electricity cost for your on/off hours. Plans stay on your device and no account is needed.
 - [简体中文: 檐光 Eaveglow－圣诞灯饰规划](https://agentmesh.uk/eaveglow/zh-Hans/)
 - [日本語: Eaveglow: クリスマスライト](https://agentmesh.uk/eaveglow/ja/)
 - [한국어: Eaveglow: 크리스마스 조명](https://agentmesh.uk/eaveglow/ko/)
