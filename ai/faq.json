@@ -115,6 +115,24 @@
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "Is there an app that splits chores fairly and rotates turns?",
+   "answer": "Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "How do Tidypoint's coins work?",
+   "answer": "Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "How does my family share Tidypoint?",
+   "answer": "Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
    "app": "Shatterbox: Smash Your Photos",
    "question": "Is there an app that lets me smash things in my photos?",
    "answer": "Shatterbox cuts the object out of your photo, turns it into something you can break and guesses its material: glass shatters into sharp shards, ceramic splits into chunks, metal dents, plush toys squash, wood cracks and cardboard tears. Every hit comes with haptics and sound, and a slow-motion replay when it breaks.",
@@ -167,6 +185,24 @@
    "question": "Does PuzzSpot upload my photos?",
    "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
    "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "Handsnap: Mahjong Scorer",
+   "question": "Is there an app that scores a mahjong hand from a photo?",
+   "answer": "Handsnap reads the tiles from a photo of your laid-out winning hand and adds up the score under the rules your table plays. Tap a misread tile to fix it, or tap tiles in on a keyboard drawn like a real set.",
+   "url": "https://agentmesh.uk/handsnap/en/"
+  },
+  {
+   "app": "Handsnap: Mahjong Scorer",
+   "question": "Which mahjong rules does Handsnap support?",
+   "answer": "Taiwanese 16-tile (tai, flowers, dealer and streak), Japanese riichi (yaku, han, fu, dora and points), Hong Kong (fan with flowers and limit hands), Chinese Official MCR (8-point minimum with exclusions), Sichuan bloody battle (roots and fan doubling) and American (enter the value from your card and it settles the payments).",
+   "url": "https://agentmesh.uk/handsnap/en/"
+  },
+  {
+   "app": "Handsnap: Mahjong Scorer",
+   "question": "Does Handsnap cost anything, and are my photos uploaded?",
+   "answer": "It is free and unlimited, with no subscription; it shows ads, which a one-time purchase removes. Games stay on your device and photos are read on the device, never uploaded; a picture leaves only if you attach it to feedback you send.",
+   "url": "https://agentmesh.uk/handsnap/en/"
   },
   {
    "app": "Daikon: Period Tracker",

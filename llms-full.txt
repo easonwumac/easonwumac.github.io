@@ -204,6 +204,54 @@
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
 
+### 家事币 Tidypoint－家务分工 (简体中文)
+- [Page](https://agentmesh.uk/tidypoint/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint 告诉你家里现在需要做什么，以及该由谁来做。打开应用，点一下勾选，就完成了。
+- Q: 有没有能分配家务、轮流做的 App？ A: 家事币 Tidypoint 会列出家里现在该做的家务，以及每项轮到谁。公平模式会把下一项交给最落后的人，也可以轮流、指定某人，或谁有空谁做；轮到却一直没做的，会自动转给下一位。
+- Q: 家事币是怎么运作的？ A: 每完成一项家务，都会从家庭金库获得家事币。可以用家事币兑换全家约定的奖励，比如决定今晚吃什么，花掉的家事币会回到金库。想把没人愿意做的家务拍卖出去，谁要求的家事币最少，谁就接下来；颁奖台会显示谁赚得最多。
+- Q: 我的家人如何一起使用家事币？ A: 通过 iCloud 用二维码或链接邀请家人，大家看到的是同一个家和同样的家事币，提醒只发给轮到的人。还支持小组件一键勾选、Siri 与快捷指令、NFC 贴纸；在台湾，还能查看新北、台中、台南、高雄的垃圾车实时位置。
+
+### Tidypoint: 家事チャート (日本語)
+- [Page](https://agentmesh.uk/tidypoint/ja/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint は、家で今やるべき家事と、その担当者を示します。アプリを開いてチェックをタップするだけで完了です。
+- Q: 家事を公平に分担して、順番に回してくれるアプリはありますか？ A: Tidypoint（家事チャート）では、今やるべき家事と、それぞれの担当者が一覧で表示されます。公平モードでは、次の家事を最も遅れている人に割り当てます。順番で回す、担当を決める、誰でも取れるようにするといった選択もできます。順番が回ってきたのにやらないままの家事は、次の人に自動で引き継がれます。
+- Q: Tidypointの家事コインはどのように機能しますか？ A: 家事を完了すると、家族の金庫からコインが支払われます。家族で決めたごほうび（例：今夜の夕食を選ぶ）と交換でき、使ったコインは金庫に戻ります。誰もやりたがらない家事はオークションにかけられ、最も少ないコインを希望した人が引き受けます。表彰台には、最もコインを獲得した人が表示されます。
+- Q: 家族でTidypointを共有するにはどうすればよいですか？ A: QRコードまたはリンクを使い、iCloud経由で家族を招待できます。全員が同じ家とコインを確認でき、リマインダーは順番が回ってきた人にだけ届きます。ウィジェットでのワンタップチェック、SiriやショートカットとNFCステッカーにも対応しています。台湾では、新北市・台中市・台南市・高雄市のゴミ収集車をリアルタイムで確認できます。
+
+### Tidypoint: 가족 집안일 차트 (한국어)
+- [Page](https://agentmesh.uk/tidypoint/ko/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint는 집에서 무엇을 해야 하고 누가 해야 하는지 보여 줍니다. 열고, 체크를 탭하면 끝입니다.
+- Q: 집안일을 나눠서 돌아가며 할 수 있는 앱이 있나요? A: Tidypoint(티디포인트)는 지금 해야 할 집안일과 각 일의 차례를 보여 줍니다. 공정 모드는 가장 뒤처진 사람에게 다음 집안일을 배정합니다. 돌아가며 하거나, 특정 사람에게 맡기거나, 누구나 가져갈 수 있게 설정할 수도 있습니다. 차례인데 하지 않은 일은 자동으로 다음 사람에게 넘어갑니다.
+- Q: Tidypoint의 코인은 어떻게 작동하나요? A: 모든 집안일은 가족 금고에서 코인을 받습니다. 가족이 합의한 보상에 코인을 쓸 수 있으며, 예를 들어 오늘 저녁 메뉴 고르기 같은 것입니다. 사용한 코인은 금고로 돌아갑니다. 아무도 원하지 않는 집안일은 경매에 부칠 수 있고, 가장 적은 코인을 요청한 사람이 맡습니다. 시상대에서는 가장 많이 번 사람을 볼 수 있습니다.
+- Q: 가족과 Tidypoint를 함께 어떻게 사용하나요? A: QR 코드나 링크로 iCloud를 통해 가족을 초대하면, 모두가 같은 집과 코인을 봅니다. 알림은 차례인 사람에게만 전송됩니다. 위젯에서 한 번의 탭으로 체크할 수 있고, Siri, 단축어, NFC 스티커도 지원합니다. 대만에서는 신베이, 타이중, 타이난, 가오슝의 쓰레기 수거차를 실시간으로 볼 수 있습니다.
+
+### Tidypoint: Tareas del Hogar (Español)
+- [Page](https://agentmesh.uk/tidypoint/es/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint te muestra qué hay que hacer en casa y quién debe hacerlo. Ábrela, toca la palomita y listo.
+- Q: ¿Hay alguna app que reparta las tareas del hogar de forma justa y que haga turnos rotativos? A: Tidypoint: Tareas del Hogar muestra las tareas pendientes y de quién es el turno de cada una. El modo justo asigna la siguiente tarea a quien vaya más atrasado; también pueden turnarse, asignarla o dejar que cualquiera la tome, y si un turno queda sin hacer, pasa a la siguiente persona.
+- Q: ¿Cómo funcionan las monedas de Tidypoint: Tareas del Hogar? A: Cada tarea paga monedas desde la tesorería familiar. Puedes gastarlas en recompensas que la familia acuerde, como elegir la cena de esta noche, y las monedas gastadas regresan a la tesorería. Si subastas una tarea que nadie quiere, gana quien pida menos monedas; el podio muestra quién ganó más.
+- Q: ¿Cómo comparte mi familia Tidypoint? A: Invita a tu familia con un código QR o un enlace a través de iCloud, y todos verán la misma casa y las mismas monedas; los recordatorios solo se envían a la persona que tiene el turno. Los widgets permiten marcar con un toque, y también hay compatibilidad con Siri, Atajos y calcomanías NFC. En Taiwán, además, puedes ver en vivo los camiones de basura en Nueva Taipéi, Taichung, Tainan y Kaohsiung.
+
+### Tidypoint: Tâches familiales (Français)
+- [Page](https://agentmesh.uk/tidypoint/fr/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint indique ce qu’il reste à faire à la maison et qui doit le faire. Ouvrez l’app, touchez la coche, et c’est fait.
+- Q: Existe-t-il une application qui répartit les tâches ménagères équitablement et fait tourner les tours ? A: Tidypoint affiche les tâches ménagères à faire maintenant et à qui revient chacune. Le mode équitable confie la prochaine tâche à la personne la plus en retard ; vous pouvez aussi faire un tour de rôle, assigner la tâche à quelqu’un ou laisser chacun la prendre, et un tour non effectué passe automatiquement à la personne suivante.
+- Q: Comment fonctionnent les jetons de Tidypoint ? A: Chaque tâche rapporte des jetons prélevés sur la cagnotte familiale. Dépensez-les pour des récompenses choisies en famille, comme décider du dîner de ce soir ; les jetons dépensés retournent à la cagnotte. Mettez aux enchères une tâche dont personne ne veut : celui qui demande le moins de jetons la prend. Le podium affiche qui a gagné le plus.
+- Q: Comment ma famille peut-elle utiliser Tidypoint ensemble ? A: Invitez les membres de la famille avec un code QR ou un lien via iCloud ; tout le monde voit la même maison et les mêmes jetons, et les rappels ne sont envoyés qu’à la personne dont c’est le tour. Les widgets permettent de cocher en un geste, avec Siri, Raccourcis et autocollants NFC. À Taïwan, vous pouvez suivre en direct les camions-poubelles à Nouveau Taipei, Taichung, Tainan et Kaohsiung.
+
+### Tidypoint: Familien-Putzplan (Deutsch)
+- [Page](https://agentmesh.uk/tidypoint/de/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint zeigt dir, was zu Hause erledigt werden muss und wer es tun sollte. Öffnen, auf den Haken tippen, fertig.
+- Q: Gibt es eine App, mit der man Hausarbeit fair aufteilen und im Wechsel erledigen kann? A: Tidypoint zeigt, welche Hausarbeiten jetzt anstehen und wer jeweils dran ist. Der faire Modus gibt die nächste Aufgabe an die Person, die am weitesten zurückliegt. Ihr könnt auch abwechselnd erledigen, Aufgaben zuweisen oder jedem erlauben, sie sich zu schnappen. Eine nicht erledigte Runde geht automatisch an die nächste Person weiter.
+- Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
+- Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
+
 ### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
@@ -347,6 +395,54 @@
 - Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
 - Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
 - Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
+
+### 拍牌算分 Handsnap－麻将计分 (简体中文)
+- [Page](https://agentmesh.uk/handsnap/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- 拍牌算分帮你计算麻将牌型得分。摆好胡牌的手牌，拍一张照片，Handsnap 会识别每张牌，并按你们牌桌所用的规则算出总分。
+- Q: 有没有能拍照算麻将台数的 App？ A: 拍牌算分 Handsnap 把胡牌的手牌排好拍一张照，就能读出每张牌，依你们牌桌的规则算出台数或番数。认错的牌点一下就能改，也可以直接在仿真牌面的键盘上点选。
+- Q: 拍牌算分支持哪些麻将规则？ A: 台湾16张（台数、花牌、庄家与连庄）、日本立直（役、翻、符、宝牌与点数）、港式（番数、花牌与爆棚）、国标（8番起和，依规则不重复计番）、四川血战（根与番数加倍），以及美式（输入牌卡分值后自动结算）。
+- Q: 拍牌算分要付费吗？照片会上传吗？ A: 免费、不限局数、无需订阅；有广告，可单次购买移除。牌局保存在你的设备上，照片在设备端识别，不会上传，只有你在意见反馈中自己附上的图片才会发送。
+
+### Handsnap: 麻雀スコア計算 (日本語)
+- [Page](https://agentmesh.uk/handsnap/ja/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- Handsnap は麻雀の点数を計算します。上がった手牌を並べて写真を撮ると、Handsnap が牌を読み取り、卓で採用しているルールに従って点数を計算します。
+- Q: 麻雀の手牌を写真から点数計算できるアプリはありますか？ A: Handsnap は、並べた和了形の写真から牌を読み取り、卓で採用しているルールに従って点数を計算します。読み間違えた牌はタップして修正でき、実物さながらの牌キーボードで直接牌を選ぶこともできます。
+- Q: Handsnapはどの麻雀ルールに対応していますか？ A: 台湾16枚（台数、花牌、荘家と連荘）、日本の立直麻雀（役、翻、符、ドラ、点数）、香港麻雀（番数、花牌、制限役）、国標麻雀（8番から、除外規定を適用）、四川血戦（根と番数の倍加）、アメリカン麻雀（カードに記載の点数を入力すると自動で精算）に対応しています。
+- Q: Handsnap は有料ですか？写真はアップロードされますか？ A: 無料で、局数に制限はなく、サブスクリプションもありません。広告が表示されますが、1回限りの購入で広告を削除できます。対局データはお使いのデバイス内に保存され、写真は端末上で読み取られ、アップロードされません。画像が送信されるのは、自分でフィードバックに添付したときだけです。
+
+### Handsnap: 마작 점수 계산기 (한국어)
+- [Page](https://agentmesh.uk/handsnap/ko/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- Handsnap이 마작 점수를 계산해 드립니다. 승리한 패를 펼쳐 놓고 사진을 찍으면 Handsnap이 패를 인식하고, 여러분의 테이블이 따르는 규칙에 맞춰 점수를 합산합니다.
+- Q: 사진으로 마작 점수를 계산해 주는 앱이 있나요? A: 네, Handsnap은 완성된 손패를 펼쳐 찍은 사진에서 패를 읽고, 테이블에서 쓰는 규칙에 따라 판수나 점수를 계산해 줍니다. 잘못 인식된 패는 탭해서 고칠 수 있고, 실제 패 세트처럼 그려진 키보드에서 직접 패를 골라 입력할 수도 있습니다.
+- Q: Handsnap은 어떤 마작 규칙을 지원하나요? A: 대만 16장(타이, 화패, 딜러와 연승), 일본 리치(야쿠, 한, 부, 도라와 점수), 홍콩(화패와 리밋 핸드를 포함한 판수), 중국 공식 MCR(최소 8판, 제외 규칙 반영), 사천 혈전(근과 판수 두 배), 그리고 미국(카드에 적힌 값을 입력하면 지불을 정산)을 지원합니다.
+- Q: Handsnap은 유료인가요? 사진이 업로드되나요? A: 무료이며 횟수 제한이 없고 구독도 없습니다. 광고가 표시되며, 한 번 구입하면 광고를 제거할 수 있습니다. 게임 기록은 기기에 보관되고 사진은 기기에서 읽히며 업로드되지 않습니다. 사진은 직접 피드백에 첨부해 보낼 때만 전송됩니다.
+
+### Handsnap: Contador de mahjong (Español)
+- [Page](https://agentmesh.uk/handsnap/es/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- Handsnap calcula por ti las manos de mahjong. Acomoda tu mano ganadora, toma una foto, y Handsnap lee las fichas y suma el puntaje según las reglas que juega tu mesa.
+- Q: ¿Hay alguna app que calcule el puntaje de una mano de mahjong a partir de una foto? A: Handsnap lee las fichas de una foto de tu mano ganadora ya acomodada y suma el puntaje según las reglas que juega tu mesa. Toca una ficha mal leída para corregirla, o toca las fichas en un teclado que imita un juego real.
+- Q: ¿Qué reglas de mahjong admite Handsnap para calcular puntajes? A: Taiwanés de 16 fichas (tai, flores, dealer y racha), riichi japonés (yaku, han, fu, dora y puntos), Hong Kong (fan con flores y manos con límite), Oficial china MCR (mínimo de 8 puntos con exclusiones), Sichuan sangre (raíces y duplicación de fan) y americano (ingresa el valor de tu tarjeta y se calculan los pagos).
+- Q: ¿Cuesta algo usar Handsnap y se suben mis fotos? A: Es gratis y sin límite de juegos, sin suscripción; muestra anuncios, que se pueden quitar con una compra única. Las partidas se quedan en tu dispositivo y las fotos se leen en el dispositivo, no se suben; una imagen solo sale si la adjuntas a un comentario que envíes.
+
+### Handsnap: Compteur Mahjong (Français)
+- [Page](https://agentmesh.uk/handsnap/fr/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- Handsnap calcule les scores de vos mains de mahjong. Disposez votre main gagnante, prenez une photo, et Handsnap lit les tuiles et calcule le score selon les règles de votre table.
+- Q: Existe-t-il une application qui calcule le score d'une main de mahjong à partir d'une photo ? A: Handsnap lit les tuiles sur une photo de votre main gagnante disposée sur la table et additionne le score selon les règles que votre table applique. Touchez une tuile mal reconnue pour la corriger, ou touchez les tuiles sur un clavier qui reproduit un vrai jeu.
+- Q: Quelles règles de mahjong Handsnap prend-il en charge ? A: Taïwanais 16 tuiles (tai, fleurs, donneur et séries), riichi japonais (yaku, han, fu, dora et points), Hong Kong (fan avec fleurs et mains plafonnées), Chine officielle MCR (minimum de 8 points, avec exclusions), Sichuan bataille sanglante (racines et doublement des fan) et américain (saisissez la valeur de votre carte et Handsnap règle les paiements).
+- Q: Handsnap est-il payant et mes photos sont-elles envoyées en ligne ? A: L'application est gratuite et illimitée, sans abonnement ; elle affiche des publicités, qu'un achat unique permet de supprimer. Vos parties restent sur votre appareil et les photos sont analysées sur l'appareil, jamais envoyées ; une image ne quitte l'appareil que si vous la joignez à un retour que vous envoyez.
+
+### Handsnap: Mahjong-Wertung (Deutsch)
+- [Page](https://agentmesh.uk/handsnap/de/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- Handsnap wertet Mahjong-Hände für dich aus. Lege deine Gewinnhand aus, mache ein Foto, und Handsnap erkennt die Steine und berechnet die Wertung nach den Regeln, die an deinem Tisch gespielt werden.
+- Q: Gibt es eine App, die eine Mahjong-Hand anhand eines Fotos auswertet? A: Handsnap liest die Steine von einem Foto deiner ausgelegten Gewinnhand und berechnet die Wertung nach den Regeln, die an deinem Tisch gespielt werden. Einen falsch erkannten Stein tippst du einfach an, um ihn zu korrigieren, oder du wählst Steine direkt auf einer Tastatur, die wie ein echtes Set aussieht.
+- Q: Welche Mahjong-Regeln unterstützt Handsnap? A: Taiwanesische 16-Steine-Regeln (Tai, Blumen, Dealer und Serie), japanische Riichi-Regeln (Yaku, Han, Fu, Dora und Punkte), Hongkong-Regeln (Fan mit Blumen und Limit-Hände), Chinesisch offiziell (MCR) mit einem Mindestwert von 8 Punkten und angewendeten Ausschlüssen, Sichuan Blutschlacht (Wurzeln und Verdopplung durch Fan) sowie amerikanische Regeln (gib den Wert von deiner Karte ein, und Handsnap rechnet die Zahlungen aus).
+- Q: Kostet Handsnap etwas, und werden meine Fotos hochgeladen? A: Die App ist kostenlos und unbegrenzt, ohne Abo; sie zeigt Werbung, die sich mit einem einmaligen Kauf entfernen lässt. Deine Partien bleiben auf deinem Gerät, und die Fotos werden auf dem Gerät ausgewertet und nicht hochgeladen. Ein Bild verlässt das Gerät nur, wenn du es an dein Feedback anhängst und es absendest.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -1011,6 +1107,7 @@
 - [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
 - 巡站是在你 iPhone 本机浏览器里工作的 AI 网页代理：说出目标，它就以你自己的登录身份替你点按、输入、读取网页；登录状态与 Cookie 都留在设备上。巡站 AI 也能把做法写成普通流程，之后由 iPhone 自己重复运行，盯着降价、补货和预约空位。
 - Q: iPhone 上有可以替我操作网页的 AI 代理吗？ A: 巡站 Siteward 是在 iPhone 本机浏览器里工作的 AI 网页代理：写一句目标，例如“找最早的星期六空位”，巡站 AI 会一步步点按、输入、读取页面，并以你自己的登录身份操作；它看不到你的密码，遇到付款会先停下来问你。
+- Q: 可以用快捷指令或 Siri 定时执行网页流程吗？ A: 可以。在苹果的“快捷指令”中创建特定时间的个人自动化，添加“运行巡站流程”并选择流程；也可以问 Siri“用巡站运行降价通知”，Siri 会读出它读到的数值。后台刷新由 iOS 决定何时运行，无法保证固定间隔。
 - Q: 怎么追踪网页上的降价、补货或预约空位？ A: 在巡站的内置浏览器中点选价格、库存字样或预约时段，设好条件就会替你查看，登录后的页面也能做到。读到的值会画成走势图，可以设“创新低”“比上次跌 5% 以上”等条件并导出 CSV；降价、补货、预约空位、每日签到等八种模板可直接套用。
 - Q: 可以每天自动帮我在网站上签到吗？ A: 可以。在巡站存好网站的登录信息，登录过期时会自己重新登录，每天帮你按签到。网站要求人工验证时，流程会停止并提醒你亲自处理；请遵守各网站的使用条款。
 - Q: 巡站会把我的数据上传吗？要付费吗？ A: 不需要注册，流程、运行记录、截图与浏览数据都留在设备上。只有巡站 AI 会把页面网址、文字与元素、你的目标及必要时的截图发送到巡站服务器与 Anthropic 的 Claude，服务器不保存内容，密码栏位不会发送。每月有 100 步免费 AI 额度；巡站 Plus 订阅每月 2,500 步并移除广告。
@@ -1100,7 +1197,7 @@
 ### Eaveglow: Illuminations (Français)
 - [Page](https://agentmesh.uk/eaveglow/fr/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
-- Préparez vos illuminations de fêtes sur une photo de votre maison, puis achetez exactement ce qu’il faut.
+- Préparez vos illuminations de fêtes sur une photo de votre maison, puis achetez juste ce qu’il faut.
 - Q: Comment calculer le nombre de guirlandes de Noël à acheter pour ma maison ? A: Photographiez la façade de votre maison dans Eaveglow, réglez l’échelle en touchant les deux extrémités de la porte de garage ou de la porte d’entrée, puis touchez le long des avant-toits, des fenêtres, des rambardes et des arbustes pour tracer les lignes de lumières. La liste d’achats indique la longueur de lumières pour chaque style, avec 10 % de plus pour les angles et le mou, ainsi que le nombre de guirlandes, d’ampoules et de clips de gouttière. Les longueurs sont estimées à partir de la photo ; mesurez les grandes portions au mètre ruban avant d’acheter.
 - Q: Puis-je voir à quoi ressembleront les lumières la nuit avant de les installer ? A: Oui. La vue nuit montre votre maison éclairée à l’heure bleue, avec les effets scintillement, chenillard, fondu et cycle de couleurs ; vous pouvez ajouter de la neige qui tombe ou un ciel de nuit noire, ou lancer un spectacle lumineux sur une musique originale.
 - Q: Eaveglow calcule-t-il les rallonges et la consommation électrique? Ai-je besoin d’un compte? A: Oui. Une fois votre prise extérieure indiquée, l’app calcule la longueur de rallonge nécessaire pour chaque guirlande, estime la puissance des DEL, le nombre de circuits de 15 A dont vous avez besoin et le coût d’électricité selon vos heures d’allumage et d’extinction. Vos plans restent sur votre appareil et aucun compte n’est requis.
@@ -1545,7 +1642,7 @@
 - [한국어: 정확하게 주차하기: 극한 주차장 초보자 가이드 (Precision Parking 3D 시작하기)](https://agentmesh.uk/guides/parking-game-beginners-guide/ko/)
 - [简体中文: 船闸原理是什么？船怎么升降通过运河？](https://agentmesh.uk/guides/canal-lock-how-it-works/zh-Hans/)
 - [日本語: 運河の閘門の仕組み：水位の異なる水面間で船を上げ下げする方法](https://agentmesh.uk/guides/canal-lock-how-it-works/ja/)
-- [한국어: 운하 자물쇠의 원리는 무엇인가요? 배는 어떻게 수위 차이를 넘어 오르내리나요?](https://agentmesh.uk/guides/canal-lock-how-it-works/ko/)
+- [한국어: 갑문 원리는 무엇인가요? 배는 운하에서 어떻게 오르내리나요?](https://agentmesh.uk/guides/canal-lock-how-it-works/ko/)
 - [Español: ¿Cómo funcionan las esclusas de canal? Subir y bajar barcos entre niveles de agua](https://agentmesh.uk/guides/canal-lock-how-it-works/es/)
 - [Français: Fonctionnement des écluses : faire monter et descendre les bateaux entre des niveaux d'eau](https://agentmesh.uk/guides/canal-lock-how-it-works/fr/)
 - [Deutsch: Wie funktionieren Schleusen? Boote heben und senken zwischen Wasserständen](https://agentmesh.uk/guides/canal-lock-how-it-works/de/)
@@ -1638,6 +1735,7 @@
 - [日本語: 観星と月の観賞はどう計画する？月相と月の出・月の入り時刻が一目でわかる](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/ja/)
 - [한국어: 달이 보이는 시기와 별 관측 시기를 어떻게 정할까? 월상과 달의 뜨고 지는 시간을 한눈에 이해하기](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/ko/)
 - [Français: Quand observer la Lune et quand admirer les étoiles : phases lunaires et heures de lever expliquées](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/fr/)
+- [Deutsch: Wann man den Mond betrachtet und wann man Sterne beobachtet: Mondphasen und Aufgangszeiten erklärt](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/de/)
 - [简体中文: 观星 App 要看哪些功能？用手机认星前的检查清单](https://agentmesh.uk/guides/stargazing-app-features-checklist/zh-Hans/)
 - [日本語: 星空アプリで確認すべきこと：出かける前のチェックリスト](https://agentmesh.uk/guides/stargazing-app-features-checklist/ja/)
 - [한국어: 별 보기 앱에서 확인할 기능은? 별을 보러 나가기 전 체크리스트](https://agentmesh.uk/guides/stargazing-app-features-checklist/ko/)
@@ -1670,6 +1768,7 @@
 - [Deutsch: Was braucht man für eine Wasserrakete? Materialien und Sicherheitshinweise zum Start (NASA-Lehrmaterial)](https://agentmesh.uk/guides/water-rocket-build-launch-safety-nasa/de/)
 - [简体中文: 怎么在台湾支付路边停车费：查询、自动扣缴与在线缴费](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/zh-Hans/)
 - [日本語: 台湾で路上駐車料金を支払う方法：照会、自動引き落とし、オンライン決済](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/ja/)
+- [한국어: 도로변 주차 요금은 어떻게 납부하나요? 조회, 자동이체, 온라인 납부 정리](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/ko/)
 - [简体中文: 在台湾路边停车时该开什么灯，以及双黄线、黄线和红线分别代表什么](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/zh-Hans/)
 - [日本語: 路上駐車時にどのライトを点けるべきか？台湾での駐車ルールと、二重黄線・黄線・赤線の意味](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ja/)
 - [한국어: 대만에서 노상 주차 시 사용해야 하는 조명과 쌍황선, 황선, 적선의 의미](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ko/)
@@ -1680,6 +1779,7 @@
 - [日本語: パナマ運河の閘門はどのように機能するのか：水はどこから来て、船はどのように引き込まれるのか](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ja/)
 - [한국어: 파나마 운하 갑문은 어떻게 작동할까? 물은 어디서 오고, 배는 어떻게 끌려 들어갈까](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ko/)
 - [Español: ¿Cómo funcionan las esclusas del canal de Panamá? De dónde viene el agua y cómo se mueven los barcos](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/es/)
+- [Français: Fonctionnement des écluses du canal de Panama : d'où vient l'eau et comment les bateaux sont tirés à l'intérieur](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/fr/)
 - [Deutsch: Wie die Schleusen des Panamakanals funktionieren: woher das Wasser kommt und wie die Schiffe bewegt werden](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/de/)
 - [简体中文: iPhone无法开机怎么办？黑屏时先做这几步](https://agentmesh.uk/guides/iphone-wont-turn-on-black-screen/zh-Hans/)
 - [日本語: iPhoneの電源が入らない、または画面が真っ暗な場合はどうすればいいですか？画面が黒いときにまず試すべき手順](https://agentmesh.uk/guides/iphone-wont-turn-on-black-screen/ja/)

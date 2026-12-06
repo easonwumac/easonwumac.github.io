@@ -29,6 +29,14 @@
    "description": "From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D."
   },
   {
+   "name": "Tidypoint: Family Chore Chart",
+   "alternateName": "家事幣 Tidypoint－家事分工",
+   "url": "https://agentmesh.uk/tidypoint/",
+   "appStore": "https://apps.apple.com/app/id6843021160",
+   "category": "Lifestyle",
+   "description": "Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done."
+  },
+  {
    "name": "Shatterbox: Smash Your Photos",
    "alternateName": "碎碎平安 Shatterbox－紓壓砸東西",
    "url": "https://agentmesh.uk/shatterbox/",
@@ -51,6 +59,14 @@
    "appStore": "https://apps.apple.com/app/id6837792655",
    "category": "Utilities",
    "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+  },
+  {
+   "name": "Handsnap: Mahjong Scorer",
+   "alternateName": "拍牌算分 Handsnap－麻將計分",
+   "url": "https://agentmesh.uk/handsnap/",
+   "appStore": "https://apps.apple.com/app/id6842900839",
+   "category": "Utilities",
+   "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
   },
   {
    "name": "Daikon: Period Tracker",
@@ -154,7 +170,7 @@
    "url": "https://agentmesh.uk/eaveglow/",
    "appStore": "https://apps.apple.com/app/id6841757882",
    "category": "Lifestyle",
-   "description": "Plan your holiday lights on a photo of your own house, then buy exactly what you need."
+   "description": "Plan your holiday lights on a photo of your own house, then buy just what you need."
   }
  ]
 }

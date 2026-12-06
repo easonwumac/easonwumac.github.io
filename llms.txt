@@ -65,6 +65,23 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Roomory: Plans de maison](https://agentmesh.uk/roomory/fr/)
 - [Deutsch: Roomory: Räume planen](https://agentmesh.uk/roomory/de/)
 
+## Tidypoint: Family Chore Chart / 家事幣 Tidypoint－家事分工
+- [Page](https://agentmesh.uk/tidypoint/en/)
+- [中文頁面](https://agentmesh.uk/tidypoint/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- [Support and FAQ](https://agentmesh.uk/tidypoint/support.html)
+- Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.
+- 家事幣告訴你家裡現在該做什麼、輪到誰做。打開、點勾勾，就完成了。
+- Q: Is there an app that splits chores fairly and rotates turns? A: Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.
+- Q: How do Tidypoint's coins work? A: Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.
+- Q: How does my family share Tidypoint? A: Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.
+- [简体中文: 家事币 Tidypoint－家务分工](https://agentmesh.uk/tidypoint/zh-Hans/)
+- [日本語: Tidypoint: 家事チャート](https://agentmesh.uk/tidypoint/ja/)
+- [한국어: Tidypoint: 가족 집안일 차트](https://agentmesh.uk/tidypoint/ko/)
+- [Español: Tidypoint: Tareas del Hogar](https://agentmesh.uk/tidypoint/es/)
+- [Français: Tidypoint: Tâches familiales](https://agentmesh.uk/tidypoint/fr/)
+- [Deutsch: Tidypoint: Familien-Putzplan](https://agentmesh.uk/tidypoint/de/)
+
 ## Shatterbox: Smash Your Photos / 碎碎平安 Shatterbox－紓壓砸東西
 - [Page](https://agentmesh.uk/shatterbox/en/)
 - [中文頁面](https://agentmesh.uk/shatterbox/)
@@ -115,6 +132,23 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
 - [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
 - [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
+
+## Handsnap: Mahjong Scorer / 拍牌算分 Handsnap－麻將計分
+- [Page](https://agentmesh.uk/handsnap/en/)
+- [中文頁面](https://agentmesh.uk/handsnap/)
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- [Support and FAQ](https://agentmesh.uk/handsnap/support.html)
+- Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays.
+- 拍牌算分幫你算麻將。把胡牌的手牌排好拍一張照，就能讀出每張牌，依你們牌桌的規則算出台數或番數。
+- Q: Is there an app that scores a mahjong hand from a photo? A: Handsnap reads the tiles from a photo of your laid-out winning hand and adds up the score under the rules your table plays. Tap a misread tile to fix it, or tap tiles in on a keyboard drawn like a real set.
+- Q: Which mahjong rules does Handsnap support? A: Taiwanese 16-tile (tai, flowers, dealer and streak), Japanese riichi (yaku, han, fu, dora and points), Hong Kong (fan with flowers and limit hands), Chinese Official MCR (8-point minimum with exclusions), Sichuan bloody battle (roots and fan doubling) and American (enter the value from your card and it settles the payments).
+- Q: Does Handsnap cost anything, and are my photos uploaded? A: It is free and unlimited, with no subscription; it shows ads, which a one-time purchase removes. Games stay on your device and photos are read on the device, never uploaded; a picture leaves only if you attach it to feedback you send.
+- [简体中文: 拍牌算分 Handsnap－麻将计分](https://agentmesh.uk/handsnap/zh-Hans/)
+- [日本語: Handsnap: 麻雀スコア計算](https://agentmesh.uk/handsnap/ja/)
+- [한국어: Handsnap: 마작 점수 계산기](https://agentmesh.uk/handsnap/ko/)
+- [Español: Handsnap: Contador de mahjong](https://agentmesh.uk/handsnap/es/)
+- [Français: Handsnap: Compteur Mahjong](https://agentmesh.uk/handsnap/fr/)
+- [Deutsch: Handsnap: Mahjong-Wertung](https://agentmesh.uk/handsnap/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
@@ -352,7 +386,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/eaveglow/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - [Support and FAQ](https://agentmesh.uk/eaveglow/support.html)
-- Plan your holiday lights on a photo of your own house, then buy exactly what you need.
+- Plan your holiday lights on a photo of your own house, then buy just what you need.
 - 在你家的照片上規劃節慶燈飾，再照清單買剛好的量。
 - Q: How do I work out how many Christmas lights to buy for my house? A: Photograph the front of your house in Eaveglow, set the scale by tapping both ends of the garage door or front door, then tap along rooflines, windows, railings and shrubs. The shopping list gives the feet of lights for every style with 10% extra for corners and slack, plus strands, bulbs and gutter clips. Lengths are estimated from the photo, so measure long runs with a tape before you buy.
 - Q: Can I see how the lights will look at night before hanging them? A: Yes. Night view shows your house lit at blue hour with twinkle, chase, fade and color-cycle effects; you can add falling snow or a late-night sky, or play a light show set to original music.

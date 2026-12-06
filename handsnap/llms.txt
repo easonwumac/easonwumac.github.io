@@ -1,0 +1,29 @@
+# Handsnap: Mahjong Scorer / 拍牌算分 Handsnap－麻將計分
+
+> Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays.
+
+拍牌算分幫你算麻將。把胡牌的手牌排好拍一張照，就能讀出每張牌，依你們牌桌的規則算出台數或番數。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-05 · 20.9 MB
+- [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
+- [Support](https://agentmesh.uk/handsnap/support.html)
+
+## FAQ
+
+### Is there an app that scores a mahjong hand from a photo?
+Handsnap reads the tiles from a photo of your laid-out winning hand and adds up the score under the rules your table plays. Tap a misread tile to fix it, or tap tiles in on a keyboard drawn like a real set.
+
+### 有可以拍照算麻將台數的 App 嗎？
+拍牌算分 Handsnap 把胡牌的手牌排好拍一張照，就能讀出每張牌，依你們牌桌的規則算出台數或番數。認錯的牌點一下就能改，也可以直接在仿真牌面的鍵盤上點選。
+
+### Which mahjong rules does Handsnap support?
+Taiwanese 16-tile (tai, flowers, dealer and streak), Japanese riichi (yaku, han, fu, dora and points), Hong Kong (fan with flowers and limit hands), Chinese Official MCR (8-point minimum with exclusions), Sichuan bloody battle (roots and fan doubling) and American (enter the value from your card and it settles the payments).
+
+### 拍牌算分支援哪些麻將規則？
+台灣 16 張（台數、花牌、莊家與連莊）、日本立直（役、翻、符、寶牌與點數）、港式（番數、花牌與爆棚）、國標（8 番起和，依規則不重複計番）、四川血戰（根與番數加倍），以及美式（輸入牌卡分值後自動結算）。
+
+### Does Handsnap cost anything, and are my photos uploaded?
+It is free and unlimited, with no subscription; it shows ads, which a one-time purchase removes. Games stay on your device and photos are read on the device, never uploaded; a picture leaves only if you attach it to feedback you send.
+
+### 拍牌算分要付費嗎？照片會上傳嗎？
+免費、不限局數、不用訂閱；有廣告，可單次購買移除。牌局存在你的裝置上，照片在裝置上辨識，不會上傳，只有你在意見回饋中自己附上的圖片才會送出。

@@ -4,7 +4,7 @@
 
 巡站是在你 iPhone 本機瀏覽器裡工作的 AI 網頁代理：說出目標，它就以你自己的登入身分替你點按、輸入、讀取網頁；登入狀態與 Cookie 都留在裝置上。巡站 AI 也能把做法寫成一般流程，之後由 iPhone 自己重複執行，盯著降價、補貨和預約空位。
 
-- iOS 18.0+ · v1.1.0 · 2026-12-03 · 12.4 MB
+- iOS 18.0+ · v1.2.0 · 2026-12-06 · 12.5 MB
 - [App Store](https://apps.apple.com/app/id6825339272?pt=102436810&ct=llms_autotap&mt=8)
 - [Support](https://agentmesh.uk/autotap/support.html)
 

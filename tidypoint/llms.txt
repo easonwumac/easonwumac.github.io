@@ -1,0 +1,29 @@
+# Tidypoint: Family Chore Chart / 家事幣 Tidypoint－家事分工
+
+> Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.
+
+家事幣告訴你家裡現在該做什麼、輪到誰做。打開、點勾勾，就完成了。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-05 · 18.7 MB
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- [Support](https://agentmesh.uk/tidypoint/support.html)
+
+## FAQ
+
+### Is there an app that splits chores fairly and rotates turns?
+Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.
+
+### 有可以分配家事、輪流做的 App 嗎？
+家事幣 Tidypoint 列出家裡現在該做的家事和輪到誰。公平模式把下一件交給最落後的人，也可以輪流、固定給某人，或誰有空誰做；輪到卻一直沒做，會自動轉給下一位。
+
+### How do Tidypoint's coins work?
+Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.
+
+### 家事幣怎麼運作？
+每件家事從家庭金庫領家事幣，可以兌換全家說好的獎勵，例如決定今晚吃什麼，花掉的幣回到金庫。沒人想做的家事可以競標，開價最低的人接手；頒獎台顯示誰賺得最多。
+
+### How does my family share Tidypoint?
+Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.
+
+### 家人怎麼一起用家事幣？
+用 QR code 或連結透過 iCloud 邀請家人，大家看到同一個家和家事幣，提醒只發給輪到的人。也支援小工具一鍵打勾、Siri 與捷徑、NFC 貼紙；在臺灣還能看新北、臺中、臺南、高雄的垃圾車即時位置。

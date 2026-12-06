@@ -5,9 +5,11 @@
   "Tuck: Warranty Tracker: Know when your warranties end and returns are due. Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.",
   "Inside: Phone Check: Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.",
   "Roomory: Floor Plans: From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D.",
+  "Tidypoint: Family Chore Chart: Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.",
   "Shatterbox: Smash Your Photos: Bad day? Take a photo of what's bugging you, then smash it.",
   "Stillreel: Film Still Camera: Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.",
   "PuzzSpot: Jigsaw Finder: Staring at the box lid with a piece in your hand? PuzzSpot looks for you.",
+  "Handsnap: Mahjong Scorer: Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: Star Guide: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -20,7 +22,7 @@
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
   "Splash Car: Rocket Garage: Your water-rocket car always launches at full power. Whether it finishes the track is down to your build.",
   "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.",
-  "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then buy exactly what you need."
+  "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then buy just what you need."
  ],
  "services": [
   {
@@ -42,6 +44,12 @@
    "description": "From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D."
   },
   {
+   "name": "Tidypoint: Family Chore Chart",
+   "category": "Lifestyle",
+   "url": "https://agentmesh.uk/tidypoint/",
+   "description": "Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done."
+  },
+  {
    "name": "Shatterbox: Smash Your Photos",
    "category": "Games",
    "url": "https://agentmesh.uk/shatterbox/",
@@ -58,6 +66,12 @@
    "category": "Utilities",
    "url": "https://agentmesh.uk/puzzspot/",
    "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+  },
+  {
+   "name": "Handsnap: Mahjong Scorer",
+   "category": "Utilities",
+   "url": "https://agentmesh.uk/handsnap/",
+   "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
   },
   {
    "name": "Daikon: Period Tracker",
@@ -135,7 +149,7 @@
    "name": "Eaveglow: Christmas Lights",
    "category": "Lifestyle",
    "url": "https://agentmesh.uk/eaveglow/",
-   "description": "Plan your holiday lights on a photo of your own house, then buy exactly what you need."
+   "description": "Plan your holiday lights on a photo of your own house, then buy just what you need."
   }
  ]
 }
