@@ -4,8 +4,23 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-06T01:30:05Z</updated>
+  <updated>2026-12-06T20:23:13Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.2</title><id>https://agentmesh.uk/prawnlight/#1.1.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-06T20:23:13Z</updated><summary>Minor improvements.
+
+細部改進。</summary></entry>
+  <entry><title>Daikon: Period Tracker 1.9.3</title><id>https://agentmesh.uk/daikon/#1.9.3</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-06T19:49:48Z</updated><summary>With the phone sideways, the calendar now scrolls when you swipe on the days.
+
+橫放手機時，現在可以直接在月曆上滑動捲動。</summary></entry>
+  <entry><title>Lockwater: Canal Puzzle 1.4.2</title><id>https://agentmesh.uk/lockwater/#1.4.2</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-12-06T19:49:32Z</updated><summary>Minor improvements.
+
+細部改進。</summary></entry>
+  <entry><title>Nightvane: Star Guide 1.4.2</title><id>https://agentmesh.uk/starplace/#1.4.2</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-12-06T19:48:53Z</updated><summary>Minor improvements.
+
+細部改進。</summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.10.0</title><id>https://agentmesh.uk/tuck/#3.10.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-06T15:57:25Z</updated><summary>Tuck Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
+
+Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
   <entry><title>Siteward: AI Web Agent 1.2.0</title><id>https://agentmesh.uk/autotap/#1.2.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-06T01:30:05Z</updated><summary>Siteward Plus now includes 2,000 AI steps a month. New AI step packs top you up when the month&#x27;s steps run out, and they never expire.
 
 Plus 方案每月含 2,000 AI 步數。新增 AI 步數包：每月步數用完可加購，而且不會過期。</summary></entry>
@@ -32,27 +47,12 @@ Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完�
   <entry><title>PuzzSpot: Jigsaw Finder 1.0.2</title><id>https://agentmesh.uk/puzzspot/#1.0.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-05T14:06:30Z</updated><summary>New: remove ads with a one-time purchase in Settings, plus a “Write a review” row and small fixes.
 
 新增：在設定一次購買即可移除廣告，另有「寫評價」與一些小修正。</summary></entry>
-  <entry><title>Tuck: Warranty Tracker 3.9.0</title><id>https://agentmesh.uk/tuck/#3.9.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-03T20:43:30Z</updated><summary>New: Ask Tuck. Tap the sparkle beside the search field and chat about your receipts, warranties and spending, like &quot;Which warranties end soon?&quot;. It finds items and drafts repair emails; reminders and folder moves happen only when you tap. AI now uses monthly points: 100 free, 4,500 with Pro, 7,500 with Max.
-
-新增「問收好」：點搜尋欄旁的星星按鈕，直接用聊天問收據、保固和花費，例如「哪些保固快到期？」。它會幫你找出項目、擬好維修信，提醒與搬移都要你點一下才會執行。AI 改為每月點數：免費 100 點，Pro 4,500 點，Max 7,500 點。</summary></entry>
   <entry><title>Hearscape: Sound Locator 1.4.0</title><id>https://agentmesh.uk/hearscape/#1.4.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-03T16:56:32Z</updated><summary>New: a dog barking log (number of spells and an hourly chart of minutes, in the PDF too), Find a beep at the top of Radar with a room-by-room check that helps find the chirping smoke alarm, and noise limits by time of day for Houston, San Diego, Seattle, Denver, Boston and Portland on Monitor.
 
 新功能：狗叫紀錄（統計段數，並逐小時畫出分鐘數，PDF 也有）；找嗶嗶聲移到雷達最上方，可逐房比較，幫你找出是哪顆煙霧偵測器在叫；監測頁新增美國城市噪音標準。</summary></entry>
   <entry><title>AutoCombo 2.1.6</title><id>https://agentmesh.uk/autocombo/#2.1.6</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-02T18:10:52Z</updated><summary>Bomb orbs: set a cell to Bomb and the route clears the bombs too. Group size with “Exactly this shape” now counts only groups of exactly that many, so 5 connected no longer meets “exactly 4”. Boards with a row of pale orbs at the edge now read at their full 7×6 or 6×5 size.
 
 支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
-  <entry><title>Daikon: Period Tracker 1.9.2</title><id>https://agentmesh.uk/daikon/#1.9.2</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-11-30T23:33:39Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
-
-設定新增「寫評價」，並修正一些小問題。</summary></entry>
-  <entry><title>Nightvane: Star Guide 1.4.1</title><id>https://agentmesh.uk/starplace/#1.4.1</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-11-30T23:23:17Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
-
-設定新增「寫評價」，並修正一些小問題。</summary></entry>
-  <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.1</title><id>https://agentmesh.uk/prawnlight/#1.1.1</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-11-30T19:13:32Z</updated><summary>Write a Review: in the shop, tap © at the top left of the sign to rate Prawnlight on the App Store. Purchases and Restore Purchases no longer go through twice while one is in progress.
-
-新增「寫評價」：在商店點招牌左上角的 ©，就能到 App Store 留下評價。購買與恢復購買進行中時不會重複送出。</summary></entry>
-  <entry><title>Lockwater: Canal Puzzle 1.4.1</title><id>https://agentmesh.uk/lockwater/#1.4.1</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-11-30T18:22:37Z</updated><summary>Write a Review in Settings takes you straight to the App Store; Restore Purchases is now in the shop.
-
-設定裡新增「寫評價」，可直接到 App Store 留下評價；恢復購買改在商店裡。</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.0</title><id>https://agentmesh.uk/autopgo/#1.0.0</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-11-27T13:11:59Z</updated><summary></summary></entry>
   <entry><title>Pow3 2.0.0</title><id>https://agentmesh.uk/pow3/#2.0.0</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-11-25T10:58:07Z</updated><summary>POW³ 2.0 is an all-new game.
 • Swap gems to dig down a mine, level by level
