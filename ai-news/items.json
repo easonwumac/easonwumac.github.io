@@ -761,5 +761,23 @@
   "source_title": "YouTube is demonetizing AI music",
   "date": "2026-12-07",
   "id": "2026-12-07-2"
+ },
+ {
+  "title": "OpenAI 首爾設快閃店體驗 AI 代理 Dots",
+  "what": "OpenAI 宣布將於 12 月 17 日至 20 日在首爾聖水洞開設首間 ChatGPT 快閃店「Dots Life Headquarters」，讓民眾親身體驗 AI 代理 Dots 在日常生活中的用途。Dots 可學習使用者的興趣與偏好，協助購物、安排行程、準備旅行與整理工作資料。",
+  "impact": "Dots 可在獲授權的應用程式或支援的網站上自行尋找並執行任務，重要事項需先取得使用者同意。ChatGPT Plus 用戶（月費 29,000 韓元）自 3 日起已可在韓國使用 Dots，訪客加入購物車後，最終訂購與付款仍需在各平台完成。",
+  "steps": [
+   "ChatGPT Plus 用戶可在韓國使用 Dots",
+   "Dots 會依使用者偏好協助購物與安排行程",
+   "重要事項執行前需先取得使用者同意",
+   "最終訂購與付款仍在各合作平台完成"
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet row of empty shopping carts beside a glowing abstract orb on a pale wooden floor, soft morning light",
+  "source": "biz.chosun.com",
+  "source_url": "https://biz.chosun.com/en/en-it/2026/12/07/4GIKKLIO4VFYLKWLRBXIBR42WE/",
+  "source_title": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ)",
+  "date": "2026-12-07",
+  "id": "2026-12-07-3"
  }
 ]
