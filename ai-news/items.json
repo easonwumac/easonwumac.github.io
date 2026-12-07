@@ -792,5 +792,54 @@
   "source_title": "Android 18強化背景記憶體管理，無鎖訊息佇列擴及所有應用程式",
   "date": "2026-12-07",
   "id": "2026-12-07-4"
+ },
+ {
+  "title": "OpenAI 推出主動式助理 dot 擴展至全球 Plus 用戶",
+  "what": "OpenAI 執行長奧特曼建議 ChatGPT Plus 用戶讓 AI 助理 dot 找省錢方法，認為省下的錢可能多於月費。dot 的方法包括取消沒在用的訂閱、找出符合資格的退款及談更低費率，OpenAI 近日並把 dot 擴展至全球 ChatGPT Plus 方案。",
+  "impact": "Plus 用戶可能會逐步獲得 dot 的開放，但須年滿 18 歲且身處可支援地區。dot 會先詢問用戶才採取重要行動，OpenAI 尚未公布實際省下的金額，議價功能的推出時間及適用國家也未交代。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a smartphone, a stack of folded receipts, and a small glowing desk lamp beside a potted plant.",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/08/dot-refunds-could-exceed-the-cost-of-a-plus-subscription/",
+  "source_title": "奧特曼：叫 dot 幫你省錢，省下的很可能比 ChatGPT Plus 月費還多",
+  "date": "2026-12-08",
+  "id": "2026-12-08-1"
+ },
+ {
+  "title": "Meta 個人 AI 代理 Muse 今起在歐盟上線",
+  "what": "Meta 的個人 AI 代理 Muse 今日起在歐盟上線。Muse 可協助規劃任務、整合各應用程式與網站，並持續執行目標。",
+  "impact": "Muse 免費使用，另提供付費訂閱方案以獲得更多用量。執行寄送郵件或購物等重要動作前，Muse 會先徵求使用者同意，使用者也可自行選擇可連接的服務與權限。",
+  "steps": [
+   "在 iOS 或 Android 裝置上下載 Muse",
+   "年滿 18 歲並位於歐盟地區即可使用",
+   "依需求選擇要連接的服務與權限",
+   "如需更多用量，可再選擇付費訂閱方案"
+  ],
+  "company": "Meta",
+  "scene": "A quiet desk with a smartphone, a folded paper map, and a small glowing sphere resting beside a potted plant",
+  "source": "Meta",
+  "source_url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+  "source_title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+  "date": "2026-12-08",
+  "id": "2026-12-08-2"
+ },
+ {
+  "title": "Google 與 Kaggle 推出免費 AI 評估課程",
+  "what": "Google 與 Kaggle 合辦免費的「5 天 AI 評估密集課程」，於 2027 年 1 月 25 日至 29 日舉行。課程由 Google 研究人員與工程師設計，並結合 Kaggle 公開基準測試的團隊經驗。",
+  "impact": "課程對已部署 AI 代理的開發者與 AI 工程師開放，目標是協助他們從隨興檢查轉向可重複的嚴謹評估。所學方法平台中立，可套用於任何模型、框架或技術堆疊。",
+  "steps": [
+   "透過 Google 官方網站註冊課程",
+   "於 2027 年 1 月 25 日至 29 日參加每日課程內容",
+   "每天閱讀白皮書、收聽伴隨的 Podcast",
+   "完成程式碼練習並參與真實 Kaggle 基準案例與直播"
+  ],
+  "company": "Google",
+  "scene": "A tidy desk with a notebook, pencil, a small glowing lamp, and neatly arranged wooden blocks on a bright table",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "source_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "date": "2026-12-08",
+  "id": "2026-12-08-3"
  }
 ]
