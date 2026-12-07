@@ -779,5 +779,18 @@
   "source_title": "OpenAI says it will open its first pop-up store in Seoul from December 17 to 20, offering hands-on experience of using ChatGPT's Dots agent in everyday life (Lee Jae-eun/CHOSUNBIZ)",
   "date": "2026-12-07",
   "id": "2026-12-07-3"
+ },
+ {
+  "title": "Android 18 第一個測試版釋出，強化記憶體管理",
+  "what": "Google 已釋出 Android 18 第一個測試版，並將逐步推動相關記憶體改進。系統將為沒有可見介面的背景服務行程設定記憶體用量門檻，超過時不會直接終止行程，而是回收閒置的檔案頁面並將私有頁面壓縮存入 zRAM。",
+  "impact": "相機、麥克風及通話等即時服務不受背景記憶體用量限制。部分應用程式的背景執行效率也將提升，並改用 Rust 實作的 PNG 處理功能以降低影像處理風險。",
+  "steps": [],
+  "company": "Google",
+  "scene": "Quiet smartphone resting on a wooden desk beside a calm glass of water in soft morning light",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181082",
+  "source_title": "Android 18強化背景記憶體管理，無鎖訊息佇列擴及所有應用程式",
+  "date": "2026-12-07",
+  "id": "2026-12-07-4"
  }
 ]
