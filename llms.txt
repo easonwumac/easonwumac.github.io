@@ -116,23 +116,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Stillreel : caméra de cinéma](https://agentmesh.uk/stillreel/fr/)
 - [Deutsch: Stillreel: Filmstill-Kamera](https://agentmesh.uk/stillreel/de/)
 
-## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
-- [Page](https://agentmesh.uk/puzzspot/en/)
-- [中文頁面](https://agentmesh.uk/puzzspot/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- [Support and FAQ](https://agentmesh.uk/puzzspot/support.html)
-- Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
-- 拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
-- Q: Can my phone help me find where a jigsaw piece goes? A: Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
-- Q: How do I sort out the edge pieces quickly? A: Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
-- Q: Does PuzzSpot upload my photos? A: No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
-- [简体中文: 拼哪里 PuzzSpot－拼图找位](https://agentmesh.uk/puzzspot/zh-Hans/)
-- [日本語: PuzzSpot：ジグソーパズル位置探し](https://agentmesh.uk/puzzspot/ja/)
-- [한국어: PuzzSpot: 직소 퍼즐 위치 찾기](https://agentmesh.uk/puzzspot/ko/)
-- [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
-- [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
-- [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
-
 ## Handsnap: Mahjong Scorer / 拍牌算分 Handsnap－麻將計分
 - [Page](https://agentmesh.uk/handsnap/en/)
 - [中文頁面](https://agentmesh.uk/handsnap/)
@@ -149,6 +132,23 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Handsnap: Contador de mahjong](https://agentmesh.uk/handsnap/es/)
 - [Français: Handsnap: Compteur Mahjong](https://agentmesh.uk/handsnap/fr/)
 - [Deutsch: Handsnap: Mahjong-Wertung](https://agentmesh.uk/handsnap/de/)
+
+## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
+- [Page](https://agentmesh.uk/puzzspot/en/)
+- [中文頁面](https://agentmesh.uk/puzzspot/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- [Support and FAQ](https://agentmesh.uk/puzzspot/support.html)
+- Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
+- 拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
+- Q: Can my phone help me find where a jigsaw piece goes? A: Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
+- Q: How do I sort out the edge pieces quickly? A: Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
+- Q: Does PuzzSpot upload my photos? A: No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
+- [简体中文: 拼哪里 PuzzSpot－拼图找位](https://agentmesh.uk/puzzspot/zh-Hans/)
+- [日本語: PuzzSpot：ジグソーパズル位置探し](https://agentmesh.uk/puzzspot/ja/)
+- [한국어: PuzzSpot: 직소 퍼즐 위치 찾기](https://agentmesh.uk/puzzspot/ko/)
+- [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
+- [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
+- [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)

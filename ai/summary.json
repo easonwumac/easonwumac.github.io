@@ -53,20 +53,20 @@
    "description": "Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom."
   },
   {
-   "name": "PuzzSpot: Jigsaw Finder",
-   "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
-   "url": "https://agentmesh.uk/puzzspot/",
-   "appStore": "https://apps.apple.com/app/id6837792655",
-   "category": "Utilities",
-   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
-  },
-  {
    "name": "Handsnap: Mahjong Scorer",
    "alternateName": "拍牌算分 Handsnap－麻將計分",
    "url": "https://agentmesh.uk/handsnap/",
    "appStore": "https://apps.apple.com/app/id6842900839",
    "category": "Utilities",
    "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
+  },
+  {
+   "name": "PuzzSpot: Jigsaw Finder",
+   "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
+   "url": "https://agentmesh.uk/puzzspot/",
+   "appStore": "https://apps.apple.com/app/id6837792655",
+   "category": "Utilities",
+   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
   },
   {
    "name": "Daikon: Period Tracker",

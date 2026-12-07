@@ -169,24 +169,6 @@
    "url": "https://agentmesh.uk/stillreel/en/"
   },
   {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Can my phone help me find where a jigsaw piece goes?",
-   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "How do I sort out the edge pieces quickly?",
-   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Does PuzzSpot upload my photos?",
-   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
    "app": "Handsnap: Mahjong Scorer",
    "question": "Is there an app that scores a mahjong hand from a photo?",
    "answer": "Handsnap reads the tiles from a photo of your laid-out winning hand and adds up the score under the rules your table plays. Tap a misread tile to fix it, or tap tiles in on a keyboard drawn like a real set.",
@@ -203,6 +185,24 @@
    "question": "Does Handsnap cost anything, and are my photos uploaded?",
    "answer": "It is free and unlimited, with no subscription; it shows ads, which a one-time purchase removes. Games stay on your device and photos are read on the device, never uploaded; a picture leaves only if you attach it to feedback you send.",
    "url": "https://agentmesh.uk/handsnap/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Can my phone help me find where a jigsaw piece goes?",
+   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "How do I sort out the edge pieces quickly?",
+   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Does PuzzSpot upload my photos?",
+   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
   },
   {
    "app": "Daikon: Period Tracker",

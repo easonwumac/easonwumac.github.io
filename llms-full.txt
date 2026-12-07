@@ -348,54 +348,6 @@
 - Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
 - Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
 
-### 拼哪里 PuzzSpot－拼图找位 (简体中文)
-- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
-- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
-- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
-- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
-
-### PuzzSpot：ジグソーパズル位置探し (日本語)
-- [Page](https://agentmesh.uk/puzzspot/ja/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
-- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
-- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
-- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
-
-### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
-- [Page](https://agentmesh.uk/puzzspot/ko/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
-- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
-- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
-- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
-
-### PuzzSpot: encuentra la pieza (Español)
-- [Page](https://agentmesh.uk/puzzspot/es/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
-- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
-- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
-- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
-
-### PuzzSpot : trouver sa place (Français)
-- [Page](https://agentmesh.uk/puzzspot/fr/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
-- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
-- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
-- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
-
-### PuzzSpot: Puzzleteile finden (Deutsch)
-- [Page](https://agentmesh.uk/puzzspot/de/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
-- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
-- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
-- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
-
 ### 拍牌算分 Handsnap－麻将计分 (简体中文)
 - [Page](https://agentmesh.uk/handsnap/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
@@ -443,6 +395,54 @@
 - Q: Gibt es eine App, die eine Mahjong-Hand anhand eines Fotos auswertet? A: Handsnap liest die Steine von einem Foto deiner ausgelegten Gewinnhand und berechnet die Wertung nach den Regeln, die an deinem Tisch gespielt werden. Einen falsch erkannten Stein tippst du einfach an, um ihn zu korrigieren, oder du wählst Steine direkt auf einer Tastatur, die wie ein echtes Set aussieht.
 - Q: Welche Mahjong-Regeln unterstützt Handsnap? A: Taiwanesische 16-Steine-Regeln (Tai, Blumen, Dealer und Serie), japanische Riichi-Regeln (Yaku, Han, Fu, Dora und Punkte), Hongkong-Regeln (Fan mit Blumen und Limit-Hände), Chinesisch offiziell (MCR) mit einem Mindestwert von 8 Punkten und angewendeten Ausschlüssen, Sichuan Blutschlacht (Wurzeln und Verdopplung durch Fan) sowie amerikanische Regeln (gib den Wert von deiner Karte ein, und Handsnap rechnet die Zahlungen aus).
 - Q: Kostet Handsnap etwas, und werden meine Fotos hochgeladen? A: Die App ist kostenlos und unbegrenzt, ohne Abo; sie zeigt Werbung, die sich mit einem einmaligen Kauf entfernen lässt. Deine Partien bleiben auf deinem Gerät, und die Fotos werden auf dem Gerät ausgewertet und nicht hochgeladen. Ein Bild verlässt das Gerät nur, wenn du es an dein Feedback anhängst und es absendest.
+
+### 拼哪里 PuzzSpot－拼图找位 (简体中文)
+- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
+- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
+- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
+- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
+
+### PuzzSpot：ジグソーパズル位置探し (日本語)
+- [Page](https://agentmesh.uk/puzzspot/ja/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
+- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
+- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
+- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
+
+### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
+- [Page](https://agentmesh.uk/puzzspot/ko/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
+- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
+- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
+- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
+
+### PuzzSpot: encuentra la pieza (Español)
+- [Page](https://agentmesh.uk/puzzspot/es/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
+- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
+- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
+- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
+
+### PuzzSpot : trouver sa place (Français)
+- [Page](https://agentmesh.uk/puzzspot/fr/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
+- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
+- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
+- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
+
+### PuzzSpot: Puzzleteile finden (Deutsch)
+- [Page](https://agentmesh.uk/puzzspot/de/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
+- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
+- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
+- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)

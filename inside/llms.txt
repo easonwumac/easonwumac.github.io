@@ -4,7 +4,7 @@
 
 螢幕壞點、殘影、觸控、喇叭一步步檢查，接上充電器就知道充電快慢；從功能、硬體、電池到效能，一次全面檢查。
 
-- iOS 18.0+ · v1.26.0 · 2026-12-05 · 32.2 MB
+- iOS 18.0+ · v1.26.1 · 2026-12-07 · 32.2 MB
 - [App Store](https://apps.apple.com/app/id6816782363?pt=102436810&ct=llms_inside&mt=8)
 - [Support](https://agentmesh.uk/inside/support.html)
 

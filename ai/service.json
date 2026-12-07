@@ -8,8 +8,8 @@
   "Tidypoint: Family Chore Chart: Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.",
   "Shatterbox: Smash Your Photos: Bad day? Take a photo of what's bugging you, then smash it.",
   "Stillreel: Film Still Camera: Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.",
-  "PuzzSpot: Jigsaw Finder: Staring at the box lid with a piece in your hand? PuzzSpot looks for you.",
   "Handsnap: Mahjong Scorer: Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays.",
+  "PuzzSpot: Jigsaw Finder: Staring at the box lid with a piece in your hand? PuzzSpot looks for you.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: Star Guide: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -62,16 +62,16 @@
    "description": "Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom."
   },
   {
-   "name": "PuzzSpot: Jigsaw Finder",
-   "category": "Utilities",
-   "url": "https://agentmesh.uk/puzzspot/",
-   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
-  },
-  {
    "name": "Handsnap: Mahjong Scorer",
    "category": "Utilities",
    "url": "https://agentmesh.uk/handsnap/",
    "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
+  },
+  {
+   "name": "PuzzSpot: Jigsaw Finder",
+   "category": "Utilities",
+   "url": "https://agentmesh.uk/puzzspot/",
+   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
   },
   {
    "name": "Daikon: Period Tracker",
