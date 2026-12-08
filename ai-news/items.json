@@ -871,5 +871,18 @@
   "source_title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
   "date": "2026-12-08",
   "id": "2026-12-08-5"
+ },
+ {
+  "title": "OpenAI 與 Anthropic 發現部分密碼學弱點",
+  "what": "OpenAI 和 Anthropic 在聯合聲明中表示，兩家公司在測試未發布模型時，各自發現了部分保護網路安全的密碼學存在弱點。這些弱點存在於密碼學的底層數學原理中，並非新近產生，兩家公司已立即向美國政府通報。",
+  "impact": "兩家公司表示這些弱點目前不構成對大眾的立即威脅，且不影響 NIST 的後量子密碼標準。OpenAI 和 Anthropic 已將遷移至後量子密碼學的時程提前至 2027 年上半年。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet row of closed padlocks on a stone table beside a glowing blue glass cube, soft morning light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "source_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "date": "2026-12-08",
+  "id": "2026-12-08-6"
  }
 ]
