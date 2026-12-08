@@ -884,5 +884,31 @@
   "source_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
   "date": "2026-12-08",
   "id": "2026-12-08-6"
+ },
+ {
+  "title": "Google 推出圖像生成模型 Nano Banana 3",
+  "what": "Google 發表新的圖像生成模型 Nano Banana 3，今天起在全球推出。新模型可建立自訂風格並套用到圖片上，也能編輯單一物件的顏色，例如以色碼更改。",
+  "impact": "一般使用者可在 Gemini 應用程式、Google 搜尋、Antigravity 及 Gemini Notebook 中使用，並能調整不同圖片長寬比、更改文字字體及將背景設為透明。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A row of colorful paint tubes and a blank canvas on a wooden table beside a sunlit window.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+  "source_title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+  "date": "2026-12-09",
+  "id": "2026-12-09-1"
+ },
+ {
+  "title": "Canva 推出 AI 代理 Cora 跨平台設計",
+  "what": "Canva 推出新 AI 代理 Cora，可跨整個平台進行設計，並取代先前的 AI 助理。Cora 能處理多步驟指令，也能在使用者離開電腦時於背景持續作業，可生成簡報、文件、試算表、網站、社群貼文與影片等多種格式。",
+  "impact": "Cora 目前於美國、加拿大、英國、澳洲及紐西蘭向免費與付費用戶推出，之後將逐步擴大範圍。使用者可用提示詞調整成果，或直接帶入 Canva 編輯器手動修改。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet desk with a stack of colored paper cards, a small potted plant, and a row of abstract geometric blocks in soft light.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+  "source_title": "Canva’s new AI agent can design across its entire platform",
+  "date": "2026-12-09",
+  "id": "2026-12-09-2"
  }
 ]
