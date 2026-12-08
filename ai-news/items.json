@@ -841,5 +841,35 @@
   "source_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
   "date": "2026-12-08",
   "id": "2026-12-08-3"
+ },
+ {
+  "title": "OpenAI 微軟 Nvidia 與 Notion 推動 AI 情境資訊互通",
+  "what": "OpenAI、微軟、Nvidia 與 Notion 於 12 月 7 日共同發表「情境資訊互通」倡議，目標是讓使用者能在不同 AI 代理人之間共享知識庫、文件、指令與技能。四家公司承諾擴充既有互通標準，並共同制定新的情境資訊標準。",
+  "impact": "使用者累積在單一 AI 平臺的工作習慣與偏好，較不容易因更換平臺而流失。企業工程團隊可沿用既有專案指令與開發規範，更換程式開發代理人時不必重來。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "Several interlocking glass cubes connected by thin golden threads on a clean white table, soft morning light",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181098",
+  "source_title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
+  "date": "2026-12-08",
+  "id": "2026-12-08-4"
+ },
+ {
+  "title": "Cohere 推出語音辨識模型 Transcribe 2",
+  "what": "Cohere 發布語音辨識模型 Transcribe 2 及輕量版 Transcribe 2 Nano，據稱是目前最準確的開放權重語音辨識模型。兩款模型皆採 Apache 2.0 授權，權重已置於 Hugging Face 供下載。新版新增詞級時間戳記、自動語言偵測，以及逐字稿與精簡稿兩種模式。",
+  "impact": "一般使用者可在 Hugging Face Space 上以自己的音訊試用。Transcribe 2 Nano 僅有 4.5 億參數，適合部署於邊緣裝置。",
+  "steps": [
+   "前往 Hugging Face Space",
+   "上傳自己的音訊檔案",
+   "等待系統產生逐字稿"
+  ],
+  "company": "其他",
+  "scene": "A small desk with a closed notebook, a pair of headphones, and a glowing abstract sound wave shape on a plain background",
+  "source": "cohere.com",
+  "source_url": "https://cohere.com/blog/transcribe-2",
+  "source_title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+  "date": "2026-12-08",
+  "id": "2026-12-08-5"
  }
 ]
