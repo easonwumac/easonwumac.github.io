@@ -252,6 +252,150 @@
 - Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
 - Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
 
+### 透墙 Wallglass－墙内探测 (简体中文)
+- [Page](https://agentmesh.uk/wallglass/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
+- Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
+- Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
+- Q: 透墙要付费吗？ A: 每天 3 次免费扫描，自愿看一则短广告可再多一次（每天最多 3 次）。透墙 Pro 无限次扫描并移除广告，每月 US$2.99 或每年 US$19.99。不用注册，扫描数据只保存在你的设备上。
+
+### Wallglass: 壁の中スキャナー (日本語)
+- [Page](https://agentmesh.uk/wallglass/ja/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
+- Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
+- Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
+- Q: Wallglassは有料ですか？ A: 1日3回まで無料でスキャンできます。短い広告を見ることを選べば、さらに1回増やせます（1日最大3回）。Wallglass Proなら、スキャンが無制限になり広告も非表示になります：月額US$2.99、または年額US$19.99。アカウント登録は不要で、スキャンデータは端末内にのみ保存されます。
+
+### Wallglass: 벽 속 스캐너 (한국어)
+- [Page](https://agentmesh.uk/wallglass/ko/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
+- Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
+- Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
+- Q: Wallglass는 무료인가요? A: 하루 3회 무료 스캔이 가능하며, 짧은 광고를 자발적으로 보면 한 번씩 추가되어 하루 최대 3회까지 가능합니다. Wallglass Pro는 무제한 스캔과 광고 제거를 제공하며, 월 US$2.99 또는 연 US$19.99입니다. 계정 등록은 필요 없고, 스캔 데이터는 기기에만 저장됩니다.
+
+### Wallglass: Detector de muros (Español)
+- [Page](https://agentmesh.uk/wallglass/es/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
+- Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
+- Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
+- Q: ¿Wallglass tiene costo? A: Tienes 3 escaneos gratis al día, y puedes obtener uno más por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro ofrece escaneos ilimitados y elimina los anuncios por US$2.99 al mes o US$19.99 al año. No necesitas cuenta, y tus escaneos se quedan en tu dispositivo.
+
+### Wallglass: Scanner mural (Français)
+- [Page](https://agentmesh.uk/wallglass/fr/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
+- Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
+- Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
+- Q: Wallglass est-il payant? A: Vous disposez de 3 balayages gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro offre des balayages illimités et supprime les publicités, au prix de 2,99 US$ par mois ou de 19,99 US$ par année. Aucun compte n'est nécessaire, et vos balayages restent sur votre appareil.
+
+### Wallglass: Wandscanner (Deutsch)
+- [Page](https://agentmesh.uk/wallglass/de/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
+- Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
+- Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
+- Q: Kostet Wallglass etwas? A: Du erhältst 3 kostenlose Scans pro Tag, und für jede kurze Werbung, die du dir freiwillig ansiehst, einen weiteren (maximal 3 pro Tag). Wallglass Pro bietet unbegrenzte Scans und entfernt Werbung für US$2.99 pro Monat oder US$19.99 pro Jahr. Ein Konto ist nicht nötig; deine Scans bleiben auf deinem Gerät.
+
+### 展页 Unfoldling－立体书解谜 (简体中文)
+- [Page](https://agentmesh.uk/unfoldling/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- 展页是一款在古董立体书里进行的解谜游戏。每一页都是一个纸做的小世界：戴红帽的女孩、一把金钥匙，还有由彩色纸拉片操纵的吊桥、梯子、高塔、木筏、升降台、转盘、栅门和笼子。
+- Q: 《展页 Unfoldling》是什么样的游戏？ A: 这是一款在古董立体书里进行的解谜游戏。拉动彩色纸拉片，同颜色的吊桥、梯子、木筏等机关会一起转动；每拉一次，戴红帽的女孩就朝金钥匙走到能走的最远处。想清楚拉片的顺序，帮她拿到钥匙。共 10 章 100 页。
+- Q: 《展页 Unfoldling》卡关了怎么办？ A: 可以一步一步往回退，也可以点击提示，它会告诉你下一步该拉哪一条。一开始有 3 次提示，自愿观看一段视频可再获得 3 次，也能购买 10 次或 40 次的提示包。每个机关都标有拉片的颜色和形状，淡影会预览它转到哪里、女孩会站到哪里。
+- Q: 《展页 Unfoldling》要付费吗？有广告吗？ A: 免费游玩。广告只出现在换页之间和关卡列表中，解谜时不会出现；一次性购买即可移除广告。只有失败才会消耗一颗爱心，爱心每小时恢复一颗，最多 24 颗。
+
+### Unfoldling: 飛び出す絵本パズル (日本語)
+- [Page](https://agentmesh.uk/unfoldling/ja/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- Unfoldlingは、アンティークの飛び出す絵本の中で遊ぶパズルゲームです。どのページも紙でできた小さな世界。赤ずきんの女の子、金色の鍵、そして色つきの引き紙で動く跳ね橋、はしご、塔、いかだ、昇降台、回転盤、門、檻があります。
+- Q: Unfoldlingはどんなゲームですか？ A: アンティークの飛び出す絵本の中で遊ぶパズルゲームです。色つきの引き紙を引くと、同じ色の跳ね橋、はしご、いかだなどのしかけが動きます。引くたびに、赤ずきんの女の子は金色の鍵に向かって行けるところまで歩きます。引く順番を考えて、女の子を鍵まで連れていきましょう。全10章・100ページです。
+- Q: パズルで行き詰まったらどうすればいいですか？ A: 一手ずつ前に戻ることもできますし、ヒントボタンを押せば次に引くべきタブを教えてくれます。ヒントは最初に3回使えます。任意の動画を見ると3回追加でき、10回・40回のパックも購入できます。どのしかけにもタブと同じ色と形の印が付いており、淡い影で動く先と女の子が立つ場所があらかじめ表示されます。
+- Q: Unfoldlingは無料ですか？広告はありますか？ A: 無料で遊べます。広告はページの合間とページ一覧にだけ表示され、パズルを解いている最中には表示されません。1回の購入で広告を非表示にできます。ハートは失敗したときだけ1つ減り、1時間に1つ回復し、最大24までです。
+
+### Unfoldling: 동화책 퍼즐 (한국어)
+- [Page](https://agentmesh.uk/unfoldling/ko/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- Unfoldling은 오래된 팝업북 속에서 펼쳐지는 퍼즐 게임입니다. 페이지마다 종이로 만든 작은 세상이 있습니다. 빨간 두건을 쓴 소녀, 황금 열쇠, 그리고 색깔 종이 탭으로 움직이는 도개교, 사다리, 탑, 뗏목, 승강대, 회전판, 문, 철창이 기다립니다.
+- Q: Unfoldling은 어떤 종류의 게임인가요? A: 오래된 팝업북 안에서 즐기는 퍼즐 게임입니다. 색깔 종이 탭을 당기면 같은 색의 도개교, 사다리, 뗏목 같은 장치가 함께 움직이고, 당길 때마다 빨간 두건을 쓴 소녀가 황금 열쇠를 향해 갈 수 있는 곳까지 걸어갑니다. 소녀가 열쇠에 닿도록 당기는 순서를 생각해 보세요. 총 10개 챕터, 100페이지로 구성되어 있습니다.
+- Q: Unfoldling에서 막혔을 때는 어떻게 하나요? A: 한 번에 한 번씩 뒤로 되돌아갈 수 있고, 힌트 버튼을 누르면 다음에 당길 탭을 알려 줍니다. 처음에는 힌트 3개가 주어지며, 원하면 영상을 보고 3개를 더 받을 수 있고, 10개 또는 40개 묶음으로 구매할 수도 있습니다. 각 장치에는 탭의 색과 모양이 표시되어 있고, 옅은 미리보기로 장치가 움직일 위치와 소녀가 서게 될 위치를 확인할 수 있습니다.
+- Q: Unfoldling은 무료인가요? 광고가 있나요? A: 무료로 즐길 수 있습니다. 광고는 페이지 사이와 페이지 목록에서만 나오며, 퍼즐을 푸는 동안에는 나오지 않습니다. 한 번 구매하면 광고를 없앨 수 있습니다. 하트는 실패했을 때만 1개가 사용되며, 1시간에 1개씩 회복되어 최대 24개까지 채워집니다.
+
+### Unfoldling: Libro de acertijos (Español)
+- [Page](https://agentmesh.uk/unfoldling/es/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- Unfoldling es un juego de rompecabezas dentro de un antiguo libro desplegable. Cada página es un pequeño mundo de papel: una niña con caperuza roja, una llave dorada y puentes levadizos, escaleras, torres, balsas, elevadores, ruedas giratorias, rejas y jaulas que se mueven con pestañas de papel de colores.
+- Q: ¿Qué tipo de juego es Unfoldling? A: Un juego de rompecabezas dentro de un antiguo libro desplegable. Jala una pestaña de papel de color y todos los puentes levadizos, escaleras o balsas de ese color se mueven; después de cada jalón, la niña de caperuza roja camina hacia la llave dorada tanto como le es posible. Descubre en qué orden jalar las pestañas para llevarla hasta la llave, a lo largo de 100 páginas en 10 capítulos.
+- Q: ¿Qué hago si me atoro en Unfoldling? A: Puedes retroceder un jalón a la vez, o tocar el botón de pista para ver la siguiente pestaña que debes jalar. Empiezas con tres pistas, un video opcional te da tres más, y también se venden paquetes de 10 o 40. Cada pieza lleva el color y la forma de su pestaña, y las vistas previas tenues muestran hacia dónde girará y dónde terminará la niña.
+- Q: ¿Unfoldling es gratis? ¿Tiene anuncios? A: Es gratis para jugar. Los anuncios aparecen solo entre páginas y en la lista de páginas, nunca mientras resuelves; una compra única los elimina. Solo un intento fallido gasta un corazón, y los corazones se recuperan a razón de uno por hora, hasta 24.
+
+### Unfoldling : Livre d'énigmes (Français)
+- [Page](https://agentmesh.uk/unfoldling/fr/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- Unfoldling est un jeu de réflexion qui se déroule dans un livre pop-up ancien. Chaque page est un petit monde de papier : une fillette au chaperon rouge, une clé d'or, et des ponts-levis, échelles, tours, radeaux, monte-charges, roues tournantes, herses et cages actionnés par des languettes de papier colorées.
+- Q: Quel genre de jeu est Unfoldling ? A: Un jeu de casse-tête dans un livre pop-up ancien. Tirez une languette de papier colorée et chaque pont-levis, échelle ou radeau de cette couleur pivote; après chaque coup, la fillette au chaperon rouge avance vers la clé d'or aussi loin qu'elle le peut. Trouvez l'ordre des tirages pour la mener jusqu'à la clé, à travers 100 pages réparties en 10 chapitres.
+- Q: Que faire si je suis bloqué dans Unfoldling ? A: Revenez en arrière un tirage à la fois, ou appuyez sur le bouton d'indice pour voir la prochaine languette à tirer. Vous commencez avec trois indices, une vidéo facultative en donne trois de plus, et des lots de 10 ou 40 sont en vente. Chaque pièce porte la couleur et la forme de sa languette, et des aperçus pâles montrent où elle pivotera et où la fillette arrivera.
+- Q: Unfoldling est-il gratuit? Y a-t-il des publicités? A: Il est gratuit à jouer. Les publicités n'apparaissent qu'entre les pages et sur la liste des pages, jamais pendant que vous résolvez une énigme; un achat unique les supprime. Seul un essai raté coûte un cœur, et les cœurs reviennent un par heure, jusqu'à 24.
+
+### Unfoldling: Bilderbuch-Rätsel (Deutsch)
+- [Page](https://agentmesh.uk/unfoldling/de/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- Unfoldling ist ein Rätselspiel in einem alten Pop-up-Buch. Jede Seite ist eine kleine Welt aus Papier: ein Mädchen mit roter Kappe, ein goldener Schlüssel und Zugbrücken, Leitern, Türme, Flöße, Aufzüge, Drehräder, Tore und Käfige, die von farbigen Papierlaschen bewegt werden.
+- Q: Was für ein Spiel ist Unfoldling? A: Ein Rätselspiel in einem antiken Pop-up-Buch. Ziehe an einer farbigen Papierlasche, und jede Zugbrücke, Leiter oder jedes Floß dieser Farbe schwenkt; nach jedem Zug läuft das Mädchen mit der roten Kappe so weit wie möglich auf den goldenen Schlüssel zu. Finde die richtige Reihenfolge der Züge, um sie zum Schlüssel zu bringen – über 100 Seiten in 10 Kapiteln.
+- Q: Was mache ich, wenn ich in Unfoldling festhänge? A: Du kannst Schritt für Schritt einen Zug zurücknehmen oder die Tipp-Taste drücken, die dir die nächste Lasche zeigt. Zu Beginn hast du drei Tipps, ein optionales Video bringt drei weitere, und Pakete mit 10 oder 40 Tipps sind erhältlich. Jedes Teil trägt die Farbe und Form seiner Lasche, und blasse Vorschauen zeigen, wohin es schwenkt und wo das Mädchen landet.
+- Q: Ist Unfoldling kostenlos? Gibt es Werbung? A: Das Spiel ist kostenlos spielbar. Werbung erscheint nur zwischen den Seiten und in der Seitenliste, nie während du löst; ein einmaliger Kauf entfernt sie. Nur ein gescheiterter Versuch kostet ein Herz, und Herzen kommen stündlich eins zurück, bis zu 24.
+
+### 拼哪里 PuzzSpot－拼图找位 (简体中文)
+- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
+- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
+- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
+- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
+
+### PuzzSpot：ジグソーパズル位置探し (日本語)
+- [Page](https://agentmesh.uk/puzzspot/ja/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
+- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
+- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
+- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
+
+### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
+- [Page](https://agentmesh.uk/puzzspot/ko/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
+- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
+- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
+- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
+
+### PuzzSpot: encuentra la pieza (Español)
+- [Page](https://agentmesh.uk/puzzspot/es/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
+- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
+- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
+- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
+
+### PuzzSpot : trouver sa place (Français)
+- [Page](https://agentmesh.uk/puzzspot/fr/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
+- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
+- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
+- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
+
+### PuzzSpot: Puzzleteile finden (Deutsch)
+- [Page](https://agentmesh.uk/puzzspot/de/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
+- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
+- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
+- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
+
 ### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
@@ -396,53 +540,106 @@
 - Q: Welche Mahjong-Regeln unterstützt Handsnap? A: Taiwanesische 16-Steine-Regeln (Tai, Blumen, Dealer und Serie), japanische Riichi-Regeln (Yaku, Han, Fu, Dora und Punkte), Hongkong-Regeln (Fan mit Blumen und Limit-Hände), Chinesisch offiziell (MCR) mit einem Mindestwert von 8 Punkten und angewendeten Ausschlüssen, Sichuan Blutschlacht (Wurzeln und Verdopplung durch Fan) sowie amerikanische Regeln (gib den Wert von deiner Karte ein, und Handsnap rechnet die Zahlungen aus).
 - Q: Kostet Handsnap etwas, und werden meine Fotos hochgeladen? A: Die App ist kostenlos und unbegrenzt, ohne Abo; sie zeigt Werbung, die sich mit einem einmaligen Kauf entfernen lässt. Deine Partien bleiben auf deinem Gerät, und die Fotos werden auf dem Gerät ausgewertet und nicht hochgeladen. Ein Bild verlässt das Gerät nur, wenn du es an dein Feedback anhängst und es absendest.
 
-### 拼哪里 PuzzSpot－拼图找位 (简体中文)
-- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
-- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
-- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
-- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
+### 针记 Needlemark－十字绣进度 (简体中文)
+- [Page](https://agentmesh.uk/needlemark/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- 在 iPhone 和 iPad 上照着 PDF 十字绣图纸绣，一次一针。
+- Q: 有没有可以标记十字绣进度的 App？ A: 针记 Needlemark 会打开绣图软件保存的 PDF 图纸，读出格线、符号与图例，点格子或整块填色就能标记已绣的针，显示整幅与每种绣线的进度。
+- Q: 扫描的图纸可以用吗？ A: 不行。针记只读取绣图软件保存的矢量 PDF；扫描或拍照的图纸无法读出符号，App 会直接说明。
+- Q: 针记要付费吗？ A: 第一份图纸免费，之后一次购买即可加入无限份图纸；没有订阅，也没有广告。
+- Q: 我的图纸会上传吗？ A: 不会。图纸与标记进度都保存在你的设备上，不需要账号；只有你在设置里选择发送意见反馈时，才会传送你填写的内容。
 
-### PuzzSpot：ジグソーパズル位置探し (日本語)
-- [Page](https://agentmesh.uk/puzzspot/ja/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
-- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
-- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
-- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
+### Needlemark: クロスステッチ (日本語)
+- [Page](https://agentmesh.uk/needlemark/ja/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- iPhone と iPad で、PDF のクロスステッチ図案を見ながらひと目ずつ刺せます。
+- Q: 十字刺繍の進捗をマークできるアプリはありますか？ A: 針記 Needlemark は、図案作成ソフトで保存された PDF の図案を開き、マス目・記号・凡例を読み取ります。マスをタップするか領域を塗りつぶして刺し終えた針をマークでき、図案全体と糸ごとの進捗を表示します。
+- Q: スキャンした図案でも使えますか？ A: いいえ。針記 Needlemark は図案作成ソフトで保存されたベクター形式の PDF のみ読み込めます。スキャンや写真の図案では記号を読み取れないため、アプリでその旨をお知らせします。
+- Q: 針記 Needlemark は有料ですか？ A: 最初の図案は無料です。1回の購入で図案数の制限がなくなります。サブスクリプションはなく、広告もありません。
+- Q: 図案はどこかにアップロードされますか？ A: いいえ。図案と進捗状況はお使いのデバイス内に保存され、アカウントも不要です。設定から意見を送信した場合にのみ、入力した内容が送信されます。
 
-### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
-- [Page](https://agentmesh.uk/puzzspot/ko/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
-- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
-- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
-- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
+### Needlemark: 십자수 도안 (한국어)
+- [Page](https://agentmesh.uk/needlemark/ko/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- iPhone과 iPad에서 PDF 십자수 도안을 보며 한 땀씩 수놓으십시오.
+- Q: 십자수 진행 상황을 표시할 수 있는 앱이 있나요? A: Needlemark는 도안 프로그램에서 저장한 PDF 도안을 열어 격자, 기호, 범례를 읽고, 칸을 탭하거나 영역을 채워 수놓은 땀을 표시할 수 있게 해 줍니다. 전체 도안과 실별 진행률을 확인할 수 있습니다.
+- Q: 스캔한 도안도 사용할 수 있나요? A: 아니요. Needlemark는 도안 프로그램에서 저장한 벡터 PDF만 읽을 수 있습니다. 스캔하거나 사진으로 찍은 도안은 기호를 읽을 수 없으며, 앱에서 그 사실을 알려 드립니다.
+- Q: Needlemark는 유료인가요? A: 첫 도안은 무료입니다. 한 번 결제하면 도안 수 제한이 해제되며, 구독이나 광고는 없습니다.
+- Q: 제 도안이 어딘가에 업로드되나요? A: 아니요. 도안과 진행 상황은 기기에만 저장되며 계정도 필요하지 않습니다. 설정에서 피드백을 직접 보내는 경우에만 입력하신 내용이 전송됩니다.
 
-### PuzzSpot: encuentra la pieza (Español)
-- [Page](https://agentmesh.uk/puzzspot/es/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
-- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
-- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
-- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
+### Needlemark: Punto de cruz (Español)
+- [Page](https://agentmesh.uk/needlemark/es/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- Borda desde tus patrones de punto de cruz en PDF en el iPhone y el iPad, puntada a puntada.
+- Q: ¿Hay alguna app para llevar el registro del progreso de un bordado en punto de cruz? A: Needlemark abre los PDF de patrones guardados por programas de diseño, lee la cuadrícula, los símbolos y la leyenda, y te permite marcar puntadas tocando o rellenando una zona, con el progreso del diseño completo y de cada hilo.
+- Q: ¿Funciona con patrones escaneados? A: No. Needlemark solo lee PDF vectoriales guardados por programas de diseño; los patrones escaneados o fotografiados no pueden leerse y la app te lo indica.
+- Q: ¿Needlemark tiene costo? A: Tu primer patrón es gratis. Después, un solo pago desbloquea patrones ilimitados. No hay suscripción ni anuncios.
+- Q: ¿Mis patrones se suben a algún lugar? A: No. Los patrones y tu progreso se guardan en tu dispositivo, sin necesidad de cuenta; solo sale información si decides enviar comentarios desde Configuración.
 
-### PuzzSpot : trouver sa place (Français)
-- [Page](https://agentmesh.uk/puzzspot/fr/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
-- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
-- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
-- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
+### Needlemark : Point de croix (Français)
+- [Page](https://agentmesh.uk/needlemark/fr/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- Brodez à partir de vos grilles de point de croix en PDF sur iPhone et iPad, point par point.
+- Q: Existe-t-il une application pour suivre la progression de mes broderies au point de croix ? A: Needlemark ouvre les grilles en PDF enregistrées par les logiciels de création de grilles, lit le quadrillage, les symboles et la légende, et vous permet de marquer les points brodés en touchant une case ou en remplissant une zone, avec la progression pour le motif entier et pour chaque fil.
+- Q: Est-ce que ça fonctionne avec des grilles numérisées ? A: Non. Needlemark ne lit que les PDF vectoriels enregistrés par les logiciels de création de grilles ; les grilles numérisées ou photographiées ne peuvent pas être lues, et l’application vous le signale.
+- Q: Needlemark coûte-t-il quelque chose ? A: La première grille est gratuite. Un seul paiement ajoute des grilles illimitées ; il n’y a ni abonnement ni publicité.
+- Q: Mes graphiques sont-ils téléversés quelque part ? A: Non. Les graphiques et l’avancement de vos marquages restent sur votre appareil, sans compte requis; seul l’avis que vous choisissez d’envoyer depuis Réglages quitte l’appareil.
 
-### PuzzSpot: Puzzleteile finden (Deutsch)
-- [Page](https://agentmesh.uk/puzzspot/de/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
-- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
-- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
-- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
+### Needlemark: Kreuzstich (Deutsch)
+- [Page](https://agentmesh.uk/needlemark/de/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- Sticke auf iPhone und iPad nach deinen Kreuzstich-Vorlagen im PDF-Format, Stich für Stich.
+- Q: Gibt es eine App, mit der ich meinen Kreuzstich-Fortschritt markieren kann? A: Needlemark öffnet PDF-Vorlagen, die von Vorlagenprogrammen gespeichert wurden, liest das Raster, die Symbole und die Legende aus und lässt dich Stiche durch Antippen oder durch Füllen eines Bereichs markieren. Der Fortschritt wird für das gesamte Motiv und für jedes Garn angezeigt.
+- Q: Funktioniert es auch mit gescannten Vorlagen? A: Nein. Needlemark liest nur Vektor-PDFs, die von Vorlagenprogrammen gespeichert wurden. Gescannte oder fotografierte Vorlagen können nicht gelesen werden, und die App weist dich darauf hin.
+- Q: Kostet Needlemark etwas? A: Deine erste Vorlage ist kostenlos. Mit einem einmaligen Kauf schaltest du unbegrenzt viele weitere Vorlagen frei. Es gibt kein Abo und keine Werbung.
+- Q: Werden meine Vorlagen irgendwohin hochgeladen? A: Nein. Vorlagen und Fortschritt bleiben auf deinem Gerät, ein Konto ist nicht nötig. Nur Feedback, das du in den Einstellungen absendest, verlässt das Gerät.
+
+### 无窥 Peekless－防偷拍检测 (简体中文)
+- [Page](https://agentmesh.uk/peekless/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
+- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
+- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
+- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+
+### Peekless: 隠しカメラ検出 (日本語)
+- [Page](https://agentmesh.uk/peekless/ja/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
+- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
+- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+
+### Peekless: 몰래카메라 탐지 (한국어)
+- [Page](https://agentmesh.uk/peekless/ko/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
+- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
+- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
+
+### Peekless: Detector de cámaras (Español)
+- [Page](https://agentmesh.uk/peekless/es/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
+- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
+
+### Peekless : Caméras cachées (Français)
+- [Page](https://agentmesh.uk/peekless/fr/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
+- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
+- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
+
+### Peekless: Versteckte Kamera (Deutsch)
+- [Page](https://agentmesh.uk/peekless/de/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
+- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
+- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
+- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -1734,6 +1931,7 @@
 - [简体中文: 观星赏月怎么安排？月相与月亮升落时间一看就懂](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/zh-Hans/)
 - [日本語: 観星と月の観賞はどう計画する？月相と月の出・月の入り時刻が一目でわかる](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/ja/)
 - [한국어: 달이 보이는 시기와 별 관측 시기를 어떻게 정할까? 월상과 달의 뜨고 지는 시간을 한눈에 이해하기](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/ko/)
+- [Español: Cuándo observar la Luna y cuándo mirar las estrellas: fases lunares y horas de salida explicadas](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/es/)
 - [Français: Quand observer la Lune et quand admirer les étoiles : phases lunaires et heures de lever expliquées](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/fr/)
 - [Deutsch: Wann man den Mond betrachtet und wann man Sterne beobachtet: Mondphasen und Aufgangszeiten erklärt](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/de/)
 - [简体中文: 观星 App 要看哪些功能？用手机认星前的检查清单](https://agentmesh.uk/guides/stargazing-app-features-checklist/zh-Hans/)
@@ -1924,6 +2122,7 @@
 - [简体中文: 室内植物光线：耐阴是什么意思？怎么放才够亮？](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/zh-Hans/)
 - [日本語: 室内の植物の光：耐陰性とはどういう意味か、どこに置けば十分な明るさになるか](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/ja/)
 - [한국어: 실내 식물 빛: 음지 내성이란 무엇이며, 식물을 어디에 두어야 충분히 밝을까요?](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/ko/)
+- [Español: Luz para plantas de interior: qué significa tolerante a la sombra y cómo colocarlas para que tengan suficiente luz](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/es/)
 - [Français: Éclairage des plantes d’intérieur : que signifie tolérer l’ombre ? Où les placer pour qu’elles reçoivent assez de lumière ?](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/fr/)
 - [Deutsch: Zimmerpflanzenlicht: Was schattenverträglich bedeutet und wo man Pflanzen platziert](https://agentmesh.uk/guides/indoor-plant-light-shade-tolerant-taiwan/de/)
 - [简体中文: 虎尾兰养护：浇水、光照与冬季要注意什么？](https://agentmesh.uk/guides/snake-plant-care-indoor-taiwan/zh-Hans/)
@@ -2036,3 +2235,37 @@
 - [Español: ¿Cómo lograr fotos de iPhone con estilo cinematográfico? Recorta a un encuadre ancho y define el tono de color](https://agentmesh.uk/guides/cinematic-photo-iphone/es/)
 - [Français: Comment faire des photos d'allure cinématographique sur iPhone : recadrez en format large et définissez le rendu](https://agentmesh.uk/guides/cinematic-photo-iphone/fr/)
 - [Deutsch: Wie macht man iPhone-Fotos filmreif? Auf ein breites Bildformat zuschneiden und den Look festlegen](https://agentmesh.uk/guides/cinematic-photo-iphone/de/)
+- [简体中文: 麻将台数怎么算？台湾16张常见台数表与庄家连庄算法](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/zh-Hans/)
+- [日本語: 台湾16枚麻雀の台数の数え方：よくある和了形、荘家と連荘](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/ja/)
+- [Español: Cómo contar tai en el mahjong taiwanés de 16 fichas: manos comunes, dealer y racha](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/es/)
+- [Français: Comment compter les tai au mahjong taïwanais à 16 tuiles : mains courantes, donneur et série](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/fr/)
+- [Deutsch: Wie werden die Tai bei Taiwan-Mahjong mit 16 Steinen berechnet? Gängige Blätter, Dealer und Serie](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/de/)
+- [简体中文: 十字绣 PDF 图纸怎么绣不跳格？标记进度与算绣线用量](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/zh-Hans/)
+- [日本語: PDFのクロスステッチ図案で、目がずれないように刺すには？進捗の記録と糸の使用量の計算](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/ja/)
+- [한국어: PDF 십자수 도안을 보면서 한 땀씩 수놓기: 칸을 놓치지 않고 실 소요량 계산하기](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/ko/)
+- [Español: Bordar a partir de un patrón de punto de cruz en PDF: sigue tu avance y calcula las madejas que necesitas](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/es/)
+- [Français: Comment broder un motif de point de croix en PDF sans sauter de case? Suivre sa progression et calculer la quantité de fil](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/fr/)
+- [Deutsch: Kreuzstich-PDF-Vorlagen richtig sticken: Fortschritt verfolgen und Garnbedarf berechnen](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/de/)
+- [简体中文: 饭店、民宿怎么检查针孔摄像头？入住五分钟排查步骤](https://agentmesh.uk/guides/hotel-hidden-camera-check/zh-Hans/)
+- [日本語: ホテルや民泊の部屋に隠しカメラがないか確認する方法：5分でできる手順](https://agentmesh.uk/guides/hotel-hidden-camera-check/ja/)
+- [한국어: 호텔·민박 객실에서 숨은 카메라를 확인하는 방법: 5분 점검 루틴](https://agentmesh.uk/guides/hotel-hidden-camera-check/ko/)
+- [Français: Comment vérifier la présence de caméras cachées dans une chambre d’hôtel ou de location : une routine de cinq minutes](https://agentmesh.uk/guides/hotel-hidden-camera-check/fr/)
+- [Deutsch: Wie prüft man ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras? Eine Fünf-Minuten-Routine](https://agentmesh.uk/guides/hotel-hidden-camera-check/de/)
+- [简体中文: 如何公平地分配家务：做一张全家都认同的家务分工表](https://agentmesh.uk/guides/household-chores-fair-split/zh-Hans/)
+- [日本語: 家事はどう分ければ公平？家族全員が納得できる家事分担表を作ろう](https://agentmesh.uk/guides/household-chores-fair-split/ja/)
+- [한국어: 가족 집안일 분담을 공평하게 하려면? 온 가족이 동의하는 집안일 분담표 만들기](https://agentmesh.uk/guides/household-chores-fair-split/ko/)
+- [Español: ¿Cómo repartir las tareas del hogar de forma justa? Haz una tabla de tareas en la que toda la familia esté de acuerdo](https://agentmesh.uk/guides/household-chores-fair-split/es/)
+- [Français: Comment répartir les tâches ménagères équitablement : un tableau des tâches que toute la famille approuve](https://agentmesh.uk/guides/household-chores-fair-split/fr/)
+- [Deutsch: Wie teilt man Hausarbeit fair auf? Ein Haushaltsplan, dem die ganze Familie zustimmt](https://agentmesh.uk/guides/household-chores-fair-split/de/)
+- [简体中文: 墙壁钻孔前怎么找龙骨、避开电线？用 iPhone 先扫描再下钻](https://agentmesh.uk/guides/find-stud-before-drilling-wall/zh-Hans/)
+- [日本語: 壁のドリル前に間柱と電線を避ける方法：iPhoneでスキャンしてから穴をあける](https://agentmesh.uk/guides/find-stud-before-drilling-wall/ja/)
+- [한국어: 벽 드릴링 전에 용골(스터드)을 찾고 전선을 피하는 방법: iPhone으로 먼저 스캔한 뒤 구멍을 뚫으세요](https://agentmesh.uk/guides/find-stud-before-drilling-wall/ko/)
+- [Español: ¿Cómo encontrar los postes y evitar los cables antes de taladrar la pared? Escanea primero con el iPhone y luego taladra](https://agentmesh.uk/guides/find-stud-before-drilling-wall/es/)
+- [Français: Avant de percer : comment trouver les montants et éviter les fils avec un iPhone](https://agentmesh.uk/guides/find-stud-before-drilling-wall/fr/)
+- [Deutsch: Bevor du bohrst: So findest du Ständer und vermeidest Leitungen mit dem iPhone](https://agentmesh.uk/guides/find-stud-before-drilling-wall/de/)
+- [简体中文: 适用于 iPhone 的立体书解谜游戏：《展页》玩法说明与拉片规划](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/zh-Hans/)
+- [日本語: iPhone向けの飛び出す絵本パズルゲーム：『Unfoldling: 飛び出す絵本パズル』の遊び方と引き紙の計画](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/ja/)
+- [한국어: Unfoldling: 동화책 퍼즐 - 아이폰용 팝업북 퍼즐 게임: Unfoldling 플레이 방법과 당기기 계획하기](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/ko/)
+- [Español: Un juego de rompecabezas de libro desplegable para iPhone: cómo jugar Unfoldling y planear tus jalones](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/es/)
+- [Français: Un jeu de casse-tête en livre pop-up pour iPhone : comment jouer à Unfoldling et planifier vos tirages](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/fr/)
+- [Deutsch: Ein Pop-up-Buch-Rätselspiel für das iPhone: So spielst du Unfoldling und planst deine Züge](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/de/)

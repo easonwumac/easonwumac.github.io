@@ -4,8 +4,9 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-07T21:19:02Z</updated>
+  <updated>2026-12-07T23:11:08Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Peekless: Hidden Cam Detector 1.0.0</title><id>https://agentmesh.uk/peekless/#1.0.0</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-07T23:11:08Z</updated><summary></summary></entry>
   <entry><title>Hearscape: Sound Locator 1.4.1</title><id>https://agentmesh.uk/hearscape/#1.4.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-07T21:19:02Z</updated><summary>Bug fixes and small improvements.
 
 錯誤修正與小幅改善。</summary></entry>
@@ -15,6 +16,9 @@
   <entry><title>Folkline: Forum Reader 1.3.1</title><id>https://agentmesh.uk/folkline/#1.3.1</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-07T18:06:02Z</updated><summary>A roomier layout when the iPhone is unfolded or held sideways: the list takes less width and the post more, drag the line between them to suit you, or fold the list away and swipe it back in from the left edge. Short screens fit more posts.
 
 iPhone 展開或橫拿時的版面重新設計：列表變窄、文章變寬，中間分隔線可拖曳調整寬度，也能把列表收起、再從左緣滑出。較矮的螢幕一次能看到更多文章。</summary></entry>
+  <entry><title>Needlemark: Cross Stitch 1.0.0</title><id>https://agentmesh.uk/needlemark/#1.0.0</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-07T15:53:00Z</updated><summary></summary></entry>
+  <entry><title>Unfoldling: Storybook Puzzles 1.0.2</title><id>https://agentmesh.uk/unfoldling/#1.0.2</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-07T09:21:09Z</updated><summary></summary></entry>
+  <entry><title>Wallglass: Stud Finder 1.0.0</title><id>https://agentmesh.uk/wallglass/#1.0.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-06T23:26:36Z</updated><summary></summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.2</title><id>https://agentmesh.uk/prawnlight/#1.1.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-06T20:23:13Z</updated><summary>Minor improvements.
 
 細部改進。</summary></entry>

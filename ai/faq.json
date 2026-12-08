@@ -133,6 +133,60 @@
    "url": "https://agentmesh.uk/tidypoint/en/"
   },
   {
+   "app": "Wallglass: Stud Finder",
+   "question": "Can an iPhone work as a stud finder?",
+   "answer": "Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.",
+   "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Wallglass: Stud Finder",
+   "question": "Can Wallglass find wires and pipes in the wall?",
+   "answer": "Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.",
+   "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Wallglass: Stud Finder",
+   "question": "Is Wallglass free?",
+   "answer": "You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro gives unlimited scans and removes ads for US$2.99 a month or US$19.99 a year. No account; your scans stay on your device.",
+   "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Unfoldling: Storybook Puzzles",
+   "question": "What kind of game is Unfoldling?",
+   "answer": "A puzzle game inside an antique pop-up book. Pull a colored paper tab and every drawbridge, ladder or raft of that color swings; after each pull the girl in the red hood walks as far toward the golden key as she can. Work out the order of the pulls to get her to the key, across 100 pages in 10 chapters.",
+   "url": "https://agentmesh.uk/unfoldling/en/"
+  },
+  {
+   "app": "Unfoldling: Storybook Puzzles",
+   "question": "What if I get stuck in Unfoldling?",
+   "answer": "Step back one pull at a time, or tap the hint button to see the next tab to pull. You start with three hints, an optional video gives three more, and packs of 10 or 40 are for sale. Every piece wears its tab's color and shape, and faint previews show where it will swing and where the girl will end up.",
+   "url": "https://agentmesh.uk/unfoldling/en/"
+  },
+  {
+   "app": "Unfoldling: Storybook Puzzles",
+   "question": "Is Unfoldling free? Are there ads?",
+   "answer": "It is free to play. Ads appear only between pages and on the page list, never while you solve; a one-time purchase removes them. Only a failed try uses a heart, and hearts come back one an hour, up to 24.",
+   "url": "https://agentmesh.uk/unfoldling/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Can my phone help me find where a jigsaw piece goes?",
+   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "How do I sort out the edge pieces quickly?",
+   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Does PuzzSpot upload my photos?",
+   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
    "app": "Shatterbox: Smash Your Photos",
    "question": "Is there an app that lets me smash things in my photos?",
    "answer": "Shatterbox cuts the object out of your photo, turns it into something you can break and guesses its material: glass shatters into sharp shards, ceramic splits into chunks, metal dents, plush toys squash, wood cracks and cardboard tears. Every hit comes with haptics and sound, and a slow-motion replay when it breaks.",
@@ -187,22 +241,46 @@
    "url": "https://agentmesh.uk/handsnap/en/"
   },
   {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Can my phone help me find where a jigsaw piece goes?",
-   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
+   "app": "Needlemark: Cross Stitch",
+   "question": "Is there an app to mark cross stitch progress?",
+   "answer": "Needlemark opens chart PDFs saved by charting software, reads the grid, symbols and key, and lets you mark stitches by tapping or filling an area, with progress for the design and every thread.",
+   "url": "https://agentmesh.uk/needlemark/en/"
   },
   {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "How do I sort out the edge pieces quickly?",
-   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
+   "app": "Needlemark: Cross Stitch",
+   "question": "Does it work with scanned charts?",
+   "answer": "No. Needlemark reads vector PDFs saved by charting software; scanned or photographed charts can't be read, and the app says so.",
+   "url": "https://agentmesh.uk/needlemark/en/"
   },
   {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Does PuzzSpot upload my photos?",
-   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
+   "app": "Needlemark: Cross Stitch",
+   "question": "Does Needlemark cost anything?",
+   "answer": "Your first chart is free; a one-time purchase adds unlimited charts. No subscription and no ads.",
+   "url": "https://agentmesh.uk/needlemark/en/"
+  },
+  {
+   "app": "Needlemark: Cross Stitch",
+   "question": "Are my charts uploaded anywhere?",
+   "answer": "No. Charts and progress stay on your device with no account; only feedback you choose to send from Settings leaves it.",
+   "url": "https://agentmesh.uk/needlemark/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
+   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Can Peekless guarantee it finds every hidden camera?",
+   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Is Peekless free, and are my scans uploaded?",
+   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
+   "url": "https://agentmesh.uk/peekless/en/"
   },
   {
    "app": "Daikon: Period Tracker",

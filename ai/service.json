@@ -6,10 +6,14 @@
   "Inside: Phone Check: Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.",
   "Roomory: Floor Plans: From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D.",
   "Tidypoint: Family Chore Chart: Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.",
+  "Wallglass: Stud Finder: Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go.",
+  "Unfoldling: Storybook Puzzles: Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs.",
+  "PuzzSpot: Jigsaw Finder: Staring at the box lid with a piece in your hand? PuzzSpot looks for you.",
   "Shatterbox: Smash Your Photos: Bad day? Take a photo of what's bugging you, then smash it.",
   "Stillreel: Film Still Camera: Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.",
   "Handsnap: Mahjong Scorer: Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays.",
-  "PuzzSpot: Jigsaw Finder: Staring at the box lid with a piece in your hand? PuzzSpot looks for you.",
+  "Needlemark: Cross Stitch: Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time.",
+  "Peekless: Hidden Cam Detector: Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: Star Guide: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -50,6 +54,24 @@
    "description": "Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done."
   },
   {
+   "name": "Wallglass: Stud Finder",
+   "category": "Utilities",
+   "url": "https://agentmesh.uk/wallglass/",
+   "description": "Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go."
+  },
+  {
+   "name": "Unfoldling: Storybook Puzzles",
+   "category": "Games",
+   "url": "https://agentmesh.uk/unfoldling/",
+   "description": "Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs."
+  },
+  {
+   "name": "PuzzSpot: Jigsaw Finder",
+   "category": "Utilities",
+   "url": "https://agentmesh.uk/puzzspot/",
+   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+  },
+  {
    "name": "Shatterbox: Smash Your Photos",
    "category": "Games",
    "url": "https://agentmesh.uk/shatterbox/",
@@ -68,10 +90,16 @@
    "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
   },
   {
-   "name": "PuzzSpot: Jigsaw Finder",
+   "name": "Needlemark: Cross Stitch",
+   "category": "Lifestyle",
+   "url": "https://agentmesh.uk/needlemark/",
+   "description": "Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time."
+  },
+  {
+   "name": "Peekless: Hidden Cam Detector",
    "category": "Utilities",
-   "url": "https://agentmesh.uk/puzzspot/",
-   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+   "url": "https://agentmesh.uk/peekless/",
+   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
   },
   {
    "name": "Daikon: Period Tracker",

@@ -1,0 +1,29 @@
+# Wallglass: Stud Finder / 透牆 Wallglass－牆內探測
+
+> Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go.
+
+透牆把你的 iPhone 變成牆面掃描器。手機平放、一端貼著牆滑過去：磁力計感應鐵和鋼，相機看著地板算出位置，牆內的地圖就一邊滑一邊畫出來。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-06 · 6.6 MB
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- [Support](https://agentmesh.uk/wallglass/support.html)
+
+## FAQ
+
+### Can an iPhone work as a stud finder?
+Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.
+
+### iPhone 可以當找龍骨的探測器嗎？
+可以。透牆 Wallglass 讓你把手機平放、一端貼著牆滑過去：磁力計感應鐵和鋼，相機看著地板算出位置，畫出牆內地圖。螺絲、鐵釘和輕鋼架龍骨會發亮，每根龍骨都標出距起點幾公分；木龍骨則靠上面的螺絲與鐵釘顯示出來。
+
+### Can Wallglass find wires and pipes in the wall?
+Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.
+
+### 透牆找得到牆裡的電線和水管嗎？
+通電中、而且線上有電器正在用電的電線會以紅色顯示，能沿著它從天花板跟到地板。沒通電的電線、塑膠水管和木頭本身都照不到，鋼筋混凝土牆整面讀數會偏高。鑽孔前請務必先關電。
+
+### Is Wallglass free?
+You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro gives unlimited scans and removes ads for US$2.99 a month or US$19.99 a year. No account; your scans stay on your device.
+
+### 透牆要付費嗎？
+每天 3 次免費掃描，自願看一則短廣告可再多一次（每天最多 3 次）。透牆 Pro 無限次掃描並移除廣告，每月 US$2.99 或每年 US$19.99。不用註冊，掃描資料只留在你的裝置上。

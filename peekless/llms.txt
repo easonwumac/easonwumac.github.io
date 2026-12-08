@@ -1,0 +1,29 @@
+# Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
+
+> Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
+
+無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-07 · 10.2 MB
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- [Support](https://agentmesh.uk/peekless/support.html)
+
+## FAQ
+
+### How do I check a hotel room or rental for hidden cameras with my phone?
+Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
+
+### 住飯店或民宿，怎麼用手機檢查有沒有針孔攝影機？
+關燈、打開手電筒，用無窺 Peekless 的鏡頭偵測慢慢轉一圈：針孔鏡頭會把光反射回來，無窺標出這些亮點，並關掉手電筒比對兩次，排除燈具和反光。畫面上一圈 12 格記錄你看過哪些方向，整圈掃完才算完成。完整檢查約五分鐘，再加上 Wi-Fi、藍牙、磁場掃描與常見藏機位置清單。
+
+### Can Peekless guarantee it finds every hidden camera?
+No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
+
+### 無窺能保證找到所有偷拍裝置嗎？
+不能，沒有 App 能保證。無窺能找出常見的裝置並告訴你該看哪裡，仔細親眼檢查房間仍是檢查的一部分。發現可疑亮點時，App 會一步步教你近看確認、拍照存證，再決定找櫃台、房東或警察。
+
+### Is Peekless free, and are my scans uploaded?
+The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
+
+### 無窺要付費嗎？掃描結果會上傳嗎？
+鏡頭、紅外線、Wi-Fi、藍牙、磁場偵測與檢查清單都免費，完成檢查後偶爾有插頁廣告（每天最多三次）。無窺 Pro 每月訂閱，加上 AI 藏機熱點、房源照片預檢、AI 裝置判讀、LiDAR 房間地圖與 PDF 報告，並移除廣告。不用註冊，掃描、照片和報告都只留在你的裝置上。

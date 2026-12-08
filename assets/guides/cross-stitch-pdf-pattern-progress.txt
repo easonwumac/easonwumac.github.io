@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide cross-stitch-pdf-pattern-progress
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden table holds a cross-stitch hoop, colorful thread spools, a glowing tablet showing a grid pattern, and a small pencil beside a cup of tea. Soft textured shading, warm palette with linen and thread red accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.

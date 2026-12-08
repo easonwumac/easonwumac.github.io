@@ -37,6 +37,30 @@
    "description": "Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done."
   },
   {
+   "name": "Wallglass: Stud Finder",
+   "alternateName": "透牆 Wallglass－牆內探測",
+   "url": "https://agentmesh.uk/wallglass/",
+   "appStore": "https://apps.apple.com/app/id6841034590",
+   "category": "Utilities",
+   "description": "Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go."
+  },
+  {
+   "name": "Unfoldling: Storybook Puzzles",
+   "alternateName": "展頁 Unfoldling－立體書解謎",
+   "url": "https://agentmesh.uk/unfoldling/",
+   "appStore": "https://apps.apple.com/app/id6828176203",
+   "category": "Games",
+   "description": "Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs."
+  },
+  {
+   "name": "PuzzSpot: Jigsaw Finder",
+   "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
+   "url": "https://agentmesh.uk/puzzspot/",
+   "appStore": "https://apps.apple.com/app/id6837792655",
+   "category": "Utilities",
+   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+  },
+  {
    "name": "Shatterbox: Smash Your Photos",
    "alternateName": "碎碎平安 Shatterbox－紓壓砸東西",
    "url": "https://agentmesh.uk/shatterbox/",
@@ -61,12 +85,20 @@
    "description": "Handsnap scores mahjong hands for you. Lay out your winning hand, take a photo, and Handsnap reads the tiles and adds up the score under the rules your table plays."
   },
   {
-   "name": "PuzzSpot: Jigsaw Finder",
-   "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
-   "url": "https://agentmesh.uk/puzzspot/",
-   "appStore": "https://apps.apple.com/app/id6837792655",
+   "name": "Needlemark: Cross Stitch",
+   "alternateName": "針記 Needlemark－十字繡進度",
+   "url": "https://agentmesh.uk/needlemark/",
+   "appStore": "https://apps.apple.com/app/id6843829573",
+   "category": "Lifestyle",
+   "description": "Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time."
+  },
+  {
+   "name": "Peekless: Hidden Cam Detector",
+   "alternateName": "無窺 Peekless－防偷拍偵測",
+   "url": "https://agentmesh.uk/peekless/",
+   "appStore": "https://apps.apple.com/app/id6840893950",
    "category": "Utilities",
-   "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
   },
   {
    "name": "Daikon: Period Tracker",

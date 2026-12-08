@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide unfoldling-pop-up-book-puzzle-tips
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A cozy wooden desk holds a glowing phone beside an open pop-up book, paper layers rising, a folded map, and a small brass key. Soft textured shading, warm palette with storybook red accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.

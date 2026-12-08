@@ -1,0 +1,29 @@
+# Unfoldling: Storybook Puzzles / 展頁 Unfoldling－立體書解謎
+
+> Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs.
+
+展頁是一款在古董立體書裡進行的解謎遊戲。每一頁都是一個紙做的小世界：戴紅帽的女孩、一把金鑰匙，還有由彩色紙拉片操縱的吊橋、梯子、高塔、木筏、升降台、轉盤、柵門和籠子。
+
+- iOS 16.0+ · v1.0.2 · 2026-12-07 · 410.3 MB
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- [Support](https://agentmesh.uk/unfoldling/support.html)
+
+## FAQ
+
+### What kind of game is Unfoldling?
+A puzzle game inside an antique pop-up book. Pull a colored paper tab and every drawbridge, ladder or raft of that color swings; after each pull the girl in the red hood walks as far toward the golden key as she can. Work out the order of the pulls to get her to the key, across 100 pages in 10 chapters.
+
+### 展頁 Unfoldling 是什麼樣的遊戲？
+在古董立體書裡進行的解謎遊戲。拉出彩色紙拉片，同顏色的吊橋、梯子、木筏等機關會一起轉動；每拉一次，戴紅帽的女孩就朝金鑰匙走到能走的最遠處。想清楚拉片的順序，帶她拿到鑰匙。共 10 章 100 頁。
+
+### What if I get stuck in Unfoldling?
+Step back one pull at a time, or tap the hint button to see the next tab to pull. You start with three hints, an optional video gives three more, and packs of 10 or 40 are for sale. Every piece wears its tab's color and shape, and faint previews show where it will swing and where the girl will end up.
+
+### 展頁卡關了怎麼辦？
+可以一步一步往回退，也可以按提示，它會告訴你下一步該拉哪一條。一開始有 3 次提示，自願觀看一段影片可再拿 3 次，也能購買 10 次或 40 次提示包。每個機關都標著拉片的顏色和形狀，淡影會預覽它轉到哪裡、女孩會站到哪裡。
+
+### Is Unfoldling free? Are there ads?
+It is free to play. Ads appear only between pages and on the page list, never while you solve; a one-time purchase removes them. Only a failed try uses a heart, and hearts come back one an hour, up to 24.
+
+### 展頁要付費嗎？有廣告嗎？
+免費遊玩。廣告只出現在換頁之間和關卡列表，解謎時不會出現；一次性購買即可移除廣告。只有失敗才會用掉一顆愛心，愛心每小時回復一顆，最多 24 顆。

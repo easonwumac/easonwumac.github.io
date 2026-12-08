@@ -82,6 +82,57 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Tidypoint: Tâches familiales](https://agentmesh.uk/tidypoint/fr/)
 - [Deutsch: Tidypoint: Familien-Putzplan](https://agentmesh.uk/tidypoint/de/)
 
+## Wallglass: Stud Finder / 透牆 Wallglass－牆內探測
+- [Page](https://agentmesh.uk/wallglass/en/)
+- [中文頁面](https://agentmesh.uk/wallglass/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- [Support and FAQ](https://agentmesh.uk/wallglass/support.html)
+- Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go.
+- 透牆把你的 iPhone 變成牆面掃描器。手機平放、一端貼著牆滑過去：磁力計感應鐵和鋼，相機看著地板算出位置，牆內的地圖就一邊滑一邊畫出來。
+- Q: Can an iPhone work as a stud finder? A: Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.
+- Q: Can Wallglass find wires and pipes in the wall? A: Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.
+- Q: Is Wallglass free? A: You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro gives unlimited scans and removes ads for US$2.99 a month or US$19.99 a year. No account; your scans stay on your device.
+- [简体中文: 透墙 Wallglass－墙内探测](https://agentmesh.uk/wallglass/zh-Hans/)
+- [日本語: Wallglass: 壁の中スキャナー](https://agentmesh.uk/wallglass/ja/)
+- [한국어: Wallglass: 벽 속 스캐너](https://agentmesh.uk/wallglass/ko/)
+- [Español: Wallglass: Detector de muros](https://agentmesh.uk/wallglass/es/)
+- [Français: Wallglass: Scanner mural](https://agentmesh.uk/wallglass/fr/)
+- [Deutsch: Wallglass: Wandscanner](https://agentmesh.uk/wallglass/de/)
+
+## Unfoldling: Storybook Puzzles / 展頁 Unfoldling－立體書解謎
+- [Page](https://agentmesh.uk/unfoldling/en/)
+- [中文頁面](https://agentmesh.uk/unfoldling/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- [Support and FAQ](https://agentmesh.uk/unfoldling/support.html)
+- Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs.
+- 展頁是一款在古董立體書裡進行的解謎遊戲。每一頁都是一個紙做的小世界：戴紅帽的女孩、一把金鑰匙，還有由彩色紙拉片操縱的吊橋、梯子、高塔、木筏、升降台、轉盤、柵門和籠子。
+- Q: What kind of game is Unfoldling? A: A puzzle game inside an antique pop-up book. Pull a colored paper tab and every drawbridge, ladder or raft of that color swings; after each pull the girl in the red hood walks as far toward the golden key as she can. Work out the order of the pulls to get her to the key, across 100 pages in 10 chapters.
+- Q: What if I get stuck in Unfoldling? A: Step back one pull at a time, or tap the hint button to see the next tab to pull. You start with three hints, an optional video gives three more, and packs of 10 or 40 are for sale. Every piece wears its tab's color and shape, and faint previews show where it will swing and where the girl will end up.
+- Q: Is Unfoldling free? Are there ads? A: It is free to play. Ads appear only between pages and on the page list, never while you solve; a one-time purchase removes them. Only a failed try uses a heart, and hearts come back one an hour, up to 24.
+- [简体中文: 展页 Unfoldling－立体书解谜](https://agentmesh.uk/unfoldling/zh-Hans/)
+- [日本語: Unfoldling: 飛び出す絵本パズル](https://agentmesh.uk/unfoldling/ja/)
+- [한국어: Unfoldling: 동화책 퍼즐](https://agentmesh.uk/unfoldling/ko/)
+- [Español: Unfoldling: Libro de acertijos](https://agentmesh.uk/unfoldling/es/)
+- [Français: Unfoldling : Livre d'énigmes](https://agentmesh.uk/unfoldling/fr/)
+- [Deutsch: Unfoldling: Bilderbuch-Rätsel](https://agentmesh.uk/unfoldling/de/)
+
+## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
+- [Page](https://agentmesh.uk/puzzspot/en/)
+- [中文頁面](https://agentmesh.uk/puzzspot/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- [Support and FAQ](https://agentmesh.uk/puzzspot/support.html)
+- Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
+- 拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
+- Q: Can my phone help me find where a jigsaw piece goes? A: Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
+- Q: How do I sort out the edge pieces quickly? A: Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
+- Q: Does PuzzSpot upload my photos? A: No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
+- [简体中文: 拼哪里 PuzzSpot－拼图找位](https://agentmesh.uk/puzzspot/zh-Hans/)
+- [日本語: PuzzSpot：ジグソーパズル位置探し](https://agentmesh.uk/puzzspot/ja/)
+- [한국어: PuzzSpot: 직소 퍼즐 위치 찾기](https://agentmesh.uk/puzzspot/ko/)
+- [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
+- [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
+- [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
+
 ## Shatterbox: Smash Your Photos / 碎碎平安 Shatterbox－紓壓砸東西
 - [Page](https://agentmesh.uk/shatterbox/en/)
 - [中文頁面](https://agentmesh.uk/shatterbox/)
@@ -133,22 +184,40 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Handsnap: Compteur Mahjong](https://agentmesh.uk/handsnap/fr/)
 - [Deutsch: Handsnap: Mahjong-Wertung](https://agentmesh.uk/handsnap/de/)
 
-## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
-- [Page](https://agentmesh.uk/puzzspot/en/)
-- [中文頁面](https://agentmesh.uk/puzzspot/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- [Support and FAQ](https://agentmesh.uk/puzzspot/support.html)
-- Staring at the box lid with a piece in your hand? PuzzSpot looks for you.
-- 拿著一片拼圖，盯著盒蓋找半天？拼哪裡幫你看。
-- Q: Can my phone help me find where a jigsaw piece goes? A: Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.
-- Q: How do I sort out the edge pieces quickly? A: Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.
-- Q: Does PuzzSpot upload my photos? A: No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.
-- [简体中文: 拼哪里 PuzzSpot－拼图找位](https://agentmesh.uk/puzzspot/zh-Hans/)
-- [日本語: PuzzSpot：ジグソーパズル位置探し](https://agentmesh.uk/puzzspot/ja/)
-- [한국어: PuzzSpot: 직소 퍼즐 위치 찾기](https://agentmesh.uk/puzzspot/ko/)
-- [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
-- [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
-- [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
+## Needlemark: Cross Stitch / 針記 Needlemark－十字繡進度
+- [Page](https://agentmesh.uk/needlemark/en/)
+- [中文頁面](https://agentmesh.uk/needlemark/)
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- [Support and FAQ](https://agentmesh.uk/needlemark/support.html)
+- Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time.
+- 在 iPhone 與 iPad 上照著 PDF 十字繡圖紙繡，一次一針。
+- Q: Is there an app to mark cross stitch progress? A: Needlemark opens chart PDFs saved by charting software, reads the grid, symbols and key, and lets you mark stitches by tapping or filling an area, with progress for the design and every thread.
+- Q: Does it work with scanned charts? A: No. Needlemark reads vector PDFs saved by charting software; scanned or photographed charts can't be read, and the app says so.
+- Q: Does Needlemark cost anything? A: Your first chart is free; a one-time purchase adds unlimited charts. No subscription and no ads.
+- Q: Are my charts uploaded anywhere? A: No. Charts and progress stay on your device with no account; only feedback you choose to send from Settings leaves it.
+- [简体中文: 针记 Needlemark－十字绣进度](https://agentmesh.uk/needlemark/zh-Hans/)
+- [日本語: Needlemark: クロスステッチ](https://agentmesh.uk/needlemark/ja/)
+- [한국어: Needlemark: 십자수 도안](https://agentmesh.uk/needlemark/ko/)
+- [Español: Needlemark: Punto de cruz](https://agentmesh.uk/needlemark/es/)
+- [Français: Needlemark : Point de croix](https://agentmesh.uk/needlemark/fr/)
+- [Deutsch: Needlemark: Kreuzstich](https://agentmesh.uk/needlemark/de/)
+
+## Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
+- [Page](https://agentmesh.uk/peekless/en/)
+- [中文頁面](https://agentmesh.uk/peekless/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- [Support and FAQ](https://agentmesh.uk/peekless/support.html)
+- Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
+- 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
+- Q: How do I check a hotel room or rental for hidden cameras with my phone? A: Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
+- Q: Can Peekless guarantee it finds every hidden camera? A: No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
+- Q: Is Peekless free, and are my scans uploaded? A: The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
+- [简体中文: 无窥 Peekless－防偷拍检测](https://agentmesh.uk/peekless/zh-Hans/)
+- [日本語: Peekless: 隠しカメラ検出](https://agentmesh.uk/peekless/ja/)
+- [한국어: Peekless: 몰래카메라 탐지](https://agentmesh.uk/peekless/ko/)
+- [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
+- [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
+- [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
@@ -545,3 +614,9 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Parallel parking steps from the California DMV driver handbook](https://agentmesh.uk/guides/parallel-parking-steps-dmv/en/) / [路邊平行停車步驟：美國加州 DMV 駕駛手冊怎麼教](https://agentmesh.uk/guides/parallel-parking-steps-dmv/)
 - [How to lift a subject from the photo background on iPhone: copy it or make a sticker](https://agentmesh.uk/guides/iphone-lift-subject-background/en/) / [iPhone 怎麼去背？長按照片主體就能拷貝、做貼圖](https://agentmesh.uk/guides/iphone-lift-subject-background/)
 - [How to make cinematic photos on iPhone: crop to a wide frame and set the look](https://agentmesh.uk/guides/cinematic-photo-iphone/en/) / [iPhone 照片怎麼拍出電影感？裁成寬畫面、調色調](https://agentmesh.uk/guides/cinematic-photo-iphone/)
+- [How to count tai in Taiwanese 16-tile mahjong: common hands, dealer and streak](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/en/) / [麻將台數怎麼算？台灣 16 張常見台數表與莊家連莊算法](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/)
+- [Stitching from a PDF cross stitch pattern: track progress and work out the skeins](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/en/) / [十字繡 PDF 圖紙怎麼繡不跳格？標記進度與算繡線用量](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/)
+- [How to check a hotel room or rental for hidden cameras: a five-minute routine](https://agentmesh.uk/guides/hotel-hidden-camera-check/en/) / [飯店、民宿怎麼檢查針孔攝影機？入住五分鐘排查步驟](https://agentmesh.uk/guides/hotel-hidden-camera-check/)
+- [How to split household chores fairly: a chore chart the whole family agrees on](https://agentmesh.uk/guides/household-chores-fair-split/en/) / [家事怎麼分配才公平？做一張全家都認同的家事分工表](https://agentmesh.uk/guides/household-chores-fair-split/)
+- [Before you drill: how to find studs and avoid wires with an iPhone](https://agentmesh.uk/guides/find-stud-before-drilling-wall/en/) / [牆壁鑽孔前怎麼找龍骨、避開電線？用 iPhone 先掃描再下鑽](https://agentmesh.uk/guides/find-stud-before-drilling-wall/)
+- [A pop-up book puzzle game for iPhone: how to play Unfoldling and plan your pulls](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/en/) / [手機解謎遊戲推薦：展頁立體書解謎怎麼玩？拉片順序技巧](https://agentmesh.uk/guides/unfoldling-pop-up-book-puzzle-tips/)

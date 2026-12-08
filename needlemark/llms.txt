@@ -1,0 +1,35 @@
+# Needlemark: Cross Stitch / 針記 Needlemark－十字繡進度
+
+> Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time.
+
+在 iPhone 與 iPad 上照著 PDF 十字繡圖紙繡，一次一針。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-07 · 7.3 MB
+- [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
+- [Support](https://agentmesh.uk/needlemark/support.html)
+
+## FAQ
+
+### Is there an app to mark cross stitch progress?
+Needlemark opens chart PDFs saved by charting software, reads the grid, symbols and key, and lets you mark stitches by tapping or filling an area, with progress for the design and every thread.
+
+### 有沒有可以標記十字繡進度的 App？
+針記 Needlemark 會打開繡圖軟體存成的 PDF 圖紙，讀出格線、符號與圖例，點格子或整塊填色就能標記已繡的針，顯示整幅與每種繡線的進度。
+
+### Does it work with scanned charts?
+No. Needlemark reads vector PDFs saved by charting software; scanned or photographed charts can't be read, and the app says so.
+
+### 掃描的圖紙可以用嗎？
+不行。針記只讀繡圖軟體存成的向量 PDF；掃描或拍照的圖紙無法讀出符號，App 會直接說明。
+
+### Does Needlemark cost anything?
+Your first chart is free; a one-time purchase adds unlimited charts. No subscription and no ads.
+
+### 針記要付費嗎？
+第一份圖紙免費，之後一次購買即可加入無限份圖紙；沒有訂閱，也沒有廣告。
+
+### Are my charts uploaded anywhere?
+No. Charts and progress stay on your device with no account; only feedback you choose to send from Settings leaves it.
+
+### 我的圖紙會上傳嗎？
+不會。圖紙與標記進度都存在你的裝置上，不需要帳號；只有你在設定裡送出意見回饋時，才會傳送你填的內容。
