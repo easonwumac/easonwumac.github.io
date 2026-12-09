@@ -910,5 +910,48 @@
   "source_title": "Canva’s new AI agent can design across its entire platform",
   "date": "2026-12-09",
   "id": "2026-12-09-2"
+ },
+ {
+  "title": "Google 推出新一代圖像模型 Nano Banana 3",
+  "what": "Google 發表新一代圖像模型 Nano Banana 3，主打精準的創意控制與編輯功能。使用者可點選或以提示詞隔離畫面中的單一物件，編輯時其餘場景維持不變，也能將平面圖像拆分成背景、物件與文字等可編輯圖層。",
+  "impact": "今日起可於 Gemini 應用程式、Google AI Studio、Google Flow 及 Gemini API 使用，並整合 Adobe 與 Figma 等工具，一般使用者可直接在既有工具中編修圖像。",
+  "steps": [
+   "開啟 Gemini 應用程式",
+   "選擇圖像編輯功能",
+   "點選畫面中的單一物件或輸入提示詞進行編輯"
+  ],
+  "company": "Google",
+  "scene": "A row of colorful paint tubes and a stack of transparent glass layers on a wooden desk, soft morning light",
+  "source": "blog.google",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "source_title": "Nano Banana 3",
+  "date": "2026-12-09",
+  "id": "2026-12-09-3"
+ },
+ {
+  "title": "Google 推出 Nano Banana 3 影像模型",
+  "what": "Google 於 12 月 8 日推出新一代影像生成模型 Nano Banana 3，主打圖層分解及物件級編輯。使用者可透過點選、塗鴉或文字描述，單獨修改圖中特定物件，而不影響其他內容。模型也能將平面圖片拆解為背景、物件及文字等獨立圖層，並自動補齊被遮蔽的部分。",
+  "impact": "一般使用者可以更精準地修改圖片中的單一物件，並能直接生成透明背景的設計素材。模型支援指定十六進位色碼及字型，最高輸出解析度由 4K 提升至 8K，但 4K 及 8K 皆透過升頻技術取得。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A stack of translucent paper layers on a wooden desk beside a small glass prism and a pencil.",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181152",
+  "source_title": "Google推出Nano Banana 3，主打圖層分解及精準影像編輯",
+  "date": "2026-12-09",
+  "id": "2026-12-09-4"
+ },
+ {
+  "title": "Apple 公布 iOS 27 Apple Intelligence 新功能",
+  "what": "Apple 公布 iOS 27 將有 20 多項新的 Apple Intelligence 功能。Siri 經過全面重新打造，可回答廣泛的世界知識問題，並能理解個人脈絡，也可依畫面內容執行動作、跨 App 發送訊息與建立行程。照片、訊息、行事曆、提醒事項、郵件與 Safari 等系統 App 也新增 AI 功能。",
+  "impact": "使用者可用自然語言在行事曆與提醒事項中建立項目，Siri 對話紀錄也會透過 iCloud 同步，方便在各 Apple 裝置間接續。系統級功能還包括自動校對拼字與文法，以及通話時顯示商家相關資訊。",
+  "steps": [],
+  "company": "Apple",
+  "scene": "A quiet arrangement of smartphone, tablet and laptop on a wooden desk beside a potted plant, soft morning light",
+  "source": "9to5Mac",
+  "source_url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/",
+  "source_title": "Apple Intelligence has 20+ brand new features in iOS 27, here’s the full list",
+  "date": "2026-12-09",
+  "id": "2026-12-09-5"
  }
 ]
