@@ -4,21 +4,54 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-07T23:11:08Z</updated>
+  <updated>2026-12-09T19:12:48Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>Peekless: Hidden Cam Detector 1.0.0</title><id>https://agentmesh.uk/peekless/#1.0.0</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-07T23:11:08Z</updated><summary></summary></entry>
+  <entry><title>Wallglass: Stud Finder 1.1.0</title><id>https://agentmesh.uk/wallglass/#1.1.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-09T19:12:48Z</updated><summary>• Best spot: one tap picks the safest scanned spot: on a stud when there is one, away from live wires and screws.
+• Live wires running across the wall are found more reliably.
+• Drill checks now say why: a live wire, a screw, or wiring in line with an outlet you marked.
+• Remove Ads: a one-time purchase in Settings.
+• Clearer map ruler and legend.
+
+• 建議位置：點一下就從掃過的範圍選出鑽孔點，有龍骨時落在龍骨上，並避開通電電線與螺絲。
+• 橫向走的通電電線更容易抓到。
+• 鑽孔判斷會說明原因：通電電線、螺絲，或和你標的插座在同一直線。
+• 移除廣告：在設定裡一次買斷。
+• 地圖刻度與圖例更清楚。</summary></entry>
+  <entry><title>Folkline: Forum Reader 1.3.2</title><id>https://agentmesh.uk/folkline/#1.3.2</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-09T18:34:08Z</updated><summary>On a foldable iPhone held upright, the post now fills the screen and the list becomes a drawer: tap the top-left button or swipe in from the left edge. Half open on a table, the post sits on top and its pushes below; half open like a book, the list and post meet at the fold. Turning it keeps your place and any push you were typing.
+
+摺疊 iPhone 直拿時，文章佔滿整個畫面，列表收成左側抽屜，按左上按鈕或從左緣右滑就能拉出。半折立在桌上時，上半看文章、下半看推文；像書本半開時，列表與文章正好分在摺痕兩側。轉向時，讀到的位置和打到一半的推文都會保留。</summary></entry>
+  <entry><title>Stillreel: Film Still Camera 1.2.0</title><id>https://agentmesh.uk/stillreel/#1.2.0</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-09T18:22:29Z</updated><summary>iPhone Duo: the viewfinder now stays upright however you hold the unfolded phone. Half fold it on a table for a director&#x27;s console with a focus pad, a lens ring to zoom and an exposure fader. Turn on Actor monitor in the More menu to show the picture, the line and a countdown on the outer screen; tap it to take a three-second shot or swipe to change the look.
+
+iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立在桌上會變成導演控制台，有對焦觸控板、變焦轉環和曝光推桿。在「更多」選單打開「演員監看」，外螢幕會顯示畫面、台詞和倒數；點外螢幕就倒數 3 秒拍照，左右滑可換片種。</summary></entry>
+  <entry><title>Precision Parking 3D 2.0.0</title><id>https://agentmesh.uk/precision-parking-3d/#2.0.0</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-09T11:03:14Z</updated><summary>2.0 is a new game:
+• A whole city map with 18 car parks, each with three difficulties to enter and leave: 108 challenges
+• A driving school with nine lessons and a licence test; the licence opens hell-tier car parks
+• Cars coming and going, racing you for spaces, one-way aisles and jams
+• Earn money for 6 cars and over 250 garage items
+• New controls: a steering stick and one gear lever
+
+2.0 全新改版：
+・一整座城市地圖，18 座停車場，每座有三種難度的進場與出場，共 108 個挑戰
+・駕訓班 9 堂課與駕照考試，駕照開放地獄級停車場
+・場內有車進出、搶車位、單行道與塞車
+・過關賺錢，車庫有 6 款車與超過 250 種改裝品
+・方向搖桿加排檔推桿的新操作</summary></entry>
+  <entry><title>Pow3 2.0.1</title><id>https://agentmesh.uk/pow3/#2.0.1</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-12-08T12:55:27Z</updated><summary>Write a review from Settings, straight to the App Store. When there is no ad to show, the banner introduces one of our other apps.
+
+設定裡新增「寫評價」，可直接到 App Store 留下評價。沒有廣告可顯示時，橫幅改為介紹我們的其他 App。</summary></entry>
+  <entry><title>Peekless: Hidden Cam Detector 1.0.1</title><id>https://agentmesh.uk/peekless/#1.0.1</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-08T02:28:23Z</updated><summary>- Peekless Pro now comes yearly as well as monthly.
+- Remove ads with a one-time purchase in Settings.
+
+- 無窺 Pro 新增年訂閱方案。
+- 可在設定中一次購買移除廣告。</summary></entry>
   <entry><title>Hearscape: Sound Locator 1.4.1</title><id>https://agentmesh.uk/hearscape/#1.4.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-07T21:19:02Z</updated><summary>Bug fixes and small improvements.
 
 錯誤修正與小幅改善。</summary></entry>
   <entry><title>Inside: Phone Check 1.26.1</title><id>https://agentmesh.uk/inside/#1.26.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-07T18:10:50Z</updated><summary>Bug fixes and small improvements.
 
 錯誤修正與小幅改善。</summary></entry>
-  <entry><title>Folkline: Forum Reader 1.3.1</title><id>https://agentmesh.uk/folkline/#1.3.1</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-07T18:06:02Z</updated><summary>A roomier layout when the iPhone is unfolded or held sideways: the list takes less width and the post more, drag the line between them to suit you, or fold the list away and swipe it back in from the left edge. Short screens fit more posts.
-
-iPhone 展開或橫拿時的版面重新設計：列表變窄、文章變寬，中間分隔線可拖曳調整寬度，也能把列表收起、再從左緣滑出。較矮的螢幕一次能看到更多文章。</summary></entry>
   <entry><title>Needlemark: Cross Stitch 1.0.0</title><id>https://agentmesh.uk/needlemark/#1.0.0</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-07T15:53:00Z</updated><summary></summary></entry>
   <entry><title>Unfoldling: Storybook Puzzles 1.0.2</title><id>https://agentmesh.uk/unfoldling/#1.0.2</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-07T09:21:09Z</updated><summary></summary></entry>
-  <entry><title>Wallglass: Stud Finder 1.0.0</title><id>https://agentmesh.uk/wallglass/#1.0.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-06T23:26:36Z</updated><summary></summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.2</title><id>https://agentmesh.uk/prawnlight/#1.1.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-06T20:23:13Z</updated><summary>Minor improvements.
 
 細部改進。</summary></entry>
@@ -37,9 +70,6 @@ Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完�
   <entry><title>Siteward: AI Web Agent 1.2.0</title><id>https://agentmesh.uk/autotap/#1.2.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-06T01:30:05Z</updated><summary>Siteward Plus now includes 2,000 AI steps a month. New AI step packs top you up when the month&#x27;s steps run out, and they never expire.
 
 Plus 方案每月含 2,000 AI 步數。新增 AI 步數包：每月步數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Stillreel: Film Still Camera 1.1.0</title><id>https://agentmesh.uk/stillreel/#1.1.0</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-06T01:17:42Z</updated><summary>Stillreel Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
-
-Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
   <entry><title>Roomory: Floor Plans 2.8.0</title><id>https://agentmesh.uk/roomory/#2.8.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-06T01:14:30Z</updated><summary>Roomory Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
 
 Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
@@ -58,23 +88,7 @@ Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完�
 
 支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.0</title><id>https://agentmesh.uk/autopgo/#1.0.0</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-11-27T13:11:59Z</updated><summary></summary></entry>
-  <entry><title>Pow3 2.0.0</title><id>https://agentmesh.uk/pow3/#2.0.0</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-11-25T10:58:07Z</updated><summary>POW³ 2.0 is an all-new game.
-• Swap gems to dig down a mine, level by level
-• Dig through rock, mine gold and smash cores that fight back
-• Moves you save become points and a jackhammer finale; earn up to three stars
-• The endless shaft opens after level 6
-• 18 achievements and a total-stars leaderboard
-
-POW³ 2.0 是一款全新的遊戲。
-• 交換寶石，一關一關挖進礦坑
-• 挖穿岩層、敲出金礦、擊碎會反擊的岩核
-• 省下的步數換成分數和風鎬終曲，最多拿三顆星
-• 過了第 6 關開啟無盡礦坑
-• 18 個成就和總星數排行榜</summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.3.1</title><id>https://agentmesh.uk/zairi/#1.3.1</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-11-18T18:22:56Z</updated><summary>A small refinement to what happens after you finish a care task.
 
 小幅調整完成照護後的流程。</summary></entry>
-  <entry><title>Precision Parking 3D 1.0.2</title><id>https://agentmesh.uk/precision-parking-3d/#1.0.2</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-10-12T18:10:30Z</updated><summary>Improves save recovery when storage is full, adds VoiceOver labels and fixes several display issues.
-
-改善儲存空間不足時的存檔復原，新增 VoiceOver 標籤，並修正部分畫面顯示問題。</summary></entry>
 </feed>

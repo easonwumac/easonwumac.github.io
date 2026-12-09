@@ -963,7 +963,7 @@
 ### 极限停车场：都市挑战 (简体中文)
 - [Page](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
-- 在城市停车场里，放慢速度，停得更稳。
+- 一整座城市的停车场，等你一格一格停进去。
 - Q: 有没有练习停车的手机游戏？ A: 《极限停车场：都市挑战》有三个教学关卡和五章共 40 关，可练习转向、踏板与换挡，支持离线游玩。
 - Q: 极限停车场可以离线玩吗？ A: 所有核心关卡都可以离线游玩，进度与成就保存在设备上；广告与隐私服务需要网络连接。
 - Q: 有没有可以用方向盘操作的停车游戏？ A: 《极限停车场：都市挑战》可以选择左右按钮、滑动转向或旋转方向盘，并切换第三人称与俯视视角；每关有完成停车、零碰撞与额外挑战三个目标。
@@ -974,7 +974,7 @@
 ### Precision Parking 3D (日本語)
 - [Page](https://agentmesh.uk/precision-parking-3d/ja/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
-- ゆっくり進み、角度を合わせて、ぴったり駐車。
+- 街じゅうの駐車場を、1台ずつ攻略しよう。
 - Q: 練習できる駐車ゲームはスマホにありますか？ A: 「極限停車場」には、ステアリング・ペダル・ギアの操作を練習できる3つのチュートリアルステージと、全5章・40ステージの都市チャレンジがあり、オフラインでも遊べます。
 - Q: 「Precision Parking 3D」はオフラインで遊べますか？ A: すべての基本ステージはオフラインで遊べ、進行状況と実績は端末に保存されます。広告とプライバシー関連のサービスにはネット接続が必要です。
 - Q: ステアリングホイールで操作できる駐車ゲームはありますか？ A: Precision Parking 3Dでは、左右ボタン、スライド式ステアリング、回転するハンドルから操作方法を選べ、三人称視点と俯瞰視点も切り替えられます。各ステージには、駐車の成功、無接触でのクリア、追加チャレンジの3つの目標があります。
@@ -985,13 +985,46 @@
 ### Precision Parking 3D (한국어)
 - [Page](https://agentmesh.uk/precision-parking-3d/ko/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
-- 천천히 움직이고, 각도를 맞추고, 정확하게 주차하세요.
+- 도시 곳곳의 주차장을 한 칸씩 정복하세요.
 - Q: 연습할 수 있는 주차 모바일 게임이 있나요? A: Precision Parking 3D에는 튜토리얼 스테이지 3개와 5개 챕터로 구성된 40개 스테이지가 있어 조향, 페달, 기어 조작을 연습할 수 있으며, 오프라인에서도 플레이할 수 있습니다.
 - Q: Precision Parking 3D를 오프라인으로 플레이할 수 있나요? A: 모든 핵심 스테이지는 오프라인으로 플레이할 수 있으며, 진행 상황과 업적은 기기에 저장됩니다. 광고와 개인정보 관련 서비스는 인터넷 연결이 필요합니다.
 - Q: 운전대로 조작하는 주차 게임이 있나요? A: Precision Parking 3D에서는 좌우 버튼, 슬라이드 조향, 회전식 운전대 중에서 선택할 수 있으며, 후방 시점과 탑다운 시점을 전환할 수 있습니다. 각 스테이지에는 주차 성공, 무충돌 완료, 추가 도전이라는 세 가지 목표가 있습니다.
 - Q: Precision Parking 3D에는 스테이지가 몇 개 있나요? A: 처음 세 개의 튜토리얼 스테이지에서 조향, 페달, 기어 변경을 연습한 뒤, 5개 챕터에 걸친 고정된 40개의 도전 스테이지에 도전할 수 있으며, 최대 120개의 별을 모을 수 있습니다.
 - Q: Precision Parking 3D에서 스테이지별 세 개의 별은 어떻게 얻나요? A: 각 스테이지에는 세 가지 목표가 있습니다: 주차 성공, 충돌 없이 완료, 그리고 해당 스테이지의 추가 도전 과제 완료. 다시 플레이하면 여러 번에 나누어 남은 목표를 달성할 수 있으며, 한 번에 모두 완료할 필요는 없습니다.
 - Q: Precision Parking 3D는 어떤 언어를 지원하나요? A: 영어, 번체 중국어, 간체 중국어, 일본어, 한국어를 지원합니다.
+
+### Precision Parking 3D (Español)
+- [Page](https://agentmesh.uk/precision-parking-3d/es/)
+- [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
+- Toda una ciudad de estacionamientos, cajón por cajón.
+- Q: ¿Hay algún juego para el teléfono para practicar estacionarse? A: Precision Parking 3D tiene tres niveles de tutorial y 40 niveles en cinco capítulos para practicar el volante, los pedales y los cambios de velocidad, y se puede jugar sin conexión.
+- Q: ¿Se puede jugar Precision Parking 3D sin conexión? A: Todos los niveles principales funcionan sin conexión, y el progreso y los logros se guardan en el dispositivo; los anuncios y los servicios de privacidad requieren conexión.
+- Q: ¿Hay algún juego de estacionarse que se pueda controlar con un volante? A: Precision Parking 3D te permite elegir botones izquierda/derecha, dirección deslizante o un volante giratorio, y cambiar entre las vistas en tercera persona y desde arriba; cada nivel tiene tres objetivos: estacionarse, terminar sin colisiones y un desafío extra.
+- Q: ¿Cuántos niveles tiene Precision Parking 3D? A: Hay tres niveles introductorios que enseñan a girar, usar los pedales y cambiar de marcha, y luego 40 desafíos fijos distribuidos en cinco capítulos, con 120 estrellas por coleccionar.
+- Q: ¿Cómo funcionan las tres estrellas en Precision Parking 3D? A: Cada nivel tiene tres objetivos: estacionar con éxito, terminar sin colisiones y completar un desafío extra. Puedes repetir el nivel para conseguir los objetivos que te faltan en intentos separados.
+- Q: ¿En qué idiomas está disponible Precision Parking 3D? A: Está disponible en inglés, chino tradicional, chino simplificado, japonés y coreano.
+
+### Precision Parking 3D (Français)
+- [Page](https://agentmesh.uk/precision-parking-3d/fr/)
+- [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
+- Toute une ville de parkings, une place à la fois.
+- Q: Y a-t-il un jeu mobile pour pratiquer le stationnement? A: Precision Parking 3D propose trois niveaux d’initiation et 40 niveaux répartis en cinq chapitres pour pratiquer la direction, les pédales et les vitesses; il peut être joué hors ligne.
+- Q: Precision Parking 3D peut-il être joué hors ligne? A: Tous les niveaux principaux fonctionnent hors ligne, et la progression ainsi que les réussites sont enregistrées sur votre appareil; les publicités et les services de confidentialité nécessitent une connexion.
+- Q: Y a-t-il un jeu de stationnement qui se contrôle avec un volant? A: Precision Parking 3D vous permet de choisir les boutons gauche/droite, la direction par glissement ou un volant rotatif, et de passer de la vue à la troisième personne à la vue de dessus; chaque niveau comporte trois objectifs: stationner, terminer sans collision et réaliser un défi supplémentaire.
+- Q: Combien de niveaux compte Precision Parking 3D ? A: Trois niveaux d’introduction vous apprennent à diriger, à utiliser les pédales et à changer de vitesse, puis 40 défis fixes répartis en cinq chapitres vous attendent, avec 120 étoiles à recueillir.
+- Q: Comment fonctionnent les trois étoiles de chaque niveau dans Precision Parking 3D ? A: Chaque niveau comporte trois objectifs : réussir le stationnement, terminer sans collision et accomplir un défi supplémentaire. Vous pouvez rejouer le niveau pour obtenir les objectifs manquants, en plusieurs tentatives distinctes, sans avoir à tout réussir d’un coup.
+- Q: Quelles langues Precision Parking 3D prend-il en charge ? A: L’anglais, le chinois traditionnel, le chinois simplifié, le japonais et le coréen.
+
+### Precision Parking 3D (Deutsch)
+- [Page](https://agentmesh.uk/precision-parking-3d/de/)
+- [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
+- Eine ganze Stadt voller Parkhäuser – Lücke für Lücke.
+- Q: Gibt es ein Handyspiel zum Üben des Einparkens? A: Precision Parking 3D bietet drei Tutorial-Level und 40 Level in fünf Kapiteln, in denen Sie Lenkung, Pedale und Gangwechsel üben können. Das Spiel ist offline spielbar.
+- Q: Kann man Precision Parking 3D offline spielen? A: Alle Kernlevel funktionieren offline. Fortschritt und Erfolge werden auf dem Gerät gespeichert. Werbung und Datenschutzdienste benötigen dagegen eine Internetverbindung.
+- Q: Gibt es ein Parkspiel mit Lenkradsteuerung? A: Precision Parking 3D lässt Sie zwischen Links-/Rechts-Tasten, Schiebelenkung oder einem drehbaren Lenkrad wählen und zwischen Third-Person- und Vogelperspektive wechseln. Jedes Level hat drei Ziele: einparken, ohne Kollision abschließen und eine zusätzliche Herausforderung meistern.
+- Q: Wie viele Level hat Precision Parking 3D? A: Drei Einführungslevel bringen Ihnen Lenken, Pedale und Gangwechsel bei. Danach folgen 40 feste Herausforderungen in fünf Kapiteln, mit insgesamt 120 Sternen zum Sammeln.
+- Q: Wie funktionieren die drei Sterne in Precision Parking 3D? A: Jedes Level hat drei Ziele: erfolgreich einparken, ohne Kollision abschließen und eine zusätzliche Herausforderung meistern. Spielen Sie ein Level erneut, um fehlende Ziele in getrennten Versuchen nachzuholen.
+- Q: Welche Sprachen unterstützt Precision Parking 3D? A: Englisch, Traditionelles Chinesisch, Vereinfachtes Chinesisch, Japanisch und Koreanisch.
 
 ### 声迹 Hearscape－噪音分贝仪 (简体中文)
 - [Page](https://agentmesh.uk/hearscape/zh-Hans/)
@@ -1831,12 +1864,21 @@
 - [简体中文: 侧方停车步骤，附台湾路缘距离规定](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/zh-Hans/)
 - [日本語: 縦列駐車のコツ：台湾の縁石からの距離ルールに沿った駐車手順](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/ja/)
 - [한국어: 주차 기술: 평행 주차는 어떻게 하나요? (대만의 연석 거리 규정 포함)](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/ko/)
+- [Español: Técnicas de estacionamiento en la calle: ¿cómo estacionarse en paralelo? Pasos para el estacionamiento en paralelo, con la regla de distancia a la banqueta de Taiwán](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/es/)
+- [Français: Étapes du stationnement en créneau, avec la règle taïwanaise de distance par rapport au trottoir](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/fr/)
+- [Deutsch: Parkieren am Straßenrand: Wie parkt man parallel? (Parallelparken mit der Regel zum Randabstand in Taiwan)](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/de/)
 - [简体中文: 台湾倒车入库考试：先检查哪些要点](https://agentmesh.uk/guides/reverse-parking-test-taiwan/zh-Hans/)
 - [日本語: 台湾の運転試験のための後退駐車：まず確認すべきこと](https://agentmesh.uk/guides/reverse-parking-test-taiwan/ja/)
 - [한국어: 타이완 운전면허 시험을 위한 후진 주차: 시험 전에 무엇을 먼저 확인해야 할까?](https://agentmesh.uk/guides/reverse-parking-test-taiwan/ko/)
+- [Español: Maniobra de marcha atrás para el examen de manejo en Taiwán: qué revisar primero](https://agentmesh.uk/guides/reverse-parking-test-taiwan/es/)
+- [Français: Techniques de stationnement en marche arrière pour l'examen de conduite à Taïwan : que vérifier en premier ?](https://agentmesh.uk/guides/reverse-parking-test-taiwan/fr/)
+- [Deutsch: Rückwärtseinparken für die taiwanische Fahrprüfung: Was Sie vorher prüfen sollten](https://agentmesh.uk/guides/reverse-parking-test-taiwan/de/)
 - [简体中文: 怎么玩停车游戏？极限停车场新手入门](https://agentmesh.uk/guides/parking-game-beginners-guide/zh-Hans/)
 - [日本語: 停車ゲームの始め方？ 極限駐車場の初心者入門](https://agentmesh.uk/guides/parking-game-beginners-guide/ja/)
 - [한국어: 정확하게 주차하기: 극한 주차장 초보자 가이드 (Precision Parking 3D 시작하기)](https://agentmesh.uk/guides/parking-game-beginners-guide/ko/)
+- [Español: ¿Cómo empezar a jugar Precision Parking 3D? Guía básica para principiantes del estacionamiento extremo](https://agentmesh.uk/guides/parking-game-beginners-guide/es/)
+- [Français: Comment débuter dans Precision Parking 3D : guide pour débutants](https://agentmesh.uk/guides/parking-game-beginners-guide/fr/)
+- [Deutsch: Precision Parking 3D: Einstieg für Anfänger](https://agentmesh.uk/guides/parking-game-beginners-guide/de/)
 - [简体中文: 船闸原理是什么？船怎么升降通过运河？](https://agentmesh.uk/guides/canal-lock-how-it-works/zh-Hans/)
 - [日本語: 運河の閘門の仕組み：水位の異なる水面間で船を上げ下げする方法](https://agentmesh.uk/guides/canal-lock-how-it-works/ja/)
 - [한국어: 갑문 원리는 무엇인가요? 배는 운하에서 어떻게 오르내리나요?](https://agentmesh.uk/guides/canal-lock-how-it-works/ko/)
@@ -1967,12 +2009,21 @@
 - [简体中文: 怎么在台湾支付路边停车费：查询、自动扣缴与在线缴费](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/zh-Hans/)
 - [日本語: 台湾で路上駐車料金を支払う方法：照会、自動引き落とし、オンライン決済](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/ja/)
 - [한국어: 도로변 주차 요금은 어떻게 납부하나요? 조회, 자동이체, 온라인 납부 정리](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/ko/)
+- [Español: Cómo pagar las tarifas de estacionamiento en la vía pública en Taiwán: consulta, débito automático y pago en línea](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/es/)
+- [Français: Comment payer les frais de stationnement en bordure de rue à Taïwan : consultation, prélèvement automatique et paiement en ligne](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/fr/)
+- [Deutsch: Wie bezahlt man Straßenparkgebühren in Taiwan: Abfrage, automatische Abbuchung und Online-Zahlung](https://agentmesh.uk/guides/roadside-parking-payment-taiwan/de/)
 - [简体中文: 在台湾路边停车时该开什么灯，以及双黄线、黄线和红线分别代表什么](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/zh-Hans/)
 - [日本語: 路上駐車時にどのライトを点けるべきか？台湾での駐車ルールと、二重黄線・黄線・赤線の意味](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ja/)
 - [한국어: 대만에서 노상 주차 시 사용해야 하는 조명과 쌍황선, 황선, 적선의 의미](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/ko/)
+- [Español: ¿Qué luces usar al estacionarse en la calle en Taiwán, y qué significan las líneas doble amarilla, amarilla y roja?](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/es/)
+- [Français: Quels feux allumer en stationnant en bordure de rue à Taïwan, et que signifient les lignes jaune double, jaune et rouge ?](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/fr/)
+- [Deutsch: Welche Lichter man beim Parken am Straßenrand in Taiwan verwenden sollte und was doppelte gelbe, gelbe und rote Linien bedeuten](https://agentmesh.uk/guides/roadside-parking-lights-lines-taiwan/de/)
 - [简体中文: 机车停车规定：哪里可以停、哪里不能停？](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/zh-Hans/)
 - [日本語: バイクの駐車ルール：どこに停められて、どこに停められないか？](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/ja/)
 - [한국어: 스쿠터 주차 규정: 어디에 주차할 수 있고 어디에는 주차할 수 없나요? 대만에서 스쿠터를 주차할 수 있는 곳과 없는 곳](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/ko/)
+- [Español: Reglas de estacionamiento de motocicletas: ¿dónde se puede y dónde no se puede estacionar?](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/es/)
+- [Français: Où vous pouvez et ne pouvez pas stationner un scooter à Taïwan](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/fr/)
+- [Deutsch: Wo darf man mit dem Motorroller parken und wo nicht? Parkregeln für Motorroller in Taiwan](https://agentmesh.uk/guides/scooter-parking-rules-taiwan/de/)
 - [简体中文: 巴拿马运河船闸如何运作？水从哪里来，船如何被拉进去](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/zh-Hans/)
 - [日本語: パナマ運河の閘門はどのように機能するのか：水はどこから来て、船はどのように引き込まれるのか](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ja/)
 - [한국어: 파나마 운하 갑문은 어떻게 작동할까? 물은 어디서 오고, 배는 어떻게 끌려 들어갈까](https://agentmesh.uk/guides/panama-canal-locks-how-they-work/ko/)
@@ -2185,11 +2236,17 @@
 - [简体中文: 机车路考项目有哪些？普通重型与轻型机车扣分标准整理](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/zh-Hans/)
 - [日本語: 台湾でのスクーター路上試験：普通の軽二輪・大型二輪の採点項目](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/ja/)
 - [한국어: 타이완의 스쿠터 도로 시험: 일반 경형 및 대형 오토바이의 채점 항목](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/ko/)
+- [Español: Prueba de manejo de scooter en Taiwán: los conceptos de calificación para motocicletas ligeras y pesadas comunes](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/es/)
+- [Français: Test de conduite de scooter à Taïwan : les critères de notation pour les motos légères et lourdes ordinaires](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/fr/)
+- [Deutsch: Motorroller-Fahrtest in Taiwan: die Bewertungspunkte für gewöhnliche leichte und schwere Motorräder](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/de/)
 - [简体中文: 汽车路考项目有哪些？小型车场考、道路驾驶考验与及格分数](https://agentmesh.uk/guides/car-road-test-items-taiwan/zh-Hans/)
 - [日本語: 自動車の路上試験にはどのような項目がありますか？小型車の場内試験、道路運転試験、合格点](https://agentmesh.uk/guides/car-road-test-items-taiwan/ja/)
 - [简体中文: 停车罚单怎么缴？30 天内缴纳、陈述意见与不服裁决整理](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/zh-Hans/)
 - [日本語: 台湾の駐車違反切符：支払い、意見陳述、裁決への不服申立て](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ja/)
 - [한국어: 주차 위반 과태료 납부 방법: 30일 이내 납부, 의견 진술, 처분에 불복하는 방법 정리](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ko/)
+- [Español: ¿Cómo pagar una multa de estacionamiento? Guía de 30 días para pagarla, presentar tu defensa o impugnar la resolución en Taiwán](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/es/)
+- [Français: Comment payer une contravention de stationnement à Taïwan : paiement dans les 30 jours, présentation de vos observations et contestation de la décision](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/fr/)
+- [Deutsch: Parkstrafen in Taiwan: Wie Sie das Knöllchen bezahlen, Ihre Sicht darlegen oder den Bescheid anfechten – Überblick zu Zahlung innerhalb von 30 Tagen, Stellungnahme und Widerspruch](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/de/)
 - [简体中文: 房子要挂多少圣诞灯？量屋檐长度再算串数](https://agentmesh.uk/guides/christmas-lights-how-many-house/zh-Hans/)
 - [日本語: 家にはクリスマスライトを何本必要？軒の長さを測って本数を計算](https://agentmesh.uk/guides/christmas-lights-how-many-house/ja/)
 - [한국어: 우리 집에 크리스마스 조명이 몇 개나 필요할까요? 처마 길이를 재고 줄 수를 계산하세요](https://agentmesh.uk/guides/christmas-lights-how-many-house/ko/)
@@ -2223,6 +2280,9 @@
 - [简体中文: 侧方停车步骤：美国加州 DMV 驾驶手册怎么教](https://agentmesh.uk/guides/parallel-parking-steps-dmv/zh-Hans/)
 - [日本語: カリフォルニア州DMVのドライバーハンドブックによる縦列駐車の手順](https://agentmesh.uk/guides/parallel-parking-steps-dmv/ja/)
 - [한국어: 캘리포니아 DMV 운전자 안내서의 평행 주차 단계](https://agentmesh.uk/guides/parallel-parking-steps-dmv/ko/)
+- [Español: Pasos para estacionar en paralelo en la calle: cómo lo enseña el manual del DMV de California](https://agentmesh.uk/guides/parallel-parking-steps-dmv/es/)
+- [Français: Étapes du stationnement en parallèle selon le manuel du conducteur de la DMV de Californie](https://agentmesh.uk/guides/parallel-parking-steps-dmv/fr/)
+- [Deutsch: Schritte zum Parallelparken laut dem Fahrhandbuch der kalifornischen DMV](https://agentmesh.uk/guides/parallel-parking-steps-dmv/de/)
 - [简体中文: iPhone 怎么去背景？长按照片主体即可拷贝、做贴纸](https://agentmesh.uk/guides/iphone-lift-subject-background/zh-Hans/)
 - [日本語: iPhoneで写真の被写体を背景から切り抜く方法：長押しでコピーするか、ステッカーを作成します](https://agentmesh.uk/guides/iphone-lift-subject-background/ja/)
 - [한국어: iPhone에서 사진의 배경을 분리하는 방법: 주제를 길게 눌러 복사하거나 스티커로 만드세요](https://agentmesh.uk/guides/iphone-lift-subject-background/ko/)

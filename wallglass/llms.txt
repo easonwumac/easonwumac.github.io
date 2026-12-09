@@ -4,7 +4,7 @@
 
 透牆把你的 iPhone 變成牆面掃描器。手機平放、一端貼著牆滑過去：磁力計感應鐵和鋼，相機看著地板算出位置，牆內的地圖就一邊滑一邊畫出來。
 
-- iOS 18.0+ · v1.0.0 · 2026-12-06 · 6.6 MB
+- iOS 18.0+ · v1.1.0 · 2026-12-09 · 6.8 MB
 - [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
 - [Support](https://agentmesh.uk/wallglass/support.html)
 

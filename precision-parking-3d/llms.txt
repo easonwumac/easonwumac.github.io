@@ -1,10 +1,10 @@
 # Precision Parking 3D / 極限停車場：都市挑戰
 
-> Slow down. Find your angle. Make every space count.
+> A whole city of car parks, one space at a time.
 
-在都市停車場裡，慢一點，停得更漂亮。
+一整座城市的停車場，等你一格一格停進去。
 
-- iOS 16.0+ · v1.0.2 · 2026-10-12 · 159.8 MB
+- iOS 16.0+ · v2.0.0 · 2026-12-09 · 208.9 MB
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - [Support](https://agentmesh.uk/precision-parking-3d/support.html)
 

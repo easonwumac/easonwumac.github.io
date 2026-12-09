@@ -4,7 +4,7 @@
 
 往下挖，一關一關挖。在岩層旁消除，就能打穿岩層。
 
-- iOS 18.0+ · v2.0.0 · 2026-11-25 · 20.6 MB
+- iOS 18.0+ · v2.0.1 · 2026-12-08 · 20.7 MB
 - [App Store](https://apps.apple.com/app/id1044069059?pt=102436810&ct=llms_pow3&mt=8)
 - [Support](https://agentmesh.uk/pow3/support.html)
 

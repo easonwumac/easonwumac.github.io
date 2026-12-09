@@ -4,7 +4,7 @@
 
 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
 
-- iOS 18.0+ · v1.0.0 · 2026-12-07 · 10.2 MB
+- iOS 18.0+ · v1.0.1 · 2026-12-08 · 10.2 MB
 - [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
 - [Support](https://agentmesh.uk/peekless/support.html)
 
