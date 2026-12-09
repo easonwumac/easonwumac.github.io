@@ -970,5 +970,54 @@
   "source_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
   "date": "2026-12-09",
   "id": "2026-12-09-6"
+ },
+ {
+  "title": "Google 推出 Gemini 4 第三方工具試辦計畫",
+  "what": "Google 推出為期約一個月的試辦計畫，讓 Google AI Ultra 訂閱者可在第三方程式開發工具中使用 Gemini 4 模型。支援的工具包括 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 與 Pi。試辦期間提供的模型包括 Gemini 4 Neon、Gemini 4 Carbon、Gemini 4 Hydrogen 與 Gemini 3.5 Flash-Lite。",
+  "impact": "試辦期間至 2027 年 1 月 9 日，訂閱者可獲得與 Google Antigravity 分開計算的每月額外用量。試辦僅限個人 Google 帳戶的 Ultra 訂閱者，Workspace、AI Pro 與 Plus 方案不符合資格。",
+  "steps": [
+   "確認您的個人 Google 帳戶已訂閱 Google AI Ultra 方案",
+   "在支援的第三方應用程式的模型供應商設定中選擇 Google AI Ultra 方案",
+   "透過系統瀏覽器完成帳戶連結",
+   "開始使用 Gemini 4 模型進行推論"
+  ],
+  "company": "Google",
+  "scene": "A row of glowing rectangular tiles arranged on a wooden desk beside a small potted plant and a ceramic cup.",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "source_title": "Try your Google AI Ultra plan in eligible coding agents",
+  "date": "2026-12-10",
+  "id": "2026-12-10-1"
+ },
+ {
+  "title": "Google 推出 Nano Banana 3 圖像模型與 Gemini 新功能",
+  "what": "Google 推出新圖像模型 Nano Banana 3，並同步更新 Gemini 的圖像創作與編輯功能。新增模板圖庫、自訂風格、物件辨識編輯與透明背景生成等功能，每次最多可生成四張圖像。所有生成或編輯的圖像都附有 SynthID 浮水印與 C2PA 內容憑證，以便辨識來源。",
+  "impact": "所有滿 18 歲的 Gemini 使用者都可使用 Nano Banana 3，使用上限依訂閱方案而異，Google AI Pro 與 Ultra 訂閱者每次可生成最多十張。功能今日起於 Gemini 應用程式推出。",
+  "steps": [
+   "開啟 Gemini 應用程式",
+   "從模板圖庫選擇模板或風格開始創作",
+   "上傳參考圖或儲存顏色與字型，建立自訂風格",
+   "使用編輯器調整、重塑或刪除畫布上的特定物件"
+  ],
+  "company": "Google",
+  "scene": "A tidy desk with colorful paint tubes, a stack of swatch cards, and a glass of water beside a sketchbook",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "source_title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+  "date": "2026-12-10",
+  "id": "2026-12-10-2"
+ },
+ {
+  "title": "AI 聊天應用連續成為美國 iPhone 免費應用下載冠軍",
+  "what": "Apple 公布 2026 年美國下載排行榜，ChatGPT 連續第二年成為 iPhone 免費應用下載量第一名。Google Gemini 從去年第十名躍升至第二名，是前十名中進步最大的應用。AI 聊天機器人也已超越 TikTok、Instagram 等社群軟體。",
+  "impact": "AI 聊天應用在一般使用者的下載選擇中日益普及，免費應用的排行變化反映了使用習慣的轉移。",
+  "steps": [],
+  "company": "Apple",
+  "scene": "A quiet desk with a smartphone lying face down beside a small potted plant and a warm lamp.",
+  "source": "techcrunch.com",
+  "source_url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "source_title": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads (Aisha Malik/TechCrunch)",
+  "date": "2026-12-10",
+  "id": "2026-12-10-3"
  }
 ]
