@@ -1080,5 +1080,53 @@
   "source_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
   "date": "2026-12-10",
   "id": "2026-12-10-7"
+ },
+ {
+  "title": "Google Search Live 新增螢幕視覺回覆",
+  "what": "Google 推出 Search Live 的新功能，使用者在語音對話時可於螢幕上看到視覺化回覆。此功能由新的 Gemini 4 Live 模型驅動，可呈現便於快速瀏覽的重點資訊。",
+  "impact": "此更新已在全球推出，即日起即可使用，視覺回覆於所有支援 AI 模式的地區與語言中提供。回覆內容會依問題調整，且不會打斷語音對話。",
+  "steps": [
+   "開啟 Google 應用程式",
+   "點選 Live 圖示",
+   "開啟影片並提出問題"
+  ],
+  "company": "Google",
+  "scene": "A smartphone leaning on a wooden desk beside a steaming cup, soft morning light, quiet minimal room, abstract shapes",
+  "source": "Google",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "source_title": "Search Live adds new visual responses for your voice conversations.",
+  "date": "2026-12-11",
+  "id": "2026-12-11-1"
+ },
+ {
+  "title": "Gemini 新增多類別連接應用",
+  "what": "Gemini 已推出超過 70 個可連接的應用程式，讓使用者能把瑣事交給 Gemini 處理。本次新增涵蓋生產力與工作、商業與創意、居家及健康等領域的連接應用。",
+  "impact": "使用者可透過 Gemini 管理行事曆與待辦清單、取得會議摘要，也能搜尋房屋、查詢藥品價格並比較附近藥局。即將推出的功能可透過連接 Apple Health 等健康應用取得健身洞察。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a small glowing smartphone, a notebook, a potted plant, and soft morning light through a window",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+  "source_title": "Hand off more to-dos with new connected apps in Gemini.",
+  "date": "2026-12-11",
+  "id": "2026-12-11-2"
+ },
+ {
+  "title": "HomeView 27.3 新增第三方 AI 聊天應用程式支援",
+  "what": "HomeView 27.3 數位更新已推出，新增支援第三方對話型應用程式，包括 ChatGPT、Gemini、Claude 等 AI 聊天機器人。過去 HomeView 只會自動加入符合 CarPlay 音訊或影片分類的 iPhone 應用程式，此次更新後可與偏好的第三方 AI 聊天機器人互動。",
+  "impact": "iPhone 安裝 iOS 27.3 且 HomeView 更新至 27.3 即可使用。相容的 AI 應用程式會自動出現在 HomeView 主畫面，但功能較為基本，是將 CarPlay 應用程式調整大小後呈現。",
+  "steps": [
+   "將 iPhone 更新至 iOS 27.3",
+   "將 HomeView 更新至 27.3 版本",
+   "確認相容的 AI 應用程式已安裝",
+   "在 HomeView 主畫面找到 AI 應用程式並開啟"
+  ],
+  "company": "其他",
+  "scene": "A dashboard of a modern car with a smartphone mounted beside a steering wheel, soft morning light",
+  "source": "9to5mac.com",
+  "source_url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+  "source_title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
+  "date": "2026-12-11",
+  "id": "2026-12-11-3"
  }
 ]
