@@ -1049,5 +1049,36 @@
   "source_title": "Google is rolling out its Gemini AI agent for work",
   "date": "2026-12-10",
   "id": "2026-12-10-5"
+ },
+ {
+  "title": "Google 推出 Nano Banana 3 圖像生成模型",
+  "what": "Google 今天起在 Google Flow 中推出 Nano Banana 3 圖像生成模型，並同時推出新的圖像編輯器與八項 Flow 工具。新模型提供更佳的精準度與一致性，最多可參考 14 張圖以統一角色、產品與風格。",
+  "impact": "使用者可直接在提示詞中控制色彩與字體，或套用精選的 Style Packs 風格包；進階功能提供給 Google AI Pro 及 Ultra 訂閱者。新編輯器與 Flow 工具僅限網頁使用。",
+  "steps": [
+   "在網頁或行動裝置開啟 Google Flow",
+   "選擇 Nano Banana 3 圖像生成模型",
+   "在提示詞中指定色彩與字體，或套用 Style Packs 風格包",
+   "如需進階功能，確認帳號為 Google AI Pro 或 Ultra 訂閱者"
+  ],
+  "company": "Google",
+  "scene": "A sunlit desk with a stack of colorful paper layers, a small glass prism, and a pencil resting beside them",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+  "source_title": "Bringing Nano Banana 3 to Google Flow",
+  "date": "2026-12-10",
+  "id": "2026-12-10-6"
+ },
+ {
+  "title": "Mazda 與 OpenAI 合作以 AI 代理優化汽車設計",
+  "what": "Mazda 與 OpenAI 合作，利用 AI 代理重新思考汽車設計流程。合作由 OpenAI 前線工程師與 Mazda 的空氣動力學及碰撞安全團隊共同進行。AI 在碰撞安全方面自動探索吸能件形狀並執行模擬，經數十次迭代後，設計吸收能量幾乎是原始矩形件的兩倍且重量更輕。",
+  "impact": "AI 協助加快汽車設計的探索與測試速度，並已在 2017 年 Mazda CX-5 的風阻最佳化中預估可降低 9.3% 阻力。目前主要瓶頸已轉為模擬時間。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A sleek silver car model in a quiet studio beside glowing wireframe shapes on a dark table",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+  "source_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+  "date": "2026-12-10",
+  "id": "2026-12-10-7"
  }
 ]
