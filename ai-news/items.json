@@ -1019,5 +1019,35 @@
   "source_title": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads (Aisha Malik/TechCrunch)",
   "date": "2026-12-10",
   "id": "2026-12-10-3"
+ },
+ {
+  "title": "Meta 個人 AI 代理人 Muse 擴展至臺灣",
+  "what": "Meta 的個人版 AI 代理人 Muse 於 2026 年 12 月 10 日推出臺灣。臺灣用戶可從 iOS App Store 或 Google Play 搜尋「Muse from Meta」下載，也可使用網頁版並以 Meta 帳號登入。Muse 同時擴展至獨立的 Messenger App 及 Facebook 內的 Messenger。",
+  "impact": "用戶可在聊天中請 Muse 查詢行事曆、設定提醒、處理待辦事項及背景執行任務。寄發訊息或購買等敏感行為需經使用者核准。",
+  "steps": [
+   "從 iOS App Store 或 Google Play 搜尋「Muse from Meta」下載",
+   "或使用網頁版並以 Meta 帳號登入",
+   "在聊天中呼叫 Muse 查詢行事曆或設定提醒"
+  ],
+  "company": "Meta",
+  "scene": "A quiet desk with a smartphone face down, a notebook, a small potted plant and a cup of tea by a window",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181196",
+  "source_title": "Meta Muse AI代理人在臺灣上線，整合到FB、Messenger",
+  "date": "2026-12-10",
+  "id": "2026-12-10-4"
+ },
+ {
+  "title": "Google 推出雲端工作用 AI 代理程式",
+  "what": "Google 正在全球分階段推出 Gemini 工作用 AI 代理程式，此代理程式在雲端執行，使用者可在一台裝置下達任務，並在另一台裝置查看結果。同時 Google 也宣布推出可自訂的 Minis 專用 AI 代理程式，供個人或團隊使用。",
+  "impact": "代理程式可連結 Google Workspace 讀取郵件、文件與行事曆，並可在 Slack 等已連結的服務中執行任務。團隊版 Minis 目前以預覽形式在 Google Chat 中提供，個人版與多人協作功能預計未來數週內推出。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A sleek laptop and smartphone resting side by side on a wooden desk beside a potted plant and a folded notebook",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+  "source_title": "Google is rolling out its Gemini AI agent for work",
+  "date": "2026-12-10",
+  "id": "2026-12-10-5"
  }
 ]
