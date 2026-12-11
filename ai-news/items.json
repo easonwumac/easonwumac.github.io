@@ -1128,5 +1128,54 @@
   "source_title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
   "date": "2026-12-11",
   "id": "2026-12-11-3"
+ },
+ {
+  "title": "Chrome 中的 Gemini 技能功能新增三項更新",
+  "what": "Google 為 Chrome 瀏覽器中的 Gemini 技能功能加入三項更新，讓技能更強大，也更容易建立與使用。使用者可加入參考檔案，並可直接與 Gemini 對話來建立技能，系統會以澄清問題協助完成設定。",
+  "impact": "使用者可自訂或匯入開放格式的技能，技能儲存前會經過 VirusTotal 掃描以檢查惡意內容。Gemini 可依頁面與任務自動套用技能，使用者也能逐一開啟或關閉此自動功能，並隨時以斜線或加號手動執行。",
+  "steps": [
+   "在 Chrome 中開啟 Gemini 並進入技能功能",
+   "加入參考檔案或直接與 Gemini 對話建立技能",
+   "輸入斜線（/）或點選加號（+）手動執行技能",
+   "在設定中逐一開啟或關閉自動套用技能的功能"
+  ],
+  "company": "Google",
+  "scene": "A quiet desk with a stack of paper folders, a small glass lamp, and a wooden box of colored tiles on a table.",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+  "source_title": "Get more done in Chrome with 3 updates to skills",
+  "date": "2026-12-11",
+  "id": "2026-12-11-4"
+ },
+ {
+  "title": "HomeView 更新加入第三方 AI 聊天機器人",
+  "what": "HomeView 軟體 27.3 版更新，讓使用者能與 ChatGPT、Gemini、Claude 等第三方 AI 聊天機器人對話。此外，更新也修復了 Siri 無法開啟或解鎖車庫門等安全智慧家居裝置的問題，並新增 Soundscapes 應用程式。",
+  "impact": "需使用 iOS 27.3 以上版本的 iPhone，且應用程式須安裝在手機上，支援的應用程式連接後會自動出現在 HomeView 畫面。此次也是 HomeView 智慧顯示器推出以來的首次重大軟體更新。",
+  "steps": [
+   "確認 iPhone 已更新至 iOS 27.3 以上版本",
+   "在 iPhone 上安裝支援的 AI 聊天應用程式",
+   "將 iPhone 連接 HomeView，應用程式會自動出現在畫面中",
+   "點選應用程式即可開始與 AI 對話"
+  ],
+  "company": "Apple",
+  "scene": "A quiet modern living room with a smart display on a wooden shelf beside a potted plant and soft morning light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "source_title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "date": "2026-12-11",
+  "id": "2026-12-11-5"
+ },
+ {
+  "title": "Claude Duet 代理結束預覽，150 多國開放使用",
+  "what": "Claude Duet 代理已結束研究預覽階段，現於 150 多個國家開放，無需候補名單。該代理會持續檢查郵件、行事曆等連結工具，主動處理任務，並保持使用者對發送內容的控制。",
+  "impact": "Pro、Max、Ultra 及 Team 訂閱用戶可直接使用，支援 iOS、Android、Mac 及網頁，但歐洲經濟區、英國與瑞士暫不支援。",
+  "steps": [],
+  "company": "Anthropic",
+  "scene": "A quiet desk with a folded paper calendar, a closed notebook, a small glass lamp and a steaming cup of tea",
+  "source": "claude.com",
+  "source_url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+  "source_title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
+  "date": "2026-12-11",
+  "id": "2026-12-11-6"
  }
 ]
