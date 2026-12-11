@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide iphone-burn-in-dead-pixel-test
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A smartphone standing upright on a wooden desk in a dim room, its screen glowing an even soft gray, a small brass magnifying glass and a folded microfiber cloth in front of it, a desk lamp switched off in the background. Soft textured shading, warm palette with soft blue accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
