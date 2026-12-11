@@ -472,6 +472,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 
 ## Guides
 - [What to check when buying a used iPhone: an in-person checklist](https://agentmesh.uk/guides/used-iphone-checklist/en/) / [買二手 iPhone 要檢查什麼？當面驗機清單](https://agentmesh.uk/guides/used-iphone-checklist/)
+- [闲鱼买二手 iPhone 怎么验机？快递交易收货前后各做这几步](https://agentmesh.uk/guides/xianyu-used-iphone-check-by-mail/) (简体中文)
+- [iPhone 烧屏怎么检测？用灰色和纯色画面查残影、坏点](https://agentmesh.uk/guides/iphone-burn-in-dead-pixel-test/) (简体中文)
 - [How to check iPhone battery health and maximum capacity, and when to replace the battery](https://agentmesh.uk/guides/iphone-battery-health/en/) / [iPhone 電池健康度與最大容量怎麼看？什麼時候該換電池](https://agentmesh.uk/guides/iphone-battery-health/)
 - [iPhone charging slowly? How to check your charger and cable](https://agentmesh.uk/guides/iphone-charging-speed/en/) / [iPhone 充電很慢？怎麼確認充電器和線材夠不夠快](https://agentmesh.uk/guides/iphone-charging-speed/)
 - [Too many iPhone screenshots? Sort bookings, receipts and recipes](https://agentmesh.uk/guides/organize-screenshots/en/) / [iPhone 截圖太多怎麼整理？訂位、收據、食譜一次分好類](https://agentmesh.uk/guides/organize-screenshots/)
