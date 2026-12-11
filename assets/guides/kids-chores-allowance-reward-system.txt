@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide kids-chores-allowance-reward-system
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A child-sized watering can, a small sticker chart with bright round stickers, a glass jar of wooden tokens, and a tidy stack of folded small towels on a sunlit wooden table. Soft textured shading, warm palette with honey gold accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
