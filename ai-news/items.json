@@ -1203,5 +1203,34 @@
   "source_title": "Our work with the Farm Bureau to support U.S. farmers",
   "date": "2026-12-11",
   "id": "2026-12-11-8"
+ },
+ {
+  "title": "OpenAI 推出 GPT-6.3 Astra，可感知動作與聲音",
+  "what": "OpenAI 發布旗艦模型 GPT-6.3 Astra，主打編碼、視覺設計與專業工作。該模型首次能直接感知動作與聲音，不必仰賴逐字稿或靜態影格，並推出可獨立工作數小時的持續模式。",
+  "impact": "ChatGPT 與 Codex 的 Plus、Pro、Business、Edu 與 Enterprise 用戶今日起可使用，Plus、Pro 與 Business 用戶的使用量較 GPT-6.2 增加為三倍。API 標準定價與 GPT-6.2 Astra 相同，服務速度在標準與快速模式下皆提升 25%。",
+  "steps": [
+   "在 ChatGPT 或 Codex 中選擇 GPT-6.3 Astra 模型",
+   "開發者可透過 API 以 gpt-6.3-astra 模型名稱存取"
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a stack of closed notebooks, a sprouting plant in a ceramic pot, and soft morning light across wooden surfaces",
+  "source": "9to5mac.com",
+  "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+  "source_title": "GPT-6.3 Astra introduces a persistent mode in Codex and the Responses API, which OpenAI says lets it work independently for hours, sometimes more than a day (Zac Hall/9to5Mac)",
+  "date": "2026-12-12",
+  "id": "2026-12-12-1"
+ },
+ {
+  "title": "Google 推出新一代語音轉錄模型",
+  "what": "Google 於 12 月 10 日推出兩款新一代語音轉錄模型，分別為 Gemini Transcribe Live 1 與 Gemini Transcribe 1。新模型即時轉錄的字詞錯誤率較前代降低約 35%，並改善電話及嘈雜環境的辨識能力。錄音轉錄模型單次可處理長達 8 小時的音訊，前代上限為 1 小時。",
+  "impact": "一般使用者在 Gemini 應用程式與 YouTube 自動字幕等服務中，可獲得較準確的語音轉文字結果，長時間錄音也能一次處理。模型已透過 Gemini API、Google AI Studio 及企業版 Gemini 開放使用。",
+  "steps": [],
+  "company": "Google",
+  "scene": "Quiet wooden desk with a vintage microphone, a stack of paper sheets, and a small glass of water beside a window",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181247",
+  "source_title": "Google更新Gemini語音轉錄模型，改善電話語音辨識並可處理8小時音訊",
+  "date": "2026-12-12",
+  "id": "2026-12-12-2"
  }
 ]
