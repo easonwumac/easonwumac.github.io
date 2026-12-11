@@ -535,6 +535,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to document noise: levels, times, and measurement locations](https://agentmesh.uk/guides/measure-noise-with-iphone/en/) / [噪音測量方法：分貝、時間與地點怎麼記？](https://agentmesh.uk/guides/measure-noise-with-iphone/)
 - [Are iPhone decibel meters accurate? What to check about calibration before you report noise](https://agentmesh.uk/guides/iphone-decibel-meter-accuracy/en/) / [iPhone 分貝計準嗎？校正與檢舉前先確認](https://agentmesh.uk/guides/iphone-decibel-meter-accuracy/)
 - [What to do about upstairs noise: records, building management, and police](https://agentmesh.uk/guides/upstairs-noise-what-to-do/en/) / [樓上噪音怎麼辦？蒐證、管委會與報警](https://agentmesh.uk/guides/upstairs-noise-what-to-do/)
+- [低頻噪音嗡嗡聲哪裡來？在家找出來源](https://agentmesh.uk/guides/low-frequency-hum-source-home/) (繁體中文)
+- [住警器嗶嗶叫是沒電嗎？找出哪一顆在叫](https://agentmesh.uk/guides/find-beeping-smoke-alarm/) (繁體中文)
 - [How to report construction noise in Taiwan: phone and online options](https://agentmesh.uk/guides/report-noise-taiwan/en/) / [噪音檢舉電話與網站：施工噪音怎麼反映？](https://agentmesh.uk/guides/report-noise-taiwan/)
 - [How to report a noisy vehicle in Taiwan: plate, time, and road details](https://agentmesh.uk/guides/report-noisy-vehicles-taiwan/en/) / [噪音車怎麼檢舉？車牌、時間與路段要備齊](https://agentmesh.uk/guides/report-noisy-vehicles-taiwan/)
 - [Does a new PTT account need verification? Registration vs account verification](https://agentmesh.uk/guides/ptt-registration-verification/en/) / [PTT 註冊後還要認證嗎？註冊與帳號認證的差別](https://agentmesh.uk/guides/ptt-registration-verification/)
