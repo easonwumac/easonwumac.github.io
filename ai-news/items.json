@@ -1177,5 +1177,31 @@
   "source_title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
   "date": "2026-12-11",
   "id": "2026-12-11-6"
+ },
+ {
+  "title": "Google 推出兩款 Gemini 語音轉錄模型",
+  "what": "Google 推出兩款新的 Gemini 語音轉錄模型，可直接在 Gemini 應用程式中使用。Gemini Transcribe Live 1 適用於即時串流語音代理與電話通話（8kHz），Gemini Transcribe 1 則適用於批次轉錄，可處理長達 8 小時的音訊。這些模型是繼上週 Gemini 4 音訊模型發布後推出的轉錄專用版本。",
+  "impact": "使用者可在 Gemini 應用程式中使用這些轉錄功能，並可加入多達 1,000 個自訂詞彙以提高準確度。新模型也將整合至 YouTube 自動字幕、Chrome 與 Google Antigravity。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet wooden desk with a closed notebook, a pair of headphones, and a small glass sphere catching soft morning light.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+  "source_title": "Google’s new Gemini transcription models are built right into the app",
+  "date": "2026-12-11",
+  "id": "2026-12-11-7"
+ },
+ {
+  "title": "Google 與美國農業局合作支持農村新創",
+  "what": "Google 宣布與美國農業局聯合會（AFBF）展開多年期合作，支持美國農民與農村新創企業。合作內容包括贊助 2027 年 AFBF 農業創新挑戰賽，並為入圍決賽的農村農業科技新創提供資金、技術工程指導，以及每隊最高 20 萬美元的 Google 雲端運算額度。",
+  "impact": "AFBF 會員家庭與職員可免費取得 Google AI 專業證書課程，學習如何將 AI 應用於農場營運。Google 也將透過各州及郡農業局蒐集在地意見並加以回應。",
+  "steps": [],
+  "company": "Google",
+  "scene": "Rows of green crop seedlings beside a weathered wooden barn, morning light, a small brass compass on soil",
+  "source": "Google",
+  "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "source_title": "Our work with the Farm Bureau to support U.S. farmers",
+  "date": "2026-12-11",
+  "id": "2026-12-11-8"
  }
 ]
