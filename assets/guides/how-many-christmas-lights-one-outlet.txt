@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide how-many-christmas-lights-one-outlet
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A covered outdoor outlet on a brick wall at blue hour with two neatly plugged LED light strands glowing warm white along a porch step, a small outdoor timer beside them, and a light dusting of snow. Soft textured shading, warm palette with warm gold accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
