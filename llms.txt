@@ -541,6 +541,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to search for PTT boards: categories and adding favorites](https://agentmesh.uk/guides/find-ptt-boards-iphone/en/) / [PTT 看板搜尋怎麼找？分類與加入最愛](https://agentmesh.uk/guides/find-ptt-boards-iphone/)
 - [How to follow PTT comments with live updates, filters, and notifications](https://agentmesh.uk/guides/ptt-comments-live-and-filters/en/) / [PTT 推文怎麼追？自動更新、篩選與通知](https://agentmesh.uk/guides/ptt-comments-live-and-filters/)
 - [How to choose a PTT reader for iPhone](https://agentmesh.uk/guides/choose-ptt-reader-iphone/en/) / [PTT App 推薦怎麼選？iPhone 閱讀器看這些](https://agentmesh.uk/guides/choose-ptt-reader-iphone/)
+- [PTT App 怎麼選？Folkline、鄉民晚報比較：先看這 3 個差別再下載](https://agentmesh.uk/guides/ptt-app-folkline-vs-xiangmin-wanbao/) (繁體中文)
 - [Parallel parking steps, with Taiwan's curb-distance rule](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/en/) / [路邊停車技巧：平行停車怎麼停？](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/)
 - [Reverse parking for Taiwan's driving test: what to check first](https://agentmesh.uk/guides/reverse-parking-test-taiwan/en/) / [倒車入庫技巧：考駕照前先檢查哪些事？](https://agentmesh.uk/guides/reverse-parking-test-taiwan/)
 - [How to start playing Precision Parking 3D](https://agentmesh.uk/guides/parking-game-beginners-guide/en/) / [停車遊戲怎麼玩？極限停車場新手入門](https://agentmesh.uk/guides/parking-game-beginners-guide/)
