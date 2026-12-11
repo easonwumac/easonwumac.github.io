@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide low-frequency-hum-source-home
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A dim living room corner late at night, a smartphone lying on a wooden floor near a wall and a closed window, faint concentric ripple shapes spreading softly through the wall, a small table lamp casting warm light. Soft textured shading, warm palette with warm orange accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
