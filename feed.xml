@@ -4,8 +4,29 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-09T19:12:48Z</updated>
+  <updated>2026-12-11T14:09:15Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Eaveglow: Christmas Lights 1.1.0</title><id>https://agentmesh.uk/eaveglow/#1.1.0</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-11T14:09:15Z</updated><summary>Decorate for every holiday: new lights and yard pieces for Valentine’s Day, St. Patrick’s Day, Easter, the Fourth of July, Thanksgiving and Hanukkah.
+Eaveglow Pro, a one-time purchase: no ads or watermark, full-resolution photos and video, your own light colors, four new effects, and twilight, full-moon and snow scenes.
+Shop each item on your list with one tap.
+
+每個節日都能佈置：新增情人節、聖派翠克節、復活節、美國獨立紀念日、感恩節與光明節的燈色和庭院燈飾。
+簷光 Pro 一次買斷：無廣告、無浮水印、完整解析度照片與影片，還有自訂燈色、四種新效果，以及黃昏、滿月與積雪場景。
+購物清單每一項都能一鍵購買。</summary></entry>
+  <entry><title>Shatterbox: Smash Your Photos 1.1.0</title><id>https://agentmesh.uk/shatterbox/#1.1.0</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-10T20:34:37Z</updated><summary>New: the bookshelf. Shake your phone hard to spill every book onto the desk, then put them back one by one and share your before and after.
+
+新玩法「搖書櫃」：用力搖手機，把書全灑到桌上，再一本本放回去，完成後還能分享前後對照圖。</summary></entry>
+  <entry><title>Hearscape: Sound Locator 1.5.0</title><id>https://agentmesh.uk/hearscape/#1.5.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-10T20:28:46Z</updated><summary>New in 1.5:
+• Export raw data: per-second levels, events and clips from a night in one file, with a SHA-256 checksum for each file.
+• Start night monitor from Siri or a bedtime automation in Shortcuts.
+• Two-page layouts in landscape on the unfolded iPhone Duo and iPad.
+• The PDF report opens with a count of events by noise type.
+
+1.5 新功能：
+• 匯出原始資料：一晚的每秒分貝、事件與錄音片段打包成一個檔案，每個檔案附 SHA-256 校驗碼。
+• 可用 Siri 或「捷徑」的就寢自動化開始夜間監測。
+• iPhone Duo 展開與 iPad 橫拿時改為雙頁版面。
+• PDF 報告開頭列出各噪音類型的事件數。</summary></entry>
   <entry><title>Wallglass: Stud Finder 1.1.0</title><id>https://agentmesh.uk/wallglass/#1.1.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-09T19:12:48Z</updated><summary>• Best spot: one tap picks the safest scanned spot: on a stud when there is one, away from live wires and screws.
 • Live wires running across the wall are found more reliably.
 • Drill checks now say why: a live wire, a screw, or wiring in line with an outlet you marked.
@@ -44,9 +65,6 @@ iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立�
 
 - 無窺 Pro 新增年訂閱方案。
 - 可在設定中一次購買移除廣告。</summary></entry>
-  <entry><title>Hearscape: Sound Locator 1.4.1</title><id>https://agentmesh.uk/hearscape/#1.4.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-07T21:19:02Z</updated><summary>Bug fixes and small improvements.
-
-錯誤修正與小幅改善。</summary></entry>
   <entry><title>Inside: Phone Check 1.26.1</title><id>https://agentmesh.uk/inside/#1.26.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-07T18:10:50Z</updated><summary>Bug fixes and small improvements.
 
 錯誤修正與小幅改善。</summary></entry>
@@ -73,13 +91,7 @@ Plus 方案每月含 2,000 AI 步數。新增 AI 步數包：每月步數用完�
   <entry><title>Roomory: Floor Plans 2.8.0</title><id>https://agentmesh.uk/roomory/#2.8.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-06T01:14:30Z</updated><summary>Roomory Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
 
 Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Eaveglow: Christmas Lights 1.0.1</title><id>https://agentmesh.uk/eaveglow/#1.0.1</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-06T00:24:55Z</updated><summary>New: remove ads with a one-time purchase in Settings. In the US, Amazon links in the shopping list are now affiliate links, which support Eaveglow at no extra cost to you.
-
-新增：在「設定」一次購買即可移除廣告。在美國，購物清單中的 Amazon 連結現在是聯盟連結，可支持簷光，你不需多付任何費用。</summary></entry>
   <entry><title>Handsnap: Mahjong Scorer 1.0.0</title><id>https://agentmesh.uk/handsnap/#1.0.0</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-05T21:44:35Z</updated><summary></summary></entry>
-  <entry><title>Shatterbox: Smash Your Photos 1.0.1</title><id>https://agentmesh.uk/shatterbox/#1.0.1</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-05T18:46:36Z</updated><summary>New “Write a review” row in Settings, plus small fixes.
-
-設定新增「寫評價」，並修正一些小問題。</summary></entry>
   <entry><title>Tidypoint: Family Chore Chart 1.0.0</title><id>https://agentmesh.uk/tidypoint/#1.0.0</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-05T14:42:47Z</updated><summary></summary></entry>
   <entry><title>PuzzSpot: Jigsaw Finder 1.0.2</title><id>https://agentmesh.uk/puzzspot/#1.0.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-05T14:06:30Z</updated><summary>New: remove ads with a one-time purchase in Settings, plus a “Write a review” row and small fixes.
 
