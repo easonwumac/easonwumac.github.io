@@ -1232,5 +1232,44 @@
   "source_title": "Google更新Gemini語音轉錄模型，改善電話語音辨識並可處理8小時音訊",
   "date": "2026-12-12",
   "id": "2026-12-12-2"
+ },
+ {
+  "title": "Playground 擴展至 30 多個新國家",
+  "what": "Playground 服務已擴展至 30 多個新國家，包括印度、加拿大、阿根廷、智利、瑞士與南非等地。服務現已支援超過 40 種語言，讓更多地區的使用者可以使用。此服務最早於今年 10 月在美國推出，目前已逐步擴展至更多市場。",
+  "impact": "更多地區的使用者現在可以使用 Playground，只需以文字描述想法即可製作遊戲，無需撰寫任何程式碼。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a small glowing cube, scattered colorful blocks, and a potted plant near a window",
+  "source": "Google",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "source_title": "Playground is expanding to more countries and languages around the world.",
+  "date": "2026-12-12",
+  "id": "2026-12-12-3"
+ },
+ {
+  "title": "Meta 推出 Muse Charm 小型 AI 裝置",
+  "what": "Meta 推出名為 Muse Charm 的小型裝置，專門執行 Meta 的 Muse AI 代理程式。裝置配有 2 吋 OLED 螢幕，前後各有一顆鏡頭，可拍攝物品讓 Muse 辨識並提問。評測者曾用它協助尋找電動車租賃方案，但遇到 CAPTCHA 驗證時需改用手機完成。",
+  "impact": "裝置售價 299 美元，需搭配手機上的 Meta AI 與 Muse 應用程式設定，內建 Wi-Fi 與蜂窩數據並附贈一年免費 Verizon 數據服務。作者認為多數功能手機已能做到，且目前尚無法傳送簡訊或進行行動支付。",
+  "steps": [],
+  "company": "Meta",
+  "scene": "A small glowing pendant charm with a tiny round lens resting on a wooden desk beside a folded map",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+  "source_title": "Meta’s Muse Charm is a little too cute",
+  "date": "2026-12-12",
+  "id": "2026-12-12-4"
+ },
+ {
+  "title": "Google 擴大 AI 內容辨識工具至 C2PA 憑證",
+  "what": "Google 的 SynthID Detector 現在也能辨識 C2PA 內容憑證，用來標示更多 AI 生成或 AI 編輯的媒體。此工具已在全球推出，AI 影音平台 HeyGen 也將開始採用 SynthID 技術。",
+  "impact": "一般用戶可更容易判斷圖片或影音是否經 AI 生成或編輯，C2PA 憑證可查看製作者、使用的應用程式及編輯時間軸等資訊。Google Cloud 的 Verify AI 圖片驗證 API 將於週四起面向一般用戶開放。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A row of old film cameras and a glowing glass prism on a wooden table beside a small green plant",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "source_title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "date": "2026-12-12",
+  "id": "2026-12-12-5"
  }
 ]
