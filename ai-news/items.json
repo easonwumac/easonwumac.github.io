@@ -1284,5 +1284,44 @@
   "source_title": "GPT-6.3 Astra",
   "date": "2026-12-12",
   "id": "2026-12-12-6"
+ },
+ {
+  "title": "OpenAI 推出旗艦模型 GPT-6.3 Astra",
+  "what": "OpenAI 新推出旗艦模型 GPT-6.3 Astra，主打處理困難的工作任務。在 Terminal-Bench 4.1 測試中，Astra 分數高於 Gemini 4 Neon 與 Claude Fable 5.2，每項任務成本約為 Fable 的十分之一。Astra 也能直接處理聲音與動作，並在 Vals AI 程式碼遷移測試中取得 89.6% 的新高分。",
+  "impact": "ChatGPT Plus、Pro 與 Business 用戶的 Astra 使用量比 GPT-6.2 Astra 提高三倍。API 的標準與快速模式服務速度提升 25%。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a stack of paper blueprints, a small glass sphere, and a row of smooth stones under soft window light",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "source_title": "Introducing GPT‑6.3 Astra",
+  "date": "2026-12-13",
+  "id": "2026-12-13-1"
+ },
+ {
+  "title": "Mozilla 用 AI 工作流程找出 146 個 Firefox 漏洞",
+  "what": "Mozilla 利用 GPT-6 Cyber 工作流程，在約三週的測試中找出 146 個 Firefox 漏洞，其中包括 17 個高嚴重性漏洞。該工作流程以 Codex SDK 為基礎，搭配 Mozilla 既有的模糊測試工具運作，並經由確定性檢查與第二個代理程式再次驗證結果。通過驗證的發現會交由工程師審查，修補程式由工程師撰寫並審核後才合併。",
+  "impact": "對一般使用者而言，這表示 Firefox 的安全漏洞經過更密集的檢測與修補，瀏覽器的安全性有望提升。文中未提及相關功能、費用或使用方式的變動。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A quiet desk with a stack of paper sheets, a magnifying glass, and a small glowing lamp beside a window.",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "source_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "date": "2026-12-13",
+  "id": "2026-12-13-2"
+ },
+ {
+  "title": "Google 推出 AI 內容偵測工具 可查圖片影片音訊",
+  "what": "Google 表示，SynthID Detector 現已可檢查圖片、影片與音訊中的 C2PA 內容憑證，除 C2PA 外，也能偵測 Google 與合作夥伴的 SynthID 浮水印。同時，Google Cloud 推出的 Verify AI API 已正式開放圖片的 AI 偵測，並將 C2PA 內容憑證與更廣泛的 AI 圖片偵測整合於單一介面。",
+  "impact": "一般使用者可更容易辨識圖片、影片與音訊是否由 AI 生成或處理。開發者與企業則可透過單一 API 進行圖片的 AI 偵測。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A calm desk with a magnifying glass resting over a folded paper and a glowing small device, soft morning light",
+  "source": "Google",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "source_title": "New updates to SynthID Detector",
+  "date": "2026-12-13",
+  "id": "2026-12-13-3"
  }
 ]
