@@ -1271,5 +1271,18 @@
   "source_title": "Google’s SynthID Detector is checking for C2PA metadata now",
   "date": "2026-12-12",
   "id": "2026-12-12-5"
+ },
+ {
+  "title": "OpenAI 推出 GPT-6.3 Astra 旗艦模型",
+  "what": "OpenAI 推出新旗艦模型 GPT-6.3 Astra，主打處理高難度工作。該模型能直接處理聲音與動態影像，不必僅依賴逐字稿或靜態畫面。文章也展示其在工程設計、3D 模型轉 2D 圖面及影片網球路徑重建等應用。",
+  "impact": "ChatGPT Plus、Pro 與 Business 用戶的使用量，相較 GPT-6.2 Astra 提升為 3 倍。API 的標準與快速模式服務速度均提升 25%。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a stack of paper sheets, a glass of water, a pencil, and a small sphere of light.",
+  "source": "openai.com",
+  "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "source_title": "GPT-6.3 Astra",
+  "date": "2026-12-12",
+  "id": "2026-12-12-6"
  }
 ]
