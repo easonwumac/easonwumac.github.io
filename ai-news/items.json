@@ -1323,5 +1323,31 @@
   "source_title": "New updates to SynthID Detector",
   "date": "2026-12-13",
   "id": "2026-12-13-3"
+ },
+ {
+  "title": "OpenAI 推出 GPT-6.3 Astra 原生影音模型",
+  "what": "OpenAI 推出 GPT-6.3 Astra，此模型原生支援影片與音訊，不再先將畫面與聲音轉為靜態影像和文字稿。模型能直接理解聲音的語氣變化，並更精準對應聲音與動作。",
+  "impact": "ChatGPT 與 Codex 的 Plus、Pro、Business、Edu 及 Enterprise 使用者即日起可使用 GPT-6.3 Astra，OpenAI 同時將使用量提高為 GPT-6.2 Astra 的三倍。",
+  "steps": [],
+  "company": "OpenAI",
+  "scene": "A quiet wooden table holding a tennis ball, a small brass bell, and an empty glass sphere under soft window light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "source_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "date": "2026-12-14",
+  "id": "2026-12-14-1"
+ },
+ {
+  "title": "安碁推出 AI 紅隊安全評估服務",
+  "what": "安碁資訊於 2026 年 12 月推出 AI 紅隊安全評估服務，協助企業檢測 AI 應用的安全風險。該服務共提供 20 項測試，包括應用層 14 項與基礎架構 6 項，模擬惡意提問、指令誘導及工具濫用等手法。同時推出的進階紅隊演練服務結合 AI 提升資產盤點與測試覆蓋度。",
+  "impact": "企業可透過此服務檢查資料保護、權限控管與外部工具串接等環節，並獲得具體改善建議。安碁表示高風險弱點的驗證與最終判斷仍由紅隊專家執行，敏感資料會去識別化，必要時使用地端 AI 模型。",
+  "steps": [],
+  "company": "其他",
+  "scene": "A row of small glass lanterns on a wooden shelf beside a closed steel lock, soft morning light",
+  "source": "iThome",
+  "source_url": "https://www.ithome.com.tw/news/181251",
+  "source_title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+  "date": "2026-12-14",
+  "id": "2026-12-14-2"
  }
 ]
