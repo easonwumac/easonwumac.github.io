@@ -1375,5 +1375,44 @@
   "source_title": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, that he uses Claude for decisions and there's no \"Dario-only\" model of it (Joe Walsh/CBS News)",
   "date": "2026-12-14",
   "id": "2026-12-14-4"
+ },
+ {
+  "title": "Claude 推出手機主畫面自訂小工具測試版",
+  "what": "Anthropic 宣布 Claude 可為 iPhone、iPad 或 Android 主畫面打造自訂小工具。使用者只需告訴 Claude 想顯示的內容與樣式即可建立，小工具可連結已授權的應用程式或經核准的網站取得資料。",
+  "impact": "此功能目前為測試版，適用於 Pro、Max 與 Ultra 方案，需 iOS 26.4 或 Android 12 以上版本，且尚不支援分享小工具。建立與小工具的請求會計入方案用量，超出限制可使用用量額度。",
+  "steps": [],
+  "company": "Anthropic",
+  "scene": "A smartphone resting on a wooden desk beside a potted plant and a stack of paper cards",
+  "source": "claude.com",
+  "source_url": "https://claude.com/resources/articles/make-widgets",
+  "source_title": "Anthropic says users can now ask Claude to build custom widgets for their iPhone, iPad, or Android home screens, available in beta on Pro, Max, and Ultra plans (Claude)",
+  "date": "2026-12-15",
+  "id": "2026-12-15-1"
+ },
+ {
+  "title": "Gemini Live 可並行處理多步驟任務",
+  "what": "Google 表示 Gemini Live 現可在多個應用程式間並行完成多步驟任務。使用者掛斷電話或鎖定手機後，Gemini 仍會在背景持續處理工作。",
+  "impact": "相關更新即日起在 Android 與 iOS 版 Gemini 應用程式中推出，並免費提供。使用者寄送郵件或修改共用文件前，系統會先徵求同意。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A row of smooth white stones beside a glowing blue sphere on a wooden table, soft morning light, minimal composition",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+  "source_title": "The biggest upgrade to Gemini Live yet",
+  "date": "2026-12-15",
+  "id": "2026-12-15-2"
+ },
+ {
+  "title": "Google Gemini 推出多項新功能與訂閱方案",
+  "what": "Google 介紹 Gemini 的最新模型 Gemini 4 Neon，適合高階推論與快速回應任務，例如整理試算表與 PDF 報告。同時推出圖像創作功能 Nano Banana 3，以及已更名為「Tasks in Gemini」的任務功能，並新增可整合文字、圖片與影片的 Gemini Omni。",
+  "impact": "訂閱方案分為 Google AI Plus、Pro 與 Ultra，已在超過 150 個國家或地區推出，需年滿 18 歲；Ultra 方案用量上限可達 Pro 方案的 20 倍，且可隨時取消訂閱。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a stack of sealed envelopes, a glass of water, and a small potted plant beside a window",
+  "source": "gemini.google",
+  "source_url": "https://gemini.google/overview/agent/",
+  "source_title": "Gemini Agent",
+  "date": "2026-12-15",
+  "id": "2026-12-15-3"
  }
 ]
