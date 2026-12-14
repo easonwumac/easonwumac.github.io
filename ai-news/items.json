@@ -1349,5 +1349,18 @@
   "source_title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
   "date": "2026-12-14",
   "id": "2026-12-14-2"
+ },
+ {
+  "title": "AI 單價降半 企業帳單未見下降",
+  "what": "貝恩策略顧問引用富國銀行數據指出，從 2024 年 12 月到 2025 年 12 月，AI 模型每百萬 Token 成本下降約 50%。同期企業消耗的 Token 總量卻暴增約 4.5 倍，整體 AI 帳單並未明顯下降。",
+  "impact": "對一般使用者而言，AI 服務單價變便宜，但企業用量大增，帳單不一定隨之減少。專家建議先量測各工作流程成本，再依任務難度分層使用模型。",
+  "steps": [],
+  "company": "其他",
+  "scene": "Stacks of glowing coins beside a balance scale tipping slightly, quiet modern room, soft light",
+  "source": "TechNews 科技新報",
+  "source_url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
+  "source_title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+  "date": "2026-12-14",
+  "id": "2026-12-14-3"
  }
 ]
