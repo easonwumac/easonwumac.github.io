@@ -4,17 +4,53 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-13T21:54:02Z</updated>
+  <updated>2026-12-14T21:15:32Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>Inside: Phone Check 2.0.0</title><id>https://agentmesh.uk/inside/#2.0.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-13T21:54:02Z</updated><summary>Inside 2.0: a full redesign
-• Home is now an X-ray of your phone: tap any part to check it, and checked parts light up
-• Simpler pages: the answer first, details one tap away
-• Six new charging clock packs: Vinyl, Moon Phase, Neon, Odometer, Gauge and Typewriter
-• Every style pack now has six looks
-• On iPhone Duo, the clock spreads across both pages when unfolded
-• Now in 20 languages, including Arabic, Hebrew, Hindi, Russian, Thai and Vietnamese
+  <entry><title>Peekless: Hidden Cam Detector 1.0.2</title><id>https://agentmesh.uk/peekless/#1.0.2</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-14T21:15:32Z</updated><summary>• iPhone Duo and iPad in landscape: Home and reports use two columns, with your reports listed beside the one you open, and the scanner’s controls move to the side.
+• Settings: a new “Share anonymous usage counts” switch, which you can turn off at any time.
 
-錯誤修正與小幅改善。</summary></entry>
+• iPhone Duo 與 iPad 橫放：首頁和報告改成兩欄，報告清單和內容並排；掃描畫面的按鈕移到側邊。
+• 設定新增「分享匿名使用統計」開關，可隨時關閉。</summary></entry>
+  <entry><title>Splash Car: Rocket Garage 1.0.1</title><id>https://agentmesh.uk/autopgo/#1.0.1</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-14T21:12:31Z</updated><summary>• iPhone Duo: the game now fills the whole unfolded screen.
+• About (©): a new “Write a review” button and an “Anonymous usage counts” switch.
+
+• iPhone Duo：展開後遊戲會填滿整個螢幕。
+• 關於（©）：新增「撰寫評論」，以及「匿名使用統計」開關。</summary></entry>
+  <entry><title>Wallglass: Stud Finder 1.2.0</title><id>https://agentmesh.uk/wallglass/#1.2.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-14T20:59:59Z</updated><summary>• iPhone Duo: when unfolded, Home and scan results use both pages, with the map on one side and the details on the other.
+• Settings: a new “Share anonymous usage counts” switch, which you can turn off at any time.
+
+• iPhone Duo：展開時首頁和掃描結果會用滿兩頁，地圖和說明各占一邊。
+• 設定新增「分享匿名使用統計」開關，可隨時關閉。</summary></entry>
+  <entry><title>Handsnap: Mahjong Scorer 1.1.0</title><id>https://agentmesh.uk/handsnap/#1.1.0</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-14T20:39:24Z</updated><summary>Handsnap now starts with the rules of your App Store country or region: Japanese Riichi in Japan, Hong Kong rules in Hong Kong and Macau, Taiwan 16-tile in Taiwan. Riichi and Hong Kong scoring is now checked against 78 published example hands. Hong Kong fixes: a self-draw after a kong counts 2 fan in all, and All Honours, All Terminals or four concealed pungs no longer add All Pungs again. Settings has a switch for anonymous usage counts.
+
+現在會先用你的 App Store 國家或地區的規則：日本用日本立直麻將，香港、澳門用港式麻雀，台灣用台灣16張。日本立直與港式計番已用 78 手公開例題驗證。港式修正：槓上自摸合計 2 番；字一色、清么九、坎坎糊不再重複加對對糊。設定新增匿名使用統計開關。</summary></entry>
+  <entry><title>Inside: Phone Check 2.0.1</title><id>https://agentmesh.uk/inside/#2.0.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-14T18:42:47Z</updated><summary>• Inside Pro is now a one-time purchase: pay once, keep Pro, every clock style and no ads. No subscription.
+• Ask Inside (the AI assistant) has been removed. If you subscribed earlier, Pro stays active until your plan ends.
+
+• 機況 Pro 改為一次購買：付一次就永久擁有 Pro、全部時鐘樣式與無廣告，不再是訂閱。
+• 已移除 AI 助理「問機況」。先前訂閱的使用者在方案到期前仍可使用 Pro。</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.10.0</title><id>https://agentmesh.uk/roomory/#2.10.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-14T14:50:02Z</updated><summary>Build a room from a picture: a screenshot, photo, snapped plan or a PDF, DXF, SVG or IFC file. Select your unit with a box or freehand, and Roomory sets the scale and traces walls, doors and windows, even the glass walls on sales plans. Remove pieces or add walls and windows before you confirm. New rooms now start one of three ways: LiDAR Scan, From a File or Start from Blank.
+
+The Projects list shows each project&#x27;s progress and next step; saved versions compare side by side with changes in red, and a one-page Change Order PDF; an optional reminder brings you back in three days.
+
+Bigger screens: on iPad and the unfolded iPhone Duo, see the plan and 3D side by side; half-fold the Duo for 3D on top and a console below. Settings open as a full page, and the 3D view stays upright after you move a wall.
+
+從圖檔建立房間：截圖、照片、拍下的圖紙或 PDF、DXF、SVG、IFC 檔，選取你那一戶（方框或任意形狀），自動估比例、描出牆、門與窗，連售屋圖的落地窗也認得。確認時可移除、補牆或補窗。新增房間只剩三種方式：雷達掃描、從圖檔建立、從空白開始。
+
+首頁顯示每個專案的進度與下一步；存下的版本可並排比較，變更處標紅，還能輸出一頁的變更單 PDF；可選擇三天後提醒你回來看看。
+
+大螢幕更好用：iPad 與展開的 iPhone Duo 可並排平面圖與 3D；Duo 半折時上半看 3D、下半是操控台。設定改為完整頁面，3D 視角在移動牆後也保持正常。</summary></entry>
+  <entry><title>Kaiwell: Chinese Handwriting 1.0.0</title><id>https://agentmesh.uk/kaiwell/#1.0.0</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-14T13:08:24Z</updated><summary></summary></entry>
+  <entry><title>Nightstead: Residency Tracker 1.0.0</title><id>https://agentmesh.uk/nightstead/#1.0.0</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-14T10:53:52Z</updated><summary></summary></entry>
+  <entry><title>Siteward: AI Web Agent 1.3.0</title><id>https://agentmesh.uk/autotap/#1.3.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-14T02:19:37Z</updated><summary>New: Siteward Pro with 10,000 AI steps a month, and a smaller 5,000-step pack.
+Organize flows into categories on Home.
+A new one-screen practice: the web page and your flow side by side.
+A cleaner New flow page, Home toolbar and Add step menu.
+
+新增 Siteward Pro：每月 10,000 AI 步數；另有 5,000 步的小份步數包。
+首頁可以用分類整理流程。
+全新的 1 分鐘練習：網頁和流程在同一個畫面。
+重新設計新流程頁、首頁工具列和加入步驟選單。</summary></entry>
   <entry><title>Eaveglow: Christmas Lights 1.1.0</title><id>https://agentmesh.uk/eaveglow/#1.1.0</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-11T14:09:15Z</updated><summary>Decorate for every holiday: new lights and yard pieces for Valentine’s Day, St. Patrick’s Day, Easter, the Fourth of July, Thanksgiving and Hanukkah.
 Eaveglow Pro, a one-time purchase: no ads or watermark, full-resolution photos and video, your own light colors, four new effects, and twilight, full-moon and snow scenes.
 Shop each item on your list with one tap.
@@ -36,17 +72,6 @@ Shop each item on your list with one tap.
 • 可用 Siri 或「捷徑」的就寢自動化開始夜間監測。
 • iPhone Duo 展開與 iPad 橫拿時改為雙頁版面。
 • PDF 報告開頭列出各噪音類型的事件數。</summary></entry>
-  <entry><title>Wallglass: Stud Finder 1.1.0</title><id>https://agentmesh.uk/wallglass/#1.1.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-09T19:12:48Z</updated><summary>• Best spot: one tap picks the safest scanned spot: on a stud when there is one, away from live wires and screws.
-• Live wires running across the wall are found more reliably.
-• Drill checks now say why: a live wire, a screw, or wiring in line with an outlet you marked.
-• Remove Ads: a one-time purchase in Settings.
-• Clearer map ruler and legend.
-
-• 建議位置：點一下就從掃過的範圍選出鑽孔點，有龍骨時落在龍骨上，並避開通電電線與螺絲。
-• 橫向走的通電電線更容易抓到。
-• 鑽孔判斷會說明原因：通電電線、螺絲，或和你標的插座在同一直線。
-• 移除廣告：在設定裡一次買斷。
-• 地圖刻度與圖例更清楚。</summary></entry>
   <entry><title>Folkline: Forum Reader 1.3.2</title><id>https://agentmesh.uk/folkline/#1.3.2</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-09T18:34:08Z</updated><summary>On a foldable iPhone held upright, the post now fills the screen and the list becomes a drawer: tap the top-left button or swipe in from the left edge. Half open on a table, the post sits on top and its pushes below; half open like a book, the list and post meet at the fold. Turning it keeps your place and any push you were typing.
 
 摺疊 iPhone 直拿時，文章佔滿整個畫面，列表收成左側抽屜，按左上按鈕或從左緣右滑就能拉出。半折立在桌上時，上半看文章、下半看推文；像書本半開時，列表與文章正好分在摺痕兩側。轉向時，讀到的位置和打到一半的推文都會保留。</summary></entry>
@@ -69,11 +94,6 @@ iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立�
   <entry><title>Pow3 2.0.1</title><id>https://agentmesh.uk/pow3/#2.0.1</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-12-08T12:55:27Z</updated><summary>Write a review from Settings, straight to the App Store. When there is no ad to show, the banner introduces one of our other apps.
 
 設定裡新增「寫評價」，可直接到 App Store 留下評價。沒有廣告可顯示時，橫幅改為介紹我們的其他 App。</summary></entry>
-  <entry><title>Peekless: Hidden Cam Detector 1.0.1</title><id>https://agentmesh.uk/peekless/#1.0.1</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-08T02:28:23Z</updated><summary>- Peekless Pro now comes yearly as well as monthly.
-- Remove ads with a one-time purchase in Settings.
-
-- 無窺 Pro 新增年訂閱方案。
-- 可在設定中一次購買移除廣告。</summary></entry>
   <entry><title>Needlemark: Cross Stitch 1.0.0</title><id>https://agentmesh.uk/needlemark/#1.0.0</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-07T15:53:00Z</updated><summary></summary></entry>
   <entry><title>Unfoldling: Storybook Puzzles 1.0.2</title><id>https://agentmesh.uk/unfoldling/#1.0.2</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-07T09:21:09Z</updated><summary></summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.1.2</title><id>https://agentmesh.uk/prawnlight/#1.1.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-06T20:23:13Z</updated><summary>Minor improvements.
@@ -91,13 +111,6 @@ iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立�
   <entry><title>Tuck: Warranty Tracker 3.10.0</title><id>https://agentmesh.uk/tuck/#3.10.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-06T15:57:25Z</updated><summary>Tuck Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
 
 Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Siteward: AI Web Agent 1.2.0</title><id>https://agentmesh.uk/autotap/#1.2.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-06T01:30:05Z</updated><summary>Siteward Plus now includes 2,000 AI steps a month. New AI step packs top you up when the month&#x27;s steps run out, and they never expire.
-
-Plus 方案每月含 2,000 AI 步數。新增 AI 步數包：每月步數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.8.0</title><id>https://agentmesh.uk/roomory/#2.8.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-06T01:14:30Z</updated><summary>Roomory Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
-
-Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Handsnap: Mahjong Scorer 1.0.0</title><id>https://agentmesh.uk/handsnap/#1.0.0</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-05T21:44:35Z</updated><summary></summary></entry>
   <entry><title>Tidypoint: Family Chore Chart 1.0.0</title><id>https://agentmesh.uk/tidypoint/#1.0.0</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-05T14:42:47Z</updated><summary></summary></entry>
   <entry><title>PuzzSpot: Jigsaw Finder 1.0.2</title><id>https://agentmesh.uk/puzzspot/#1.0.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-05T14:06:30Z</updated><summary>New: remove ads with a one-time purchase in Settings, plus a “Write a review” row and small fixes.
 
@@ -105,7 +118,6 @@ Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完�
   <entry><title>AutoCombo 2.1.6</title><id>https://agentmesh.uk/autocombo/#2.1.6</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-02T18:10:52Z</updated><summary>Bomb orbs: set a cell to Bomb and the route clears the bombs too. Group size with “Exactly this shape” now counts only groups of exactly that many, so 5 connected no longer meets “exactly 4”. Boards with a row of pale orbs at the edge now read at their full 7×6 or 6×5 size.
 
 支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
-  <entry><title>Splash Car: Rocket Garage 1.0.0</title><id>https://agentmesh.uk/autopgo/#1.0.0</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-11-27T13:11:59Z</updated><summary></summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.3.1</title><id>https://agentmesh.uk/zairi/#1.3.1</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-11-18T18:22:56Z</updated><summary>A small refinement to what happens after you finish a care task.
 
 小幅調整完成照護後的流程。</summary></entry>

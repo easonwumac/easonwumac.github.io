@@ -4,7 +4,7 @@
 
 拍牌算分幫你算麻將。把胡牌的手牌排好拍一張照，就能讀出每張牌，依你們牌桌的規則算出台數或番數。
 
-- iOS 18.0+ · v1.0.0 · 2026-12-05 · 20.9 MB
+- iOS 18.0+ · v1.1.0 · 2026-12-14 · 21.0 MB
 - [App Store](https://apps.apple.com/app/id6842900839?pt=102436810&ct=llms_handsnap&mt=8)
 - [Support](https://agentmesh.uk/handsnap/support.html)
 

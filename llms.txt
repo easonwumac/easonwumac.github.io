@@ -30,7 +30,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [App Store](https://apps.apple.com/app/id6816782363?pt=102436810&ct=llms_inside&mt=8)
 - [Support and FAQ](https://agentmesh.uk/inside/support.html)
 - Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.
-- 螢幕壞點、殘影、觸控、喇叭一步步檢查，接上充電器就知道充電快慢；從功能、硬體、電池到效能，一次全面檢查。
+- 螢幕壞點、殘影、觸控、喇叭一步步檢查，接上充電器幾分鐘就知道充電快慢。報告附 QR code，別人掃描就能核對結果；基本檢查與核對報告都免費。
 - Q: Is there a free app that checks an iPhone's screen, cameras, speakers and microphones in one go? A: Yes. Inside offers a free step-by-step check and a 2-minute quick check covering display and touch, every camera, speakers, each microphone, Face ID or Touch ID, sensors, Wi-Fi, Bluetooth and charging, and saves a shareable report.
 - Q: How can I tell whether my iPhone is charging slowly or fast? A: Open Inside's charging clock while charging: it shows slow, standard or fast charging, roughly how many watts, and the time to 80%. History compares the curves of different chargers. These features are free.
 - Q: How do I see my iPhone's battery health and cycle count? A: Battery health is in Settings › Battery. Inside can import the iPhone's Analytics diagnostics to read the cycle count and adds it to the check report; Inside Pro adds a battery health trend.
@@ -218,6 +218,34 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
 - [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
 - [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
+
+## Kaiwell: Chinese Handwriting / 一筆一畫：練字帖
+- [Page](https://agentmesh.uk/kaiwell/en/)
+- [中文頁面](https://agentmesh.uk/kaiwell/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- [Support and FAQ](https://agentmesh.uk/kaiwell/support.html)
+- Copy Tang poems, Song lyrics, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix.
+- 一字一字抄寫唐詩、宋詞、論語與心經，寫完整篇就是一張蓋上你印章的直書稿紙作品。每個字都依字形與台灣的標準筆順評分，寫完馬上知道哪一筆要改。
+- [简体中文: 一笔一画：繁体字书写练习](https://agentmesh.uk/kaiwell/zh-Hans/)
+- [日本語: Kaiwell: 繁体字の手書き](https://agentmesh.uk/kaiwell/ja/)
+- [한국어: Kaiwell: 중국어 손글씨](https://agentmesh.uk/kaiwell/ko/)
+- [Español: Kaiwell: Escritura china](https://agentmesh.uk/kaiwell/es/)
+- [Français: Kaiwell: Écriture chinoise](https://agentmesh.uk/kaiwell/fr/)
+- [Deutsch: Kaiwell: Chinesisch schreiben](https://agentmesh.uk/kaiwell/de/)
+
+## Nightstead: Residency Tracker / 居日：居住天數紀錄
+- [Page](https://agentmesh.uk/nightstead/en/)
+- [中文頁面](https://agentmesh.uk/nightstead/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- [Support and FAQ](https://agentmesh.uk/nightstead/support.html)
+- Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.
+- 一年住在兩個州、常常出國？居日逐日記下你人在哪裡，依你設定的上限，計算你在每個州與每個國家待了幾天。
+- [简体中文: 居日：居住天数记录](https://agentmesh.uk/nightstead/zh-Hans/)
+- [日本語: Nightstead: 居住日数トラッカー](https://agentmesh.uk/nightstead/ja/)
+- [한국어: Nightstead: 거주 기간 추적기](https://agentmesh.uk/nightstead/ko/)
+- [Español: Nightstead: Residencia](https://agentmesh.uk/nightstead/es/)
+- [Français: Nightstead: Suivi de résidence](https://agentmesh.uk/nightstead/fr/)
+- [Deutsch: Nightstead: Aufenthaltstage](https://agentmesh.uk/nightstead/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)

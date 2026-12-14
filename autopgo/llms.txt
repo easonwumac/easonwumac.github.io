@@ -4,7 +4,7 @@
 
 水火箭車每次都全力衝出去。跑不跑得完軌道，看你怎麼改裝。
 
-- iOS 18.0+ · v1.0.0 · 2026-11-27 · 95.7 MB
+- iOS 18.0+ · v1.0.1 · 2026-12-14 · 96.0 MB
 - [App Store](https://apps.apple.com/app/id1149834600?pt=102436810&ct=llms_autopgo&mt=8)
 - [Support](https://agentmesh.uk/autopgo/support.html)
 

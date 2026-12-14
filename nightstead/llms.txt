@@ -1,0 +1,11 @@
+# Nightstead: Residency Tracker / 居日：居住天數紀錄
+
+> Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.
+
+一年住在兩個州、常常出國？居日逐日記下你人在哪裡，依你設定的上限，計算你在每個州與每個國家待了幾天。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-14 · 5.8 MB
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- [Support](https://agentmesh.uk/nightstead/support.html)
+
+## FAQ
