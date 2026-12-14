@@ -1362,5 +1362,18 @@
   "source_title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
   "date": "2026-12-14",
   "id": "2026-12-14-3"
+ },
+ {
+  "title": "Anthropic 執行長談 AI 風險與安全",
+  "what": "Anthropic 執行長 Dario Amodei 接受 60 Minutes 訪問，談論 AI 的風險與效益。他認為 AI 更像藥物設計，業界應對安全保持深切關注，並呼籲放慢發展速度。Anthropic 上個月也延後下一代模型的訓練六週，以強化安全防護。",
+  "impact": "對一般使用者而言，這顯示 AI 公司可能更重視安全而放慢新模型推出的節奏。文中未提及價格或服務內容的改變。",
+  "steps": [],
+  "company": "Anthropic",
+  "scene": "A quiet laboratory table with a glass vial, a brass pendulum clock, and a small stack of closed notebooks.",
+  "source": "cbsnews.com",
+  "source_url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+  "source_title": "Dario Amodei says \"traditional technology\" people don't \"understand the nature\" of AI, that he uses Claude for decisions and there's no \"Dario-only\" model of it (Joe Walsh/CBS News)",
+  "date": "2026-12-14",
+  "id": "2026-12-14-4"
  }
 ]
