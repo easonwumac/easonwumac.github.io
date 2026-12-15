@@ -1449,5 +1449,53 @@
   "source_title": "Apple releases macOS Golden Gate 27.3, adding Live Activities, AI privacy controls, including stronger Full Disk Access warnings, Safari vertical tabs, and more (Juli Clover/MacRumors)",
   "date": "2026-12-15",
   "id": "2026-12-15-5"
+ },
+ {
+  "title": "Siri AI 測試版推出，支援多種語言",
+  "what": "Apple 推出 Siri AI 測試版，適用於 iOS、iPadOS、macOS 等 27.3 版系統。使用者可在郵件中批次整理多達一千封郵件，例如將特定寄件者的郵件移至垃圾郵件匣。",
+  "impact": "需使用支援 Apple Intelligence 的裝置並將語言設為支援語言，歐盟地區的 iOS、iPadOS、watchOS 與 tvOS 目前無法使用。部分功能設有每日使用上限，可透過 iCloud+ 方案取得擴大額度。",
+  "steps": [
+   "確認裝置支援 Apple Intelligence",
+   "將裝置語言設為支援的語言",
+   "更新至 27.3 版系統",
+   "若需更多使用額度，可考慮 iCloud+ 方案"
+  ],
+  "company": "Apple",
+  "scene": "A quiet desk with a stack of sealed envelopes, a smartphone lying face down, and a small tray of neatly sorted paper cards.",
+  "source": "Apple",
+  "source_url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+  "source_title": "10 things to try with Siri AI",
+  "date": "2026-12-15",
+  "id": "2026-12-15-6"
+ },
+ {
+  "title": "Google 更新 Gemini 代理功能，新增 Agent 分頁",
+  "what": "Google 更新 Gemini 的代理功能，推出新的「Agent」分頁，目標是提供個人化、主動且強大的協助。代理可執行標記郵件更新、購物及代為撥打電話等任務，背景任務在硬體隔離的虛擬機器內執行以確保安全。Gemini Live 也新增背景執行語音討論任務的代理能力。",
+  "impact": "新版採單一連續對話，頂端圖示會隨任務切換成 Docs 或 Gmail 等。目前於美國、加拿大、澳洲及南韓的行動版、網頁版與桌面版推出，若開啟 Personal Intelligence，Gemini 可存取 Gmail、日曆等資料。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a smartphone, a folded paper map, and a small glass sphere catching soft morning light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+  "source_title": "Gemini AI is getting a Muse-like agentic makeover",
+  "date": "2026-12-15",
+  "id": "2026-12-15-7"
+ },
+ {
+  "title": "OpenAI 推出 Skydive 電腦操作介面",
+  "what": "OpenAI 推出 Skydive，這是一款新的電腦操作介面，可透過語音或文字下達指令，讓 AI 直接執行電腦上的動作。目前已在 ChatGPT macOS 桌面版推出，Windows 版將於之後推出。官方表示，相較於既有的電腦操作功能，Skydive 完成測試任務的速度快逾 5 倍，準確度相近。",
+  "impact": "首批開放給歐洲經濟區、英國與瑞士以外地區的 Pro 使用者，以及全球 Business Premium 使用者。Skydive 使用現有 ChatGPT 與 Codex 額度，Pro 500 預設速度方案每週約可使用 25 小時。",
+  "steps": [
+   "點擊 ChatGPT 桌面版左下角的新圖示，或使用快捷鍵啟動工作階段",
+   "透過語音或文字下達指令，讓 AI 執行電腦上的動作",
+   "如需停止，點擊畫面上的停止按鈕、連按兩次 Esc 鍵，或使用啟動的同一快捷鍵"
+  ],
+  "company": "OpenAI",
+  "scene": "A desk with a closed laptop, a small glowing stylus, a coiled cable and a row of soft colored blocks in morning light",
+  "source": "openai.com",
+  "source_url": "https://openai.com/index/meet-skydive/",
+  "source_title": "Skydive",
+  "date": "2026-12-15",
+  "id": "2026-12-15-8"
  }
 ]
