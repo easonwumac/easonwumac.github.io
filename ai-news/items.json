@@ -1497,5 +1497,49 @@
   "source_title": "Skydive",
   "date": "2026-12-15",
   "id": "2026-12-15-8"
+ },
+ {
+  "title": "Gemini 電腦操作功能於 macOS 免費開放",
+  "what": "Google 宣布 Gemini 的電腦操作功能現已在 macOS 版免費提供，不再需要先訂閱。此功能原先僅限 AI Plus、Pro 與 Ultra 訂閱用戶使用。目前開放對象為美國、印度、日本與韓國的個人 Google 帳戶，且需年滿 18 歲。",
+  "impact": "符合條件的使用者無需付費即可使用此功能，可讓 Gemini 在背景視窗中處理重複性桌面工作，並從聊天畫面即時查看進度。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A quiet desk with a closed laptop, a stack of paper documents, a small potted plant, and a glowing blue abstract sphere.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "source_title": "Gemini’s computer use is now free on Mac",
+  "date": "2026-12-16",
+  "id": "2026-12-16-1"
+ },
+ {
+  "title": "Gemini 新增電腦操作與 Mac 應用程式整合",
+  "what": "Google 的 Gemini 電腦操作功能先前需付費訂閱，現在在美國、印度、日本和韓國以英文使用時免費開放。Gemini Mac 版也可連接 Apple 行事曆、郵件、訊息、備忘錄和提醒事項等應用程式。",
+  "impact": "一般使用者在上述地區以英文使用時可免費試用電腦操作功能；Apple 應用程式整合首先在美國推出，寄送或儲存的動作都需先經使用者確認。",
+  "steps": [],
+  "company": "Google",
+  "scene": "A tidy desk with a closed laptop, a notepad, a calendar block and a single glowing lamp",
+  "source": "9to5google.com",
+  "source_url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+  "source_title": "Google makes Gemini's computer use, previously paid-only, free for English users in the US, India, Japan, and South Korea, and adds Apple app integrations (Abner Li/9to5Google)",
+  "date": "2026-12-16",
+  "id": "2026-12-16-2"
+ },
+ {
+  "title": "Meta 推出 Muse 代理 Windows 版應用程式",
+  "what": "Meta 已推出 Muse AI 代理的 Windows 版應用程式，用戶可透過桌面應用程式與 Muse 代理對話。Meta 去年十月曾承諾推出此版本，而 Mac 版已於去年九月推出。",
+  "impact": "Windows 用戶現在可以在電腦上直接使用 Muse 代理，應用程式同時支援 x64 與 ARM64 架構的電腦。使用電腦權限為選用，用戶可自行決定是否授予。",
+  "steps": [
+   "從 Microsoft Store 下載 Muse 應用程式",
+   "安裝並開啟 Windows 桌面應用程式",
+   "開始與 Muse 代理對話",
+   "如需要可自行選擇是否授予電腦使用權限"
+  ],
+  "company": "Meta",
+  "scene": "A laptop on a wooden desk beside a ceramic cup, soft morning light through a window, minimal composition",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+  "source_title": "Muse AI now has a Windows app",
+  "date": "2026-12-16",
+  "id": "2026-12-16-3"
  }
 ]
