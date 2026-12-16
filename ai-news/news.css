@@ -41,6 +41,8 @@
 .steps li { counter-increment: s; display: flex; gap: 12px; align-items: baseline; }
 .steps li::before { content: counter(s); flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%;
   background: var(--accent); color: var(--accent-ink, #fff); font-size: .78rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.story h2.part { font-size: 1.3rem; margin: 30px 0 10px; }
+.story .part-text { font-size: 1.04rem; line-height: 1.85; margin: 0 0 16px; }
 .source { font-size: .86rem; color: var(--muted); overflow-wrap: anywhere; margin: 0; }
 .source a { color: inherit; text-underline-offset: 3px; }
 @media (max-width: 700px) { .cards { grid-template-columns: 1fr; } .cards.row .story-card { display: block; }
