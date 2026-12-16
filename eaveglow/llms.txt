@@ -1,10 +1,10 @@
 # Eaveglow: Christmas Lights / 簷光 Eaveglow－聖誕燈飾規劃
 
-> Plan your holiday lights on a photo of your own house, then buy just what you need.
+> Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords.
 
-在你家的照片上規劃節慶燈飾，再照清單買剛好的量。
+在你家的照片上規劃節慶燈飾，最後拿到一張剛好夠用的購物清單：幾串燈、幾個掛勾、多長的延長線。
 
-- iOS 18.0+ · v1.1.0 · 2026-12-11 · 11.0 MB
+- iOS 18.0+ · v1.1.2 · 2026-12-16 · 11.2 MB
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - [Support](https://agentmesh.uk/eaveglow/support.html)
 

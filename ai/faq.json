@@ -115,24 +115,6 @@
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
-   "app": "Tidypoint: Family Chore Chart",
-   "question": "Is there an app that splits chores fairly and rotates turns?",
-   "answer": "Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.",
-   "url": "https://agentmesh.uk/tidypoint/en/"
-  },
-  {
-   "app": "Tidypoint: Family Chore Chart",
-   "question": "How do Tidypoint's coins work?",
-   "answer": "Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.",
-   "url": "https://agentmesh.uk/tidypoint/en/"
-  },
-  {
-   "app": "Tidypoint: Family Chore Chart",
-   "question": "How does my family share Tidypoint?",
-   "answer": "Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.",
-   "url": "https://agentmesh.uk/tidypoint/en/"
-  },
-  {
    "app": "Wallglass: Stud Finder",
    "question": "Can an iPhone work as a stud finder?",
    "answer": "Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.",
@@ -149,6 +131,42 @@
    "question": "Is Wallglass free?",
    "answer": "You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro gives unlimited scans and removes ads for US$2.99 a month or US$19.99 a year. No account; your scans stay on your device.",
    "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
+   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Can Peekless guarantee it finds every hidden camera?",
+   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Is Peekless free, and are my scans uploaded?",
+   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "Is there an app that splits chores fairly and rotates turns?",
+   "answer": "Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "How do Tidypoint's coins work?",
+   "answer": "Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
+   "app": "Tidypoint: Family Chore Chart",
+   "question": "How does my family share Tidypoint?",
+   "answer": "Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.",
+   "url": "https://agentmesh.uk/tidypoint/en/"
   },
   {
    "app": "Unfoldling: Storybook Puzzles",
@@ -263,24 +281,6 @@
    "question": "Are my charts uploaded anywhere?",
    "answer": "No. Charts and progress stay on your device with no account; only feedback you choose to send from Settings leaves it.",
    "url": "https://agentmesh.uk/needlemark/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
-   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Can Peekless guarantee it finds every hidden camera?",
-   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Is Peekless free, and are my scans uploaded?",
-   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
-   "url": "https://agentmesh.uk/peekless/en/"
   },
   {
    "app": "Daikon: Period Tracker",

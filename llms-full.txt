@@ -204,54 +204,6 @@
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
 
-### 家事币 Tidypoint－家务分工 (简体中文)
-- [Page](https://agentmesh.uk/tidypoint/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint 告诉你家里现在需要做什么，以及该由谁来做。打开应用，点一下勾选，就完成了。
-- Q: 有没有能分配家务、轮流做的 App？ A: 家事币 Tidypoint 会列出家里现在该做的家务，以及每项轮到谁。公平模式会把下一项交给最落后的人，也可以轮流、指定某人，或谁有空谁做；轮到却一直没做的，会自动转给下一位。
-- Q: 家事币是怎么运作的？ A: 每完成一项家务，都会从家庭金库获得家事币。可以用家事币兑换全家约定的奖励，比如决定今晚吃什么，花掉的家事币会回到金库。想把没人愿意做的家务拍卖出去，谁要求的家事币最少，谁就接下来；颁奖台会显示谁赚得最多。
-- Q: 我的家人如何一起使用家事币？ A: 通过 iCloud 用二维码或链接邀请家人，大家看到的是同一个家和同样的家事币，提醒只发给轮到的人。还支持小组件一键勾选、Siri 与快捷指令、NFC 贴纸；在台湾，还能查看新北、台中、台南、高雄的垃圾车实时位置。
-
-### Tidypoint: 家事チャート (日本語)
-- [Page](https://agentmesh.uk/tidypoint/ja/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint は、家で今やるべき家事と、その担当者を示します。アプリを開いてチェックをタップするだけで完了です。
-- Q: 家事を公平に分担して、順番に回してくれるアプリはありますか？ A: Tidypoint（家事チャート）では、今やるべき家事と、それぞれの担当者が一覧で表示されます。公平モードでは、次の家事を最も遅れている人に割り当てます。順番で回す、担当を決める、誰でも取れるようにするといった選択もできます。順番が回ってきたのにやらないままの家事は、次の人に自動で引き継がれます。
-- Q: Tidypointの家事コインはどのように機能しますか？ A: 家事を完了すると、家族の金庫からコインが支払われます。家族で決めたごほうび（例：今夜の夕食を選ぶ）と交換でき、使ったコインは金庫に戻ります。誰もやりたがらない家事はオークションにかけられ、最も少ないコインを希望した人が引き受けます。表彰台には、最もコインを獲得した人が表示されます。
-- Q: 家族でTidypointを共有するにはどうすればよいですか？ A: QRコードまたはリンクを使い、iCloud経由で家族を招待できます。全員が同じ家とコインを確認でき、リマインダーは順番が回ってきた人にだけ届きます。ウィジェットでのワンタップチェック、SiriやショートカットとNFCステッカーにも対応しています。台湾では、新北市・台中市・台南市・高雄市のゴミ収集車をリアルタイムで確認できます。
-
-### Tidypoint: 가족 집안일 차트 (한국어)
-- [Page](https://agentmesh.uk/tidypoint/ko/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint는 집에서 무엇을 해야 하고 누가 해야 하는지 보여 줍니다. 열고, 체크를 탭하면 끝입니다.
-- Q: 집안일을 나눠서 돌아가며 할 수 있는 앱이 있나요? A: Tidypoint(티디포인트)는 지금 해야 할 집안일과 각 일의 차례를 보여 줍니다. 공정 모드는 가장 뒤처진 사람에게 다음 집안일을 배정합니다. 돌아가며 하거나, 특정 사람에게 맡기거나, 누구나 가져갈 수 있게 설정할 수도 있습니다. 차례인데 하지 않은 일은 자동으로 다음 사람에게 넘어갑니다.
-- Q: Tidypoint의 코인은 어떻게 작동하나요? A: 모든 집안일은 가족 금고에서 코인을 받습니다. 가족이 합의한 보상에 코인을 쓸 수 있으며, 예를 들어 오늘 저녁 메뉴 고르기 같은 것입니다. 사용한 코인은 금고로 돌아갑니다. 아무도 원하지 않는 집안일은 경매에 부칠 수 있고, 가장 적은 코인을 요청한 사람이 맡습니다. 시상대에서는 가장 많이 번 사람을 볼 수 있습니다.
-- Q: 가족과 Tidypoint를 함께 어떻게 사용하나요? A: QR 코드나 링크로 iCloud를 통해 가족을 초대하면, 모두가 같은 집과 코인을 봅니다. 알림은 차례인 사람에게만 전송됩니다. 위젯에서 한 번의 탭으로 체크할 수 있고, Siri, 단축어, NFC 스티커도 지원합니다. 대만에서는 신베이, 타이중, 타이난, 가오슝의 쓰레기 수거차를 실시간으로 볼 수 있습니다.
-
-### Tidypoint: Tareas del Hogar (Español)
-- [Page](https://agentmesh.uk/tidypoint/es/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint te muestra qué hay que hacer en casa y quién debe hacerlo. Ábrela, toca la palomita y listo.
-- Q: ¿Hay alguna app que reparta las tareas del hogar de forma justa y que haga turnos rotativos? A: Tidypoint: Tareas del Hogar muestra las tareas pendientes y de quién es el turno de cada una. El modo justo asigna la siguiente tarea a quien vaya más atrasado; también pueden turnarse, asignarla o dejar que cualquiera la tome, y si un turno queda sin hacer, pasa a la siguiente persona.
-- Q: ¿Cómo funcionan las monedas de Tidypoint: Tareas del Hogar? A: Cada tarea paga monedas desde la tesorería familiar. Puedes gastarlas en recompensas que la familia acuerde, como elegir la cena de esta noche, y las monedas gastadas regresan a la tesorería. Si subastas una tarea que nadie quiere, gana quien pida menos monedas; el podio muestra quién ganó más.
-- Q: ¿Cómo comparte mi familia Tidypoint? A: Invita a tu familia con un código QR o un enlace a través de iCloud, y todos verán la misma casa y las mismas monedas; los recordatorios solo se envían a la persona que tiene el turno. Los widgets permiten marcar con un toque, y también hay compatibilidad con Siri, Atajos y calcomanías NFC. En Taiwán, además, puedes ver en vivo los camiones de basura en Nueva Taipéi, Taichung, Tainan y Kaohsiung.
-
-### Tidypoint: Tâches familiales (Français)
-- [Page](https://agentmesh.uk/tidypoint/fr/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint indique ce qu’il reste à faire à la maison et qui doit le faire. Ouvrez l’app, touchez la coche, et c’est fait.
-- Q: Existe-t-il une application qui répartit les tâches ménagères équitablement et fait tourner les tours ? A: Tidypoint affiche les tâches ménagères à faire maintenant et à qui revient chacune. Le mode équitable confie la prochaine tâche à la personne la plus en retard ; vous pouvez aussi faire un tour de rôle, assigner la tâche à quelqu’un ou laisser chacun la prendre, et un tour non effectué passe automatiquement à la personne suivante.
-- Q: Comment fonctionnent les jetons de Tidypoint ? A: Chaque tâche rapporte des jetons prélevés sur la cagnotte familiale. Dépensez-les pour des récompenses choisies en famille, comme décider du dîner de ce soir ; les jetons dépensés retournent à la cagnotte. Mettez aux enchères une tâche dont personne ne veut : celui qui demande le moins de jetons la prend. Le podium affiche qui a gagné le plus.
-- Q: Comment ma famille peut-elle utiliser Tidypoint ensemble ? A: Invitez les membres de la famille avec un code QR ou un lien via iCloud ; tout le monde voit la même maison et les mêmes jetons, et les rappels ne sont envoyés qu’à la personne dont c’est le tour. Les widgets permettent de cocher en un geste, avec Siri, Raccourcis et autocollants NFC. À Taïwan, vous pouvez suivre en direct les camions-poubelles à Nouveau Taipei, Taichung, Tainan et Kaohsiung.
-
-### Tidypoint: Familien-Putzplan (Deutsch)
-- [Page](https://agentmesh.uk/tidypoint/de/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- Tidypoint zeigt dir, was zu Hause erledigt werden muss und wer es tun sollte. Öffnen, auf den Haken tippen, fertig.
-- Q: Gibt es eine App, mit der man Hausarbeit fair aufteilen und im Wechsel erledigen kann? A: Tidypoint zeigt, welche Hausarbeiten jetzt anstehen und wer jeweils dran ist. Der faire Modus gibt die nächste Aufgabe an die Person, die am weitesten zurückliegt. Ihr könnt auch abwechselnd erledigen, Aufgaben zuweisen oder jedem erlauben, sie sich zu schnappen. Eine nicht erledigte Runde geht automatisch an die nächste Person weiter.
-- Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
-- Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
-
 ### 透墙 Wallglass－墙内探测 (简体中文)
 - [Page](https://agentmesh.uk/wallglass/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
@@ -299,6 +251,102 @@
 - Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
 - Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
 - Q: Kostet Wallglass etwas? A: Du erhältst 3 kostenlose Scans pro Tag, und für jede kurze Werbung, die du dir freiwillig ansiehst, einen weiteren (maximal 3 pro Tag). Wallglass Pro bietet unbegrenzte Scans und entfernt Werbung für US$2.99 pro Monat oder US$19.99 pro Jahr. Ein Konto ist nicht nötig; deine Scans bleiben auf deinem Gerät.
+
+### 无窥 Peekless－防偷拍检测 (简体中文)
+- [Page](https://agentmesh.uk/peekless/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
+- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
+- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
+- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+
+### Peekless: 隠しカメラ検出 (日本語)
+- [Page](https://agentmesh.uk/peekless/ja/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
+- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
+- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+
+### Peekless: 몰래카메라 탐지 (한국어)
+- [Page](https://agentmesh.uk/peekless/ko/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
+- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
+- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
+
+### Peekless: Detector de cámaras (Español)
+- [Page](https://agentmesh.uk/peekless/es/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
+- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
+- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
+
+### Peekless : Caméras cachées (Français)
+- [Page](https://agentmesh.uk/peekless/fr/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
+- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
+- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
+
+### Peekless: Versteckte Kamera (Deutsch)
+- [Page](https://agentmesh.uk/peekless/de/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
+- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
+- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
+- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
+
+### 家事币 Tidypoint－家务分工 (简体中文)
+- [Page](https://agentmesh.uk/tidypoint/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint 告诉你家里现在需要做什么，以及该由谁来做。打开应用，点一下勾选，就完成了。
+- Q: 有没有能分配家务、轮流做的 App？ A: 家事币 Tidypoint 会列出家里现在该做的家务，以及每项轮到谁。公平模式会把下一项交给最落后的人，也可以轮流、指定某人，或谁有空谁做；轮到却一直没做的，会自动转给下一位。
+- Q: 家事币是怎么运作的？ A: 每完成一项家务，都会从家庭金库获得家事币。可以用家事币兑换全家约定的奖励，比如决定今晚吃什么，花掉的家事币会回到金库。想把没人愿意做的家务拍卖出去，谁要求的家事币最少，谁就接下来；颁奖台会显示谁赚得最多。
+- Q: 我的家人如何一起使用家事币？ A: 通过 iCloud 用二维码或链接邀请家人，大家看到的是同一个家和同样的家事币，提醒只发给轮到的人。还支持小组件一键勾选、Siri 与快捷指令、NFC 贴纸；在台湾，还能查看新北、台中、台南、高雄的垃圾车实时位置。
+
+### Tidypoint: 家事チャート (日本語)
+- [Page](https://agentmesh.uk/tidypoint/ja/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint は、家で今やるべき家事と、その担当者を示します。アプリを開いてチェックをタップするだけで完了です。
+- Q: 家事を公平に分担して、順番に回してくれるアプリはありますか？ A: Tidypoint（家事チャート）では、今やるべき家事と、それぞれの担当者が一覧で表示されます。公平モードでは、次の家事を最も遅れている人に割り当てます。順番で回す、担当を決める、誰でも取れるようにするといった選択もできます。順番が回ってきたのにやらないままの家事は、次の人に自動で引き継がれます。
+- Q: Tidypointの家事コインはどのように機能しますか？ A: 家事を完了すると、家族の金庫からコインが支払われます。家族で決めたごほうび（例：今夜の夕食を選ぶ）と交換でき、使ったコインは金庫に戻ります。誰もやりたがらない家事はオークションにかけられ、最も少ないコインを希望した人が引き受けます。表彰台には、最もコインを獲得した人が表示されます。
+- Q: 家族でTidypointを共有するにはどうすればよいですか？ A: QRコードまたはリンクを使い、iCloud経由で家族を招待できます。全員が同じ家とコインを確認でき、リマインダーは順番が回ってきた人にだけ届きます。ウィジェットでのワンタップチェック、SiriやショートカットとNFCステッカーにも対応しています。台湾では、新北市・台中市・台南市・高雄市のゴミ収集車をリアルタイムで確認できます。
+
+### Tidypoint: 가족 집안일 차트 (한국어)
+- [Page](https://agentmesh.uk/tidypoint/ko/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint는 집에서 무엇을 해야 하고 누가 해야 하는지 보여 줍니다. 열고, 체크를 탭하면 끝입니다.
+- Q: 집안일을 나눠서 돌아가며 할 수 있는 앱이 있나요? A: Tidypoint(티디포인트)는 지금 해야 할 집안일과 각 일의 차례를 보여 줍니다. 공정 모드는 가장 뒤처진 사람에게 다음 집안일을 배정합니다. 돌아가며 하거나, 특정 사람에게 맡기거나, 누구나 가져갈 수 있게 설정할 수도 있습니다. 차례인데 하지 않은 일은 자동으로 다음 사람에게 넘어갑니다.
+- Q: Tidypoint의 코인은 어떻게 작동하나요? A: 모든 집안일은 가족 금고에서 코인을 받습니다. 가족이 합의한 보상에 코인을 쓸 수 있으며, 예를 들어 오늘 저녁 메뉴 고르기 같은 것입니다. 사용한 코인은 금고로 돌아갑니다. 아무도 원하지 않는 집안일은 경매에 부칠 수 있고, 가장 적은 코인을 요청한 사람이 맡습니다. 시상대에서는 가장 많이 번 사람을 볼 수 있습니다.
+- Q: 가족과 Tidypoint를 함께 어떻게 사용하나요? A: QR 코드나 링크로 iCloud를 통해 가족을 초대하면, 모두가 같은 집과 코인을 봅니다. 알림은 차례인 사람에게만 전송됩니다. 위젯에서 한 번의 탭으로 체크할 수 있고, Siri, 단축어, NFC 스티커도 지원합니다. 대만에서는 신베이, 타이중, 타이난, 가오슝의 쓰레기 수거차를 실시간으로 볼 수 있습니다.
+
+### Tidypoint: Tareas del Hogar (Español)
+- [Page](https://agentmesh.uk/tidypoint/es/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint te muestra qué hay que hacer en casa y quién debe hacerlo. Ábrela, toca la palomita y listo.
+- Q: ¿Hay alguna app que reparta las tareas del hogar de forma justa y que haga turnos rotativos? A: Tidypoint: Tareas del Hogar muestra las tareas pendientes y de quién es el turno de cada una. El modo justo asigna la siguiente tarea a quien vaya más atrasado; también pueden turnarse, asignarla o dejar que cualquiera la tome, y si un turno queda sin hacer, pasa a la siguiente persona.
+- Q: ¿Cómo funcionan las monedas de Tidypoint: Tareas del Hogar? A: Cada tarea paga monedas desde la tesorería familiar. Puedes gastarlas en recompensas que la familia acuerde, como elegir la cena de esta noche, y las monedas gastadas regresan a la tesorería. Si subastas una tarea que nadie quiere, gana quien pida menos monedas; el podio muestra quién ganó más.
+- Q: ¿Cómo comparte mi familia Tidypoint? A: Invita a tu familia con un código QR o un enlace a través de iCloud, y todos verán la misma casa y las mismas monedas; los recordatorios solo se envían a la persona que tiene el turno. Los widgets permiten marcar con un toque, y también hay compatibilidad con Siri, Atajos y calcomanías NFC. En Taiwán, además, puedes ver en vivo los camiones de basura en Nueva Taipéi, Taichung, Tainan y Kaohsiung.
+
+### Tidypoint: Tâches familiales (Français)
+- [Page](https://agentmesh.uk/tidypoint/fr/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint indique ce qu’il reste à faire à la maison et qui doit le faire. Ouvrez l’app, touchez la coche, et c’est fait.
+- Q: Existe-t-il une application qui répartit les tâches ménagères équitablement et fait tourner les tours ? A: Tidypoint affiche les tâches ménagères à faire maintenant et à qui revient chacune. Le mode équitable confie la prochaine tâche à la personne la plus en retard ; vous pouvez aussi faire un tour de rôle, assigner la tâche à quelqu’un ou laisser chacun la prendre, et un tour non effectué passe automatiquement à la personne suivante.
+- Q: Comment fonctionnent les jetons de Tidypoint ? A: Chaque tâche rapporte des jetons prélevés sur la cagnotte familiale. Dépensez-les pour des récompenses choisies en famille, comme décider du dîner de ce soir ; les jetons dépensés retournent à la cagnotte. Mettez aux enchères une tâche dont personne ne veut : celui qui demande le moins de jetons la prend. Le podium affiche qui a gagné le plus.
+- Q: Comment ma famille peut-elle utiliser Tidypoint ensemble ? A: Invitez les membres de la famille avec un code QR ou un lien via iCloud ; tout le monde voit la même maison et les mêmes jetons, et les rappels ne sont envoyés qu’à la personne dont c’est le tour. Les widgets permettent de cocher en un geste, avec Siri, Raccourcis et autocollants NFC. À Taïwan, vous pouvez suivre en direct les camions-poubelles à Nouveau Taipei, Taichung, Tainan et Kaohsiung.
+
+### Tidypoint: Familien-Putzplan (Deutsch)
+- [Page](https://agentmesh.uk/tidypoint/de/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- Tidypoint zeigt dir, was zu Hause erledigt werden muss und wer es tun sollte. Öffnen, auf den Haken tippen, fertig.
+- Q: Gibt es eine App, mit der man Hausarbeit fair aufteilen und im Wechsel erledigen kann? A: Tidypoint zeigt, welche Hausarbeiten jetzt anstehen und wer jeweils dran ist. Der faire Modus gibt die nächste Aufgabe an die Person, die am weitesten zurückliegt. Ihr könnt auch abwechselnd erledigen, Aufgaben zuweisen oder jedem erlauben, sie sich zu schnappen. Eine nicht erledigte Runde geht automatisch an die nächste Person weiter.
+- Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
+- Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
 
 ### 展页 Unfoldling－立体书解谜 (简体中文)
 - [Page](https://agentmesh.uk/unfoldling/zh-Hans/)
@@ -396,6 +444,36 @@
 - Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
 - Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
 
+### 一笔一画：繁体字书写练习 (简体中文)
+- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
+
+### Kaiwell: 繁体字の手書き (日本語)
+- [Page](https://agentmesh.uk/kaiwell/ja/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
+
+### Kaiwell: 중국어 손글씨 (한국어)
+- [Page](https://agentmesh.uk/kaiwell/ko/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
+
+### Kaiwell: Escritura china (Español)
+- [Page](https://agentmesh.uk/kaiwell/es/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
+
+### Kaiwell: Écriture chinoise (Français)
+- [Page](https://agentmesh.uk/kaiwell/fr/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
+
+### Kaiwell: Chinesisch schreiben (Deutsch)
+- [Page](https://agentmesh.uk/kaiwell/de/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
+
 ### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
@@ -491,6 +569,36 @@
 - Q: Wie verwandle ich ein Foto in ein Filmstill mit Untertitel? A: Öffne Stillreel, wähle einen Look, der nach einem Filmgenre benannt ist (Sommerdrama, Film noir, Roadmovie und mehr), und drücke den Auslöser: Das Foto wird im gewählten Look abgestimmt und in einem Kinoformat von 1,37 bis 2,39 gerahmt. Wähle eine vorgeschlagene Zeile oder schreibe eine eigene, die als Untertitel unten im Bild erscheint. Vorhandene Fotos kannst du ebenfalls importieren und in einem Look entwickeln.
 - Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
 - Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
+
+### 居日：居住天数记录 (简体中文)
+- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 每年在两个州之间往返？Nightstead 逐日记录你身在何处，并依你设定的上限，统计你在每个州和每个国家待了多少天。
+
+### Nightstead: 居住日数トラッカー (日本語)
+- [Page](https://agentmesh.uk/nightstead/ja/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
+
+### Nightstead: 거주 기간 추적기 (한국어)
+- [Page](https://agentmesh.uk/nightstead/ko/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
+
+### Nightstead: Residencia (Español)
+- [Page](https://agentmesh.uk/nightstead/es/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
+
+### Nightstead: Suivi de résidence (Français)
+- [Page](https://agentmesh.uk/nightstead/fr/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
+
+### Nightstead: Aufenthaltstage (Deutsch)
+- [Page](https://agentmesh.uk/nightstead/de/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
 
 ### 拍牌算分 Handsnap－麻将计分 (简体中文)
 - [Page](https://agentmesh.uk/handsnap/zh-Hans/)
@@ -593,113 +701,6 @@
 - Q: Funktioniert es auch mit gescannten Vorlagen? A: Nein. Needlemark liest nur Vektor-PDFs, die von Vorlagenprogrammen gespeichert wurden. Gescannte oder fotografierte Vorlagen können nicht gelesen werden, und die App weist dich darauf hin.
 - Q: Kostet Needlemark etwas? A: Deine erste Vorlage ist kostenlos. Mit einem einmaligen Kauf schaltest du unbegrenzt viele weitere Vorlagen frei. Es gibt kein Abo und keine Werbung.
 - Q: Werden meine Vorlagen irgendwohin hochgeladen? A: Nein. Vorlagen und Fortschritt bleiben auf deinem Gerät, ein Konto ist nicht nötig. Nur Feedback, das du in den Einstellungen absendest, verlässt das Gerät.
-
-### 无窥 Peekless－防偷拍检测 (简体中文)
-- [Page](https://agentmesh.uk/peekless/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
-- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
-- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
-- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
-
-### Peekless: 隠しカメラ検出 (日本語)
-- [Page](https://agentmesh.uk/peekless/ja/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
-- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
-- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
-- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
-
-### Peekless: 몰래카메라 탐지 (한국어)
-- [Page](https://agentmesh.uk/peekless/ko/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
-- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
-- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
-- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
-
-### Peekless: Detector de cámaras (Español)
-- [Page](https://agentmesh.uk/peekless/es/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
-- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
-- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
-
-### Peekless : Caméras cachées (Français)
-- [Page](https://agentmesh.uk/peekless/fr/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
-- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
-- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
-- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
-
-### Peekless: Versteckte Kamera (Deutsch)
-- [Page](https://agentmesh.uk/peekless/de/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
-- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
-- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
-- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
-
-### 一笔一画：繁体字书写练习 (简体中文)
-- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
-
-### Kaiwell: 繁体字の手書き (日本語)
-- [Page](https://agentmesh.uk/kaiwell/ja/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
-
-### Kaiwell: 중국어 손글씨 (한국어)
-- [Page](https://agentmesh.uk/kaiwell/ko/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
-
-### Kaiwell: Escritura china (Español)
-- [Page](https://agentmesh.uk/kaiwell/es/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
-
-### Kaiwell: Écriture chinoise (Français)
-- [Page](https://agentmesh.uk/kaiwell/fr/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
-
-### Kaiwell: Chinesisch schreiben (Deutsch)
-- [Page](https://agentmesh.uk/kaiwell/de/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
-
-### 居日：居住天数记录 (简体中文)
-- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 每年在两个州之间往返？Nightstead 逐日记录你身在何处，并依你设定的上限，统计你在每个州和每个国家待了多少天。
-
-### Nightstead: 居住日数トラッカー (日本語)
-- [Page](https://agentmesh.uk/nightstead/ja/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
-
-### Nightstead: 거주 기간 추적기 (한국어)
-- [Page](https://agentmesh.uk/nightstead/ko/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
-
-### Nightstead: Residencia (Español)
-- [Page](https://agentmesh.uk/nightstead/es/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
-
-### Nightstead: Suivi de résidence (Français)
-- [Page](https://agentmesh.uk/nightstead/fr/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
-
-### Nightstead: Aufenthaltstage (Deutsch)
-- [Page](https://agentmesh.uk/nightstead/de/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)

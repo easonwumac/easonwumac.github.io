@@ -282,3 +282,5 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 
 /* No lone last character on short card and article text (2026-12-06). */
 p, li, h1, h2, h3, b { text-wrap: pretty; }
+.article .byline { color: var(--muted, #6b6b6b); font-size: .9rem; margin: -4px 0 18px; }
+.article .byline a { color: inherit; }
