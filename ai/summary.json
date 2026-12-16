@@ -29,28 +29,20 @@
    "description": "From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D."
   },
   {
-   "name": "Wallglass: Stud Finder",
-   "alternateName": "透牆 Wallglass－牆內探測",
-   "url": "https://agentmesh.uk/wallglass/",
-   "appStore": "https://apps.apple.com/app/id6841034590",
-   "category": "Utilities",
-   "description": "Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go."
-  },
-  {
-   "name": "Peekless: Hidden Cam Detector",
-   "alternateName": "無窺 Peekless－防偷拍偵測",
-   "url": "https://agentmesh.uk/peekless/",
-   "appStore": "https://apps.apple.com/app/id6840893950",
-   "category": "Utilities",
-   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
-  },
-  {
    "name": "Tidypoint: Family Chore Chart",
    "alternateName": "家事幣 Tidypoint－家事分工",
    "url": "https://agentmesh.uk/tidypoint/",
    "appStore": "https://apps.apple.com/app/id6843021160",
    "category": "Lifestyle",
    "description": "Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done."
+  },
+  {
+   "name": "Wallglass: Stud Finder",
+   "alternateName": "透牆 Wallglass－牆內探測",
+   "url": "https://agentmesh.uk/wallglass/",
+   "appStore": "https://apps.apple.com/app/id6841034590",
+   "category": "Utilities",
+   "description": "Wallglass turns your iPhone into a wall scanner. Lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to know where you are, and a map of the wall builds up as you go."
   },
   {
    "name": "Unfoldling: Storybook Puzzles",
@@ -69,14 +61,6 @@
    "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
   },
   {
-   "name": "Kaiwell: Chinese Handwriting",
-   "alternateName": "一筆一畫：練字帖",
-   "url": "https://agentmesh.uk/kaiwell/",
-   "appStore": "https://apps.apple.com/app/id6843013824",
-   "category": "Education",
-   "description": "Copy Tang poems, Song lyrics, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix."
-  },
-  {
    "name": "Shatterbox: Smash Your Photos",
    "alternateName": "碎碎平安 Shatterbox－紓壓砸東西",
    "url": "https://agentmesh.uk/shatterbox/",
@@ -93,14 +77,6 @@
    "description": "Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom."
   },
   {
-   "name": "Nightstead: Residency Tracker",
-   "alternateName": "居日：居住天數紀錄",
-   "url": "https://agentmesh.uk/nightstead/",
-   "appStore": "https://apps.apple.com/app/id6843869952",
-   "category": "Finance",
-   "description": "Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose."
-  },
-  {
    "name": "Handsnap: Mahjong Scorer",
    "alternateName": "拍牌算分 Handsnap－麻將計分",
    "url": "https://agentmesh.uk/handsnap/",
@@ -115,6 +91,30 @@
    "appStore": "https://apps.apple.com/app/id6843829573",
    "category": "Lifestyle",
    "description": "Stitch from your PDF cross stitch charts on iPhone and iPad, one stitch at a time."
+  },
+  {
+   "name": "Peekless: Hidden Cam Detector",
+   "alternateName": "無窺 Peekless－防偷拍偵測",
+   "url": "https://agentmesh.uk/peekless/",
+   "appStore": "https://apps.apple.com/app/id6840893950",
+   "category": "Utilities",
+   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
+  },
+  {
+   "name": "Kaiwell: Chinese Handwriting",
+   "alternateName": "一筆一畫：練字帖",
+   "url": "https://agentmesh.uk/kaiwell/",
+   "appStore": "https://apps.apple.com/app/id6843013824",
+   "category": "Education",
+   "description": "Copy Tang poems, Song lyrics, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix."
+  },
+  {
+   "name": "Nightstead: Residency Tracker",
+   "alternateName": "居日：居住天數紀錄",
+   "url": "https://agentmesh.uk/nightstead/",
+   "appStore": "https://apps.apple.com/app/id6843869952",
+   "category": "Finance",
+   "description": "Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose."
   },
   {
    "name": "Daikon: Period Tracker",

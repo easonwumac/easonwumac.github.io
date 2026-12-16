@@ -4,8 +4,15 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-15T17:52:40Z</updated>
+  <updated>2026-12-16T21:19:30Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Inside: Phone Check 2.1.0</title><id>https://agentmesh.uk/inside/#2.1.0</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-16T21:19:30Z</updated><summary>• New Toolbox: clear water from the speaker and test your connection, one tap away from Control Center, the Action button or a Home Screen widget.
+• Shortcuts automation guides now show every step with a picture and follow the new Shortcuts in iOS 27. Set up a daily phone report too.
+• iPhone Duo: count how many times you unfold it each day, with an Unfolds widget.
+
+• 新增「工具箱」：喇叭排水、測試連線，可從控制中心、動作按鈕或主畫面小工具一鍵開啟。
+• 捷徑自動化引導改成每一步都有圖解，並支援 iOS 27 新版捷徑；也能設定每日手機報告。
+• iPhone Duo：記錄每天展開的次數，並有展開次數小工具。</summary></entry>
   <entry><title>Folkline: PTT Forum Reader 1.3.3</title><id>https://agentmesh.uk/folkline/#1.3.3</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-15T17:52:40Z</updated><summary>Fixes that make pushing, mail and sync more reliable: followed posts no longer alert you about your own pushes; your own posts with pushes can be deleted again; when PTT doesn&#x27;t answer a letter or a Ptt幣 gift, Folkline asks you to check before sending again, so nothing goes twice; iCloud sync keeps follow settings you just changed; the welcome pages work with larger text; Apple Watch keeps its list offline and retries.
 
 這版修正多項問題，讓推文、寄信與同步更可靠：追蹤的文章不再為你自己的推文發通知；有推文的自己文章可以正常刪除；寄信或送 Ptt幣時 PTT 沒回應，會提醒你先確認再重送，避免重複；iCloud 同步不再蓋掉你剛改的追蹤設定；導覽頁支援大字級；Apple Watch 離線時保留清單並自動重試。</summary></entry>
@@ -37,11 +44,6 @@ Your garden&#x27;s year: from December, Today sums up your care days, longest st
   <entry><title>Handsnap: Mahjong Scorer 1.1.0</title><id>https://agentmesh.uk/handsnap/#1.1.0</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-14T20:39:24Z</updated><summary>Handsnap now starts with the rules of your App Store country or region: Japanese Riichi in Japan, Hong Kong rules in Hong Kong and Macau, Taiwan 16-tile in Taiwan. Riichi and Hong Kong scoring is now checked against 78 published example hands. Hong Kong fixes: a self-draw after a kong counts 2 fan in all, and All Honours, All Terminals or four concealed pungs no longer add All Pungs again. Settings has a switch for anonymous usage counts.
 
 現在會先用你的 App Store 國家或地區的規則：日本用日本立直麻將，香港、澳門用港式麻雀，台灣用台灣16張。日本立直與港式計番已用 78 手公開例題驗證。港式修正：槓上自摸合計 2 番；字一色、清么九、坎坎糊不再重複加對對糊。設定新增匿名使用統計開關。</summary></entry>
-  <entry><title>Inside: Phone Check 2.0.1</title><id>https://agentmesh.uk/inside/#2.0.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-14T18:42:47Z</updated><summary>• Inside Pro is now a one-time purchase: pay once, keep Pro, every clock style and no ads. No subscription.
-• Ask Inside (the AI assistant) has been removed. If you subscribed earlier, Pro stays active until your plan ends.
-
-• 機況 Pro 改為一次購買：付一次就永久擁有 Pro、全部時鐘樣式與無廣告，不再是訂閱。
-• 已移除 AI 助理「問機況」。先前訂閱的使用者在方案到期前仍可使用 Pro。</summary></entry>
   <entry><title>Roomory: Floor Plans 2.10.0</title><id>https://agentmesh.uk/roomory/#2.10.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-14T14:50:02Z</updated><summary>Build a room from a picture: a screenshot, photo, snapped plan or a PDF, DXF, SVG or IFC file. Select your unit with a box or freehand, and Roomory sets the scale and traces walls, doors and windows, even the glass walls on sales plans. Remove pieces or add walls and windows before you confirm. New rooms now start one of three ways: LiDAR Scan, From a File or Start from Blank.
 
 The Projects list shows each project&#x27;s progress and next step; saved versions compare side by side with changes in red, and a one-page Change Order PDF; an optional reminder brings you back in three days.
