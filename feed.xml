@@ -4,8 +4,21 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-14T21:15:32Z</updated>
+  <updated>2026-12-15T17:52:40Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Folkline: PTT Forum Reader 1.3.3</title><id>https://agentmesh.uk/folkline/#1.3.3</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-15T17:52:40Z</updated><summary>Fixes that make pushing, mail and sync more reliable: followed posts no longer alert you about your own pushes; your own posts with pushes can be deleted again; when PTT doesn&#x27;t answer a letter or a Ptt幣 gift, Folkline asks you to check before sending again, so nothing goes twice; iCloud sync keeps follow settings you just changed; the welcome pages work with larger text; Apple Watch keeps its list offline and retries.
+
+這版修正多項問題，讓推文、寄信與同步更可靠：追蹤的文章不再為你自己的推文發通知；有推文的自己文章可以正常刪除；寄信或送 Ptt幣時 PTT 沒回應，會提醒你先確認再重送，避免重複；iCloud 同步不再蓋掉你剛改的追蹤設定；導覽頁支援大字級；Apple Watch 離線時保留清單並自動重試。</summary></entry>
+  <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
+Water from Control Center: log today&#x27;s watering without opening the app.
+Your garden&#x27;s year: from December, Today sums up your care days, longest streak, photos and plants in a card to share.
+
+出遠門模式：選好出發和回家的日子，列出哪盆在哪天要澆水，可以直接分享給幫忙的人，也能把旅途中的任務延到回家那天。
+控制中心新增「澆水」：不開 App 就能把今天該澆的植物一次記好。
+花園年度回顧：12 月起，今日頁會整理你這一年的照護天數、最長連續、照片與植物，做成一張可分享的卡片。</summary></entry>
+  <entry><title>Tidypoint: Family Chore Chart 1.0.1</title><id>https://agentmesh.uk/tidypoint/#1.0.1</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-15T00:57:59Z</updated><summary>A small update before the holiday cleanup, with a few small improvements. If Tidypoint helps at home, a rating on the App Store means a lot to us.
+
+年終大掃除前的小更新，改善了一些細節。如果家事幣幫上你家的忙，歡迎到 App Store 留個評分，對我們很有幫助。</summary></entry>
   <entry><title>Peekless: Hidden Cam Detector 1.0.2</title><id>https://agentmesh.uk/peekless/#1.0.2</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-14T21:15:32Z</updated><summary>• iPhone Duo and iPad in landscape: Home and reports use two columns, with your reports listed beside the one you open, and the scanner’s controls move to the side.
 • Settings: a new “Share anonymous usage counts” switch, which you can turn off at any time.
 
@@ -72,9 +85,6 @@ Shop each item on your list with one tap.
 • 可用 Siri 或「捷徑」的就寢自動化開始夜間監測。
 • iPhone Duo 展開與 iPad 橫拿時改為雙頁版面。
 • PDF 報告開頭列出各噪音類型的事件數。</summary></entry>
-  <entry><title>Folkline: Forum Reader 1.3.2</title><id>https://agentmesh.uk/folkline/#1.3.2</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-09T18:34:08Z</updated><summary>On a foldable iPhone held upright, the post now fills the screen and the list becomes a drawer: tap the top-left button or swipe in from the left edge. Half open on a table, the post sits on top and its pushes below; half open like a book, the list and post meet at the fold. Turning it keeps your place and any push you were typing.
-
-摺疊 iPhone 直拿時，文章佔滿整個畫面，列表收成左側抽屜，按左上按鈕或從左緣右滑就能拉出。半折立在桌上時，上半看文章、下半看推文；像書本半開時，列表與文章正好分在摺痕兩側。轉向時，讀到的位置和打到一半的推文都會保留。</summary></entry>
   <entry><title>Stillreel: Film Still Camera 1.2.0</title><id>https://agentmesh.uk/stillreel/#1.2.0</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-09T18:22:29Z</updated><summary>iPhone Duo: the viewfinder now stays upright however you hold the unfolded phone. Half fold it on a table for a director&#x27;s console with a focus pad, a lens ring to zoom and an exposure fader. Turn on Actor monitor in the More menu to show the picture, the line and a countdown on the outer screen; tap it to take a three-second shot or swipe to change the look.
 
 iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立在桌上會變成導演控制台，有對焦觸控板、變焦轉環和曝光推桿。在「更多」選單打開「演員監看」，外螢幕會顯示畫面、台詞和倒數；點外螢幕就倒數 3 秒拍照，左右滑可換片種。</summary></entry>
@@ -111,14 +121,10 @@ iPhone Duo：展開後不論直拿或橫拿，取景方向都正確。半折立�
   <entry><title>Tuck: Warranty Tracker 3.10.0</title><id>https://agentmesh.uk/tuck/#3.10.0</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-06T15:57:25Z</updated><summary>Tuck Pro now includes 2,000 AI points a month. New AI point packs top you up when the month&#x27;s points run out, and they never expire.
 
 Pro 方案每月含 2,000 AI 點數。新增 AI 點數包：每月點數用完可加購，而且不會過期。</summary></entry>
-  <entry><title>Tidypoint: Family Chore Chart 1.0.0</title><id>https://agentmesh.uk/tidypoint/#1.0.0</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-05T14:42:47Z</updated><summary></summary></entry>
   <entry><title>PuzzSpot: Jigsaw Finder 1.0.2</title><id>https://agentmesh.uk/puzzspot/#1.0.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-05T14:06:30Z</updated><summary>New: remove ads with a one-time purchase in Settings, plus a “Write a review” row and small fixes.
 
 新增：在設定一次購買即可移除廣告，另有「寫評價」與一些小修正。</summary></entry>
   <entry><title>AutoCombo 2.1.6</title><id>https://agentmesh.uk/autocombo/#2.1.6</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-02T18:10:52Z</updated><summary>Bomb orbs: set a cell to Bomb and the route clears the bombs too. Group size with “Exactly this shape” now counts only groups of exactly that many, so 5 connected no longer meets “exactly 4”. Boards with a row of pale orbs at the edge now read at their full 7×6 or 6×5 size.
 
 支援炸彈珠：把格子改成「炸彈」，路線會把炸彈珠一起消掉。形狀條件選「一組粒數」並開啟「剛好是這個形狀」時，只算剛好 N 粒相連，例如 5 粒相連不再算成剛好 4 粒。盤面邊緣有一排淡色珠子時，也能讀出完整的 7×6 與 6×5 盤面。</summary></entry>
-  <entry><title>ZaiRi: Plant Watering Reminder 1.3.1</title><id>https://agentmesh.uk/zairi/#1.3.1</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-11-18T18:22:56Z</updated><summary>A small refinement to what happens after you finish a care task.
-
-小幅調整完成照護後的流程。</summary></entry>
 </feed>

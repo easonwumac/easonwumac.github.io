@@ -4,7 +4,7 @@
 
 把植物的每一天，好好留住。
 
-- iOS 26.0+ · v1.3.1 · 2026-11-18 · 12.7 MB
+- iOS 18.0+ · v1.4.0 · 2026-12-15 · 13.1 MB
 - [App Store](https://apps.apple.com/app/id6816606160?pt=102436810&ct=llms_zairi&mt=8)
 - [Support](https://agentmesh.uk/zairi/support.html)
 

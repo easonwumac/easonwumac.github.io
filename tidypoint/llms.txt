@@ -4,7 +4,7 @@
 
 家事幣告訴你家裡現在該做什麼、輪到誰做。打開、點勾勾，就完成了。
 
-- iOS 18.0+ · v1.0.0 · 2026-12-05 · 18.7 MB
+- iOS 18.0+ · v1.0.1 · 2026-12-15 · 18.9 MB
 - [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
 - [Support](https://agentmesh.uk/tidypoint/support.html)
 
