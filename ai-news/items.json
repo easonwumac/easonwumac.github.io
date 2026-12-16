@@ -1541,5 +1541,40 @@
   "source_title": "Muse AI now has a Windows app",
   "date": "2026-12-16",
   "id": "2026-12-16-3"
+ },
+ {
+  "title": "Google 推出音樂生成模型 Lyria 4",
+  "what": "Google DeepMind 推出最新音樂生成模型 Lyria 4。使用者可替換歌曲中的樂器或改寫某段歌詞，不必重新生成整首歌，也能上傳單一音軌或哼唱片段作為基礎。",
+  "impact": "生成歌曲長度介於 45 秒至 5 分鐘，高於前一版 Lyria 3 Pro 的 3 分鐘上限；即日起可透過 Google Flow Music、Google AI Studio 及 Gemini API 使用，Gemini 應用程式中的版本將陸續向 Google AI Ultra 訂閱用戶推出。",
+  "steps": [
+   "透過 Google Flow Music 使用 Lyria 4",
+   "或於 Google AI Studio 嘗試",
+   "開發者可透過 Gemini API 串接",
+   "Google AI Ultra 訂閱用戶可等待 Gemini 應用程式陸續推出"
+  ],
+  "company": "Google",
+  "scene": "A row of vintage guitars and a drum kit beside a glowing turntable in a quiet empty room",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/16/google-introduces-lyria-4/",
+  "source_title": "音樂創作更彈性，Google Lyria 4 模型支援分段編修、歌詞翻譯",
+  "date": "2026-12-16",
+  "id": "2026-12-16-4"
+ },
+ {
+  "title": "Google Flow 新 AI 代理可規劃並剪輯多鏡頭影片",
+  "what": "Google 為 Flow 推出新的 AI 代理，可在單一對話中規劃、生成、配樂並剪輯長達 60 秒的多鏡頭影片。該代理也支援分鏡清單、參考素材、旁白與背景配樂（Lyria）等多步驟製作流程。",
+  "impact": "目前搶先體驗開放給符合資格的 Google AI Ultra 訂閱者，僅限桌面網頁版；完成後可匯出 16:9、9:16 與 1:1 等比例，個別標題、鏡頭或旁白可單獨修改。全面推出預計於 2027 年初。",
+  "steps": [
+   "以 Google AI Ultra 訂閱帳號登入桌面網頁版 Flow",
+   "在設定中確認已加入新的 AI 代理搶先體驗",
+   "如需要，可隨時在設定中切換回傳統 Flow"
+  ],
+  "company": "Google",
+  "scene": "A row of film reels and a small desk monitor frame on a wooden table beside a window, soft morning light.",
+  "source": "Google Gemini",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "source_title": "A more helpful creative agent in Google Flow",
+  "date": "2026-12-16",
+  "id": "2026-12-16-5"
  }
 ]
