@@ -539,7 +539,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [iPhone camera black or blurry? Try these checks](https://agentmesh.uk/guides/iphone-camera-black-blurry/en/) / [iPhone 相機黑屏、無法對焦怎麼辦？](https://agentmesh.uk/guides/iphone-camera-black-blurry/)
 - [Why does my iPhone screen dim? Settings to check](https://agentmesh.uk/guides/iphone-screen-dimming-settings/en/) / [iPhone 螢幕變暗？亮度設定怎麼檢查](https://agentmesh.uk/guides/iphone-screen-dimming-settings/)
 - [How to screen record on iPhone, and what to do when there is no sound](https://agentmesh.uk/guides/iphone-screen-recording-audio/en/) / [iPhone 螢幕錄影怎麼用？沒有聲音怎麼辦](https://agentmesh.uk/guides/iphone-screen-recording-audio/)
-- [How to find an iPhone serial number without guessing](https://agentmesh.uk/guides/iphone-serial-number-check/en/) / [iPhone 檢查序號：設定、盒子與開機畫面](https://agentmesh.uk/guides/iphone-serial-number-check/)
+- [Where to find your iPhone serial number: Settings, box and setup screen](https://agentmesh.uk/guides/iphone-serial-number-check/en/) / [iPhone 序號在哪裡看？設定、盒子與開機畫面](https://agentmesh.uk/guides/iphone-serial-number-check/)
 - [How to wirelessly charge an iPhone when the pad does nothing](https://agentmesh.uk/guides/iphone-qi-wireless-charging/en/) / [iPhone 無線充電怎麼用？放上去沒反應](https://agentmesh.uk/guides/iphone-qi-wireless-charging/)
 - [iPhone screen won’t rotate? Check orientation lock first](https://agentmesh.uk/guides/iphone-screen-auto-rotate/en/) / [iPhone 螢幕如何自動旋轉？橫放沒反應](https://agentmesh.uk/guides/iphone-screen-auto-rotate/)
 - [How to take and save a full-page screenshot on iPhone](https://agentmesh.uk/guides/iphone-full-page-screenshot/en/) / [iPhone 截圖整頁怎麼用？長截圖存哪裡](https://agentmesh.uk/guides/iphone-full-page-screenshot/)
