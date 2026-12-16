@@ -2144,6 +2144,7 @@
 - [한국어: iPhone을 컴퓨터에 백업하는 방법: Mac은 Finder, Windows는 Apple 기기 앱 사용](https://agentmesh.uk/guides/backup-iphone-to-computer-mac-windows/ko/)
 - [Español: Cómo hacer una copia de seguridad de un iPhone en una computadora: Finder en Mac, Dispositivos de Apple en Windows](https://agentmesh.uk/guides/backup-iphone-to-computer-mac-windows/es/)
 - [Français: Comment sauvegarder un iPhone sur un ordinateur : Finder sur Mac, appareils Apple sous Windows](https://agentmesh.uk/guides/backup-iphone-to-computer-mac-windows/fr/)
+- [Deutsch: So sichern Sie ein iPhone auf einem Computer: Finder auf dem Mac, Geräte-App auf Windows](https://agentmesh.uk/guides/backup-iphone-to-computer-mac-windows/de/)
 - [简体中文: 丢失的iPhone怎么办？用“查找”定位、丢失模式和抹掉](https://agentmesh.uk/guides/lost-iphone-find-my-lost-mode-erase/zh-Hans/)
 - [日本語: iPhoneを紛失したらどうする？「探す」で位置を確認、紛失モード、消去](https://agentmesh.uk/guides/lost-iphone-find-my-lost-mode-erase/ja/)
 - [한국어: iPhone을 분실했다면 어떻게 해야 할까요? 「찾기」로 위치 확인, 분실 모드, 지우기](https://agentmesh.uk/guides/lost-iphone-find-my-lost-mode-erase/ko/)
