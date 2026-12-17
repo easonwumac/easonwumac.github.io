@@ -204,102 +204,6 @@
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
 
-### 透墙 Wallglass－墙内探测 (简体中文)
-- [Page](https://agentmesh.uk/wallglass/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
-- Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
-- Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
-- Q: 透墙要付费吗？ A: 每天 3 次免费扫描，自愿看一则短广告可再多一次（每天最多 3 次）。透墙 Pro 无限次扫描并移除广告，每月 US$2.99 或每年 US$19.99。不用注册，扫描数据只保存在你的设备上。
-
-### Wallglass: 壁の中スキャナー (日本語)
-- [Page](https://agentmesh.uk/wallglass/ja/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
-- Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
-- Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
-- Q: Wallglassは有料ですか？ A: 1日3回まで無料でスキャンできます。短い広告を見ることを選べば、さらに1回増やせます（1日最大3回）。Wallglass Proなら、スキャンが無制限になり広告も非表示になります：月額US$2.99、または年額US$19.99。アカウント登録は不要で、スキャンデータは端末内にのみ保存されます。
-
-### Wallglass: 벽 속 스캐너 (한국어)
-- [Page](https://agentmesh.uk/wallglass/ko/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
-- Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
-- Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
-- Q: Wallglass는 무료인가요? A: 하루 3회 무료 스캔이 가능하며, 짧은 광고를 자발적으로 보면 한 번씩 추가되어 하루 최대 3회까지 가능합니다. Wallglass Pro는 무제한 스캔과 광고 제거를 제공하며, 월 US$2.99 또는 연 US$19.99입니다. 계정 등록은 필요 없고, 스캔 데이터는 기기에만 저장됩니다.
-
-### Wallglass: Detector de muros (Español)
-- [Page](https://agentmesh.uk/wallglass/es/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
-- Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
-- Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
-- Q: ¿Wallglass tiene costo? A: Tienes 3 escaneos gratis al día, y puedes obtener uno más por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro ofrece escaneos ilimitados y elimina los anuncios por US$2.99 al mes o US$19.99 al año. No necesitas cuenta, y tus escaneos se quedan en tu dispositivo.
-
-### Wallglass: Scanner mural (Français)
-- [Page](https://agentmesh.uk/wallglass/fr/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
-- Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
-- Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
-- Q: Wallglass est-il payant? A: Vous disposez de 3 balayages gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro offre des balayages illimités et supprime les publicités, au prix de 2,99 US$ par mois ou de 19,99 US$ par année. Aucun compte n'est nécessaire, et vos balayages restent sur votre appareil.
-
-### Wallglass: Wandscanner (Deutsch)
-- [Page](https://agentmesh.uk/wallglass/de/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
-- Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
-- Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
-- Q: Kostet Wallglass etwas? A: Du erhältst 3 kostenlose Scans pro Tag, und für jede kurze Werbung, die du dir freiwillig ansiehst, einen weiteren (maximal 3 pro Tag). Wallglass Pro bietet unbegrenzte Scans und entfernt Werbung für US$2.99 pro Monat oder US$19.99 pro Jahr. Ein Konto ist nicht nötig; deine Scans bleiben auf deinem Gerät.
-
-### 无窥 Peekless－防偷拍检测 (简体中文)
-- [Page](https://agentmesh.uk/peekless/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
-- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
-- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
-- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
-
-### Peekless: 隠しカメラ検出 (日本語)
-- [Page](https://agentmesh.uk/peekless/ja/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
-- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
-- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
-- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
-
-### Peekless: 몰래카메라 탐지 (한국어)
-- [Page](https://agentmesh.uk/peekless/ko/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
-- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
-- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
-- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
-
-### Peekless: Detector de cámaras (Español)
-- [Page](https://agentmesh.uk/peekless/es/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
-- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
-- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
-- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
-
-### Peekless : Caméras cachées (Français)
-- [Page](https://agentmesh.uk/peekless/fr/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
-- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
-- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
-- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
-
-### Peekless: Versteckte Kamera (Deutsch)
-- [Page](https://agentmesh.uk/peekless/de/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
-- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
-- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
-- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
-
 ### 家事币 Tidypoint－家务分工 (简体中文)
 - [Page](https://agentmesh.uk/tidypoint/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
@@ -347,6 +251,54 @@
 - Q: Gibt es eine App, mit der man Hausarbeit fair aufteilen und im Wechsel erledigen kann? A: Tidypoint zeigt, welche Hausarbeiten jetzt anstehen und wer jeweils dran ist. Der faire Modus gibt die nächste Aufgabe an die Person, die am weitesten zurückliegt. Ihr könnt auch abwechselnd erledigen, Aufgaben zuweisen oder jedem erlauben, sie sich zu schnappen. Eine nicht erledigte Runde geht automatisch an die nächste Person weiter.
 - Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
 - Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
+
+### 透墙 Wallglass－墙内探测 (简体中文)
+- [Page](https://agentmesh.uk/wallglass/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
+- Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
+- Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
+- Q: 透墙要付费吗？ A: 每天 3 次免费扫描，自愿看一则短广告可再多一次（每天最多 3 次）。透墙 Pro 无限次扫描并移除广告，每月 US$2.99 或每年 US$19.99。不用注册，扫描数据只保存在你的设备上。
+
+### Wallglass: 壁の中スキャナー (日本語)
+- [Page](https://agentmesh.uk/wallglass/ja/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
+- Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
+- Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
+- Q: Wallglassは有料ですか？ A: 1日3回まで無料でスキャンできます。短い広告を見ることを選べば、さらに1回増やせます（1日最大3回）。Wallglass Proなら、スキャンが無制限になり広告も非表示になります：月額US$2.99、または年額US$19.99。アカウント登録は不要で、スキャンデータは端末内にのみ保存されます。
+
+### Wallglass: 벽 속 스캐너 (한국어)
+- [Page](https://agentmesh.uk/wallglass/ko/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
+- Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
+- Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
+- Q: Wallglass는 무료인가요? A: 하루 3회 무료 스캔이 가능하며, 짧은 광고를 자발적으로 보면 한 번씩 추가되어 하루 최대 3회까지 가능합니다. Wallglass Pro는 무제한 스캔과 광고 제거를 제공하며, 월 US$2.99 또는 연 US$19.99입니다. 계정 등록은 필요 없고, 스캔 데이터는 기기에만 저장됩니다.
+
+### Wallglass: Detector de muros (Español)
+- [Page](https://agentmesh.uk/wallglass/es/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
+- Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
+- Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
+- Q: ¿Wallglass tiene costo? A: Tienes 3 escaneos gratis al día, y puedes obtener uno más por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro ofrece escaneos ilimitados y elimina los anuncios por US$2.99 al mes o US$19.99 al año. No necesitas cuenta, y tus escaneos se quedan en tu dispositivo.
+
+### Wallglass: Scanner mural (Français)
+- [Page](https://agentmesh.uk/wallglass/fr/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
+- Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
+- Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
+- Q: Wallglass est-il payant? A: Vous disposez de 3 balayages gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro offre des balayages illimités et supprime les publicités, au prix de 2,99 US$ par mois ou de 19,99 US$ par année. Aucun compte n'est nécessaire, et vos balayages restent sur votre appareil.
+
+### Wallglass: Wandscanner (Deutsch)
+- [Page](https://agentmesh.uk/wallglass/de/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
+- Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
+- Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
+- Q: Kostet Wallglass etwas? A: Du erhältst 3 kostenlose Scans pro Tag, und für jede kurze Werbung, die du dir freiwillig ansiehst, einen weiteren (maximal 3 pro Tag). Wallglass Pro bietet unbegrenzte Scans und entfernt Werbung für US$2.99 pro Monat oder US$19.99 pro Jahr. Ein Konto ist nicht nötig; deine Scans bleiben auf deinem Gerät.
 
 ### 展页 Unfoldling－立体书解谜 (简体中文)
 - [Page](https://agentmesh.uk/unfoldling/zh-Hans/)
@@ -444,36 +396,6 @@
 - Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
 - Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
 
-### 一笔一画：繁体字书写练习 (简体中文)
-- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
-
-### Kaiwell: 繁体字の手書き (日本語)
-- [Page](https://agentmesh.uk/kaiwell/ja/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
-
-### Kaiwell: 중국어 손글씨 (한국어)
-- [Page](https://agentmesh.uk/kaiwell/ko/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
-
-### Kaiwell: Escritura china (Español)
-- [Page](https://agentmesh.uk/kaiwell/es/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
-
-### Kaiwell: Écriture chinoise (Français)
-- [Page](https://agentmesh.uk/kaiwell/fr/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
-
-### Kaiwell: Chinesisch schreiben (Deutsch)
-- [Page](https://agentmesh.uk/kaiwell/de/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
-
 ### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6840507469?pt=102436810&ct=llms_shatterbox&mt=8)
@@ -569,36 +491,6 @@
 - Q: Wie verwandle ich ein Foto in ein Filmstill mit Untertitel? A: Öffne Stillreel, wähle einen Look, der nach einem Filmgenre benannt ist (Sommerdrama, Film noir, Roadmovie und mehr), und drücke den Auslöser: Das Foto wird im gewählten Look abgestimmt und in einem Kinoformat von 1,37 bis 2,39 gerahmt. Wähle eine vorgeschlagene Zeile oder schreibe eine eigene, die als Untertitel unten im Bild erscheint. Vorhandene Fotos kannst du ebenfalls importieren und in einem Look entwickeln.
 - Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
 - Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
-
-### 居日：居住天数记录 (简体中文)
-- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 每年在两个州之间往返？Nightstead 逐日记录你身在何处，并依你设定的上限，统计你在每个州和每个国家待了多少天。
-
-### Nightstead: 居住日数トラッカー (日本語)
-- [Page](https://agentmesh.uk/nightstead/ja/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
-
-### Nightstead: 거주 기간 추적기 (한국어)
-- [Page](https://agentmesh.uk/nightstead/ko/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
-
-### Nightstead: Residencia (Español)
-- [Page](https://agentmesh.uk/nightstead/es/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
-
-### Nightstead: Suivi de résidence (Français)
-- [Page](https://agentmesh.uk/nightstead/fr/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
-
-### Nightstead: Aufenthaltstage (Deutsch)
-- [Page](https://agentmesh.uk/nightstead/de/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
 
 ### 拍牌算分 Handsnap－麻将计分 (简体中文)
 - [Page](https://agentmesh.uk/handsnap/zh-Hans/)
@@ -701,6 +593,113 @@
 - Q: Funktioniert es auch mit gescannten Vorlagen? A: Nein. Needlemark liest nur Vektor-PDFs, die von Vorlagenprogrammen gespeichert wurden. Gescannte oder fotografierte Vorlagen können nicht gelesen werden, und die App weist dich darauf hin.
 - Q: Kostet Needlemark etwas? A: Deine erste Vorlage ist kostenlos. Mit einem einmaligen Kauf schaltest du unbegrenzt viele weitere Vorlagen frei. Es gibt kein Abo und keine Werbung.
 - Q: Werden meine Vorlagen irgendwohin hochgeladen? A: Nein. Vorlagen und Fortschritt bleiben auf deinem Gerät, ein Konto ist nicht nötig. Nur Feedback, das du in den Einstellungen absendest, verlässt das Gerät.
+
+### 无窥 Peekless－防偷拍检测 (简体中文)
+- [Page](https://agentmesh.uk/peekless/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
+- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
+- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
+- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+
+### Peekless: 隠しカメラ検出 (日本語)
+- [Page](https://agentmesh.uk/peekless/ja/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
+- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
+- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+
+### Peekless: 몰래카메라 탐지 (한국어)
+- [Page](https://agentmesh.uk/peekless/ko/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
+- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
+- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
+
+### Peekless: Detector de cámaras (Español)
+- [Page](https://agentmesh.uk/peekless/es/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
+- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
+
+### Peekless : Caméras cachées (Français)
+- [Page](https://agentmesh.uk/peekless/fr/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
+- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
+- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
+
+### Peekless: Versteckte Kamera (Deutsch)
+- [Page](https://agentmesh.uk/peekless/de/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
+- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
+- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
+- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
+
+### 一笔一画：繁体字书写练习 (简体中文)
+- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
+
+### Kaiwell: 繁体字の手書き (日本語)
+- [Page](https://agentmesh.uk/kaiwell/ja/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
+
+### Kaiwell: 중국어 손글씨 (한국어)
+- [Page](https://agentmesh.uk/kaiwell/ko/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
+
+### Kaiwell: Escritura china (Español)
+- [Page](https://agentmesh.uk/kaiwell/es/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
+
+### Kaiwell: Écriture chinoise (Français)
+- [Page](https://agentmesh.uk/kaiwell/fr/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
+
+### Kaiwell: Chinesisch schreiben (Deutsch)
+- [Page](https://agentmesh.uk/kaiwell/de/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
+
+### 居日：居住天数记录 (简体中文)
+- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 每年在两个州之间往返？Nightstead 逐日记录你身在何处，并依你设定的上限，统计你在每个州和每个国家待了多少天。
+
+### Nightstead: 居住日数トラッカー (日本語)
+- [Page](https://agentmesh.uk/nightstead/ja/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
+
+### Nightstead: 거주 기간 추적기 (한국어)
+- [Page](https://agentmesh.uk/nightstead/ko/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
+
+### Nightstead: Residencia (Español)
+- [Page](https://agentmesh.uk/nightstead/es/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
+
+### Nightstead: Suivi de résidence (Français)
+- [Page](https://agentmesh.uk/nightstead/fr/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
+
+### Nightstead: Aufenthaltstage (Deutsch)
+- [Page](https://agentmesh.uk/nightstead/de/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
