@@ -1729,5 +1729,55 @@
   "more_sources": [],
   "date": "2026-12-17",
   "id": "2026-12-17-3"
+ },
+ {
+  "title": "Meta 開放語音模型 Muse Realtime Voice 給開發者",
+  "what": "Meta 將語音對語音模型 Muse Realtime Voice 開放給開發者使用，開發者可透過 Meta Model API 取用，也能在 LiveKit 與 Pipecat 平台上使用。在 Artificial Analysis 的語音對語音指數中，該模型排名第五，得 87 分，略落後於 Google 的 Gemini Live Duplex 1 等模型。",
+  "sections": [
+   {
+    "heading": "新開放了什麼",
+    "text": "Meta 此次開放的是語音對語音模型 Muse Realtime Voice，讓開發者能把語音直接輸入、直接輸出，整合進自己的應用程式。開發者可透過 Meta Model API 取用此模型，也能在 LiveKit 與 Pipecat 兩個平台上使用。"
+   },
+   {
+    "heading": "效能與排名",
+    "text": "在 Artificial Analysis 的語音對語音指數中，Muse Realtime Voice 排名第五，得分 87 分。它在這項指數上略落後於 Google 的 Gemini Live Duplex 1 等模型。另外，在τ-Voice 2.0 測試中，該模型得分 83.8%，這項測試評估的是航空、零售與電信等客服任務。"
+   },
+   {
+    "heading": "功能限制",
+    "text": "此模型不是全雙工模型，而且只處理音訊，無法看見使用者的攝影機或螢幕。也就是說，它適合用來進行語音交談，但不能像能看畫面的多模態系統那樣理解視覺內容。"
+   },
+   {
+    "heading": "聲音與語言",
+    "text": "模型提供超過 200 種聲音，訓練涵蓋超過 70 種語言，目前建議使用其中 11 種。開發者在設計產品時，可以從大量聲音中挑選適合的音色。"
+   },
+   {
+    "heading": "價格比較",
+    "text": "在 Meta API 上，語音費用為每分鐘 0.02 美元，推理費用另外計算。相較之下，Gemini Live 1 每分鐘最高約 0.023 美元，OpenAI 的 GPT-Live 則為每分鐘 0.05 美元。開發者可選用 Ember 等後端模型，或改用較大的 Muse Spark 以獲得更強的推理能力。"
+   }
+  ],
+  "impact": "對開發者而言，語音對話功能的入門成本可由每分鐘 0.02 美元起算，並可在多個平台上接入。一般使用者不會直接感受到變化，但使用這類服務的語音應用程式可能因此更便宜或選擇更多。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Muse Realtime Voice 可以在哪裡使用？",
+    "a": "開發者可透過 Meta Model API 取用，也可在 LiveKit 與 Pipecat 平台上使用。"
+   },
+   {
+    "q": "Muse Realtime Voice 能看到我的螢幕嗎？",
+    "a": "不能。此模型只處理音訊，無法看見使用者的攝影機或螢幕。"
+   },
+   {
+    "q": "Muse Realtime Voice 每分鐘要多少錢？",
+    "a": "在 Meta API 上語音費用為每分鐘 0.02 美元，推理費用另外計算。"
+   }
+  ],
+  "company": "Meta",
+  "scene": "A quiet desk with a small round speaker, soft sound waves rising from it, beside a stack of closed notebooks",
+  "source": "thenewstack.io",
+  "source_url": "https://thenewstack.io/meta-muse-realtime-voice/",
+  "source_title": "Meta opens Muse Realtime Voice, the speech-to-speech model powering Muse, to developers via its API; it ranks #5 on Artificial Analysis' Speech to Speech Index (Frederic Lardinois/The New Stack)",
+  "more_sources": [],
+  "date": "2026-12-18",
+  "id": "2026-12-18-1"
  }
 ]
