@@ -1683,5 +1683,51 @@
   "more_sources": [],
   "date": "2026-12-17",
   "id": "2026-12-17-2"
+ },
+ {
+  "title": "ChatGPT Skydive 語音操作電腦功能登場",
+  "what": "OpenAI 在 ChatGPT 桌面應用程式中推出名為 Skydive 的功能，讓使用者能以語音指示電腦進行操作。目前僅提供 macOS 版本，且需要 ChatGPT Pro 方案或更高等級的帳號才能使用。",
+  "sections": [
+   {
+    "heading": "Skydive 是什麼",
+    "text": "Skydive 是 ChatGPT 桌面應用程式中的功能，目前只提供 macOS 版本。啟用後，螢幕頂端會出現「Control computer」文字列，使用者可以輸入文字，或點擊麥克風圖示以語音操作。Skydive 有自己的游標，能代替使用者操作電腦，使用者也可以隨時中止。"
+   },
+   {
+    "heading": "如何運作與權限",
+    "text": "啟用 Skydive 時，需要允許它錄製音訊與螢幕內容，並存取麥克風。OpenAI 表示 Skydive 不會儲存螢幕上的圖像或影片。Skydive 會持續聆聽，不會像傳統語音助理那樣打斷或要求重說，回饋則以螢幕上的文字泡泡呈現。"
+   },
+   {
+    "heading": "誰可以使用",
+    "text": "使用者需要有 ChatGPT Pro 方案（每月 100 美元）或更高等級的帳號才能使用 Skydive。由於目前只有 macOS 版本，其他作業系統的使用者暫時無法使用。"
+   },
+   {
+    "heading": "實測表現",
+    "text": "作者測試時，Skydive 能在瀏覽器中指示 Claude 修改試算表，並直接編輯表格內容。它也能根據不完整的指令做出簡單判斷，例如將餐廳消費歸類為「外食」。作者用它協助記帳，逐筆朗讀信用卡消費，效率高於手動輸入。"
+   },
+   {
+    "heading": "用量與適用場景",
+    "text": "作者測試時，數小時的試算表工作耗用了每週 Token 配額的約 75%，顯示長時間使用會明顯消耗額度。作者認為 Skydive 較適合處理需要過程協助的特定任務，而非長時間背景運作的代理。"
+   }
+  ],
+  "impact": "一般使用者若沒有 ChatGPT Pro 方案或使用的不是 macOS，目前無法體驗 Skydive。有資格使用的人則可以用語音協助完成特定電腦操作，但長時間工作會快速消耗每週使用額度。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Skydive 目前支援哪些系統？",
+    "a": "Skydive 目前只提供 macOS 版本，屬於 ChatGPT 桌面應用程式的功能。"
+   },
+   {
+    "q": "使用 Skydive 需要什麼方案？",
+    "a": "使用者需要有 ChatGPT Pro 方案（每月 100 美元）或更高等級的帳號才能使用。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a laptop, a glowing microphone, and a small floating cursor shape above a spreadsheet grid",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+  "source_title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+  "more_sources": [],
+  "date": "2026-12-17",
+  "id": "2026-12-17-3"
  }
 ]
