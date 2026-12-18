@@ -1779,5 +1779,52 @@
   "more_sources": [],
   "date": "2026-12-18",
   "id": "2026-12-18-1"
+ },
+ {
+  "title": "ChatGPT 推出 Apple Watch 版，可用手錶收發 Dots 訊息",
+  "what": "OpenAI 推出首款 Apple Watch 版 ChatGPT 應用程式，專門支援 Dots 服務。使用者可以在手錶上查看 Dots 訊息，並以文字或語音回覆，也能直接從手腕發起 App 內語音通話。現階段手錶版不支援一般 ChatGPT 對話功能，僅聚焦於 Dots 互動。",
+  "sections": [
+   {
+    "heading": "手錶版有什麼新功能",
+    "text": "這是 OpenAI 第一款為 Apple Watch 打造的 ChatGPT 應用程式。使用者可在手錶上查看 Dots 訊息，並以文字或語音回覆。手錶上也能直接發起 App 內的語音通話。目前的功能範圍只限於 Dots 互動，一般的 ChatGPT 對話尚未提供。"
+   },
+   {
+    "heading": "如何快速開啟",
+    "text": "支援的錶面小工具可讓使用者快速開啟聊天、語音聽寫或撥打通話。這些入口讓手腕上的操作更直接。"
+   },
+   {
+    "heading": "獨立使用的條件",
+    "text": "完成初始設定後，只要手錶連上 Wi-Fi 或行動網路，就能獨立使用，不必把 iPhone 帶在身邊。不過手錶通知採與 iPhone 鏡像同步，通知能否送達仍取決於配對 iPhone 的連線狀態。"
+   },
+   {
+    "heading": "誰可以使用",
+    "text": "適用對象為年滿 18 歲、位於支援地區，並具備 ChatGPT Plus、Pro 或 Business 權限的使用者。需要 Apple Watch 搭載 watchOS 26 或以上版本，配對的 iPhone 也必須先安裝最新版 ChatGPT 應用程式。Enterprise、Edu、Healthcare 工作區、需要 SSO 的工作區，以及啟用進階帳戶安全性的帳號目前無法在手錶登入。"
+   }
+  ],
+  "impact": "對符合條件的 Plus、Pro 或 Business 使用者來說，可以在手錶上處理 Dots 訊息與通話。若是企業版、教育版或啟用進階安全性的帳號，目前仍無法在手錶登入。",
+  "steps": [
+   "在 iPhone 上將 ChatGPT 應用程式更新至最新版",
+   "透過 iPhone 的「Watch」App 手動安裝手錶版",
+   "在手錶上開啟 ChatGPT 並選擇「以 iPhone 登入」",
+   "在 iPhone 上核准登入請求"
+  ],
+  "faq": [
+   {
+    "q": "Apple Watch 版 ChatGPT 可以聊天嗎？",
+    "a": "目前手錶版不支援一般 ChatGPT 對話功能，僅聚焦於 Dots 互動，包括查看與回覆 Dots 訊息及發起語音通話。"
+   },
+   {
+    "q": "手錶需要 iPhone 在身邊才能用嗎？",
+    "a": "完成初始設定後，只要手錶具備 Wi-Fi 或行動網路即可獨立使用。但通知仍採與 iPhone 鏡像同步，送達與否取決於配對 iPhone 的連線狀態。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A smartwatch resting on a wooden table beside a closed smartphone, soft morning light, minimal composition",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
+  "source_title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
+  "more_sources": [],
+  "date": "2026-12-18",
+  "id": "2026-12-18-2"
  }
 ]
