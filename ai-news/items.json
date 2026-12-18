@@ -1826,5 +1826,51 @@
   "more_sources": [],
   "date": "2026-12-18",
   "id": "2026-12-18-2"
+ },
+ {
+  "title": "ChatGPT 語音操控 Windows 電腦功能登場",
+  "what": "OpenAI 的 ChatGPT 語音控制功能 Skydive，已登陸 Windows 版桌面應用程式。此功能先前已在 macOS 推出，此次擴展至 Windows 平台，讓使用者能以語音操控電腦上的操作。",
+  "sections": [
+   {
+    "heading": "這次新增了什麼",
+    "text": "Skydive 讓使用者可以用語音來操控電腦上的操作，而這次的重點是把原本在 macOS 上可用的功能擴展到 Windows 版桌面應用程式。對 Windows 使用者來說，這代表不必再等待就能體驗同樣的語音操控方式。"
+   },
+   {
+    "heading": "誰可以使用與試用期限",
+    "text": "功能初期僅限 Pro 及 Business Premium 方案的使用者使用。Plus 與 Business Standard 方案的使用者則可免費試用，試用期限至 1 月 2 日為止，每週可使用一小時。"
+   },
+   {
+    "heading": "使用前的權限與隱私",
+    "text": "使用 Skydive 前需要授權錄製音訊及螢幕畫面。OpenAI 表示不會儲存螢幕畫面或音訊影像，讓使用者對資料處理方式有所了解。"
+   },
+   {
+    "heading": "測試評價與主打重點",
+    "text": "科技媒體 The Verge 的測試給予正面評價，認為反應快速且表現令人驚艷。OpenAI 主打此功能的重點是操作速度，而 Skydive 也被視為 AI 電腦操作未來的一種展望。"
+   }
+  ],
+  "impact": "一般使用者若使用 Plus 或 Business Standard 方案，可以免費試用每週一小時，但需授權錄音與螢幕畫面；完整使用則需要 Pro 或 Business Premium 方案。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Skydive 語音控制功能支援哪些平台？",
+    "a": "此功能先前已在 macOS 推出，目前已擴展至 Windows 版桌面應用程式。"
+   },
+   {
+    "q": "Plus 方案使用者可以免費使用 Skydive 嗎？",
+    "a": "Plus 與 Business Standard 方案使用者可免費試用，試用期限至 1 月 2 日為止，每週可使用一小時。"
+   },
+   {
+    "q": "使用 Skydive 會儲存我的螢幕畫面嗎？",
+    "a": "OpenAI 表示不會儲存螢幕畫面或音訊影像，但使用前需要授權錄製音訊及螢幕畫面。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a laptop, a closed microphone and soft light from a window",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "source_title": "ChatGPT’s Skydive voice control is now on Windows",
+  "more_sources": [],
+  "date": "2026-12-19",
+  "id": "2026-12-19-1"
  }
 ]
