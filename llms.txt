@@ -91,7 +91,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - 透牆把你的 iPhone 變成牆面掃描器。手機平放、一端貼著牆滑過去：磁力計感應鐵和鋼，相機看著地板算出位置，牆內的地圖就一邊滑一邊畫出來。
 - Q: Can an iPhone work as a stud finder? A: Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.
 - Q: Can Wallglass find wires and pipes in the wall? A: Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.
-- Q: Is Wallglass free? A: You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro gives unlimited scans and removes ads for US$2.99 a month or US$19.99 a year. No account; your scans stay on your device.
+- Q: Is Wallglass free? A: You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro is a one-time US$9.99 purchase, no subscription: unlimited scans and no ads. No account needed.
 - [简体中文: 透墙 Wallglass－墙内探测](https://agentmesh.uk/wallglass/zh-Hans/)
 - [日本語: Wallglass: 壁の中スキャナー](https://agentmesh.uk/wallglass/ja/)
 - [한국어: Wallglass: 벽 속 스캐너](https://agentmesh.uk/wallglass/ko/)
@@ -486,8 +486,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/eaveglow/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
 - [Support and FAQ](https://agentmesh.uk/eaveglow/support.html)
-- Plan your holiday lights on a photo of your own house, then buy just what you need.
-- 在你家的照片上規劃節慶燈飾，再照清單買剛好的量。
+- Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords.
+- 在你家的照片上規劃節慶燈飾，最後拿到一張剛好夠用的購物清單：幾串燈、幾個掛勾、多長的延長線。
 - Q: How do I work out how many Christmas lights to buy for my house? A: Photograph the front of your house in Eaveglow, set the scale by tapping both ends of the garage door or front door, then tap along rooflines, windows, railings and shrubs. The shopping list gives the feet of lights for every style with 10% extra for corners and slack, plus strands, bulbs and gutter clips. Lengths are estimated from the photo, so measure long runs with a tape before you buy.
 - Q: Can I see how the lights will look at night before hanging them? A: Yes. Night view shows your house lit at blue hour with twinkle, chase, fade and color-cycle effects; you can add falling snow or a late-night sky, or play a light show set to original music.
 - Q: Does Eaveglow size extension cords and power use? Do I need an account? A: Yes. Mark your outdoor outlet and it sizes each extension cord and estimates LED power, how many 15 A circuits you need and the electricity cost for your on/off hours. Plans stay on your device and no account is needed.

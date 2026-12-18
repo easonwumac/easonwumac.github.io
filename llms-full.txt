@@ -258,7 +258,6 @@
 - 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
 - Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
 - Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
-- Q: 透墙要付费吗？ A: 每天 3 次免费扫描，自愿看一则短广告可再多一次（每天最多 3 次）。透墙 Pro 无限次扫描并移除广告，每月 US$2.99 或每年 US$19.99。不用注册，扫描数据只保存在你的设备上。
 
 ### Wallglass: 壁の中スキャナー (日本語)
 - [Page](https://agentmesh.uk/wallglass/ja/)
@@ -266,7 +265,6 @@
 - Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
 - Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
 - Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
-- Q: Wallglassは有料ですか？ A: 1日3回まで無料でスキャンできます。短い広告を見ることを選べば、さらに1回増やせます（1日最大3回）。Wallglass Proなら、スキャンが無制限になり広告も非表示になります：月額US$2.99、または年額US$19.99。アカウント登録は不要で、スキャンデータは端末内にのみ保存されます。
 
 ### Wallglass: 벽 속 스캐너 (한국어)
 - [Page](https://agentmesh.uk/wallglass/ko/)
@@ -274,7 +272,6 @@
 - Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
 - Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
 - Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
-- Q: Wallglass는 무료인가요? A: 하루 3회 무료 스캔이 가능하며, 짧은 광고를 자발적으로 보면 한 번씩 추가되어 하루 최대 3회까지 가능합니다. Wallglass Pro는 무제한 스캔과 광고 제거를 제공하며, 월 US$2.99 또는 연 US$19.99입니다. 계정 등록은 필요 없고, 스캔 데이터는 기기에만 저장됩니다.
 
 ### Wallglass: Detector de muros (Español)
 - [Page](https://agentmesh.uk/wallglass/es/)
@@ -282,7 +279,6 @@
 - Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
 - Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
 - Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
-- Q: ¿Wallglass tiene costo? A: Tienes 3 escaneos gratis al día, y puedes obtener uno más por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro ofrece escaneos ilimitados y elimina los anuncios por US$2.99 al mes o US$19.99 al año. No necesitas cuenta, y tus escaneos se quedan en tu dispositivo.
 
 ### Wallglass: Scanner mural (Français)
 - [Page](https://agentmesh.uk/wallglass/fr/)
@@ -290,7 +286,6 @@
 - Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
 - Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
 - Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
-- Q: Wallglass est-il payant? A: Vous disposez de 3 balayages gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro offre des balayages illimités et supprime les publicités, au prix de 2,99 US$ par mois ou de 19,99 US$ par année. Aucun compte n'est nécessaire, et vos balayages restent sur votre appareil.
 
 ### Wallglass: Wandscanner (Deutsch)
 - [Page](https://agentmesh.uk/wallglass/de/)
@@ -298,7 +293,6 @@
 - Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
 - Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
 - Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
-- Q: Kostet Wallglass etwas? A: Du erhältst 3 kostenlose Scans pro Tag, und für jede kurze Werbung, die du dir freiwillig ansiehst, einen weiteren (maximal 3 pro Tag). Wallglass Pro bietet unbegrenzte Scans und entfernt Werbung für US$2.99 pro Monat oder US$19.99 pro Jahr. Ein Konto ist nicht nötig; deine Scans bleiben auf deinem Gerät.
 
 ### 展页 Unfoldling－立体书解谜 (简体中文)
 - [Page](https://agentmesh.uk/unfoldling/zh-Hans/)

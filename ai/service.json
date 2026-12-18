@@ -28,7 +28,7 @@
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
   "Splash Car: Rocket Garage: Your water-rocket car always launches at full power. Whether it finishes the track is down to your build.",
   "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.",
-  "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then buy just what you need."
+  "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords."
  ],
  "services": [
   {
@@ -191,7 +191,7 @@
    "name": "Eaveglow: Christmas Lights",
    "category": "Lifestyle",
    "url": "https://agentmesh.uk/eaveglow/",
-   "description": "Plan your holiday lights on a photo of your own house, then buy just what you need."
+   "description": "Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords."
   }
  ]
 }
