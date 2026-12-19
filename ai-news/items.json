@@ -1923,5 +1923,55 @@
   "more_sources": [],
   "date": "2026-12-19",
   "id": "2026-12-19-2"
+ },
+ {
+  "title": "ChatGPT 語音控電腦 Skydive 登上 Windows",
+  "what": "OpenAI 宣布 ChatGPT 的語音操控電腦功能 Skydive 登陸 Windows 桌面應用程式。使用者可以用對話方式指揮 AI 在電腦上完成工作。此功能先前已在 2026 年 12 月中旬於 macOS 推出。",
+  "sections": [
+   {
+    "heading": "這項功能是什麼",
+    "text": "Skydive 讓使用者以對話方式指揮 AI 在電腦上完成工作。AI 可以控制整個螢幕、游標與鍵盤。也就是說，使用者不必逐步手動操作，只要用語音或文字說出需求即可。"
+   },
+   {
+    "heading": "Windows 版的新變化",
+    "text": "OpenAI 已先於 macOS 推出 Skydive，現在則延伸到 Windows 桌面應用程式。這讓 Windows 使用者也能使用同樣的電腦操控能力。"
+   },
+   {
+    "heading": "誰可以使用與何時可用",
+    "text": "Skydive 推出時僅開放給 ChatGPT Pro 與 Business Premium 用戶。到 2027 年 1 月 2 日前，ChatGPT Plus 與 Business Standard 用戶每週可免費使用最多一小時。免費試用期間，Mac 與 Windows 用戶皆可使用。"
+   },
+   {
+    "heading": "費用與隱私須知",
+    "text": "Pro 方案月費 100 美元起，Plus 方案月費為 20 美元。使用 Skydive 需授權其錄製音訊與螢幕畫面。OpenAI 宣稱不會儲存螢幕的影像或音訊。"
+   },
+   {
+    "heading": "實測評價與社群反應",
+    "text": "The Verge 記者實測後形容 Skydive 速度快得出奇。另外，愛好者社群已出現將類似功能帶到 Android 與 iPhone 的專案。"
+   }
+  ],
+  "impact": "Windows 使用者現在也能用對話方式讓 AI 操作電腦，但完整使用需要 Pro 或 Business Premium 方案。Plus 與 Business Standard 用戶在 2027 年 1 月 2 日前每週可免費使用一小時。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Skydive 是什麼？",
+    "a": "Skydive 是 ChatGPT 的語音操控電腦功能，讓使用者以對話方式指揮 AI 在電腦上完成工作，AI 可控制螢幕、游標與鍵盤。"
+   },
+   {
+    "q": "Skydive 要付費嗎？",
+    "a": "Pro 方案月費 100 美元起，Plus 方案月費為 20 美元。到 2027 年 1 月 2 日前，Plus 與 Business Standard 用戶每週可免費使用最多一小時。"
+   },
+   {
+    "q": "使用 Skydive 會不會被錄影錄音？",
+    "a": "使用 Skydive 需授權其錄製音訊與螢幕畫面。OpenAI 宣稱不會儲存螢幕的影像或音訊。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a laptop open, glowing soft light, a single microphone and a small wooden cursor-shaped block.",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+  "source_title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+  "more_sources": [],
+  "date": "2026-12-19",
+  "id": "2026-12-19-3"
  }
 ]
