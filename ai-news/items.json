@@ -1872,5 +1872,56 @@
   "more_sources": [],
   "date": "2026-12-19",
   "id": "2026-12-19-1"
+ },
+ {
+  "title": "Google 推出 Gemini Helium 模型 主打速度與成本",
+  "what": "Google 推出新模型 Gemini Helium，主打速度、效率與高流量工作流程。該模型即日起在 Gemini API 與 Google AI Studio 開放使用，也可於 Gemini 應用程式與 Google 搜尋中直接體驗。",
+  "sections": [
+   {
+    "heading": "相較前代有何改變",
+    "text": "與 Gemini Hydrogen 相比，Helium 的輸出 token 數量減少逾 40%，表現更強、延遲與成本更低。在內部即時編碼測試中，Helium 可將預估成本降低 20% 至 30%，其中中等思考設定下效益最明顯。在 xhigh 思考等級下，編碼回合完成速度最多可達 Hydrogen 的兩倍。"
+   },
+   {
+    "heading": "測試成績表現如何",
+    "text": "在 Zapier 的 AutomationBench v1.5 中，Helium 於多步驟商業流程項目獲得 52.0% 的分數。在 Artificial Analysis Intelligence Index v5.1 中，Helium 以 55 分領先同級模型，高於 Hydrogen 的 50 分。在 HLE-Diamond 高難度推理測試中，Helium 於 xhigh 等級達 64.7%，高於 Hydrogen 的 58.8%。"
+   },
+   {
+    "heading": "適合哪些工作",
+    "text": "Helium 適合高頻率工作與子代理任務。內部測試顯示，開發者取消或還原編輯的次數減少 40%。Helium 也已成為新版 Gemini 代理程式的預設模型，用於處理多步驟待辦事項與日常任務。"
+   },
+   {
+    "heading": "價格與可用範圍",
+    "text": "Helium 定價為每百萬輸入 token 1.50 美元、每百萬輸出 token 7.50 美元，上下文視窗為 100 萬 token。除 Gemini API 與 Google AI Studio 外，Helium 也已在 Google Antigravity、Gemini for business，以及 Google AI Pro 與 Ultra 訂閱用戶的 Google 搜尋 AI 模式中推出。"
+   }
+  ],
+  "impact": "一般使用者可在 Gemini 應用程式與 Google 搜尋中直接體驗 Helium，而 Google AI Pro 與 Ultra 訂閱用戶可在 Google 搜尋的 AI 模式中使用。開發者則可透過 API 以較低成本處理大量工作。",
+  "steps": [
+   "開啟 Gemini 應用程式或 Google 搜尋直接體驗 Helium",
+   "開發者可前往 Google AI Studio 使用 Helium",
+   "開發者可透過 Gemini API 串接 Helium",
+   "Google AI Pro 或 Ultra 訂閱用戶可在 Google 搜尋的 AI 模式中使用"
+  ],
+  "faq": [
+   {
+    "q": "Gemini Helium 什麼時候可以使用？",
+    "a": "Helium 在 Gemini API 與 Google AI Studio 即日起開放使用，也可於 Gemini 應用程式與 Google 搜尋中直接體驗。"
+   },
+   {
+    "q": "Gemini Helium 的價格是多少？",
+    "a": "Helium 定價為每百萬輸入 token 1.50 美元、每百萬輸出 token 7.50 美元，上下文視窗為 100 萬 token。"
+   },
+   {
+    "q": "Helium 與 Hydrogen 差在哪裡？",
+    "a": "Helium 的輸出 token 數量比 Hydrogen 減少逾 40%，表現更強、延遲與成本更低。"
+   }
+  ],
+  "company": "Google",
+  "scene": "A row of glowing glass cubes arranged in a calm room, soft light falling across a wooden table.",
+  "source": "blog.google",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "source_title": "Gemini Helium",
+  "more_sources": [],
+  "date": "2026-12-19",
+  "id": "2026-12-19-2"
  }
 ]
