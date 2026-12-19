@@ -35,11 +35,11 @@
       <p>只有在你拍盒蓋、找位置或找邊框片時，App 才會使用相機；也可以改從照片選取器挑一張盒蓋照片。畫面辨識（比對拼圖片位置、找出邊框片）全部使用裝置上的 OpenCV 與 Apple Vision 完成，影像不會離開裝置，找片時的即時畫面也不會被儲存。</p>
       <p>只有你選擇把進度圖存到照片時，App 才會要求「加入照片」的權限；分享完成卡片時，由你在系統分享選單中決定分享對象。主畫面小工具透過 App 群組讀取裝置上的拼圖進度，不會傳出裝置。</p>
       <h2>廣告與追蹤</h2>
-      <p>拼哪裡整合 Google AdMob（Google Mobile Ads SDK）及 User Messaging Platform（UMP），用於插頁廣告及適用的隱私選擇。顯示廣告時，Google 和參與廣告供應的服務可能處理 IP 位址推估的大致位置、裝置或 App 範圍識別碼、廣告與互動資料、效能及當機診斷資料，用於廣告投放、衡量與服務運作。App 不使用「App 追蹤透明度」追蹤你，也不要求位置權限。</p>
+      <p>拼哪裡使用 Google AdMob（Google Mobile Ads SDK）在主畫面底部顯示橫幅廣告（沒有廣告時改顯示開發者的其他 App），並在離開找片畫面時偶爾顯示插頁廣告；插頁廣告從第二次使用起。自 1.1.0 版起，App 第一次開啟時會透過 Apple 的 App 追蹤透明度（ATT）詢問是否允許追蹤；在需要同意的地區（例如歐洲經濟區、英國與瑞士）也會顯示 Google User Messaging Platform（UMP）的同意選項。你允許追蹤時，Google 可能使用廣告識別碼（IDFA）顯示個人化廣告；你拒絕時不會存取 IDFA，廣告為非個人化，所有功能都照常使用。你可隨時在 iOS 設定 → 隱私權與安全性 → 追蹤中更改，在需要同意的地區也可從 App 的設定重新開啟「隱私權選項」。顯示廣告時，Google 和參與廣告供應的服務可能處理 IP 位址推估的大致位置、裝置識別碼、廣告與互動資料、效能及當機診斷資料，用於廣告投放、衡量與服務運作。你的拼圖照片不會傳給廣告服務。App 不要求位置權限。購買「移除廣告」後不再顯示廣告。</p>
       <p>App 設定使用非個人化廣告，但非個人化不代表完全不蒐集資料。廣告只在找片結束回到首頁時出現，第一次使用期間不顯示。測試版不顯示廣告。當 SDK 要求提供隱私選項時，可在 App「設定」重新開啟表單。</p>
       <p>「移除廣告」購買由 Apple 的 App 內購買處理；我們不會收到你的付款資料。</p>
       <h2>意見回饋與其他 App</h2>
-      <p>設定中的「意見回饋」只在你按下「送出」時，把你輸入的內容、選填的 Email 與 App 版本傳到開發者的伺服器 agentmesh.uk（由 Cloudflare 託管），轉成開發者私人 GitHub 儲存庫中的一則待辦後，伺服器即刪除副本；每日送出次數以當天更換的 IP 雜湊計算，隔日刪除。內容只用於回覆與改善 App，請勿填寫敏感資料，可來信要求刪除。設定底部的「開發者的其他 App」清單由 agentmesh.uk 提供，不傳送個人資料或識別碼；App 名稱、圖示與評分由 Apple 的 App Store 查詢服務（itunes.apple.com）依你的地區取得，點選不會被追蹤。</p>
+      <p>設定中的「意見回饋」只在你按下「送出」時，把你輸入的內容、選填的 Email、你附上的圖片（最多 3 張，重新編碼並移除位置等中繼資料）、App 版本、裝置型號與 iOS 版本傳到開發者的伺服器 agentmesh.uk（由 Cloudflare 託管），轉成開發者私人 GitHub 儲存庫中的一則待辦後，伺服器即刪除副本（圖片 90 天後刪除）；每日送出次數以當天更換的 IP 雜湊計算，隔日刪除。內容只用於回覆與改善 App，請勿填寫敏感資料，可來信要求刪除。設定底部的「開發者的其他 App」清單由 agentmesh.uk 提供，不傳送個人資料或識別碼；App 名稱、圖示與評分由 Apple 的 App Store 查詢服務（itunes.apple.com）依你的地區取得，點選不會被追蹤。</p>
       <h2>第三方服務</h2>
       <p>廣告資料處理請參閱 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>及 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴 App 的資訊</a>。TestFlight 測試期間，Apple 可能依其政策收集當機報告與你主動送出的意見回饋，請參閱 <a href="https://www.apple.com/legal/privacy/">Apple 隱私權政策</a>。</p>
       <p>本網站透過 GitHub Pages 提供，沒有開發者加裝的分析程式。GitHub 可能處理連線及技術紀錄，請參閱其 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">隱私權聲明</a>。</p>
@@ -50,7 +50,7 @@
       <h2>聯絡我們</h2>
       <p>如有隱私、支援、資料或廣告相關問題，請聯絡 <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>。如主動寄信，我們會收到寄件信箱、訊息與你附上的截圖，用於回覆與排查問題。請勿寄送密碼、驗證碼或付款資料。</p>
       <h2>更新日期</h2>
-      <p class="meta">更新日期：<time datetime="2026-11-23">2026-11-23</time></p>
+      <p class="meta">更新日期：<time datetime="2026-12-19">2026-12-19</time></p>
       <p>政策更新將在本頁顯示日期。</p>
     </section>
     <section id="en" lang="en" aria-label="English">
@@ -61,11 +61,11 @@
       <p>The app uses the camera only while you photograph a box lid, place a piece or look for edge pieces; you can also pick a box photo with the photo picker. All recognition (placing a piece, finding edge pieces) runs on the device with OpenCV and Apple Vision; images never leave the device, and the live camera view is not stored.</p>
       <p>The app asks to add to your photo library only when you choose to save a progress picture; when you share a finished-puzzle card, you choose the recipient in the system share sheet. The Home Screen widget reads puzzle progress on your device through an app group; nothing leaves the device.</p>
       <h2>Ads and tracking</h2>
-      <p>PuzzSpot integrates Google AdMob (Google Mobile Ads SDK) and the User Messaging Platform (UMP) for interstitial ads and applicable privacy choices. When ads are shown, Google and participating ad services may process approximate location inferred from IP addresses, device or app-scoped identifiers, advertising and interaction data, performance information, and crash diagnostics for ad delivery, measurement, and service operation. The app does not track you through App Tracking Transparency and does not request location permission.</p>
+      <p>PuzzSpot uses Google AdMob (Google Mobile Ads SDK) for a banner at the bottom of Home (our other apps fill it when no ad is available) and an occasional interstitial when you leave the finder, from your second use. From version 1.1.0 the app asks once, on its first launch, through Apple’s App Tracking Transparency (ATT) whether it may track you; where consent is required (for example the EEA, the UK and Switzerland) Google’s User Messaging Platform (UMP) also shows its consent choices. If you allow tracking, Google may use the advertising identifier (IDFA) to show personalised ads; if you decline, the IDFA is not accessed, ads are non-personalised and every feature works the same. You can change this at any time in iOS Settings → Privacy & Security → Tracking, and where consent is required reopen Privacy choices in the app’s Settings. When ads are shown, Google and participating ad services may process approximate location inferred from IP addresses, device identifiers, advertising and interaction data, performance information, and crash diagnostics for ad delivery, measurement, and service operation. Your puzzle photos are never sent to ad services. The app does not request location permission. Buying Remove ads ends all ads.</p>
       <p>The app requests non-personalized ads, but this does not mean no data is collected. Ads appear only when you return to Home after finding pieces, never during your first session. Beta builds show no ads. When required by the SDK, reopen privacy choices in the app's Settings.</p>
       <p>The Remove ads purchase is handled by Apple In-App Purchase; we do not receive your payment details.</p>
       <h2>Feedback and our other apps</h2>
-      <p>Send feedback in Settings sends what you type, the email you may add and the app version only when you tap Send, to the developer’s server agentmesh.uk (hosted on Cloudflare), which files it as an item in the developer’s private GitHub repository and then deletes its copy; the daily send limit counts a hash of your IP address that changes every day and is deleted the next day. It is used only to reply and improve the app; please leave out sensitive information, and email us to have it deleted. More from the developer at the bottom of Settings lists our other apps from agentmesh.uk with no personal data or identifiers sent; names, icons and ratings come from Apple’s App Store lookup service (itunes.apple.com) for your region, and taps are not tracked.</p>
+      <p>Send feedback in Settings sends what you type, the email you may add, any pictures you attach (up to 3, re-encoded without location or other metadata), the app version, device model and iOS version only when you tap Send, to the developer’s server agentmesh.uk (hosted on Cloudflare), which files it as an item in the developer’s private GitHub repository and then deletes its copy (pictures are deleted after 90 days); the daily send limit counts a hash of your IP address that changes every day and is deleted the next day. It is used only to reply and improve the app; please leave out sensitive information, and email us to have it deleted. More from the developer at the bottom of Settings lists our other apps from agentmesh.uk with no personal data or identifiers sent; names, icons and ratings come from Apple’s App Store lookup service (itunes.apple.com) for your region, and taps are not tracked.</p>
       <h2>Third-party services</h2>
       <p>See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a> for advertising data practices. During TestFlight testing, Apple may collect crash reports and feedback you choose to send under its <a href="https://www.apple.com/legal/privacy/">Privacy Policy</a>.</p>
       <p>This website uses GitHub Pages with no developer-added analytics scripts. GitHub may process connection and technical records; see its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy Statement</a>.</p>
@@ -76,7 +76,7 @@
       <h2>Contact</h2>
       <p>For privacy, support, data, or ad concerns, email <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>. If you contact us, we receive your email address, message, and any screenshots you attach to reply and troubleshoot. Do not send passwords, verification codes, or payment details.</p>
       <h2>Last updated</h2>
-      <p class="meta">Last updated: <time datetime="2026-11-23">2026-11-23</time></p>
+      <p class="meta">Last updated: <time datetime="2026-12-19">2026-12-19</time></p>
       <p>Updates to this policy will appear here with a revised date.</p>
     </section>
     <footer>
