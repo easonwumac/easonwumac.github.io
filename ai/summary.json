@@ -117,6 +117,14 @@
    "description": "Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose."
   },
   {
+   "name": "Cashfold: Tip Tracker",
+   "alternateName": "小費簿 Cashfold－小費記錄",
+   "url": "https://agentmesh.uk/cashfold/",
+   "appStore": "https://apps.apple.com/app/id6843907019",
+   "category": "Finance",
+   "description": "Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays."
+  },
+  {
    "name": "Daikon: Period Tracker",
    "alternateName": "蘿蔔日記 Daikon－經期紀錄",
    "url": "https://agentmesh.uk/daikon/",
@@ -170,7 +178,7 @@
    "url": "https://agentmesh.uk/hearscape/",
    "appStore": "https://apps.apple.com/app/id6836749497",
    "category": "Utilities",
-   "description": "Hearscape turns your phone into a sound radar and noise log."
+   "description": "Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning."
   },
   {
    "name": "Folkline: PTT Forum Reader",

@@ -1,0 +1,11 @@
+# Cashfold: Tip Tracker / 小費簿 Cashfold－小費記錄
+
+> Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays.
+
+小費簿幫你保存每天的小費記錄。幾下就記好一班，看清這份工作實際賺多少。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-18 · 1.6 MB
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- [Support](https://agentmesh.uk/cashfold/support.html)
+
+## FAQ

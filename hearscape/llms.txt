@@ -1,10 +1,10 @@
 # Hearscape: Sound Locator / 聲跡 Hearscape－噪音分貝計
 
-> Hearscape turns your phone into a sound radar and noise log.
+> Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning.
 
-聲跡把手機變成聲音雷達和噪音紀錄器。
+聲跡找出聲音從哪個方向來：樓上的腳步聲、住警器沒電的嗶嗶聲、半夜的嗡嗡聲。整夜記錄超標噪音，早上拿到一份可以交給管委會的 PDF 紀錄。
 
-- iOS 18.0+ · v1.5.0 · 2026-12-10 · 10.1 MB
+- iOS 18.0+ · v1.5.2 · 2026-12-19 · 12.8 MB
 - [App Store](https://apps.apple.com/app/id6836749497?pt=102436810&ct=llms_hearscape&mt=8)
 - [Support](https://agentmesh.uk/hearscape/support.html)
 

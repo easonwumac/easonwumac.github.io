@@ -16,13 +16,14 @@
   "Peekless: Hidden Cam Detector: Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.",
   "Kaiwell: Chinese Handwriting: Copy Tang poems, Song lyrics, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix.",
   "Nightstead: Residency Tracker: Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.",
+  "Cashfold: Tip Tracker: Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: Star Guide: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
   "Lockwater: Canal Puzzle: Lockwater is a canal puzzle made of soft clay: a row of stone chambers, a few wooden gates, and boats that must reach the flag of their color.",
   "Prawnlight: Prawn Hall Tycoon: Prawnlight is a management game set in a Taiwanese indoor prawn-fishing hall that stays open late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.",
   "Precision Parking 3D: A whole city of car parks, one space at a time.",
-  "Hearscape: Sound Locator: Hearscape turns your phone into a sound radar and noise log.",
+  "Hearscape: Sound Locator: Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning.",
   "Folkline: PTT Forum Reader: Folkline is a PTT reader for iPhone and iPad: AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.",
   "AutoCombo: AutoCombo plans your orb-matching moves. Take a screenshot in your game, come back and tap once: AutoCombo finds the board, reads every orb and draws a route you can follow with your finger.",
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
@@ -116,6 +117,12 @@
    "description": "Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose."
   },
   {
+   "name": "Cashfold: Tip Tracker",
+   "category": "Finance",
+   "url": "https://agentmesh.uk/cashfold/",
+   "description": "Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays."
+  },
+  {
    "name": "Daikon: Period Tracker",
    "category": "Health & Fitness",
    "url": "https://agentmesh.uk/daikon/",
@@ -155,7 +162,7 @@
    "name": "Hearscape: Sound Locator",
    "category": "Utilities",
    "url": "https://agentmesh.uk/hearscape/",
-   "description": "Hearscape turns your phone into a sound radar and noise log."
+   "description": "Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning."
   },
   {
    "name": "Folkline: PTT Forum Reader",

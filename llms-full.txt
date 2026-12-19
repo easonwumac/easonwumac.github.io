@@ -695,6 +695,36 @@
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
 
+### 小费簿 Cashfold－小费记录 (简体中文)
+- [Page](https://agentmesh.uk/cashfold/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- 小费簿帮你保存每天的小费记录。几下就记好一班，看清这份工作实际赚多少。
+
+### Cashfold: チップ記録 (日本語)
+- [Page](https://agentmesh.uk/cashfold/ja/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfoldで毎日のチップ記録を残せます。数回タップするだけで1シフトを記録し、実際の稼ぎを確認できます。
+
+### Cashfold: 팁 트래커 (한국어)
+- [Page](https://agentmesh.uk/cashfold/ko/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold는 매일의 팁 기록을 보관해 드립니다. 몇 번의 탭으로 근무를 기록하고, 실제로 얼마를 버는지 확인하세요.
+
+### Cashfold: Control de propinas (Español)
+- [Page](https://agentmesh.uk/cashfold/es/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold guarda tu registro diario de propinas. Anota cada turno en unos cuantos toques y mira lo que realmente te paga tu trabajo.
+
+### Cashfold: Suivi pourboires (Français)
+- [Page](https://agentmesh.uk/cashfold/fr/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold garde la trace de vos pourboires au quotidien. Notez chaque quart en quelques pressions et voyez ce que votre travail rapporte vraiment.
+
+### Cashfold: Trinkgeld-Tracker (Deutsch)
+- [Page](https://agentmesh.uk/cashfold/de/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold hält dein tägliches Trinkgeld-Protokoll fest. Erfasse jede Schicht mit wenigen Tipps und sieh, was dein Job wirklich einbringt.
+
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6822485511?pt=102436810&ct=llms_daikon&mt=8)
