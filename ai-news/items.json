@@ -2023,5 +2023,47 @@
   "more_sources": [],
   "date": "2026-12-20",
   "id": "2026-12-20-1"
+ },
+ {
+  "title": "Apple 招募 Siri AI 代理工程師 Siri 將更主動",
+  "what": "Apple 的 Siri 團隊正在招募「Siri Agent Modeling」機器學習研究工程師，職缺描述提到公司打算建造下一代 AI 代理並部署給全球最大規模的用戶。據報導，Apple 於今年九月隨 iOS 27 推出 Siri AI 功能，iOS 27.3 版本也讓 Siri 能在 Apple 自家應用程式中執行更多操作。",
+  "sections": [
+   {
+    "heading": "職缺透露的方向",
+    "text": "職位要求訓練大型語言模型來完成任務，並讓模型能在裝置端快速有效率地運行。工作內容包括定義 AI 模型如何推理請求並完成任務，服務約十億用戶。先前的職缺也顯示，Apple 曾研發可瀏覽網頁、操控應用程式並撰寫程式碼的 AI 代理。"
+   },
+   {
+    "heading": "目前已推出的功能",
+    "text": "Apple 據報導於今年九月隨 iOS 27 推出 Siri AI 功能。iOS 27.3 版本讓 Siri 能在 Apple 自家應用程式中執行更多操作。Apple 表示，第三方應用程式的 Siri 技能支援將於春季推出。"
+   },
+   {
+    "heading": "更主動的 Siri 何時到來",
+    "text": "彭博社記者 Mark Gurman 報導，更主動的 Siri 最快可能於 2027 年推出。不過 Apple 的職缺並未說明具體發布日期或特定功能，因此目前仍無法確定時程與內容。"
+   },
+   {
+    "heading": "硬體銷售的可能變化",
+    "text": "Axios 指出，Apple 商店的職缺顯示 Apple 可能探索透過 AI 聊天應用程式銷售硬體的方式。這只是職缺所反映的可能方向，尚未有正式公布。"
+   }
+  ],
+  "impact": "一般用戶目前可在 iOS 27 與 iOS 27.3 中使用較多的 Siri AI 功能，並會逐步看到 Siri 在 Apple 自家應用程式中能做的事變多。第三方應用程式的 Siri 支援要等到春季，更主動的版本則可能要到 2027 年才會出現。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Siri AI 功能什麼時候推出？",
+    "a": "Apple 據報導於今年九月隨 iOS 27 推出 Siri AI 功能。"
+   },
+   {
+    "q": "更主動的 Siri 何時會來？",
+    "a": "彭博社記者 Mark Gurman 報導，最快可能於 2027 年推出，但 Apple 尚未公布具體日期。"
+   }
+  ],
+  "company": "Apple",
+  "scene": "A quiet desk with a closed notebook, a small glowing sphere, and a stack of smooth stones in soft morning light",
+  "source": "9to5Mac",
+  "source_url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+  "source_title": "Apple says its Siri team is building the ‘next generation of agents’",
+  "more_sources": [],
+  "date": "2026-12-20",
+  "id": "2026-12-20-2"
  }
 ]
