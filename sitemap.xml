@@ -78,7 +78,7 @@
   <url><loc>https://agentmesh.uk/precision-parking-3d/zh-Hans/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://agentmesh.uk/precision-parking-3d/ja/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://agentmesh.uk/precision-parking-3d/ko/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://agentmesh.uk/guides/</loc></url>
+  <url><loc>https://agentmesh.uk/guides/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/used-iphone-checklist/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/used-iphone-checklist/zh-Hans/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/used-iphone-checklist/ja/</loc><lastmod>2026-12-16</lastmod></url>
@@ -361,7 +361,7 @@
   <url><loc>https://agentmesh.uk/guides/iphone-level-hang-picture/en/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/health-cycle-tracking/en/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/identify-plants-visual-look-up/en/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://agentmesh.uk/guides/en/</loc></url>
+  <url><loc>https://agentmesh.uk/guides/en/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/about/en/</loc></url>
   <url><loc>https://agentmesh.uk/en/</loc></url>
   <url><loc>https://agentmesh.uk/feedback/</loc></url>
@@ -1545,4 +1545,10 @@
   <url><loc>https://agentmesh.uk/napwatch/es/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://agentmesh.uk/napwatch/fr/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://agentmesh.uk/napwatch/de/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/zh-Hans/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/ja/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/ko/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/es/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/fr/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/guides/de/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
