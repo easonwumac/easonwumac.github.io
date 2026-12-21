@@ -4,17 +4,91 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-19T20:31:38Z</updated>
+  <updated>2026-12-21T21:27:33Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Napwatch: Baby Monitor 1.0.0</title><id>https://agentmesh.uk/napwatch/#1.0.0</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-21T21:27:33Z</updated><summary></summary></entry>
+  <entry><title>Inside: Phone Check 2.1.2</title><id>https://agentmesh.uk/inside/#2.1.2</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-21T20:34:49Z</updated><summary>• On an iPad held upright, Checks, Charging and History use the whole width, side by side.
+• On iPhone Duo, the tabs sit in the status column, and folding or unfolding keeps your place.
+
+• iPad 直拿時，健檢、充電與紀錄頁並排使用整個寬度。
+• iPhone Duo 的分頁移到狀態欄，摺疊或展開都停在原本的位置。</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.0.0</title><id>https://agentmesh.uk/lidlink/#1.0.0</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-21T20:00:51Z</updated><summary></summary></entry>
+  <entry><title>Nightstead: Residency Tracker 1.1.1</title><id>https://agentmesh.uk/nightstead/#1.1.1</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-21T17:44:42Z</updated><summary>• Lists now scroll all the way above the banner ad, on iPhone, iPad and foldable screens.
+• Stability improvements.
+
+• 清單現在能完整捲到橫幅廣告上方，iPhone、iPad 與折疊螢幕皆適用。
+• 穩定性改善。</summary></entry>
+  <entry><title>Hearscape: Sound Locator 1.5.3</title><id>https://agentmesh.uk/hearscape/#1.5.3</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-21T16:43:46Z</updated><summary>Fixes and polish:
+• On an open iPhone Duo, Settings sits in the side bar.
+• Records on iPad: double-tap the line between the list and the night to reset its width.
+
+修正與改進：
+• iPhone Duo 展開時，設定移到側邊欄。
+• iPad 的紀錄頁：點兩下列表與內容之間的分隔線即可恢復寬度。</summary></entry>
+  <entry><title>Unfoldling: Storybook Puzzles 1.0.4</title><id>https://agentmesh.uk/unfoldling/#1.0.4</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-21T16:31:57Z</updated><summary>• A hint can no longer be used up while the pieces are still moving
+• Cancelling the sign-in during Restore Purchases no longer looks like an error
+
+• 紙片還在動時點提示，不會再白白扣掉一次提示
+• 恢復購買時取消登入，不再顯示為失敗</summary></entry>
+  <entry><title>Daikon: Period Tracker 1.10.0</title><id>https://agentmesh.uk/daikon/#1.10.0</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-21T16:27:41Z</updated><summary>Daikon now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
+
+On iPad and iPhone Duo, an upright screen keeps one roomy page, and sideways shows today and the calendar side by side.
+
+蘿蔔日記現在支援 20 種語言，新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。
+
+在 iPad 與 iPhone Duo 上，直拿是一整頁寬敞的畫面，橫放時今天與月曆並排顯示。</summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.10.2</title><id>https://agentmesh.uk/tuck/#3.10.2</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-21T16:25:03Z</updated><summary>Better layouts on iPad and iPhone Duo: a portrait iPad shows your library full width, and side by side in landscape the list takes less room so the item gets more. Drag the line between them to resize.
+
+iPad 與 iPhone Duo 版面改進：直拿 iPad 時資料庫使用整個畫面；橫放並排時清單較窄、項目內容更寬，也可以拖曳中間的分隔線調整寬度。</summary></entry>
+  <entry><title>Peekless: Hidden Cam Detector 1.0.4</title><id>https://agentmesh.uk/peekless/#1.0.4</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-21T16:18:39Z</updated><summary>• Peekless now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
+• On iPad and an unfolded iPhone, Home and Reports use the whole screen in two columns.
+• Peekless now asks once whether ads may be personalized. You can change this anytime in iOS Settings.
+
+• 新增 12 種語言，現在支援 20 種：阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文、越南文。
+• 在 iPad 和展開的 iPhone 上，首頁和報告會用兩欄排滿整個畫面。
+• 首次開啟時會詢問廣告能否個人化，之後隨時可在 iOS 設定中更改。</summary></entry>
+  <entry><title>Kaiwell: Chinese Handwriting 1.1.1</title><id>https://agentmesh.uk/kaiwell/#1.1.1</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-21T13:49:03Z</updated><summary>• The ad banner no longer covers the bottom of any screen, on iPhone, iPad and foldable layouts
+• After a character is scored, Write again and Next scroll into view
+• Layout and stability improvements
+
+• 橫幅廣告不再蓋住任何畫面的底部（iPhone、iPad 與折疊版面）
+• 單字評分後，「再寫一次」與「下一個」會自動捲入畫面
+• 版面與穩定性改進</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.11.0</title><id>https://agentmesh.uk/roomory/#2.11.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-21T13:20:21Z</updated><summary>Roomory now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
+An upright iPad shows one full page, and a half-open iPhone Duo no longer switches views back and forth.
+On first launch you can choose whether ads may be personalized.
+
+居圖支援 20 種語言，新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。
+直立的 iPad 改為一整頁，iPhone Duo 半開時畫面不再來回切換。
+首次開啟時可選擇是否允許個人化廣告。</summary></entry>
+  <entry><title>Handsnap: Mahjong Scorer 1.2.0</title><id>https://agentmesh.uk/handsnap/#1.2.0</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-21T13:19:49Z</updated><summary>• Scoring on two pages: on iPad and an unfolded iPhone, the hand sits on one page and the score on the other.
+• 12 more languages: Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
+• Ads can now be personalized if you allow it; Handsnap asks you once.
+
+• 兩頁計分：在 iPad 和展開的 iPhone 上，手牌在一頁、分數在另一頁。
+• 新增 12 種語言：阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文和越南文。
+• 經你允許後，廣告可以個人化；App 會詢問你一次。</summary></entry>
+  <entry><title>Wallglass: Stud Finder 1.4.0</title><id>https://agentmesh.uk/wallglass/#1.4.0</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-21T13:03:36Z</updated><summary>• Now in 20 languages: Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese join in.
+• Send feedback straight from Settings.
+• On first launch you choose whether ads may be personalized.
+• Small fixes and improvements.
+
+• 支援 20 種語言：新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文和越南文。
+• 可以直接在設定裡回報意見。
+• 首次開啟時，可以選擇是否讓廣告個人化。
+• 小修正與改進。</summary></entry>
+  <entry><title>Needlemark: Cross Stitch 1.1.0</title><id>https://agentmesh.uk/needlemark/#1.1.0</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-20T08:14:23Z</updated><summary>• Now in 20 languages: Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese join the list.
+• iPad held upright and the unfolded iPhone Duo give the chart the whole screen; turned wide, the thread list sits beside it, and your place in the chart stays as you rotate or fold.
+• Anonymous usage counts show us which screens are used, never your charts. Turn them off in Settings.
+• Fixes: the unlock button appears before the price loads, and button text is easier to read.
+
+• 支援20種語言：新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。
+• iPad 直拿與 iPhone Duo 展開時，圖表占滿整個畫面；橫放時繡線清單在旁邊，旋轉或摺疊都停在原本的位置。
+• 匿名使用次數只計算用過哪些畫面，不含你的圖表；可在設定中關閉。
+• 修正：價格載入前就會顯示解鎖按鈕，按鈕文字更清楚。</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.3</title><id>https://agentmesh.uk/autopgo/#1.0.3</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-19T20:31:38Z</updated><summary>Smoother sharing and problem reports, plus small fixes.
 
 分享與問題回報更順暢，並修正了一些小問題。</summary></entry>
-  <entry><title>Handsnap: Mahjong Scorer 1.1.1</title><id>https://agentmesh.uk/handsnap/#1.1.1</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-19T20:15:31Z</updated><summary>Settings has a new Write a review row. Purchases and Restore purchases are more reliable.
-
-設定新增「寫評價」。購買與還原購買更穩定。</summary></entry>
-  <entry><title>Inside: Phone Check 2.1.1</title><id>https://agentmesh.uk/inside/#2.1.1</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-19T20:11:37Z</updated><summary>• The touch test now covers the whole screen, edges and corners included, under the status bar and Home indicator too.
-
-• 觸控測試現在涵蓋整個螢幕，包含邊緣、四角、狀態列與主畫面指示器下方。</summary></entry>
   <entry><title>Tidypoint: Family Chore Chart 1.1.0</title><id>https://agentmesh.uk/tidypoint/#1.1.0</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-19T20:10:59Z</updated><summary>Tidypoint now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
 
 On a wide iPad or an open iPhone Duo, today&#x27;s chores and the rooms sit side by side, and on iPhone Duo the side bar holds the add buttons. Settings now has a Write a review row.
@@ -29,21 +103,6 @@ On a wide iPad or an open iPhone Duo, today&#x27;s chores and the rooms sit side
 • 大螢幕版面：橫放的 iPad 與展開的 iPhone 上，首頁分成兩頁，砸東西的工具移到物件旁邊
 • 新增 12 種語言
 • 修正：收藏讀不到時不會被覆蓋；去除廣告與恢復購買更穩定</summary></entry>
-  <entry><title>Hearscape: Sound Locator 1.5.2</title><id>https://agentmesh.uk/hearscape/#1.5.2</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-19T20:05:18Z</updated><summary>Fixes and polish:
-• Hearscape now speaks 12 more languages, including Arabic, Hindi, Portuguese and Russian.
-• Records you delete stay deleted, even right after removing an event.
-• Clips can&#x27;t be played while the night monitor listens, so playback is never recorded.
-• Apple Watch over-limit taps follow the alert switch.
-• Turning an iPad or iPhone Duo keeps the night you were reading.
-• Purchases waiting for approval now say so.
-
-修正與改進：
-• 新增 12 種語言，包括阿拉伯文、印地文、葡萄牙文與俄文。
-• 刪除的紀錄不會再出現，即使剛刪過事件也一樣。
-• 夜間監測進行中無法播放片段，避免播放聲被錄進去。
-• Apple Watch 超標震動改為跟隨提醒開關。
-• iPad 與 iPhone Duo 轉向後仍停在正在看的那一晚。
-• 等待核准的購買會清楚提示。</summary></entry>
   <entry><title>AutoCombo 2.2.0</title><id>https://agentmesh.uk/autocombo/#2.2.0</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-19T19:31:47Z</updated><summary>AutoCombo now speaks 12 more languages: Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese. On iPad and iPhone Duo, the board and its controls sit side by side only when there is room for both.
 
 AutoCombo 新增 12 種語言：阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。在 iPad 與 iPhone Duo 上，只有空間足夠時才會把盤面和條件並排顯示。</summary></entry>
@@ -77,15 +136,6 @@ iPad 與 iPhone Duo 折疊或旋轉時，編輯中的流程不再關閉。
 • 可在設定中傳送意見回饋，也能附上問題的圖片。
 • 價格還沒載入時，設定中也會顯示「移除廣告」。
 • 改善 iPad 與 iPhone 橫向畫面的版面。</summary></entry>
-  <entry><title>Unfoldling: Storybook Puzzles 1.0.3</title><id>https://agentmesh.uk/unfoldling/#1.0.3</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-19T14:28:07Z</updated><summary>• A won page is saved at once, even if you open the map during the celebration
-• When no ad is available, the banner space shows one of our other apps
-• Ads can match your interests if you allow it
-• Steadier ad and purchase handling
-
-• 過關立即存檔，慶祝動畫中打開地圖也不會遺失星數
-• 沒有廣告可顯示時，橫幅位置改為介紹我們的其他 App
-• 經你同意後，廣告可更符合你的興趣
-• 廣告與購買流程更穩定</summary></entry>
   <entry><title>Lockwater: Canal Puzzle 1.4.3</title><id>https://agentmesh.uk/lockwater/#1.4.3</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-12-19T14:26:09Z</updated><summary>• After the first move runs aground and undoes itself, trying the level again no longer costs a retry
 • Remove Ads follows a refund or another Apple Account
 • Steadier ad loading and banner layout after folding or rotating
@@ -126,25 +176,6 @@ Fixes: safer iCloud updates, posters always share what you see, and quicker, ste
 新增 12 種語言，現在支援 20 種，包括阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文和越南文。
 首次開啟時會詢問一次廣告是否個人化；選擇不要也不影響任何功能。
 修正：iCloud 更新更安全、海報分享的就是你看到的那張、挑片連點更穩定。</summary></entry>
-  <entry><title>Tuck: Warranty Tracker 3.10.1</title><id>https://agentmesh.uk/tuck/#3.10.1</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-19T08:06:23Z</updated><summary>Fixes and safety improvements: Sort photos deletes from Photos only once the original is saved on this device, items restored from Recently Deleted stay, recordings keep what was saved when storage runs out, AI reading no longer overwrites your own edits, and locked content closes when Tuck is locked again.
-
-修正與安全性改善：整理照片只會在原檔已存到本機後才從「照片」刪除；從「最近刪除」復原的項目不會再被清除；儲存空間不足時錄音會保留已錄內容；AI 讀取不再覆蓋你自己修改的內容；重新上鎖時會關閉已開啟的受保護內容。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.10.1</title><id>https://agentmesh.uk/roomory/#2.10.1</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-19T02:46:48Z</updated><summary>Fixed: Restore Purchases could say nothing was found while your Roomory Pro or Remove Ads purchase was still being checked, and cancelling the Apple Account sign-in showed an error. Closing a project after editing is smoother.
-
-修正：恢復購買在仍在確認 Roomory Pro 或移除廣告時，可能顯示找不到項目；取消 Apple 帳號登入時會顯示錯誤。編輯後關閉專案更順暢。</summary></entry>
-  <entry><title>Wallglass: Stud Finder 1.3.1</title><id>https://agentmesh.uk/wallglass/#1.3.1</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-19T02:38:15Z</updated><summary>• The scan beep comes back by itself after a call, Siri or plugging in headphones.
-• Small fixes and improvements.
-
-• 掃描中接到來電、叫出 Siri 或接上耳機後，嗶聲會自動恢復。
-• 小修正與改善。</summary></entry>
-  <entry><title>Daikon: Period Tracker 1.9.4</title><id>https://agentmesh.uk/daikon/#1.9.4</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-19T02:37:02Z</updated><summary>Touch and hold a day in the calendar, then drag, to fill several days again. Remove ads in Settings can be tapped even before its price has loaded.
-
-在月曆上長按某一天再拖曳，又能一次填好好幾天了。設定裡的「移除廣告」在價格載入前也能點按。</summary></entry>
-  <entry><title>Peekless: Hidden Cam Detector 1.0.3</title><id>https://agentmesh.uk/peekless/#1.0.3</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-19T02:36:57Z</updated><summary>• Closing the full room check after a scan has run now asks whether to save it, instead of losing the check.
-• In the scanner, the shutter, torch and advanced buttons only show when the camera is working.
-
-• 完整檢查房間做到一半按關閉時，會先問要不要儲存，不會再整份消失。
-• 掃描畫面在相機無法使用時，不再顯示沒有作用的快門、手電筒和進階按鈕。</summary></entry>
   <entry><title>Cashfold: Tip Tracker 1.0.0</title><id>https://agentmesh.uk/cashfold/#1.0.0</id><link href="https://agentmesh.uk/cashfold/"/><updated>2026-12-18T16:59:17Z</updated><summary></summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
 Water from Control Center: log today&#x27;s watering without opening the app.
@@ -153,8 +184,6 @@ Your garden&#x27;s year: from December, Today sums up your care days, longest st
 出遠門模式：選好出發和回家的日子，列出哪盆在哪天要澆水，可以直接分享給幫忙的人，也能把旅途中的任務延到回家那天。
 控制中心新增「澆水」：不開 App 就能把今天該澆的植物一次記好。
 花園年度回顧：12 月起，今日頁會整理你這一年的照護天數、最長連續、照片與植物，做成一張可分享的卡片。</summary></entry>
-  <entry><title>Kaiwell: Chinese Handwriting 1.0.0</title><id>https://agentmesh.uk/kaiwell/#1.0.0</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-14T13:08:24Z</updated><summary></summary></entry>
-  <entry><title>Nightstead: Residency Tracker 1.0.0</title><id>https://agentmesh.uk/nightstead/#1.0.0</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-14T10:53:52Z</updated><summary></summary></entry>
   <entry><title>Precision Parking 3D 2.0.0</title><id>https://agentmesh.uk/precision-parking-3d/#2.0.0</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-09T11:03:14Z</updated><summary>2.0 is a new game:
 • A whole city map with 18 car parks, each with three difficulties to enter and leave: 108 challenges
 • A driving school with nine lessons and a licence test; the licence opens hell-tier car parks
@@ -171,5 +200,4 @@ Your garden&#x27;s year: from December, Today sums up your care days, longest st
   <entry><title>Pow3 2.0.1</title><id>https://agentmesh.uk/pow3/#2.0.1</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-12-08T12:55:27Z</updated><summary>Write a review from Settings, straight to the App Store. When there is no ad to show, the banner introduces one of our other apps.
 
 設定裡新增「寫評價」，可直接到 App Store 留下評價。沒有廣告可顯示時，橫幅改為介紹我們的其他 App。</summary></entry>
-  <entry><title>Needlemark: Cross Stitch 1.0.0</title><id>https://agentmesh.uk/needlemark/#1.0.0</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-07T15:53:00Z</updated><summary></summary></entry>
 </feed>

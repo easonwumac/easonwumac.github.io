@@ -4,7 +4,7 @@
 
 在 iPhone 與 iPad 上照著 PDF 十字繡圖紙繡，一次一針。
 
-- iOS 18.0+ · v1.0.0 · 2026-12-07 · 7.3 MB
+- iOS 18.0+ · v1.1.0 · 2026-12-20 · 8.4 MB
 - [App Store](https://apps.apple.com/app/id6843829573?pt=102436810&ct=llms_needlemark&mt=8)
 - [Support](https://agentmesh.uk/needlemark/support.html)
 

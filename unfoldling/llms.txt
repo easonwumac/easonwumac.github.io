@@ -4,7 +4,7 @@
 
 展頁是一款在古董立體書裡進行的解謎遊戲。每一頁都是一個紙做的小世界：戴紅帽的女孩、一把金鑰匙，還有由彩色紙拉片操縱的吊橋、梯子、高塔、木筏、升降台、轉盤、柵門和籠子。
 
-- iOS 16.0+ · v1.0.3 · 2026-12-19 · 411.1 MB
+- iOS 16.0+ · v1.0.4 · 2026-12-21 · 411.1 MB
 - [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
 - [Support](https://agentmesh.uk/unfoldling/support.html)
 

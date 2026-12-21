@@ -1,0 +1,11 @@
+# Napwatch: Baby Monitor / 看顧 Napwatch－寶寶寵物監視器
+
+> Napwatch turns an old iPhone or iPad into a baby or pet camera, and your phone into the monitor. Scan one code on the same Wi-Fi and you're watching: no account, no hub, no monthly fee.
+
+看顧把舊的 iPhone 或 iPad 變成寶寶或寵物的看顧機，你的手機就是監視器。在同一個 Wi-Fi 掃一次 QR code 就能開始看：不用帳號、不用另買主機、沒有月費。
+
+- iOS 15.0+ · v1.0.0 · 2026-12-21 · 13.6 MB
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- [Support](https://agentmesh.uk/napwatch/support.html)
+
+## FAQ

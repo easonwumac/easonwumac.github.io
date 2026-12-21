@@ -17,6 +17,8 @@
   "Kaiwell: Chinese Handwriting: Copy Tang poems, Song lyrics, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix.",
   "Nightstead: Residency Tracker: Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.",
   "Cashfold: Tip Tracker: Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays.",
+  "Lidlink - Remote Desktop: Your Mac, on your iPhone and iPad. Lidlink streams your Mac's screen at up to 60 frames a second with its sound, and lets you work it with touch, a trackpad, a keyboard or Apple Pencil, at home or away.",
+  "Napwatch: Baby Monitor: Napwatch turns an old iPhone or iPad into a baby or pet camera, and your phone into the monitor. Scan one code on the same Wi-Fi and you're watching: no account, no hub, no monthly fee.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: Star Guide: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -121,6 +123,18 @@
    "category": "Finance",
    "url": "https://agentmesh.uk/cashfold/",
    "description": "Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays."
+  },
+  {
+   "name": "Lidlink - Remote Desktop",
+   "category": "Productivity",
+   "url": "https://agentmesh.uk/lidlink/",
+   "description": "Your Mac, on your iPhone and iPad. Lidlink streams your Mac's screen at up to 60 frames a second with its sound, and lets you work it with touch, a trackpad, a keyboard or Apple Pencil, at home or away."
+  },
+  {
+   "name": "Napwatch: Baby Monitor",
+   "category": "Lifestyle",
+   "url": "https://agentmesh.uk/napwatch/",
+   "description": "Napwatch turns an old iPhone or iPad into a baby or pet camera, and your phone into the monitor. Scan one code on the same Wi-Fi and you're watching: no account, no hub, no monthly fee."
   },
   {
    "name": "Daikon: Period Tracker",

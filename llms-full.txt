@@ -616,6 +616,7 @@
 - [Page](https://agentmesh.uk/peekless/es/)
 - [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
 - Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
 - Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
 - Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
 
@@ -724,6 +725,66 @@
 - [Page](https://agentmesh.uk/cashfold/de/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
 - Cashfold hält dein tägliches Trinkgeld-Protokoll fest. Erfasse jede Schicht mit wenigen Tipps und sieh, was dein Job wirklich einbringt.
+
+### Lidlink - 远程桌面 (简体中文)
+- [Page](https://agentmesh.uk/lidlink/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- 你的 Mac，就在你的 iPhone 和 iPad 上。Lidlink 以每秒最高 60 帧的画面串流 Mac 的屏幕和声音，让你用触摸、触控板、键盘或 Apple Pencil 操作，在家或在外都可以。
+
+### Lidlink - リモートデスクトップ (日本語)
+- [Page](https://agentmesh.uk/lidlink/ja/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- あなたのMacを、iPhoneとiPadで。Lidlinkは、Macの画面と音声を毎秒最大60フレームで配信し、タッチ、トラックパッド、キーボード、またはApple Pencilで操作できます。自宅でも外出先でも使えます。
+
+### Lidlink - 원격 데스크톱 (한국어)
+- [Page](https://agentmesh.uk/lidlink/ko/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- 내 Mac, iPhone과 iPad에서 그대로. Lidlink는 Mac 화면을 최대 초당 60프레임과 소리와 함께 스트리밍하며, 터치, 트랙패드, 키보드 또는 Apple Pencil로 집에서든 밖에서든 조작할 수 있습니다.
+
+### Lidlink - Escritorio remoto (Español)
+- [Page](https://agentmesh.uk/lidlink/es/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- El Mac en tu iPhone y iPad. Lidlink transmite la pantalla del Mac a hasta 60 fotogramas por segundo, con su sonido, y te permite controlarla con el tacto, un trackpad, un teclado o Apple Pencil, en casa o fuera.
+
+### Lidlink - Bureau à distance (Français)
+- [Page](https://agentmesh.uk/lidlink/fr/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- Votre Mac, sur votre iPhone et votre iPad. Lidlink diffuse l’écran de votre Mac jusqu’à 60 images par seconde avec son son, et vous permet de le piloter au tactile, avec un trackpad, un clavier ou un Apple Pencil, chez vous ou en déplacement.
+
+### Lidlink - Remote-Desktop (Deutsch)
+- [Page](https://agentmesh.uk/lidlink/de/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- Dein Mac, auf deinem iPhone und iPad. Lidlink streamt den Bildschirm deines Mac mit bis zu 60 Bildern pro Sekunde samt Ton und lässt dich ihn mit Touch, einem Trackpad, einer Tastatur oder dem Apple Pencil bedienen, zu Hause oder unterwegs.
+
+### Napwatch: 婴儿宠物监视器 (简体中文)
+- [Page](https://agentmesh.uk/napwatch/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatch 可将闲置的 iPhone 或 iPad 变成宝宝或宠物摄像头，你的手机即可作为监视器。在同一 Wi-Fi 下扫描一次二维码即可开始观看：无需账号，无需额外主机，没有月费。
+
+### Napwatch: ベビーモニター (日本語)
+- [Page](https://agentmesh.uk/napwatch/ja/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatchは、古いiPhoneまたはiPadを赤ちゃんやペットのカメラに変え、手元のスマホを監視画面にします。同じWi-Fiで QRコードを1回読み取るだけで見守りを開始でき、アカウント不要、ハブ不要、月額料金もかかりません。
+
+### Napwatch: 아기 모니터 (한국어)
+- [Page](https://agentmesh.uk/napwatch/ko/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatch는 낡은 iPhone 또는 iPad를 아기나 반려동물 카메라로, 휴대폰을 모니터로 바꿔 줍니다. 같은 Wi-Fi에서 QR 코드를 하나 스캔하면 바로 볼 수 있습니다. 계정도, 별도 허브도, 월 구독료도 필요 없습니다.
+
+### Napwatch: Monitor de bebé (Español)
+- [Page](https://agentmesh.uk/napwatch/es/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatch convierte un iPhone o iPad viejo en cámara para bebé o mascota, y tu celular en el monitor. Escanea un código QR en la misma Wi-Fi y empieza a ver: sin cuenta, sin central, sin cuota mensual.
+
+### Napwatch: Babyphone vidéo (Français)
+- [Page](https://agentmesh.uk/napwatch/fr/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatch transforme un ancien iPhone ou iPad en caméra pour bébé ou animal, et votre téléphone en moniteur. Scannez un code sur le même Wi-Fi et la surveillance commence : pas de compte, pas de boîtier, pas d’abonnement mensuel.
+
+### Napwatch: Babyphone (Deutsch)
+- [Page](https://agentmesh.uk/napwatch/de/)
+- [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
+- Napwatch macht ein altes iPhone oder iPad zur Baby- oder Tierkamera, und dein Handy wird zum Monitor. Scanne einen Code im selben Wi-Fi, und schon siehst du zu: kein Konto, kein Hub, keine monatliche Gebühr.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)

@@ -1,0 +1,11 @@
+# Lidlink - Remote Desktop / Lidlink - 遠端桌面
+
+> Your Mac, on your iPhone and iPad. Lidlink streams your Mac's screen at up to 60 frames a second with its sound, and lets you work it with touch, a trackpad, a keyboard or Apple Pencil, at home or away.
+
+你的 Mac，就在 iPhone 和 iPad 上。Lidlink 以每秒最高 60 格的畫面串流 Mac 的螢幕與聲音，讓你用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作，在家或在外都可以。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-21 · 13.2 MB
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- [Support](https://agentmesh.uk/lidlink/support.html)
+
+## FAQ
