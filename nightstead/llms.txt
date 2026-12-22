@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/nightstead/support.html)
 
 ## FAQ
+
+### What app tracks how many days a year I spend in each state or country?
+Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.
+
+### 有沒有 App 可以記錄我一年在每個州或國家住了幾天？
+居日 Nightstead 逐日記下你人在哪裡，依你設定的上限，計算你在每個州和每個國家待了幾天。每天傍晚會提醒你，直接在通知上點「和昨天同一地點」就記好；也能一次加入整段停留，或補上漏記的日子。
+
+### How can I keep track of the Schengen 90/180 days myself?
+Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.
+
+### 申根 90/180 天要怎麼自己計算？
+居日有申根 90/180 計數器，會依你記下的日子計算；另外還有州 183 天上限、美國實際居住測試、國家 183 天上限和英國午夜規則。每個計數器都註明依據的公開來源與最後查核日期。居日是個人紀錄工具，不提供稅務或法律建議。
+
+### Does Nightstead track my location, and is it free?
+It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.
+
+### 居日 Nightstead 會追蹤定位嗎？要付費嗎？
+不會追蹤定位，也不用帳號，記什麼由你決定；紀錄只存在你的 iPhone 與它自己的備份裡。每天記錄和一個計數器免費，會顯示小橫幅廣告；一次購買「居日完整版」可使用所有計數器、PDF 與 CSV 報表，並移除廣告，不是訂閱。

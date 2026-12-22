@@ -23,7 +23,7 @@ No app can. Peekless finds the common ones and shows you where to look; a carefu
 不能，沒有 App 能保證。無窺能找出常見的裝置並告訴你該看哪裡，仔細親眼檢查房間仍是檢查的一部分。發現可疑亮點時，App 會一步步教你近看確認、拍照存證，再決定找櫃台、房東或警察。
 
 ### Is Peekless free, and are my scans uploaded?
-The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
+The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
 
 ### 無窺要付費嗎？掃描結果會上傳嗎？
-鏡頭、紅外線、Wi-Fi、藍牙、磁場偵測與檢查清單都免費，完成檢查後偶爾有插頁廣告（每天最多三次）。無窺 Pro 每月訂閱，加上 AI 藏機熱點、房源照片預檢、AI 裝置判讀、LiDAR 房間地圖與 PDF 報告，並移除廣告。不用註冊，掃描、照片和報告都只留在你的裝置上。
+鏡頭、紅外線、Wi-Fi、藍牙、磁場偵測與檢查清單都免費，完成檢查後偶爾有插頁廣告（每天最多三次）。無窺 Pro 是月訂閱或年訂閱，加上 AI 藏機熱點、房源照片預檢、AI 裝置判讀、LiDAR 房間地圖與 PDF 報告，並移除廣告。不用註冊，掃描、照片和報告都只留在你的裝置上。

@@ -27,7 +27,7 @@
   {
    "app": "Tuck: Warranty Tracker",
    "question": "Does Tuck need an account or a subscription?",
-   "answer": "No sign-in is needed. Tuck is free with ads, and a one-time purchase removes them. Advanced recognition is free once a day; the optional Tuck Pro and Tuck Max subscriptions add more uses and no ads.",
+   "answer": "No sign-in is needed. Tuck is free with ads, and a one-time purchase removes them. Advanced recognition and Ask Tuck use AI points, 100 a month free; Tuck Pro is an optional monthly or yearly subscription with 2,000 points a month and no ads.",
    "url": "https://agentmesh.uk/tuck/en/"
   },
   {
@@ -57,7 +57,7 @@
   {
    "app": "Inside: Phone Check",
    "question": "Is Inside free?",
-   "answer": "The basic check, charging clock and reports are free. Inside Pro (monthly, yearly with a free first week, or lifetime) adds watermark-free PDF reports, battery health trends and advanced tools.",
+   "answer": "The basic check, charging clock and reports are free. Inside Pro is a one-time purchase, not a subscription. It adds watermark-free PDF reports, battery health charts, advanced tools and every clock style, and removes ads.",
    "url": "https://agentmesh.uk/inside/en/"
   },
   {
@@ -93,7 +93,7 @@
   {
    "app": "Roomory: Floor Plans",
    "question": "Is Roomory free?",
-   "answer": "Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro is a monthly or yearly subscription that adds professional PDF, DXF, SVG and USDZ export, all furniture materials, the AI assistant and no ads.",
+   "answer": "Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro is a monthly or yearly subscription that adds professional PDF, DXF, SVG and USDZ export, all furniture materials, 2,000 AI points a month (100 a month free) and no ads.",
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
@@ -279,8 +279,62 @@
   {
    "app": "Peekless: Hidden Cam Detector",
    "question": "Is Peekless free, and are my scans uploaded?",
-   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
+   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
    "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Is there an app for practising Chinese handwriting that grades stroke order?",
+   "answer": "Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Can I copy out the Heart Sutra or Tang poems on an iPad?",
+   "answer": "Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Is Kaiwell free?",
+   "answer": "It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "What app tracks how many days a year I spend in each state or country?",
+   "answer": "Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "How can I keep track of the Schengen 90/180 days myself?",
+   "answer": "Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "Does Nightstead track my location, and is it free?",
+   "answer": "It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Napwatch: Baby Monitor",
+   "question": "Can I use an old iPhone as a baby monitor?",
+   "answer": "Yes. Napwatch turns an old iPhone or iPad into a baby or pet camera and your phone into the monitor. Scan one code on the same Wi-Fi and you are watching, with no account, no hub and no monthly fee. It works on iPhones from iOS 15.",
+   "url": "https://agentmesh.uk/napwatch/en/"
+  },
+  {
+   "app": "Napwatch: Baby Monitor",
+   "question": "Can I still hear the room when my phone is locked?",
+   "answer": "Yes. The room’s sound keeps playing while your phone is locked. Sounds are recognised on the camera phone itself, which tells crying, barking and meowing from a TV or air conditioner, and you choose which ones are only logged and which alert you. If the link drops or the camera phone’s battery runs low, your phone sounds an alarm.",
+   "url": "https://agentmesh.uk/napwatch/en/"
+  },
+  {
+   "app": "Napwatch: Baby Monitor",
+   "question": "Is Napwatch free?",
+   "answer": "Live view, alerts and the lost-link and low-battery alarms are always free, with ads. Napwatch Pro is a one-time purchase that adds unlimited camera phones, a second parent’s phone on the same camera, clips and all-night recording and a 30-night timeline, and removes ads. Napwatch is an aid and does not replace an adult’s care.",
+   "url": "https://agentmesh.uk/napwatch/en/"
   },
   {
    "app": "Daikon: Period Tracker",
@@ -543,7 +597,7 @@
   {
    "app": "Folkline: PTT Forum Reader",
    "question": "What does Folkline's AI analysis do?",
-   "answer": "It sums up the sides, main arguments and shifts in mood of a thread. Devices with Apple Intelligence get free on-device key points; cloud analysis is 20 a month free or 50 a week with Folkline Pro, and runs only after you allow it.",
+   "answer": "It sums up the sides, main arguments and shifts in mood of a thread. Devices with Apple Intelligence get free on-device key points; cloud analysis uses AI points, 100 a month free or 2,000 with Folkline Pro, and runs only after you allow it.",
    "url": "https://agentmesh.uk/folkline/en/"
   },
   {
@@ -681,7 +735,7 @@
   {
    "app": "Siteward: AI Web Agent",
    "question": "Does Siteward upload my data, and is it free?",
-   "answer": "No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.",
+   "answer": "No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,000 a month and Siteward Pro 10,000, both without ads; Remove ads is also sold as a one-time purchase.",
    "url": "https://agentmesh.uk/autotap/en/"
   },
   {

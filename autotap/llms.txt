@@ -35,7 +35,7 @@ Yes. Save the site’s sign-in in Siteward and it signs in again when needed and
 可以。在巡站存好網站的登入資料，登入過期時會自己重新登入，每天幫你按簽到。網站要求人工驗證時，流程會停止並提醒你親自處理；請遵守各網站的使用條款。
 
 ### Does Siteward upload my data, and is it free?
-No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,500 a month and no ads.
+No sign-up is needed; flows, run history, screenshots and browsing data stay on your device. Only Siteward AI sends the page’s address, text and elements, your goal and, when needed, a screenshot to Siteward’s server and Anthropic’s Claude; the server keeps none of it and password fields are never sent. There are 100 free AI steps a month; Siteward Plus gives 2,000 a month and Siteward Pro 10,000, both without ads; Remove ads is also sold as a one-time purchase.
 
 ### 巡站會把我的資料上傳嗎？要付費嗎？
-不需要註冊，流程、執行紀錄、截圖與瀏覽資料都留在裝置上。只有巡站 AI 會把頁面網址、文字與元素、你的目標及必要時的截圖送到巡站伺服器與 Anthropic 的 Claude，伺服器不保存內容，密碼欄位不會送出。每月有 100 步免費 AI 額度；巡站 Plus 訂閱每月 2,500 步並移除廣告。
+不需要註冊，流程、執行紀錄、截圖與瀏覽資料都留在裝置上。只有巡站 AI 會把頁面網址、文字與元素、你的目標及必要時的截圖送到巡站伺服器與 Anthropic 的 Claude，伺服器不保存內容，密碼欄位不會送出。每月有 100 步免費 AI 額度；巡站 Plus 訂閱每月 2,000 步，巡站 Pro 每月 10,000 步，兩者都移除廣告；也可以一次購買「移除廣告」。

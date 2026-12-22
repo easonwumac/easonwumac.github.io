@@ -29,10 +29,10 @@ Battery health is in Settings › Battery. Inside can import the iPhone's Analyt
 電池健康度在「設定 › 電池」查看。機況 Inside 可以匯入 iPhone 的 Analytics 診斷紀錄帶入電池循環次數，並把結果放進檢查報告；機況 Pro 另有電池健康趨勢。
 
 ### Is Inside free?
-The basic check, charging clock and reports are free. Inside Pro (monthly, yearly with a free first week, or lifetime) adds watermark-free PDF reports, battery health trends and advanced tools.
+The basic check, charging clock and reports are free. Inside Pro is a one-time purchase, not a subscription. It adds watermark-free PDF reports, battery health charts, advanced tools and every clock style, and removes ads.
 
 ### 機況 Inside 要付費嗎？
-基本檢查、充電時鐘與報告都免費。機況 Pro 提供月繳、年繳（首週免費）或終身買斷，包含無浮水印 PDF 報告、電池健康趨勢與進階工具。
+基本檢查、充電時鐘與報告都免費。機況 Pro 是一次性購買，沒有訂閱，包含無浮水印 PDF 報告、電池健康度圖表、進階工具與所有時鐘風格，並移除廣告。
 
 ### My iPhone speaker sounds quiet or the microphone is muffled. How can I check it myself?
 Inside's step-by-step check tests the speakers and each microphone with four test tones, points out the weak bands and checks left and right channels; results go into a report you can compare with the last round. It records this run and your judgement only, not a repair diagnosis.

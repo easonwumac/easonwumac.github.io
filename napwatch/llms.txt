@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/napwatch/support.html)
 
 ## FAQ
+
+### Can I use an old iPhone as a baby monitor?
+Yes. Napwatch turns an old iPhone or iPad into a baby or pet camera and your phone into the monitor. Scan one code on the same Wi-Fi and you are watching, with no account, no hub and no monthly fee. It works on iPhones from iOS 15.
+
+### 舊 iPhone 可以拿來當寶寶監視器嗎？
+可以。看顧 Napwatch 把舊的 iPhone 或 iPad 變成寶寶或寵物的看顧機，你的手機就是監視器。兩支手機在同一個 Wi-Fi 掃一次 QR code 就能開始看，不用帳號、不用另買主機，也沒有月費；支援 iOS 15 以上的 iPhone。
+
+### Can I still hear the room when my phone is locked?
+Yes. The room’s sound keeps playing while your phone is locked. Sounds are recognised on the camera phone itself, which tells crying, barking and meowing from a TV or air conditioner, and you choose which ones are only logged and which alert you. If the link drops or the camera phone’s battery runs low, your phone sounds an alarm.
+
+### 手機鎖定後還聽得到寶寶的聲音嗎？
+聽得到。手機鎖定時，看顧仍會播放房間的聲音。聲音辨識直接在看顧機上執行，分得出哭聲、狗叫、貓叫和電視或冷氣的聲音，你可以選擇哪些只記錄、哪些要通知；連線中斷或看顧機電量不足時，手機會響起警示。
+
+### Is Napwatch free?
+Live view, alerts and the lost-link and low-battery alarms are always free, with ads. Napwatch Pro is a one-time purchase that adds unlimited camera phones, a second parent’s phone on the same camera, clips and all-night recording and a 30-night timeline, and removes ads. Napwatch is an aid and does not replace an adult’s care.
+
+### 看顧 Napwatch 要付費嗎？
+即時畫面、提醒、斷線與電量警示永遠免費，免費版有廣告。看顧 Pro 是一次買斷，提供不限數量的看顧機、同一台看顧機的第二支家長手機、提醒片段與整晚錄影、30 晚時間軸，並移除廣告。看顧是輔助工具，不能取代大人照看。

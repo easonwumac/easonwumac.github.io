@@ -9,3 +9,21 @@
 - [Support](https://agentmesh.uk/kaiwell/support.html)
 
 ## FAQ
+
+### Is there an app for practising Chinese handwriting that grades stroke order?
+Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.
+
+### 有沒有可以練硬筆字、照筆順評分的 App？
+一筆一畫 Kaiwell 讓你在米字格裡照著範字寫，每個字都依字形和台灣的標準筆順評分，並直接點出最該修正的地方，例如少寫一筆或哪幾筆寫偏了。收錄 700 個常用字，每個字都有注音和拼音。
+
+### Can I copy out the Heart Sutra or Tang poems on an iPad?
+Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.
+
+### 可以在 iPad 上抄心經或唐詩嗎？
+可以。一筆一畫的抄寫本收錄唐詩、宋詞、論語、千字文、古文和心經等佛經，一個字一個字抄完整篇，就得到一張蓋上你印章的直書稿紙作品，可以存成圖片分享。用 Apple Pencil 寫時，筆跡粗細會隨壓力和角度變化。
+
+### Is Kaiwell free?
+It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.
+
+### 一筆一畫 Kaiwell 要付費嗎？
+免費使用，畫面下方有小型橫幅廣告，一次購買即可移除。抄寫本有幾篇免費，其餘每一組可以單獨購買解鎖。

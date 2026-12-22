@@ -8,7 +8,7 @@
 - Q: 如何在 iPhone 上整理收据和电子发票？ A: 将收据截图或拍照保存到收好 Tuck：电子发票的二维码会自动带入号码、日期和总额，收据按月份分组并显示合计，整月的收据可导出 CSV 和 PDF 用于报销。
 - Q: 有没有 App 能提醒我保修或退货期限？ A: 收好 Tuck 会从你存下的资料中找出到期、续约和退货期限，并建议提醒时间；保修会显示到期日，并在到期前一个月提醒你。
 - Q: 收好 Tuck 会把截图上传到云端吗？ A: 识别默认在 iPhone 上完成，支持 Apple Intelligence；只有你自己选择为某张截图使用 Claude 高级识别时，才会将该张截图的内容发送去识别。
-- Q: 收好 Tuck 要登录或付费吗？ A: 不用登录，免费使用并显示广告，一次性购买即可移除广告。高级识别每天免费 1 次；收好 Pro 和收好 Max 是可选的订阅，提供更多次高级识别且没有广告。
+- Q: 收好 Tuck 需要登录或付费吗？ A: 不需要登录，免费使用并显示广告，一次性购买即可移除广告。高级识别和“问收好”使用 AI 点数，每月免费 100 点；收好 Pro 是可选的订阅（按月或按年），每月 2,000 点且没有广告。
 - Q: 出国的机票、住宿和订位截图该怎么整理？ A: 存进收好后，行程文件夹会按日期列出航班、住宿和订位编号，证件快到期时提醒你；订位和票券也可以加入日历。
 
 ### Tuck: 保証書とレシートの整理 (日本語)
@@ -19,7 +19,7 @@
 - Q: iPhoneでレシートや電子発票を整理するにはどうすればいいですか？ A: レシートのスクリーンショットや写真をTuckに保存してください。電子発票のQRコードから番号、日付、合計金額が自動で入力されます。レシートは月ごとにまとめられ、月の合計が表示されます。1か月分のレシートはCSVとPDFで書き出して経費精算に使えます。
 - Q: 保証や返品期限を知らせてくれるアプリはありますか？ A: Tuck では、保存した情報から期限・更新日・返品期限を見つけ出し、リマインダーの日時を提案します。保証は終了日を表示し、終了の1か月前にお知らせします。
 - Q: Tuckはスクショをクラウドにアップロードしますか？ A: 読み取りはデフォルトでiPhone上で行われ、Apple Intelligenceに対応しています。ご自身でClaudeの高度な読み取りを選んだ場合に限り、そのスクショの内容が読み取りのために送信されます。
-- Q: 収好 Tuck はログインや支払いが必要ですか？ A: ログインは不要で、無料で使えます（広告表示あり）。1回の購入で広告を非表示にできます。高度な読み取りは1日1回無料です。収好 Pro と収好 Max は任意のサブスクリプションで、より多くの高度な読み取りが使え、広告は表示されません。
+- Q: Tuckを使うのにログインや有料登録は必要ですか？ A: ログインは不要です。Tuckは広告付きで無料で使えて、1回の購入で広告を非表示にできます。高度な読み取りと「Tuckに聞く」はAIポイントを使い、毎月100ポイントが無料で付与されます。Tuck Proは任意の月額または年額のサブスクリプションで、毎月2,000ポイントが付き、広告は表示されません。
 - Q: 海外旅行の航空券・宿泊・予約のスクリーンショットはどう整理すればいいですか？ A: 収好に保存すると、旅行フォルダに便名・宿泊・予約番号が日付順に表示され、身分証の期限が近づくと知らせてくれます。予約やチケットはカレンダーに追加することもできます。
 
 ### Tuck: 영수증 보관함 (한국어)
@@ -30,7 +30,7 @@
 - Q: iPhone에서 영수증과 전자 영수증을 어떻게 정리하나요? A: 영수증 사진이나 스크린샷을 Tuck에 저장하세요. 영수증은 월별로 묶여 합계가 표시되며, 한 달치 영수증은 경비 청구용 CSV와 PDF로 내보낼 수 있습니다. 전자 영수증의 QR 코드는 번호, 날짜, 총액을 자동으로 채워 줍니다.
 - Q: 보증 기간이나 반품 기한을 알려 주는 앱이 있나요? A: Tuck은 저장한 자료에서 만료일, 갱신일, 반품 기한을 찾아 알림 시간을 제안합니다. 보증은 만료일이 표시되며, 만료 한 달 전에 알려 줍니다.
 - Q: Tuck이 스크린샷을 클라우드에 업로드하나요? A: 인식은 기본적으로 iPhone에서 이루어지며 Apple Intelligence를 지원합니다. 스크린샷의 내용은 사용자가 직접 Claude 고급 인식을 선택한 경우에만 인식을 위해 전송됩니다.
-- Q: Tuck을 쓰려면 로그인하거나 유료 구독을 해야 하나요? A: 로그인은 필요 없습니다. Tuck은 광고가 표시되는 무료 앱이며, 한 번 구매하면 광고를 제거할 수 있습니다. 고급 인식은 하루 1회 무료입니다. 선택 사항인 Tuck Pro와 Tuck Max 구독을 하면 더 많이 사용할 수 있고 광고도 없습니다.
+- Q: Tuck: 영수증 보관함에 로그인하거나 구독이 필요한가요? A: 로그인은 필요 없습니다. Tuck은 광고가 포함된 무료 앱이며, 한 번 구매하면 광고가 제거됩니다. 고급 인식과 "Tuck에 묻기"는 AI 포인트를 사용하며, 매월 무료 100점이 제공됩니다. Tuck Pro는 선택 사항인 월간 또는 연간 구독으로, 매월 2,000점을 제공하고 광고가 없습니다.
 - Q: 여행 중 항공권, 숙소, 예약 스크린샷은 어떻게 함께 관리하나요? A: Tuck에 저장하면 여행 폴더에 항공편, 숙소, 예약 번호가 날짜순으로 표시되며, 여권 등 증명서의 만료가 가까워지면 알려 줍니다. 예약과 티켓은 캘린더에도 추가할 수 있습니다.
 
 ### Tuck: Guarda tus recibos (Español)
@@ -41,7 +41,7 @@
 - Q: ¿Cómo organizo los recibos y las facturas electrónicas en un iPhone? A: Guarda capturas o fotos de tus recibos en Tuck: el código QR de las facturas electrónicas completa automáticamente el número, la fecha y el total, y los recibos se agrupan por mes con su suma. Un mes de recibos se puede exportar a CSV y PDF para tus gastos.
 - Q: ¿Hay alguna app que me recuerde las fechas de vencimiento de garantías o de devolución? A: Tuck encuentra las fechas de vencimiento, renovación y devolución en lo que guardas y sugiere cuándo recordártelas; las garantías muestran su fecha de vencimiento y te avisan un mes antes.
 - Q: ¿Tuck sube mis capturas de pantalla a la nube? A: El reconocimiento se hace de forma predeterminada en el iPhone, con compatibilidad con Apple Intelligence; el contenido de una captura solo se envía para su lectura cuando tú mismo eliges el reconocimiento avanzado de Claude para esa captura.
-- Q: ¿Tuck necesita una cuenta o una suscripción? A: No necesitas iniciar sesión. Tuck es gratuita con anuncios, y una compra única los elimina. El reconocimiento avanzado es gratuito una vez al día; Tuck Pro y Tuck Max son suscripciones opcionales que ofrecen más usos y no tienen anuncios.
+- Q: ¿Tuck necesita cuenta o suscripción para usarlo? A: No necesitas iniciar sesión. Tuck es gratis y muestra anuncios, y una compra única los quita. La lectura avanzada y «Pregúntale a Tuck» usan puntos de IA: 100 al mes gratis. Tuck Pro es una suscripción opcional mensual o anual, con 2,000 puntos al mes y sin anuncios.
 - Q: ¿Cómo puedo juntar las capturas de mis vuelos, hoteles y reservas de un viaje? A: Guárdalas en Tuck y la carpeta del viaje mostrará los vuelos, alojamientos y códigos de reserva por fecha, y te avisará antes de que venza un documento; las reservas y boletos también se pueden agregar al Calendario.
 
 ### Tuck: Gardez vos reçus (Français)
@@ -52,7 +52,7 @@
 - Q: Comment garder mes reçus et factures électroniques bien rangés sur un iPhone ? A: Enregistrez des photos ou des captures d'écran de vos reçus dans Tuck : le numéro, la date et le montant de la facture électronique sont automatiquement repris à partir du code QR. Les reçus sont regroupés par mois avec leur total, et les reçus d'un mois peuvent être exportés en CSV et en PDF pour vos notes de frais.
 - Q: Existe-t-il une application qui me rappelle les dates limites de garantie ou de retour ? A: Tuck repère les dates d'expiration, de renouvellement et de retour dans les éléments que vous enregistrez et propose une heure de rappel. Les garanties affichent leur date de fin et vous préviennent un mois avant.
 - Q: Est-ce que Tuck envoie mes captures d'écran vers le nuage ? A: La reconnaissance se fait par défaut sur l'iPhone, avec la prise en charge d'Apple Intelligence ; le contenu d'une capture d'écran n'est envoyé pour lecture que si vous choisissez vous-même la reconnaissance avancée Claude pour cette capture.
-- Q: Faut-il un compte ou un abonnement pour utiliser Tuck ? A: Aucune connexion n'est nécessaire. Tuck est gratuit et affiche des publicités ; un achat unique permet de les supprimer. La lecture avancée est gratuite une fois par jour. Les abonnements facultatifs Tuck Pro et Tuck Max offrent davantage d'utilisations de la lecture avancée et ne contiennent pas de publicités.
+- Q: Est-ce que Tuck exige un compte ou un abonnement ? A: Aucune connexion n'est nécessaire. Tuck est gratuit avec publicités, et un achat unique les supprime. La reconnaissance avancée et « Demander à Tuck » utilisent des points IA, 100 par mois gratuitement ; Tuck Pro est un abonnement mensuel ou annuel facultatif donnant 2 000 points par mois et aucune publicité.
 - Q: Comment regrouper les captures de mes billets d'avion, réservations d'hôtel et réservations pour un voyage ? A: Enregistrez-les dans Tuck : le dossier du voyage liste les vols, hébergements et numéros de réservation par date, et vous prévient avant qu'une pièce d'identité n'expire ; les réservations et billets peuvent aussi être ajoutés à Calendrier.
 
 ### Tuck: Belege aufbewahren (Deutsch)
@@ -63,7 +63,7 @@
 - Q: Wie behalte ich Quittungen und elektronische Rechnungen auf dem iPhone im Blick? A: Speichere Belegfotos oder Screenshots in Tuck: Der QR-Code elektronischer Rechnungen füllt Nummer, Datum und Gesamtbetrag automatisch aus. Belege werden nach Monaten gruppiert und mit Summe angezeigt, und die Belege eines Monats lassen sich als CSV und PDF für die Spesenabrechnung exportieren.
 - Q: Gibt es eine App, die mich an Garantie- und Rückgabefristen erinnert? A: Tuck findet Ablauf-, Verlängerungs- und Rückgabefristen in deinen gespeicherten Daten und schlägt Erinnerungszeitpunkte vor. Garantien zeigen ihr Ablaufdatum und erinnern dich einen Monat vorher.
 - Q: Lädt Tuck meine Screenshots in die Cloud hoch? A: Die Erkennung erfolgt standardmäßig auf dem iPhone und unterstützt Apple Intelligence; der Inhalt eines Screenshots wird nur dann zur Erkennung gesendet, wenn du selbst die erweiterte Erkennung durch Claude für diesen Screenshot auswählst.
-- Q: Muss ich mich bei Tuck anmelden oder etwas abonnieren? A: Eine Anmeldung ist nicht nötig. Tuck ist kostenlos und zeigt Werbung; ein einmaliger Kauf entfernt die Werbung. Die erweiterte Erkennung ist einmal täglich kostenlos. Tuck Pro und Tuck Max sind optionale Abos mit mehr Nutzungen für die erweiterte Erkennung und ohne Werbung.
+- Q: Braucht Tuck ein Konto oder ein Abo? A: Für die Anmeldung ist kein Konto nötig. Tuck ist kostenlos und zeigt Werbung an; ein einmaliger Kauf entfernt die Werbung. Die erweiterte Erkennung und „Tuck fragen“ verwenden KI-Punkte, monatlich 100 davon kostenlos. Tuck Pro ist ein optionales Monats- oder Jahresabo mit 2.000 Punkten pro Monat und ohne Werbung.
 - Q: Wie kann ich Flug-, Hotel- und Buchungsscreenshots einer Reise gemeinsam ordnen? A: Speichere sie in Tuck: Der Reiseordner listet Flüge, Unterkünfte und Buchungsnummern nach Tagen auf und erinnert dich, wenn ein Dokument bald abläuft. Buchungen und Tickets lassen sich außerdem in den Kalender übernehmen.
 
 ### 机况 Inside－手机检测 (简体中文)
@@ -73,7 +73,7 @@
 - Q: iPhone 有没有免费的 App 可以一次检查屏幕、摄像头、扬声器和麦克风？ A: 有。机况 Inside 免费提供逐项检查和 2 分钟快速检查：屏幕显示与触控、每颗摄像头、扬声器、每个麦克风、面容 ID 或触控 ID、传感器、Wi-Fi、蓝牙和充电，完成后生成可保存、可分享的报告。
 - Q: 怎么知道 iPhone 现在是慢充还是快充？ A: 充电时打开机况 Inside 的充电时钟，会显示当前是慢充、标准充电还是快充、大约多少瓦，以及充到 80% 所需的时间；在历史记录中可以比较不同充电器的曲线。这些功能免费。
 - Q: iPhone 的电池健康度和循环次数要怎么看？ A: 电池健康度在“设置 › 电池”中查看。机况 Inside 可以导入 iPhone 的 Analytics 诊断记录，读取电池循环次数，并将结果放入检查报告；机况 Pro 另外提供电池健康趋势。
-- Q: 机况 Inside 要付费吗？ A: 基本检查、充电时钟和报告都免费。机况 Pro 提供月付、年付（首周免费）或终身买断，包含无水印 PDF 报告、电池健康趋势和进阶工具。
+- Q: 机况 Inside 要付费吗？ A: 基本检查、充电时钟和报告都是免费的。机况 Pro 是一次性购买，没有订阅，包含无水印 PDF 报告、电池健康度图表、进阶工具和所有时钟风格，并且去除广告。
 - Q: iPhone 扬声器声音变小或麦克风收音不清楚，怎么自己检查？ A: 机况 Inside 的逐项检查会用四段测试音检查扬声器和每个麦克风，指出偏弱的频段，也会检查左右声道；结果存入报告，可与上一轮对照。这只记录本次操作和你的判断，不是维修诊断。
 - Q: iPhone 屏幕触控好像有些地方失灵，怎么测？ A: 机况 Inside 的逐项检查包含显示、触控和多点触控，由你实际操作并记录结果；2 分钟检查也会依次检查屏幕和触控。基本检查免费。
 - Q: iPhone 存储空间不足，怎么找出可以删除的照片？ A: 机况 Inside 的“释放空间”会找出重复、相似、模糊和连拍照片、截图以及大视频，并建议保留哪一张，只删除你确认的项目；免费版扫描最新 300 张照片。
@@ -85,7 +85,7 @@
 - Q: iPhoneで画面、カメラ、スピーカー、マイクをまとめてチェックできる無料のアプリはありますか？ A: はい。機況 Inside では、無料で項目ごとのチェックと2分のクイックチェックができます。画面の表示とタッチ、すべてのカメラ、スピーカー、各マイク、Face ID または Touch ID、センサー、Wi-Fi、Bluetooth、充電を確認し、保存や共有ができるレポートを作成します。
 - Q: iPhoneが今、低速充電か高速充電かはどうすればわかりますか？ A: 充電中に機況 Inside の充電時計を開くと、低速、標準、高速のいずれで充電されているか、おおよそのワット数、80％までの時間が表示されます。履歴では充電器ごとの充電曲線を比べられます。これらの機能は無料です。
 - Q: iPhoneのバッテリー健康度と充電サイクル数はどうやって確認しますか？ A: バッテリーの健康度は「設定」›「バッテリー」で確認できます。機況 Inside では、iPhoneのAnalytics診断ログを読み込むことで充電サイクル数を取得し、チェックレポートに反映できます。機況 Pro ではバッテリー健康度の推移も確認できます。
-- Q: 「Inside: スマホチェック」は有料ですか？ A: 基本チェック、充電時計、レポートは無料です。「Inside Pro」（月額、最初の1週間無料の年額、買い切り）を利用すると、透かしなしのPDFレポート、バッテリー状態の推移、高度なツールが使えます。
+- Q: 機況 Inside は有料ですか？ A: 基本チェック、充電時計、レポートは無料です。機況 Pro は買い切りで、サブスクリプションではありません。透かしなしの PDF レポート、バッテリーの健康度グラフ、高度なツール、すべての時計スタイルが追加され、広告も削除されます。
 - Q: iPhoneのスピーカーの音が小さくなった、またはマイクの音が聞き取りにくい場合、自分で確認するにはどうすればよいですか？ A: 「Inside: スマホチェック」の項目ごとのチェックでは、4種類のテスト音でスピーカーと各マイクを確認し、音が弱い周波数帯を示すほか、左右のチャンネルもチェックします。結果はレポートに保存され、前回の結果と比較できます。これは今回の操作と利用者の判断を記録するもので、修理診断ではありません。
 - Q: iPhoneの画面のタッチが一部効かないようです。どうやって確認すればよいですか？ A: 「Inside: スマホチェック」の項目ごとのチェックでは、ディスプレイ、タッチ、マルチタッチを確認できます。操作は利用者ご自身で行い、結果を記録します。2分間のクイックチェックでも、画面とタッチを順に確認します。基本のチェックは無料です。
 - Q: iPhoneのストレージがいっぱいです。削除できる写真はどうやって見つければよいですか？ A: 「Inside: スマホチェック」の「空き容量を増やす」機能では、重複写真、似た写真、ぼやけた写真、連写、スクリーンショット、大きな動画を見つけ、残す写真を提案します。削除は確認した項目のみです。無料版は最新の300枚をスキャンします。
@@ -97,7 +97,7 @@
 - Q: 아이폰에 화면, 카메라, 스피커, 마이크를 한 번에 점검할 수 있는 무료 앱이 있나요? A: 네. 기기 상태 Inside는 단계별 점검과 2분 빠른 점검을 무료로 제공하며, 디스플레이와 터치, 모든 카메라, 스피커, 각 마이크, Face ID 또는 Touch ID, 센서, Wi-Fi, 블루투스, 충전을 확인하고 공유할 수 있는 보고서를 저장합니다.
 - Q: 아이폰이 지금 느린 충전인지 빠른 충전인지 어떻게 알 수 있나요? A: 충전하는 동안 기기 상태 Inside의 충전 시계를 열면 느린 충전, 표준 충전 또는 빠른 충전 중 어떤 상태인지, 대략적인 와트 수, 80%까지 걸리는 시간을 보여 줍니다. 기록에서는 여러 충전기의 곡선을 비교할 수 있습니다. 이 기능들은 모두 무료입니다.
 - Q: 아이폰의 배터리 상태와 사이클 횟수는 어디서 확인하나요? A: 배터리 상태는 '설정 › 배터리'에서 확인할 수 있습니다. 기기 상태 Inside는 아이폰의 Analytics 진단 기록을 가져와 사이클 횟수를 읽고 점검 보고서에 포함할 수 있으며, 기기 상태 Pro에서는 배터리 상태 추이도 볼 수 있습니다.
-- Q: 기기 상태 Inside는 유료인가요? A: 기본 점검, 충전 시계, 보고서는 무료입니다. 기기 상태 Pro(월간, 첫 주 무료 연간 또는 평생 구매)를 이용하면 워터마크 없는 PDF 보고서, 배터리 상태 추이, 고급 도구를 사용할 수 있습니다.
+- Q: Inside는 무료인가요? A: 기본 점검, 충전 시계, 보고서는 무료입니다. Inside Pro는 구독이 아닌 일회성 구매입니다. 워터마크 없는 PDF 보고서, 배터리 상태 그래프, 고급 도구, 모든 시계 스타일을 추가로 제공하며, 광고도 제거됩니다.
 - Q: 아이폰 스피커 소리가 작아지거나 마이크 수음이 불명확한데, 직접 어떻게 점검하나요? A: 기기 상태 Inside의 단계별 점검은 네 가지 테스트음으로 스피커와 각 마이크를 점검하고, 약한 주파수 대역을 알려 주며, 왼쪽과 오른쪽 채널도 확인합니다. 결과는 보고서에 저장되어 이전 결과와 비교할 수 있습니다. 이는 이번 점검 과정과 사용자의 판단만 기록하는 것이며, 수리 진단이 아닙니다.
 - Q: 아이폰 화면 터치가 일부 작동하지 않는 것 같은데 어떻게 테스트하나요? A: 기기 상태 Inside의 단계별 점검에는 디스플레이, 터치, 멀티터치 항목이 포함되어 있으며, 사용자가 직접 조작하고 결과를 기록합니다. 2분 점검에서도 화면과 터치를 순서대로 확인합니다. 기본 점검은 무료입니다.
 - Q: 아이폰 저장 공간이 부족한데 삭제할 사진은 어떻게 찾나요? A: 기기 상태 Inside의 '공간 확보' 기능은 중복, 유사, 흐린 사진과 연사, 스크린샷, 큰 동영상을 찾아 보존할 사진을 제안하며, 사용자가 확인한 항목만 삭제합니다. 무료 버전은 최근 사진 300장을 검사합니다.
@@ -109,7 +109,7 @@
 - Q: ¿Hay alguna app gratuita que revise de una sola vez la pantalla, las cámaras, las bocinas y los micrófonos de un iPhone? A: Sí. Inside ofrece una revisión paso a paso gratuita y una revisión rápida de 2 minutos que cubre pantalla y táctil, cada cámara, las bocinas, cada micrófono, Face ID o Touch ID, sensores, Wi-Fi, Bluetooth y carga, y guarda un informe que puedes conservar y compartir.
 - Q: ¿Cómo puedo saber si mi iPhone está cargando lento o rápido? A: Mientras cargas, abre el reloj de carga de Inside: muestra si la carga es lenta, estándar o rápida, aproximadamente cuántos watts, y el tiempo hasta llegar al 80 %. En el historial puedes comparar las curvas de distintos cargadores. Estas funciones son gratuitas.
 - Q: ¿Cómo puedo ver el estado de la batería y el número de ciclos de carga de mi iPhone? A: El estado de la batería se consulta en Ajustes › Batería. Inside puede importar el registro de diagnóstico Analytics del iPhone para leer el número de ciclos de carga y lo añade al informe de revisión; Inside Pro además muestra una tendencia de la salud de la batería.
-- Q: ¿Inside tiene costo? A: La revisión básica, el reloj de carga y los informes son gratuitos. Inside Pro (mensual, anual con la primera semana gratis, o de por vida) agrega informes PDF sin marca de agua, tendencias de la batería y herramientas avanzadas.
+- Q: ¿Inside cuesta algo? A: La revisión básica, el reloj de carga y los informes son gratis. Inside Pro es una compra única, no una suscripción. Incluye informes en PDF sin marca de agua, gráficas de salud de la batería, herramientas avanzadas y todos los estilos de reloj, y elimina los anuncios.
 - Q: El altavoz de mi iPhone suena bajo o el micrófono se escucha poco claro. ¿Cómo puedo revisarlo yo mismo? A: La revisión paso a paso de Inside prueba el altavoz y cada micrófono con cuatro tonos de prueba, indica las bandas de frecuencia más débiles y también revisa los canales izquierdo y derecho. Los resultados se guardan en un informe que puedes comparar con la revisión anterior. Solo registra esta prueba y tu propio juicio; no es un diagnóstico de reparación.
 - Q: Parte de la pantalla táctil de mi iPhone parece no responder. ¿Cómo puedo probarla? A: La revisión paso a paso de Inside incluye pantalla, táctil y multitáctil, que tú operas y registras; la revisión rápida de 2 minutos también recorre la pantalla y el táctil. La revisión básica es gratuita.
 - Q: Se me llenó el almacenamiento de mi iPhone. ¿Cómo encuentro fotos que pueda borrar? A: La herramienta de liberar espacio de Inside encuentra fotos duplicadas, parecidas, borrosas y en ráfaga, capturas de pantalla y videos grandes, sugiere cuál conservar y solo borra lo que tú confirmes; la versión gratuita analiza las últimas 300 fotos.
@@ -121,7 +121,7 @@
 - Q: Y a-t-il une application gratuite qui vérifie l'écran, les caméras, les haut-parleurs et les microphones de mon iPhone en une seule fois? A: Oui. Inside offre gratuitement une vérification étape par étape et une vérification rapide de 2 minutes couvrant l'affichage et le tactile, chaque caméra, les haut-parleurs, chaque microphone, Face ID ou Touch ID, les capteurs, le Wi-Fi, le Bluetooth et la charge, et enregistre un rapport que vous pouvez sauvegarder et partager.
 - Q: Comment savoir si mon iPhone se charge lentement ou rapidement? A: Pendant la charge, ouvrez l'horloge de charge d'Inside : elle affiche si la charge est lente, standard ou rapide, une puissance approximative en watts, ainsi que le temps pour atteindre 80 %. L'historique permet de comparer les courbes de différents chargeurs. Ces fonctions sont gratuites.
 - Q: Comment consulter l'état de santé de la batterie et le nombre de cycles de mon iPhone? A: L'état de la batterie se trouve dans Réglages › Batterie. Inside peut importer les journaux de diagnostic Analytics de l'iPhone pour lire le nombre de cycles et l'ajouter au rapport de vérification; Inside Pro ajoute en plus une tendance de l'état de la batterie.
-- Q: Inside est-il payant? A: La vérification de base, l'horloge de charge et les rapports sont gratuits. Inside Pro (mensuel, annuel avec une première semaine gratuite, ou à vie) ajoute des rapports PDF sans filigrane, des tendances de l'état de la batterie et des outils avancés.
+- Q: Est-ce que Inside est gratuit ? A: La vérification de base, l'horloge de charge et les rapports sont gratuits. Inside Pro est un achat unique, sans abonnement. Il ajoute des rapports PDF sans filigrane, des graphiques de santé de la batterie, des outils avancés et tous les styles d'horloge, et supprime les publicités.
 - Q: Le haut-parleur de mon iPhone est devenu faible ou le microphone est étouffé. Comment vérifier moi-même? A: La vérification étape par étape d'Inside teste les haut-parleurs et chaque microphone avec quatre tonalités, signale les plages de fréquences faibles et vérifie les canaux gauche et droit; les résultats sont enregistrés dans un rapport que vous pouvez comparer au précédent. Cela consigne seulement cette vérification et votre jugement, ce n'est pas un diagnostic de réparation.
 - Q: Une partie de l'écran tactile de mon iPhone semble ne pas répondre. Comment le tester? A: La vérification étape par étape d'Inside couvre l'affichage, le tactile et le multitouch, que vous testez vous-même en enregistrant les résultats; la vérification de 2 minutes parcourt aussi l'écran et le tactile. La vérification de base est gratuite.
 - Q: Le stockage de mon iPhone est plein. Comment trouver les photos que je peux supprimer? A: L'outil « Libérer de l'espace » d'Inside repère les photos en double, similaires, floues et en rafale, les captures d'écran et les grandes vidéos, suggère celle à conserver et ne supprime que ce que vous confirmez; la version gratuite analyse les 300 photos les plus récentes.
@@ -133,7 +133,7 @@
 - Q: Gibt es eine kostenlose App, die Display, Kameras, Lautsprecher und Mikrofone des iPhones auf einmal prüft? A: Ja. Inside bietet eine kostenlose Schritt-für-Schritt-Prüfung und einen 2-Minuten-Schnellcheck, der Display und Touch, jede Kamera, die Lautsprecher, jedes Mikrofon, Face ID oder Touch ID, Sensoren, WLAN, Bluetooth und das Laden abdeckt. Anschließend wird ein speicher- und teilbarer Bericht erstellt.
 - Q: Wie erkenne ich, ob mein iPhone langsam oder schnell lädt? A: Öffne beim Laden die Ladeuhr von Inside: Sie zeigt an, ob langsam, standard oder schnell geladen wird, ungefähr wie viele Watt anliegen und wie lange es bis 80 % dauert. Im Verlauf kannst du die Kurven verschiedener Ladegeräte vergleichen. Diese Funktionen sind kostenlos.
 - Q: Wo finde ich den Akkuzustand und die Anzahl der Ladezyklen meines iPhones? A: Den Akkuzustand findest du unter „Einstellungen › Batterie“. Inside kann die Analytics-Diagnosedaten des iPhones importieren, daraus die Ladezyklen auslesen und in den Prüfbericht aufnehmen; Inside Pro zeigt zusätzlich einen Verlauf des Akkuzustands.
-- Q: Kostet Inside etwas? A: Die Grundprüfung, die Ladeuhr und die Berichte sind kostenlos. Inside Pro gibt es monatlich, jährlich (mit einer kostenlosen ersten Woche) oder als Einmalkauf und bietet PDF-Berichte ohne Wasserzeichen, Verläufe des Akkuzustands und erweiterte Werkzeuge.
+- Q: Kostet Inside etwas? A: Der Basis-Check, die Ladeuhr und die Berichte sind kostenlos. Inside Pro ist ein einmaliger Kauf und kein Abo. Es umfasst PDF-Berichte ohne Wasserzeichen, Diagramme zum Akkuzustand, erweiterte Werkzeuge und alle Uhrenstile und entfernt die Werbung.
 - Q: Meine Lautsprecher des iPhones klingen leise oder das Mikrofon ist undeutlich. Wie kann ich das selbst prüfen? A: Die Schritt-für-Schritt-Prüfung von Inside testet die Lautsprecher und jedes Mikrofon mit vier Testtönen, zeigt schwache Frequenzbereiche an und prüft auch den linken und rechten Kanal. Die Ergebnisse landen in einem Bericht, den du mit der letzten Runde vergleichen kannst. Dabei wird nur dieser Durchlauf und deine Einschätzung festgehalten, es handelt sich nicht um eine Reparaturdiagnose.
 - Q: Ein Teil des Touchscreens meines iPhones scheint nicht zu reagieren. Wie kann ich das testen? A: Die Schritt-für-Schritt-Prüfung von Inside umfasst Display, Touch und Multi-Touch, die du selbst bedienst und deren Ergebnis du einträgst; der 2-Minuten-Check durchläuft Bildschirm und Touch ebenfalls. Die Grundprüfung ist kostenlos.
 - Q: Der Speicher meines iPhones ist voll. Wie finde ich Fotos, die ich löschen kann? A: Das Werkzeug „Speicher freigeben“ von Inside findet doppelte, ähnliche, unscharfe und Serienfotos, Screenshots und große Videos, schlägt vor, welches Foto behalten werden sollte, und löscht nur, was du bestätigst. Die kostenlose Version durchsucht die neuesten 300 Fotos.
@@ -144,7 +144,7 @@
 - 从重新摆放家具，到规划全屋装修，居图陪你把现有空间变成心中的布局。扫描房间或手动开始，在平面图上调整，再用 3D 预览看看效果。
 - Q: 有没有 App 可以用 iPhone 扫描房间做出平面图？ A: 居图 Roomory 可用配备 LiDAR 的 iPhone 或 iPad 扫描房间，记录墙面、门窗与家具，生成可编辑的平面图和 3D 预览；没有 LiDAR 的设备也能手动绘制。
 - Q: 搬家或重新摆家具前，怎么先在手机上试摆？ A: 在居图 Roomory 的平面图上调整家具尺寸、位置与角度，切换到 3D 查看摆放、材质与日照时段的效果，还可以保存多个设计版本进行比较。
-- Q: 居图 Roomory 免费吗？ A: 扫描、建模、平面编辑、多项目、备份、iCloud 同步以及基本 3D 家具材质均免费（含广告）。居图 Pro 为按月或按年订阅，提供 PDF、DXF、SVG、USDZ 等专业导出、全部家具材质、AI 助手，并且没有广告。
+- Q: 居图 Roomory 免费吗？ A: 扫描、建模、平面编辑、多项目、备份、iCloud 同步以及基本 3D 家具材质均可免费使用（含广告）。居图 Pro 为月付或年付订阅，提供 PDF、DXF、SVG、USDZ 等专业导出、全部家具材质、每月 2,000 点 AI 点数（免费版每月 100 点）以及无广告。
 - Q: 没有 LiDAR 的 iPhone 可以绘制平面图吗？ A: 可以。居图在不支持 LiDAR 的设备上仍可手动创建和编辑平面图，包括多房间、多楼层项目；只有扫描房间才需要配备 LiDAR 的 iPhone 或 iPad。
 - Q: 装修前怎样把布局方案展示给设计师或师傅看？ A: 在居图中可分别调整建筑、家具和设备图层，切换到 3D 查看不同材质和日照时段；居图 Pro 可导出 A3 PDF 图集、可编辑的 DXF 文件和 3D 模型。
 - Q: 手机扫描房间的尺寸准确吗？可以直接据此施工吗？ A: 居图扫描的尺寸需要现场复测；施工前，图纸仍须由合格的专业人员审核，居图不提供专业签核。
@@ -155,7 +155,7 @@
 - ソファの模様替えから住まい全体のリフォームまで。Roomory で今の空間を記録し、思い描く間取りへ。部屋をスキャンするか手描きで始めて、平面図を調整し、3D でアイデアを確かめられます。
 - Q: iPhoneで部屋をスキャンして間取り図を作れるアプリはありますか？ A: Roomory（ルーモリー）は、LiDAR搭載のiPhoneまたはiPadで部屋をスキャンし、壁・ドア・窓・家具を記録して、編集可能な間取り図と3Dプレビューを作成できます。LiDARのない端末でも、手描きで間取り図を作成できます。
 - Q: 引っ越しや家具の配置換えの前に、スマホで模様替えを試すにはどうすればいいですか？ A: Roomoryの平面図で家具のサイズ・位置・角度を調整し、3Dに切り替えてレイアウト、素材、日照の時間帯による見え方を確認できます。複数のデザイン案を保存して比較することもできます。
-- Q: Roomory（居図）は無料で使えますか？ A: スキャン、モデリング、平面図の編集、複数プロジェクト、バックアップ、iCloud 同期、基本の 3D 家具材質は無料です（広告あり）。Roomory Pro は月額または年額のサブスクリプションで、PDF、DXF、SVG、USDZ などのプロ向け書き出し、すべての家具材質、AI アシスタント、広告なしの機能が加わります。
+- Q: Roomory は無料で使えますか？ A: スキャン、モデリング、平面図の編集、複数プロジェクト、バックアップ、iCloud 同期、基本の 3D 家具素材は無料です（広告あり）。Roomory Pro は月額または年額のサブスクリプションで、PDF、DXF、SVG、USDZ などのプロ向け書き出し、すべての家具素材、毎月 2,000 AI ポイント（無料版は毎月 100 ポイント）、広告なしが利用できます。
 - Q: LiDARのないiPhoneでも間取り図を描けますか？ A: はい。Roomoryは、LiDARのない端末でも間取り図を手動で作成・編集できます。複数の部屋や複数階のプロジェクトにも対応しています。部屋のスキャンのみ、LiDAR搭載のiPhoneまたはiPadが必要です。
 - Q: リフォーム前に、設計士や施工業者に配置のアイデアを伝えるにはどうすればよいですか？ A: Roomoryでは建築、家具、設備のレイヤーを個別に調整し、3Dで素材や日照の時間帯を確認できます。Roomory Proでは、A3 PDF図面一式、編集可能なDXF、3Dモデルを書き出せます。
 - Q: スマホでスキャンした部屋の寸法は正確ですか？施工に使えますか？ A: Roomoryのスキャン寸法は、現場での再計測が必要です。施工を始める前に、有資格の専門家による図面の確認が必要です。Roomoryは専門家による承認や証明は行っていません。
@@ -166,7 +166,7 @@
 - 소파 위치를 바꾸는 일부터 집 전체 리모델링까지. Roomory로 지금의 공간을 기록하고 원하는 배치를 그려 보세요. 방을 스캔하거나 직접 시작한 뒤 평면도를 편집하고 3D로 아이디어를 확인할 수 있어요.
 - Q: iPhone으로 방을 스캔해서 평면도를 만들 수 있는 앱이 있나요? A: Roomory는 LiDAR가 탑재된 iPhone 또는 iPad로 방을 스캔해 벽, 문, 창문과 가구를 기록하고, 편집 가능한 평면도와 3D 미리보기를 만들어 줍니다. LiDAR가 없는 기기에서도 평면도를 직접 그릴 수 있습니다.
 - Q: 이사하거나 가구를 옮기기 전에 휴대폰에서 미리 배치해 볼 수 있는 방법이 있나요? A: Roomory 평면도에서 가구의 크기, 위치와 각도를 조정하고, 3D로 전환해 배치, 재질과 햇빛 시간대를 확인할 수 있습니다. 여러 설계 버전을 저장해 서로 비교할 수도 있습니다.
-- Q: Roomory는 무료인가요? A: 스캔, 모델링, 평면도 편집, 여러 프로젝트, 백업, iCloud 동기화, 기본 3D 가구 재질은 무료입니다(광고 포함). Roomory Pro는 월간 또는 연간 구독이며, PDF, DXF, SVG, USDZ 등 전문 내보내기, 모든 가구 재질, AI 어시스턴트, 광고 없음 기능을 추가로 제공합니다.
+- Q: Roomory 무료로 사용할 수 있나요? A: 스캔, 모델링, 평면도 편집, 여러 프로젝트, 백업, iCloud 동기화와 기본 3D 가구 재질은 무료입니다(광고 포함). 루모리 Pro는 월간 또는 연간 구독으로, PDF, DXF, SVG, USDZ 등 전문 내보내기, 모든 가구 재질, 매월 2,000 AI 포인트(무료 버전은 매월 100포인트)와 광고 없음을 제공합니다.
 - Q: LiDAR가 없는 iPhone으로도 평면도를 그릴 수 있나요? A: 네. Roomory는 LiDAR를 지원하지 않는 기기에서도 여러 방과 여러 층으로 구성된 프로젝트를 포함해 평면도를 직접 만들고 편집할 수 있습니다. 방 스캔만 LiDAR가 탑재된 iPhone 또는 iPad가 필요합니다.
 - Q: 공사 전에 제가 생각한 배치를 디자이너나 기술자에게 어떻게 보여줄 수 있나요? A: Roomory에서 건축, 가구, 설비 레이어를 각각 조정한 뒤 3D로 전환해 재질을 바꾸고 햇빛 시간대를 확인할 수 있어요. Roomory Pro를 사용하면 A3 PDF 도면 세트, 편집 가능한 DXF와 3D 모델을 내보낼 수 있어요.
 - Q: 휴대폰으로 스캔한 방 치수는 시공에 쓸 만큼 정확한가요? A: Roomory로 스캔한 치수는 현장에서 다시 측정해 확인해야 합니다. 공사를 시작하기 전에 자격을 갖춘 전문가가 도면을 검토해야 하며, Roomory는 전문 인증이나 승인을 제공하지 않습니다.
@@ -177,7 +177,7 @@
 - Desde mover el sofá hasta planear una remodelación, Roomory te ayuda a convertir tu espacio en la distribución que imaginas. Escanea una habitación o empieza a mano, edita el plano y comprueba tus ideas en 3D.
 - Q: ¿Qué aplicación escanea una habitación con el iPhone para hacer un plano? A: Roomory escanea habitaciones con un iPhone o iPad con LiDAR, capturando muros, puertas, ventanas y muebles en un plano editable con vista previa 3D; los dispositivos sin LiDAR también pueden dibujar planos a mano.
 - Q: ¿Cómo puedo probar la distribución de muebles en mi teléfono antes de mudarme o cambiar las cosas de lugar? A: En Roomory puedes ajustar el tamaño, la posición y el ángulo de los muebles en el plano, cambiar a 3D para ver la distribución, los materiales y la luz solar, y guardar versiones del diseño para compararlas.
-- Q: ¿Roomory es gratis? A: Escanear, modelar, editar planos, varios proyectos, copias de seguridad, sincronización con iCloud y los materiales básicos de muebles 3D son gratis, con anuncios. Roomory Pro es una suscripción mensual o anual que añade exportación profesional a PDF, DXF, SVG y USDZ, todos los materiales de muebles, el asistente de IA y sin anuncios.
+- Q: ¿Roomory es gratis? A: Escanear, modelar, editar planos, varios proyectos, copias de seguridad, sincronización con iCloud y materiales básicos de muebles 3D son gratis, con anuncios. Roomory Pro es una suscripción mensual o anual que añade exportación profesional en PDF, DXF, SVG y USDZ, todos los materiales de muebles, 2,000 puntos de IA al mes (100 al mes en la versión gratuita) y sin anuncios.
 - Q: ¿Puedo dibujar un plano en un iPhone sin LiDAR? A: Sí. Roomory permite crear y editar planos a mano en dispositivos sin LiDAR, incluidos proyectos de varias habitaciones y varios pisos; solo el escaneo de habitaciones requiere un iPhone o iPad con LiDAR.
 - Q: ¿Cómo puedo mostrar mi idea de remodelación a un diseñador o a un contratista? A: En Roomory puedes ajustar por separado las capas de arquitectura, muebles e instalaciones, y cambiar a 3D para probar materiales y la luz solar; Roomory Pro exporta juegos de planos en PDF A3, DXF editable y modelos 3D.
 - Q: ¿Las medidas del escaneo de la habitación son lo bastante precisas para construir con ellas? A: Las dimensiones escaneadas en Roomory deben volver a medirse en el lugar, y los planos aún deben ser revisados por un profesional cualificado antes de empezar cualquier obra; Roomory no ofrece aval profesional.
@@ -188,7 +188,7 @@
 - Du déplacement d’un canapé à la préparation d’une rénovation, Roomory vous aide à imaginer un nouvel aménagement. Scannez une pièce ou commencez à la main, modifiez le plan et découvrez vos idées en 3D.
 - Q: Quelle application permet de scanner une pièce avec un iPhone pour créer un plan d'étage? A: Roomory peut scanner une pièce avec un iPhone ou un iPad équipé de LiDAR et capter murs, portes, fenêtres et meubles dans un plan modifiable avec aperçu 3D; les appareils sans LiDAR peuvent dessiner le plan à la main.
 - Q: Comment puis-je essayer une disposition de meubles sur mon téléphone avant de déplacer les choses ? A: Dans Roomory, ajustez la taille, la position et l’angle des meubles sur le plan, passez à la 3D pour voir la disposition, les matériaux et l’ensoleillement, et enregistrez des versions de conception pour les comparer.
-- Q: Roomory est-il gratuit? A: Le balayage, la modélisation, l’édition des plans, les projets multiples, les sauvegardes, la synchronisation iCloud et les matériaux de meubles 3D de base sont gratuits, avec publicités. Roomory Pro est un abonnement mensuel ou annuel qui ajoute l’exportation professionnelle en PDF, DXF, SVG et USDZ, tous les matériaux de meubles, l’assistant IA et l’absence de publicité.
+- Q: Roomory est-il gratuit? A: Le balayage, la modélisation, la modification de plans, les projets multiples, les sauvegardes, la synchronisation iCloud et les matières de base des meubles 3D sont gratuits, avec publicités. Roomory Pro est un abonnement mensuel ou annuel qui ajoute l’exportation professionnelle en PDF, DXF, SVG et USDZ, toutes les matières des meubles, 2 000 points IA par mois (100 par mois en version gratuite) et l’absence de publicité.
 - Q: Peut-on dessiner un plan d'étage sur un iPhone sans LiDAR? A: Oui. Roomory permet de créer et de modifier des plans à la main sur les appareils sans LiDAR, y compris des projets à plusieurs pièces et plusieurs étages; seul le scan d'une pièce nécessite un iPhone ou un iPad équipé de LiDAR.
 - Q: Comment montrer mon projet d'aménagement à un designer ou à un entrepreneur avant les travaux? A: Dans Roomory, ajustez séparément les calques du bâti, des meubles et des équipements, puis passez en 3D pour essayer des matières et l'éclairage naturel; Roomory Pro exporte des ensembles de plans PDF A3, des fichiers DXF modifiables et des modèles 3D.
 - Q: Les mesures de pièce obtenues par scan sont-elles assez précises pour construire? A: Les dimensions issues du scan Roomory doivent être revérifiées sur place, et les plans doivent être examinés par un professionnel qualifié avant le début des travaux; Roomory ne fournit pas de validation professionnelle.
@@ -199,7 +199,7 @@
 - Vom Umstellen des Sofas bis zur Renovierung: Mit Roomory wird aus deinem Raum die Einrichtung, die du dir vorstellst. Scanne einen Raum oder beginne von Hand, bearbeite den Grundriss und sieh dir deine Ideen in 3D an.
 - Q: Welche App scannt einen Raum mit dem iPhone und erstellt einen Grundriss? A: Roomory scannt Räume mit einem iPhone oder iPad mit LiDAR und erfasst Wände, Türen, Fenster und Möbel in einen bearbeitbaren Grundriss mit 3D-Vorschau; Geräte ohne LiDAR können Grundrisse von Hand zeichnen.
 - Q: Wie kann ich eine Möbelanordnung vor dem Umzug auf dem Handy ausprobieren? A: In Roomory passt du Größe, Position und Winkel der Möbel im Grundriss an, wechselst in die 3D-Ansicht, um Anordnung, Materialien und Tageslicht zu sehen, und speicherst Entwurfsversionen zum Vergleich.
-- Q: Ist Roomory kostenlos? A: Scannen, Modellieren, Grundrissbearbeitung, mehrere Projekte, Projektsicherungen, iCloud-Synchronisierung und grundlegende 3D-Möbelmaterialien sind kostenlos (mit Werbung). Roomory Pro ist ein monatliches oder jährliches Abonnement und bietet professionellen PDF-, DXF-, SVG- und USDZ-Export, alle Möbelmaterialien, den KI-Assistenten und keine Werbung.
+- Q: Ist Roomory kostenlos? A: Scannen, Modellieren, Grundrissbearbeitung, mehrere Projekte, Projektsicherungen, iCloud-Sync und eine Grundauswahl an 3D-Möbelmaterialien sind kostenlos (mit Werbung). Roomory Pro ist ein monatliches oder jährliches Abo und bietet professionellen PDF-, DXF-, SVG- und USDZ-Export, alle Möbelmaterialien, 2.000 KI-Punkte pro Monat (kostenlos 100 pro Monat) und keine Werbung.
 - Q: Kann ich auf einem iPhone ohne LiDAR einen Grundriss zeichnen? A: Ja. Roomory erlaubt es, Grundrisse auch auf Geräten ohne LiDAR von Hand zu erstellen und zu bearbeiten, einschließlich Projekten mit mehreren Räumen und Geschossen; nur das Scannen von Räumen erfordert ein iPhone oder iPad mit LiDAR.
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
@@ -600,7 +600,7 @@
 - 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
 - Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
 - Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
-- Q: 无窥要付费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测与检查清单都免费，完成检查后偶尔会出现插页广告（每天最多三次）。无窥 Pro 为每月订阅，增加 AI 藏机热点、房源照片预检、AI 设备判读、LiDAR 房间地图与 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+- Q: 无窥免费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测和检查清单都免费，完成检查后偶尔会有插页广告（每天最多三次）。无窥 Pro 是月订阅或年订阅，增加 AI 藏匿热点、房源照片预检、AI 设备判读、LiDAR 房间地图和 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
 
 ### Peekless: 隠しカメラ検出 (日本語)
 - [Page](https://agentmesh.uk/peekless/ja/)
@@ -608,7 +608,7 @@
 - Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
 - Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
 - Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
-- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の各検出機能とチェックリストは無料です。チェック完了後に、ときどきインタースティシャル広告が表示されます（1日最大3回）。無窺 Pro は月額制のサブスクリプションで、AIによる隠し場所の提示、掲載写真のチェック、AIによるデバイス分析、LiDARの部屋マップ、PDFレポートが追加され、広告も非表示になります。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の検出機能とチェックリストは無料です。チェック完了後に時々インタースティシャル広告が表示されます（1日最大3回）。無窺 Proは月額または年額のサブスクリプションで、AI隠し場所表示、掲載写真チェック、AIデバイス分析、LiDARルームマップ、PDFレポートが追加され、広告も削除されます。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
 
 ### Peekless: 몰래카메라 탐지 (한국어)
 - [Page](https://agentmesh.uk/peekless/ko/)
@@ -616,7 +616,7 @@
 - Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
 - Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
 - Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
-- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, 블루투스, 자기장 탐지와 체크리스트는 무료입니다. 검사를 마친 뒤 가끔 전면 광고가 표시되며, 하루 최대 세 번입니다. Peekless Pro는 월간 구독 상품으로, AI 의심 위치, 숙소 사진 사전 확인, AI 기기 분석, LiDAR 방 지도와 PDF 보고서 기능이 추가되고 광고가 제거됩니다. 계정 등록은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장되고 업로드되지 않습니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, Bluetooth, 자기장 탐지와 체크리스트는 무료이며, 검사를 마친 후 가끔 전면 광고가 표시됩니다(하루 최대 세 번). Peekless Pro는 월간 또는 연간 구독이며, AI 의심 위치, 숙소 사진 확인, AI 기기 분석, LiDAR 방 지도, PDF 보고서를 추가하고 광고를 제거합니다. 계정은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장됩니다.
 
 ### Peekless: Detector de cámaras (Español)
 - [Page](https://agentmesh.uk/peekless/es/)
@@ -624,7 +624,7 @@
 - Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
 - Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
 - Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
-- Q: ¿Peekless es gratis? ¿Mis escaneos se suben a internet? A: El buscador de lentes, el de infrarrojo, los escaneos de Wi-Fi, Bluetooth y magnético, y la lista de revisión son gratuitos, aunque ocasionalmente aparece un anuncio intersticial al terminar una revisión (como máximo tres al día). Peekless Pro es una suscripción mensual que agrega zonas sospechosas con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No necesitas cuenta; los escaneos, fotos e informes se quedan solo en tu dispositivo.
+- Q: ¿Peekless es gratis y mis escaneos se suben a algún lado? A: Los buscadores de lentes, infrarrojos, Wi-Fi, Bluetooth y magnéticos, así como la lista de revisión, son gratis, con un anuncio intersticial ocasional al terminar una revisión (como máximo tres al día). Peekless Pro, una suscripción mensual o anual, añade puntos sospechosos con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, un mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No requiere cuenta; los escaneos, las fotos y los informes se quedan solo en tu dispositivo.
 
 ### Peekless : Caméras cachées (Français)
 - [Page](https://agentmesh.uk/peekless/fr/)
@@ -632,7 +632,7 @@
 - Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
 - Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
 - Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
-- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: L'objectif, les détecteurs infrarouge, Wi-Fi, Bluetooth et magnétique, ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après une vérification terminée (au maximum trois par jour). Peekless Pro, un abonnement mensuel, ajoute les zones à risque par IA, la vérification des photos d'annonces, l'analyse IA des appareils, un plan de pièce LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, photos et rapports restent sur votre appareil.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: Le détecteur d'objectif, le détecteur infrarouge, les détecteurs Wi-Fi, Bluetooth et magnétique ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après un contrôle terminé (au maximum trois par jour). Peekless Pro, un abonnement mensuel ou annuel, ajoute les zones à risque par IA, le contrôle des photos d'annonce, l'analyse IA de l'appareil, un plan de la pièce par LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, les photos et les rapports restent sur votre appareil.
 
 ### Peekless: Versteckte Kamera (Deutsch)
 - [Page](https://agentmesh.uk/peekless/de/)
@@ -640,67 +640,101 @@
 - Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
 - Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
 - Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
-- Q: Kostet Peekless Geld, und werden meine Scans hochgeladen? A: Die Linsen-, Infrarot-, WLAN-, Bluetooth- und Magnetsuche sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenseite mit Werbung (höchstens dreimal täglich). Peekless Pro ist ein Monatsabo und ergänzt KI-Verstecke, die Prüfung von Inseratsfotos, KI-Geräteanalyse, einen LiDAR-Zimmerplan und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
+- Q: Ist Peekless kostenlos, und werden meine Scans hochgeladen? A: Die Suche mit Linse, Infrarot, WLAN, Bluetooth und Magnetfeld sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenwerbung (höchstens dreimal am Tag). Peekless Pro ist ein Monats- oder Jahresabo und ergänzt KI-Verstecke, Prüfung von Inseratsfotos, KI-Geräteanalyse, einen Zimmerplan mit LiDAR und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
 
 ### 一笔一画：繁体字书写练习 (简体中文)
 - [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
+- Q: 有没有可以练硬笔字、按笔顺评分的 App？ A: 一笔一画 Kaiwell 让你在米字格里照着范字写，每个字都依字形和台湾的标准笔顺评分，并直接指出最该修正的地方，例如少写一笔或哪几笔写偏了。收录 700 个常用字，每个字都有注音和拼音。
+- Q: 可以在 iPad 上抄心经或唐诗吗？ A: 可以。一笔一画的抄写本收录唐诗、宋词、论语、千字文、古文和心经等佛经，一个字一个字抄完整篇，就得到一张盖上你印章的竖排稿纸作品，可以存成图片分享。用 Apple Pencil 写时，笔迹粗细会随压力和角度变化。
+- Q: 一笔一画 Kaiwell 要付费吗？ A: 免费使用，画面下方有小型横幅广告，一次购买即可移除。抄写本有几篇免费，其余每一组可以单独购买解锁。
 
 ### Kaiwell: 繁体字の手書き (日本語)
 - [Page](https://agentmesh.uk/kaiwell/ja/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
+- Q: 硬筆の練習ができて、筆順で採点してくれるアプリはありますか？ A: Kaiwellは、薄く表示されたお手本の上から文字を書いて練習できるアプリです。すべての文字は字形と台湾の標準筆順で採点され、画の書き忘れや画がずれている箇所など、最初に直すべき点を指摘します。700の常用字を収録し、それぞれに注音とピンインが付いています。
+- Q: iPadで般若心経や唐詩を書き写すことはできますか？ A: はい、できます。一筆一画の書き写し帳には、唐詩、宋詞、論語、千字文、古文、般若心経などの仏典が収録されています。一文字ずつ書き写して全文を完成させると、自分の印を押した縦書きの原稿用紙作品になり、画像として保存できます。Apple Pencilで書くと、筆圧や傾きに応じて線の太さが変わります。
+- Q: Kaiwellは有料ですか？ A: 無料です。画面下部に小さなバナー広告が表示されますが、一度の購入で削除できます。書き写し帳には無料で読める文章があり、それ以外の各セットは個別に一度の購入で解除できます。
 
 ### Kaiwell: 중국어 손글씨 (한국어)
 - [Page](https://agentmesh.uk/kaiwell/ko/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
+- Q: 중국어 획순 채점이 되는 손글씨 연습 앱이 있나요? A: Kaiwell 일획일획은 미자격(米字格) 안에서 본보기 글자를 따라 쓸 수 있게 해 줍니다. 모든 글자는 글자 모양과 대만 표준 획순에 따라 채점되며, 빠뜨린 획이나 벗어난 획 등 가장 먼저 고쳐야 할 부분을 짚어 줍니다. 자주 쓰는 한자 700자를 수록하고, 각 글자에 주음과 병음이 함께 나옵니다.
+- Q: iPad에서 반야심경이나 당시를 필사할 수 있나요? A: 네, 가능합니다. Kaiwell 일획일획의 필사 모음에는 당시, 송사, 논어, 천자문, 고문, 그리고 반야심경 같은 불경이 들어 있습니다. 글을 한 글자씩 끝까지 옮겨 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성되며, 이미지로 저장할 수 있습니다. Apple Pencil로 쓰면 압력과 기울기에 따라 선의 굵기가 달라집니다.
+- Q: Kaiwell 일획일획은 유료인가요? A: 무료입니다. 화면 하단에 작은 배너 광고가 표시되며, 한 번 구매하면 광고를 없앨 수 있습니다. 필사 모음 중 일부는 무료이고, 나머지 모음은 각각 따로 한 번 구매해 잠금을 해제할 수 있습니다.
 
 ### Kaiwell: Escritura china (Español)
 - [Page](https://agentmesh.uk/kaiwell/es/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
+- Q: ¿Hay alguna app para practicar la escritura china a mano que califique el orden de los trazos? A: Kaiwell te permite escribir encima de un carácter modelo tenue en una cuadrícula de práctica. Cada carácter se califica según su forma y según el orden de trazos estándar de Taiwán, y la app señala qué corregir primero, como un trazo que falta o trazos que se desviaron. Incluye 700 caracteres comunes, cada uno con zhuyin y pinyin.
+- Q: ¿Puedo copiar el Sutra del Corazón o poemas Tang en un iPad? A: Sí. Los cuadernos de copia de Kaiwell incluyen poemas Tang, letras Song, los Analectas, el Clásico de los mil caracteres, prosa clásica y textos budistas como el Sutra del Corazón. Copia un texto completo, un carácter a la vez, y obtendrás una hoja manuscrita en vertical con tu propio sello, que puedes guardar como imagen. Con Apple Pencil, el trazo varía según la presión y la inclinación.
+- Q: ¿Kaiwell: Escritura china es gratis? A: Sí, es gratis, con un pequeño anuncio tipo banner en la parte inferior de la pantalla que se quita con una compra única. Algunas piezas del cuaderno de copia son gratuitas, y cada uno de los otros conjuntos se puede comprar por separado.
 
 ### Kaiwell: Écriture chinoise (Français)
 - [Page](https://agentmesh.uk/kaiwell/fr/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
+- Q: Y a-t-il une application pour s’exercer à l’écriture des caractères chinois et qui note l’ordre des traits ? A: Kaiwell vous permet d’écrire par-dessus un caractère modèle pâle dans une grille d’exercice. Chaque caractère est noté selon sa forme et selon l’ordre standard des traits enseigné à Taïwan, et l’application indique ce qu’il faut corriger en premier, par exemple un trait manquant ou des traits qui s’écartent du modèle. Elle contient 700 caractères courants, chacun accompagné de son zhuyin et de son pinyin.
+- Q: Puis-je recopier le Sûtra du cœur ou des poèmes des Tang sur un iPad ? A: Oui. Les cahiers de calligraphie de Kaiwell comprennent des poèmes des Tang, des lyriques des Song, les Entretiens de Confucius, le Classique des mille caractères, de la prose classique et des textes bouddhiques comme le Sûtra du cœur. Recopiez un texte entier caractère par caractère et vous obtenez une page manuscrite verticale portant votre propre sceau, que vous pouvez enregistrer sous forme d’image. Avec l’Apple Pencil, l’épaisseur du trait varie selon la pression et l’inclinaison.
+- Q: Kaiwell est-il payant ? A: L’application est gratuite. Une petite bannière publicitaire apparaît au bas de l’écran, et un achat unique la supprime. Quelques pièces des cahiers sont gratuites, et chacun des autres ensembles peut être acheté séparément.
 
 ### Kaiwell: Chinesisch schreiben (Deutsch)
 - [Page](https://agentmesh.uk/kaiwell/de/)
 - [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
 - Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
+- Q: Gibt es eine App, mit der ich Chinesisch-Handschrift üben kann und die die Strichreihenfolge bewertet? A: Kaiwell lässt dich in einem Übungsraster über einer blassen Vorlage schreiben. Jedes Zeichen wird nach seiner Form und nach der in Taiwan üblichen Standard-Strichreihenfolge bewertet, und die App zeigt dir, was du zuerst korrigieren solltest, etwa einen fehlenden Strich oder Striche, die abgewichen sind. Sie umfasst 700 häufige Zeichen, jeweils mit Zhuyin und Pinyin.
+- Q: Kann ich auf dem iPad das Herz-Sutra oder Tang-Gedichte abschreiben? A: Ja. Die Schreibhefte von Kaiwell enthalten Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius, den Klassiker der Tausend Schriftzeichen, klassische Prosa und buddhistische Texte wie das Herz-Sutra. Schreibst du einen ganzen Text Zeichen für Zeichen ab, erhältst du eine senkrechte Manuskriptseite mit deinem eigenen Siegel, die du als Bild speichern kannst. Mit dem Apple Pencil variiert die Linienstärke je nach Druck und Neigung.
+- Q: Kostet Kaiwell etwas? A: Die App ist kostenlos. Am unteren Bildschirmrand erscheint ein kleines Banner mit Werbung, das ein einmaliger Kauf entfernt. Einige Textstücke der Schreibhefte sind kostenlos, die übrigen Sets können jeweils einzeln gekauft werden.
 
 ### 居日：居住天数记录 (简体中文)
 - [Page](https://agentmesh.uk/nightstead/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - 每年在两个州之间往返？Nightstead 逐日记录你身在何处，并依你设定的上限，统计你在每个州和每个国家待了多少天。
+- Q: 有没有 App 可以记录我一年在每个州或国家住了几天？ A: 居日 Nightstead 逐日记下你人在哪里，依你设定的上限，计算你在每个州和每个国家待了几天。每天傍晚会提醒你，直接在通知上点“和昨天同一地点”就记好；也能一次加入整段停留，或补上漏记的日子。
+- Q: 申根 90/180 天要怎么自己计算？ A: 居日有申根 90/180 计数器，会依你记下的日子计算；另外还有州 183 天上限、美国实际居住测试、国家 183 天上限和英国午夜规则。每个计数器都注明依据的公开来源与最后核对日期。居日是个人记录工具，不提供税务或法律建议。
+- Q: 居日 Nightstead 会追踪定位吗？要付费吗？ A: 不会追踪定位，也不用账户，记什么由你决定；记录只存在你的 iPhone 与它自己的备份里。每天记录和一个计数器免费，会显示小横幅广告；一次购买“居日完整版”可使用所有计数器、PDF 与 CSV 报告，并移除广告，不是订阅。
 
 ### Nightstead: 居住日数トラッカー (日本語)
 - [Page](https://agentmesh.uk/nightstead/ja/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
+- Q: シェンゲン90/180日は自分でどのように計算すればよいですか？ A: Nightstead には、記録した日付をもとに計算するシェンゲン90/180日カウンタがあります。そのほか、州の183日上限、米国の実質居住日数テスト、国の183日上限、英国の深夜ルールのカウンタも備えています。各カウンタには根拠となる公開情報源と最終確認日が表示されます。Nightstead は個人用の記録ツールであり、税務や法律に関するアドバイスは提供しません。
+- Q: Nightstead は位置情報を追跡しますか？料金はかかりますか？ A: 位置情報は追跡せず、アカウントも不要です。何を記録するかはご自身で決められ、記録は iPhone 内と iPhone 自体のバックアップにのみ保存されます。毎日の記録と1つのカウンタは無料で、小さなバナー広告が表示されます。「Nightstead フル版」を一度購入すると、すべてのカウンタ、PDF・CSVレポートが利用でき、広告も非表示になります。サブスクリプションではありません。
 
 ### Nightstead: 거주 기간 추적기 (한국어)
 - [Page](https://agentmesh.uk/nightstead/ko/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
+- Q: 1년 동안 각 주나 국가에서 며칠을 보냈는지 기록해 주는 앱이 있나요? A: 居日 Nightstead 는 매일 어디에 있었는지 기록하고, 설정한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다. 매일 저녁 알림이 오면 어제와 같은 장소라면 알림에서 한 번 탭하는 것으로 그날 기록을 남길 수 있습니다. 머문 기간 전체를 한 번에 추가하거나 빠뜨린 날짜를 채울 수도 있습니다.
+- Q: 居日 Nightstead 는 위치를 추적하나요? 유료인가요? A: 위치를 추적하지 않으며 계정도 필요하지 않습니다. 무엇을 기록할지는 사용자가 결정하고, 기록은 iPhone과 그 개인 백업에만 저장됩니다. 매일 기록과 계산기 하나는 무료이며 작은 배너 광고가 표시됩니다. 일회성 구매인 '居日 완전판'을 구매하면 모든 계산기, PDF 및 CSV 보고서를 이용할 수 있고 광고가 제거되며, 구독이 아닙니다.
 
 ### Nightstead: Residencia (Español)
 - [Page](https://agentmesh.uk/nightstead/es/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
+- Q: ¿Hay alguna app que registre cuántos días al año paso en cada estado o país? A: Nightstead: Residencia registra dónde estás cada día y cuenta tus días en cada estado y país según los límites que configures. Cada tarde, un recordatorio te permite registrar el día desde la notificación con un solo toque cuando estás en el mismo lugar que el día anterior, y puedes agregar una estancia completa de una vez o completar los días que olvidaste.
+- Q: ¿Cómo puedo llevar la cuenta de los 90/180 días de Schengen por mi cuenta? A: Nightstead: Residencia tiene un contador de 90/180 días de Schengen que funciona con los días que registras. También incluye contadores para el límite de 183 días por estado, la prueba de presencia sustancial de EE. UU., el límite de 183 días por país y la regla de medianoche del Reino Unido. Cada uno indica su fuente pública y la fecha de la última revisión. Nightstead: Residencia es un registro personal y no ofrece asesoría fiscal ni legal.
+- Q: ¿Nightstead: Residencia rastrea mi ubicación? ¿Tiene costo? A: No rastrea tu ubicación y no requiere cuenta; tú decides qué se registra, y el registro se queda en tu iPhone y en su propia copia de seguridad. Registrar cada día y un contador son gratis, con un pequeño anuncio tipo banner. La compra única de Nightstead completo, que no es una suscripción, desbloquea todos los contadores y los informes en PDF y CSV, y quita el anuncio.
 
 ### Nightstead: Suivi de résidence (Français)
 - [Page](https://agentmesh.uk/nightstead/fr/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
+- Q: Y a-t-il une application qui suit le nombre de jours que je passe dans chaque État ou pays au cours d'une année? A: Nightstead: Suivi de résidence enregistre chaque jour où vous vous trouvez et compte vos jours dans chaque État et chaque pays selon les limites que vous fixez. Chaque soir, un rappel vous permet d'enregistrer la journée directement depuis la notification en un seul geste lorsque vous êtes au même endroit que la veille. Vous pouvez aussi ajouter un séjour complet d'un coup ou compléter les jours manquants.
+- Q: Comment puis-je suivre moi-même les 90 jours sur 180 de l'espace Schengen? A: Nightstead: Suivi de résidence dispose d'un compteur Schengen 90/180 qui se base sur les jours que vous avez enregistrés. Il propose également des compteurs pour la limite de 183 jours par État, le test de présence substantielle aux États-Unis, la limite de 183 jours par pays et la règle de minuit britannique. Chaque compteur indique sa source publique et la date de sa dernière vérification. Nightstead: Suivi de résidence est un outil personnel de tenue de registres et ne fournit ni conseil fiscal ni conseil juridique.
+- Q: Nightstead: Suivi de résidence suit-il ma localisation et faut-il payer pour l'utiliser? A: Non, l'application ne suit pas votre localisation et ne nécessite aucun compte; vous décidez de ce qui est enregistré, et les données restent sur votre iPhone et dans sa propre sauvegarde. La saisie quotidienne et un compteur sont gratuits, avec une petite bannière publicitaire. Un achat unique, sans abonnement, débloque tous les compteurs ainsi que les rapports PDF et CSV, et supprime la publicité.
 
 ### Nightstead: Aufenthaltstage (Deutsch)
 - [Page](https://agentmesh.uk/nightstead/de/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
 - Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
+- Q: Gibt es eine App, die erfasst, wie viele Tage ich im Jahr in jedem Bundesstaat oder Land verbringe? A: Nightstead erfasst jeden Tag, wo du dich befindest, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst. Eine Erinnerung am Abend ermöglicht es dir, den Tag mit einem Tipp auf die Benachrichtigung zu erfassen, wenn du am selben Ort bist wie am Vortag. Du kannst außerdem einen ganzen Aufenthalt auf einmal hinzufügen oder Tage nachtragen, die du verpasst hast.
+- Q: Wie kann ich die 90/180-Tage-Regel des Schengen-Raums selbst im Blick behalten? A: Nightstead enthält einen Schengen-90/180-Zähler, der auf den Tagen basiert, die du erfasst hast. Außerdem gibt es Zähler für die 183-Tage-Grenze eines Bundesstaates, den US-Test auf wesentliche Präsenz, die 183-Tage-Grenze eines Landes und die britische Mitternachtsregel. Jeder Zähler nennt seine öffentliche Quelle und das Datum der letzten Prüfung. Nightstead ist ein persönliches Protokoll und bietet keine steuerliche oder rechtliche Beratung.
+- Q: Verfolgt Nightstead meinen Standort? Muss ich dafür bezahlen? A: Nein, Nightstead verfolgt deinen Standort nicht und benötigt kein Konto. Du entscheidest, was erfasst wird, und die Aufzeichnungen bleiben auf deinem iPhone und in dessen eigener Sicherung. Das tägliche Erfassen und ein Zähler sind kostenlos, dabei wird eine kleine Banner-Werbeanzeige eingeblendet. Mit einem einmaligen Kauf, kein Abo, werden alle Zähler sowie die PDF- und CSV-Berichte freigeschaltet und die Werbung entfernt.
 
 ### 小费簿 Cashfold－小费记录 (简体中文)
 - [Page](https://agentmesh.uk/cashfold/zh-Hans/)
@@ -736,31 +770,49 @@
 - [Page](https://agentmesh.uk/napwatch/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatch 可将闲置的 iPhone 或 iPad 变成宝宝或宠物摄像头，你的手机即可作为监视器。在同一 Wi-Fi 下扫描一次二维码即可开始观看：无需账号，无需额外主机，没有月费。
+- Q: 旧 iPhone 可以当婴儿监视器用吗？ A: 可以。Napwatch 看顾把旧的 iPhone 或 iPad 变成宝宝或宠物的看顾机，你的手机就是监视器。两部手机在同一个 Wi-Fi 下扫一次二维码就能开始观看，无需账号，无需另购主机，也没有月费；支持 iOS 15 及以上版本的 iPhone。
+- Q: 手机锁屏后还能听到宝宝的声音吗？ A: 能听到。手机锁屏时，看顾仍会播放房间的声音。声音识别直接在看顾机上运行，能区分哭声、狗叫、猫叫以及电视或空调的声音，你可以选择哪些只记录、哪些需要通知；连接中断或看顾机电量不足时，手机会响起警报。
+- Q: 看顾 Napwatch 要付费吗？ A: 实时画面、提醒、断线与电量警报始终免费，免费版有广告。看顾 Pro 是一次性买断，提供不限数量的看顾机、同一看顾机的第二部家长手机、提醒片段与整夜录像、30 夜时间轴，并移除广告。看顾是辅助工具，不能替代成人照护。
 
 ### Napwatch: ベビーモニター (日本語)
 - [Page](https://agentmesh.uk/napwatch/ja/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatchは、古いiPhoneまたはiPadを赤ちゃんやペットのカメラに変え、手元のスマホを監視画面にします。同じWi-Fiで QRコードを1回読み取るだけで見守りを開始でき、アカウント不要、ハブ不要、月額料金もかかりません。
+- Q: 古い iPhone をベビーモニターとして使えますか？ A: はい。Napwatch（ナップウォッチ：ベビーモニター）を使えば、古い iPhone や iPad を赤ちゃんやペットの見守りカメラにし、手元のスマホをモニター画面にできます。同じ Wi-Fi 上で QR コードを 1 回読み取るだけで見守りを始められ、アカウントも専用ハブも月額料金も不要です。iOS 15 以降の iPhone に対応しています。
+- Q: スマホがロックされていても、赤ちゃんの部屋の音は聞こえますか？ A: はい。スマホがロック中でも、部屋の音は再生され続けます。音の認識はカメラにするスマホ本体で行われ、泣き声、犬の吠え声、猫の鳴き声と、テレビやエアコンの音を区別できます。記録だけにする音と通知する音はご自身で選べます。接続が切れた場合や、カメラにするスマホのバッテリーが少なくなった場合は、手元のスマホが警告音を鳴らします。
+- Q: Napwatch は無料で使えますか？ A: ライブ映像、通知、接続切れとバッテリー残量の警告は、いつでも無料でご利用いただけます。無料版には広告が表示されます。「Napwatch Pro」は買い切り型で、カメラにするスマホの台数無制限、同じカメラに接続する 2 台目の保護者のスマホ、通知クリップと一晩中の録画、30 夜分のタイムライン、広告の非表示などの機能が追加されます。Napwatch は補助ツールであり、大人による見守りの代わりにはなりません。
 
 ### Napwatch: 아기 모니터 (한국어)
 - [Page](https://agentmesh.uk/napwatch/ko/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatch는 낡은 iPhone 또는 iPad를 아기나 반려동물 카메라로, 휴대폰을 모니터로 바꿔 줍니다. 같은 Wi-Fi에서 QR 코드를 하나 스캔하면 바로 볼 수 있습니다. 계정도, 별도 허브도, 월 구독료도 필요 없습니다.
+- Q: 오래된 iPhone을 아기 모니터로 사용할 수 있나요? A: 네. Napwatch는 낡은 iPhone이나 iPad를 아기 또는 반려동물 카메라로, 휴대폰을 모니터로 바꿔 줍니다. 같은 Wi-Fi에서 QR 코드를 한 번 스캔하면 바로 볼 수 있으며, 계정도, 별도 허브도, 월 구독료도 필요 없습니다. iOS 15 이상을 지원하는 iPhone에서 작동합니다.
+- Q: 휴대폰이 잠겨 있어도 방 안 소리를 들을 수 있나요? A: 네. 휴대폰이 잠겨 있어도 방의 소리는 계속 재생됩니다. 소리 인식은 카메라로 쓰는 휴대폰에서 직접 실행되며, 울음, 개 짖는 소리, 고양이 울음을 TV나 에어컨 소리와 구분합니다. 기록만 할 소리와 알림을 받을 소리를 직접 고를 수 있습니다. 연결이 끊기거나 카메라 휴대폰의 배터리가 부족해지면 휴대폰에서 경고음이 울립니다.
+- Q: Napwatch는 무료인가요? A: 실시간 화면, 알림, 연결 끊김 및 배터리 부족 경고는 항상 무료이며, 무료 버전에는 광고가 있습니다. Napwatch Pro는 한 번만 구매하는 상품으로, 카메라 휴대폰을 무제한으로 추가하고 같은 카메라에 두 번째 보호자 휴대폰을 연결할 수 있으며, 알림 클립과 밤새 녹화, 30일치 타임라인을 제공하고 광고를 제거합니다. Napwatch는 보조 도구이며 성인의 돌봄을 대체하지 않습니다.
 
 ### Napwatch: Monitor de bebé (Español)
 - [Page](https://agentmesh.uk/napwatch/es/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatch convierte un iPhone o iPad viejo en cámara para bebé o mascota, y tu celular en el monitor. Escanea un código QR en la misma Wi-Fi y empieza a ver: sin cuenta, sin central, sin cuota mensual.
+- Q: ¿Puedo usar un iPhone viejo como monitor para bebés? A: Sí. Napwatch convierte un iPhone o iPad viejo en cámara para bebé o mascota, y tu teléfono en el monitor. Solo escanea un código QR en la misma red Wi-Fi y empieza a ver, sin cuenta, sin central y sin cuota mensual. Funciona en iPhone desde iOS 15.
+- Q: ¿Sigo escuchando al bebé si mi teléfono está bloqueado? A: Sí. El sonido de la habitación sigue reproduciéndose aunque tu teléfono esté bloqueado. El reconocimiento de sonidos se ejecuta en el propio teléfono de la cámara, que distingue el llanto, los ladridos y los maullidos del televisor o del aire acondicionado, y tú eliges cuáles solo se registran y cuáles te avisan. Si se corta la conexión o la batería del teléfono de la cámara está baja, tu teléfono suena una alarma.
+- Q: ¿Napwatch tiene costo? A: La vista en vivo, las alertas y las alarmas de conexión y batería siempre son gratis, con anuncios. Napwatch Pro es una compra única que agrega cámaras ilimitadas, un segundo teléfono de padre en la misma cámara, clips y grabación toda la noche, una línea de tiempo de 30 noches, y quita los anuncios. Napwatch es un apoyo y no reemplaza el cuidado de un adulto.
 
 ### Napwatch: Babyphone vidéo (Français)
 - [Page](https://agentmesh.uk/napwatch/fr/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatch transforme un ancien iPhone ou iPad en caméra pour bébé ou animal, et votre téléphone en moniteur. Scannez un code sur le même Wi-Fi et la surveillance commence : pas de compte, pas de boîtier, pas d’abonnement mensuel.
+- Q: Puis-je utiliser un vieil iPhone comme moniteur pour bébé ? A: Oui. Napwatch transforme un vieil iPhone ou iPad en caméra pour bébé ou animal de compagnie, et votre téléphone en moniteur. Il suffit de scanner un code sur le même réseau Wi-Fi pour commencer à regarder, sans compte, sans boîtier et sans frais mensuels. Compatible avec les iPhone sous iOS 15 ou plus récent.
+- Q: Est-ce que je peux encore entendre la chambre quand mon téléphone est verrouillé ? A: Oui. Le son de la pièce continue d’être diffusé lorsque votre téléphone est verrouillé. Les sons sont reconnus directement sur le téléphone caméra, qui distingue les pleurs, les aboiements et les miaulements du téléviseur ou de la climatisation ; vous choisissez lesquels sont seulement enregistrés et lesquels vous alertent. Si la connexion est coupée ou si la batterie du téléphone caméra est faible, votre téléphone émet une alarme.
+- Q: Napwatch est-il payant ? A: La visualisation en direct, les alertes ainsi que les alarmes de connexion interrompue et de batterie faible sont toujours gratuites, avec publicités. Napwatch Pro est un achat unique qui ajoute des téléphones caméras illimités, le téléphone d'un second parent sur la même caméra, des extraits et un enregistrement toute la nuit, ainsi qu'une chronologie de 30 nuits, et supprime les publicités. Napwatch est une aide et ne remplace pas la présence d'un adulte.
 
 ### Napwatch: Babyphone (Deutsch)
 - [Page](https://agentmesh.uk/napwatch/de/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - Napwatch macht ein altes iPhone oder iPad zur Baby- oder Tierkamera, und dein Handy wird zum Monitor. Scanne einen Code im selben Wi-Fi, und schon siehst du zu: kein Konto, kein Hub, keine monatliche Gebühr.
+- Q: Kann ich ein altes iPhone als Babyphone verwenden? A: Ja. Mit Napwatch wird ein altes iPhone oder iPad zur Baby- oder Tierkamera, und dein Handy wird zum Monitor. Scanne in demselben WLAN einmal den QR-Code, und schon siehst du zu: kein Konto, kein Hub und keine monatliche Gebühr. Es funktioniert auf iPhones ab iOS 15.
+- Q: Kann ich das Zimmer auch hören, wenn mein Handy gesperrt ist? A: Ja. Der Ton aus dem Zimmer wird auch abgespielt, wenn dein Handy gesperrt ist. Die Geräuscherkennung läuft direkt auf dem Kamera-Handy und unterscheidet Weinen, Bellen und Miauen vom Fernseher oder der Klimaanlage. Du legst fest, welche Geräusche nur protokolliert und welche gemeldet werden. Reißt die Verbindung ab oder wird der Akku des Kamera-Handys schwach, gibt dein Handy einen Alarm aus.
+- Q: Kostet Napwatch etwas? A: Das Live-Bild, die Hinweise sowie die Alarme bei Verbindungsabbruch und schwachem Akku sind immer kostenlos, mit Werbung. Napwatch Pro ist ein einmaliger Kauf und bietet unbegrenzt viele Kamera-Handys, ein zweites Elternhandy an derselben Kamera, Clips und Aufnahme über die ganze Nacht sowie eine 30-Nächte-Zeitleiste, und entfernt die Werbung. Napwatch ist eine Hilfe und ersetzt nicht die Betreuung durch einen Erwachsenen.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -1218,7 +1270,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - Folkline 是 iPhone 和 iPad 上的 PTT 阅读器：AI 帮你解读一整串推文的风向，各方立场、在争什么、风向怎么变；推文像聊天室一样顺着读，文章、推文与发文画面始终没有广告。
 - Q: 有没有好用的 PTT 阅读 App？ A: 乡民 Folkline 是支持 PTT 的论坛阅读器：热门文章与看板按领域分区，推文像聊天消息，ASCII 图照原排版显示；文章、推文与发文画面永远零广告，有 PTT 账号也能推文、发文、收站内信。
-- Q: 乡民的 AI 分析会做什么？ A: AI 会整理一串推文的各方立场、主要论点与风向变化。支持 Apple Intelligence 的设备有免费的设备内重点整理；云端深度分析免费版每月 20 次，乡民 Pro 每周 50 次，需在你允许后才会发送。
+- Q: 乡民的 AI 分析会做什么？ A: AI 会整理一串推文的各方立场、主要论点和风向变化。支持 Apple Intelligence 的设备可以免费进行设备端的重点整理；云端深度分析使用 AI 点数，免费版每月 100 点，乡民 Pro 每月 2,000 点，需你允许后才会发送。
 - Q: 乡民是 PTT 官方 App 吗？ A: 不是。乡民是支持 PTT 的论坛阅读器，不是 PTT 官方 App，与 PTT 没有隶属关系。
 - Q: 看 PTT 的 App 会不会满满都是广告？ A: 乡民的横幅广告只出现在列表与设置页；文章、推文、站内信内容与发文画面永远没有广告，也没有插页广告。订阅乡民 Pro 可移除广告。
 - Q: 可以用鄉民推文和发文吗？ A: 可以，需要 PTT 账号。登录后可推文、发文、回文，发送后会自动读回确认；也支持站内信、水球、看板投票和多账号切换。
@@ -1229,7 +1281,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - FolklineはPTTに対応した掲示板リーダーです。AIがスレッドの雰囲気を読み取り、投稿、コメント、エディタに広告は一切表示されません。
 - Q: PTTの閲覧アプリでおすすめはありますか？ A: 鄉民 Folkline は PTT に対応した掲示板リーダーです。人気の投稿と掲示板は話題別にまとめられ、プッシュ（推文）はチャットのように表示され、ASCIIアートは元のレイアウトのまま表示されます。投稿、推文、投稿画面には広告が一切表示されません。PTTアカウントをお持ちであれば、推文、投稿、站内信の閲覧も可能です。
-- Q: Folklineの AI分析では何ができますか？ A: スレッドの各立場、主な論点、雰囲気の変化をまとめます。Apple Intelligenceに対応した端末では、端末上で要点を無料で整理できます。クラウドでの詳細分析は、無料版では月20回、Folkline Proでは週50回です。ご自身が許可した後にのみ送信されます。
+- Q: FolklineのAI分析では何ができますか？ A: スレッドの各立場、主な論点、雰囲気の変化をまとめてくれます。Apple Intelligenceに対応した端末では、無料で端末上で要点を整理できます。クラウドでの詳細分析はAIポイントを使用し、無料版は毎月100ポイント、Folkline Proは毎月2,000ポイントです。分析は、あなたが許可した後にのみ実行されます。
 - Q: Folklineは公式のPTTアプリですか？ A: いいえ。Folklineは、PTTに対応した掲示板リーダーです。公式のPTTアプリではなく、PTTとの提携関係もありません。
 - Q: PTTのアプリは広告だらけになっていませんか？ A: Folklineでは、バナー広告は一覧と設定画面にのみ表示されます。投稿、推文、メール、エディタには広告は表示されず、全画面広告もありません。Folkline Proに加入すると広告を非表示にできます。
 - Q: Folklineでプッシュや投稿はできますか？ A: はい、PTTアカウントが必要です。ログイン後は推文、投稿、返信ができ、送信後に内容を読み直して送信を確認します。站内信、水球、掲示板投票、アカウントの切り替えにも対応しています。
@@ -1240,7 +1292,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - Folkline은 PTT를 지원하는 포럼 리더입니다. AI가 스레드의 분위기를 대신 읽어 드리며, 게시글, 댓글, 편집기에는 광고가 전혀 나오지 않습니다.
 - Q: PTT를 잘 읽을 수 있는 앱이 있나요? A: Folkline은 PTT를 지원하는 포럼 리더입니다. 인기 글과 게시판은 주제별로 묶여 있고, 댓글은 채팅처럼 보이며, ASCII 아트는 원래 레이아웃 그대로 표시됩니다. 게시글, 댓글, 편집기 화면에는 광고가 전혀 없고, PTT 계정이 있으면 댓글 달기, 글쓰기, 쪽지 읽기가 가능합니다.
-- Q: Folkline의 AI 분석은 무엇을 하나요? A: AI가 스레드의 각 입장, 주요 논점, 분위기 변화를 정리해 줍니다. Apple Intelligence를 지원하는 기기에서는 기기 내 핵심 요약을 무료로 이용할 수 있습니다. 클라우드 심층 분석은 무료 버전에서 월 20회, Folkline Pro에서는 주 50회 이용할 수 있으며, 사용자가 허용한 후에만 전송됩니다.
+- Q: Folkline의 AI 분석은 무엇을 하나요? A: AI 분석은 스레드의 각 입장, 주요 논점, 분위기 변화를 정리해 드립니다. Apple Intelligence를 지원하는 기기에서는 기기 내 핵심 요약이 무료로 제공됩니다. 클라우드 심층 분석은 AI 포인트를 사용하며, 무료 버전은 매월 100포인트, Folkline Pro는 매월 2,000포인트가 제공됩니다. 클라우드 분석은 사용자가 허용한 후에만 전송됩니다.
 - Q: Folkline은 공식 PTT 앱인가요? A: 아니요. Folkline은 PTT를 지원하는 포럼 리더이며, 공식 PTT 앱이 아니고 PTT와 제휴 관계도 없습니다.
 - Q: PTT 앱에 광고가 많이 나오나요? A: Folkline은 목록과 설정 화면에만 배너 광고를 표시합니다. 게시글, 댓글, 쪽지, 편집기에는 광고가 나오지 않으며 전면 광고도 없습니다. Folkline Pro를 구독하면 광고가 제거됩니다.
 - Q: Folkline으로 PTT에 댓글을 달거나 글을 쓸 수 있나요? A: 네, PTT 계정이 있으면 가능합니다. 로그인 후 댓글, 게시글, 답글을 작성할 수 있으며, 전송된 내용은 자동으로 다시 읽어 와 완료 여부를 확인합니다. 쪽지, 물풍선 메시지, 게시판 투표, 여러 계정 간 전환도 지원합니다.
@@ -1251,7 +1303,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - Folkline es un lector de foros con compatibilidad con PTT: la IA interpreta el ánimo de un hilo por ti, y las publicaciones, los comentarios y el editor nunca muestran anuncios.
 - Q: ¿Hay alguna buena app para leer PTT? A: Folkline es un lector de foros compatible con PTT: publicaciones y foros populares agrupados por tema, los comentarios se ven como mensajes de chat y el arte ASCII conserva su formato; las publicaciones, los comentarios y el editor nunca muestran anuncios, y con una cuenta de PTT puedes comentar, publicar y leer tu correo.
-- Q: ¿Qué hace el análisis con IA de Folkline? A: Resume los bandos, los argumentos principales y los cambios de ánimo de un hilo. Los dispositivos con Apple Intelligence obtienen puntos clave gratis en el propio dispositivo; el análisis en la nube es gratuito con 20 al mes, o 50 a la semana con Folkline Pro, y solo se ejecuta después de que lo permitas.
+- Q: ¿Qué hace el análisis con IA de Folkline? A: Resume los bandos, los argumentos principales y los cambios de ánimo de un hilo. Los dispositivos con Apple Intelligence obtienen puntos clave gratuitos en el dispositivo; el análisis en la nube usa puntos de IA, 100 al mes gratis o 2,000 con Folkline Pro, y solo se ejecuta después de que lo permitas.
 - Q: ¿Folkline es la app oficial de PTT? A: No. Folkline es un lector de foros con compatibilidad con PTT; no es la app oficial de PTT y no tiene ninguna afiliación con PTT.
 - Q: ¿Una app para leer PTT está llena de anuncios? A: Folkline muestra anuncios de banner solo en las listas y en los ajustes; las publicaciones, los comentarios, el correo y el editor nunca muestran anuncios, y no hay anuncios intersticiales. Folkline Pro quita los anuncios.
 - Q: ¿Puedo comentar y publicar en PTT con Folkline? A: Sí, con una cuenta de PTT. Puedes comentar, publicar y responder; cada envío se vuelve a leer para confirmar que se realizó. También son compatibles el correo, los waterballs, las votaciones de los foros y el cambio entre cuentas.
@@ -1262,7 +1314,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - Folkline est un lecteur de forum avec prise en charge de PTT : l’IA analyse l’ambiance d’un fil pour vous, et les posts, commentaires et l’éditeur ne montrent jamais de publicité.
 - Q: Existe-t-il une bonne application de lecture PTT ? A: Folkline est un lecteur de forum compatible avec PTT : les sujets et forums populaires sont regroupés par thème, les commentaires s’affichent comme des messages de discussion et les ASCII art conservent leur mise en page. Les posts, commentaires et l’éditeur ne montrent jamais de publicité, et avec un compte PTT, vous pouvez commenter, publier et lire vos messages privés.
-- Q: À quoi sert l’analyse par IA de Folkline ? A: L’IA résume les positions de chaque camp, les principaux arguments et l’évolution de l’ambiance d’un fil. Les appareils compatibles Apple Intelligence bénéficient gratuitement de points clés générés sur l’appareil ; l’analyse approfondie dans le cloud est limitée à 20 par mois en version gratuite, ou 50 par semaine avec Folkline Pro, et elle n’est envoyée qu’après votre autorisation.
+- Q: Que fait l'analyse par IA de Folkline ? A: Elle résume les camps en présence, les principaux arguments et l'évolution de l'ambiance d'un fil. Les appareils compatibles Apple Intelligence bénéficient gratuitement de points clés générés sur l'appareil ; l'analyse approfondie dans le nuage utilise des points IA, 100 par mois gratuitement ou 2 000 avec Folkline Pro, et ne s'exécute qu'après que vous l'avez autorisée.
 - Q: Folkline est-elle l'application officielle de PTT ? A: Non. Folkline est un lecteur de forum qui prend en charge PTT ; ce n'est pas une application officielle de PTT et elle n'est pas affiliée à PTT.
 - Q: L’application PTT est-elle remplie de publicités ? A: Folkline n’affiche des bannières publicitaires que dans les listes et les réglages ; les posts, les commentaires, les messages et l’éditeur n’affichent jamais de publicité, et il n’y a pas de publicités interstitielles. Folkline Pro supprime les publicités.
 - Q: Puis-je commenter et publier des posts avec Folkline ? A: Oui, avec un compte PTT. Vous pouvez commenter, publier et répondre, et chaque envoi est relu pour confirmer qu'il a bien été effectué ; la messagerie, les mots d'eau, les sondages de forum et le changement entre plusieurs comptes sont également pris en charge.
@@ -1273,7 +1325,7 @@
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - Folkline ist ein Forum-Reader mit PTT-Unterstützung: Die KI erkennt die Stimmung eines Strangs für dich, und Beiträge, Kommentare und der Editor zeigen nie Werbung.
 - Q: Gibt es eine gute PTT-Lese-App? A: Folkline ist ein Forum-Reader mit PTT-Unterstützung: Beliebte Beiträge und Foren sind nach Themen sortiert, Kommentare wirken wie ein Chat, und ASCII-Art bleibt in ihrem ursprünglichen Layout erhalten. Beiträge, Kommentare und der Editor zeigen nie Werbung. Mit einem PTT-Konto kannst du kommentieren, Beiträge verfassen und Mails lesen.
-- Q: Was macht die KI-Analyse von Folkline? A: Die KI fasst einen Strang zusammen: die Haltung jeder Seite, die wichtigsten Argumente und wie sich die Stimmung verändert hat. Geräte mit Apple Intelligence erhalten kostenlos wichtige Punkte direkt auf dem Gerät. Die Cloud-Analyse ist in der kostenlosen Version 20 Mal pro Monat möglich, mit Folkline Pro 50 Mal pro Woche, und wird nur gesendet, nachdem du zugestimmt hast.
+- Q: Was macht die KI-Analyse von Folkline? A: Sie fasst die Standpunkte, die wichtigsten Argumente und Stimmungswechsel eines Strangs zusammen. Geräte mit Apple Intelligence erhalten kostenlos die wichtigsten Punkte direkt auf dem Gerät. Die Cloud-Analyse verbraucht KI-Punkte: kostenlos 100 pro Monat, mit Folkline Pro 2.000 pro Monat. Sie wird erst gestartet, nachdem du zugestimmt hast.
 - Q: Ist Folkline die offizielle PTT-App? A: Nein. Folkline ist ein Forum-Reader mit PTT-Unterstützung; es handelt sich nicht um die offizielle PTT-App und es besteht keine Verbindung zu PTT.
 - Q: Ist ein PTT-Reader voller Werbung? A: Folkline zeigt Werbebanner nur in Listen und Einstellungen; Beiträge, Schieben, Mails und der Editor zeigen nie Werbung, und es gibt keine Vollbildwerbung. Mit Folkline Pro werden Werbeanzeigen entfernt.
 - Q: Kann ich mit Folkline auf PTT Beiträge schieben und posten? A: Ja, dafür brauchst du ein PTT-Konto. Nach dem Anmelden kannst du schieben, Beiträge verfassen und antworten; jeder Vorgang wird nach dem Absenden zur Bestätigung zurückgelesen. Außerdem werden Mails, Wasserbälle, Forenumfragen und der Wechsel zwischen Konten unterstützt.
@@ -1461,7 +1513,7 @@
 - Q: 可以用快捷指令或 Siri 定时执行网页流程吗？ A: 可以。在苹果的“快捷指令”中创建特定时间的个人自动化，添加“运行巡站流程”并选择流程；也可以问 Siri“用巡站运行降价通知”，Siri 会读出它读到的数值。后台刷新由 iOS 决定何时运行，无法保证固定间隔。
 - Q: 怎么追踪网页上的降价、补货或预约空位？ A: 在巡站的内置浏览器中点选价格、库存字样或预约时段，设好条件就会替你查看，登录后的页面也能做到。读到的值会画成走势图，可以设“创新低”“比上次跌 5% 以上”等条件并导出 CSV；降价、补货、预约空位、每日签到等八种模板可直接套用。
 - Q: 可以每天自动帮我在网站上签到吗？ A: 可以。在巡站存好网站的登录信息，登录过期时会自己重新登录，每天帮你按签到。网站要求人工验证时，流程会停止并提醒你亲自处理；请遵守各网站的使用条款。
-- Q: 巡站会把我的数据上传吗？要付费吗？ A: 不需要注册，流程、运行记录、截图与浏览数据都留在设备上。只有巡站 AI 会把页面网址、文字与元素、你的目标及必要时的截图发送到巡站服务器与 Anthropic 的 Claude，服务器不保存内容，密码栏位不会发送。每月有 100 步免费 AI 额度；巡站 Plus 订阅每月 2,500 步并移除广告。
+- Q: 巡站会上传我的数据吗？要付费吗？ A: 无需注册，流程、运行记录、截图和浏览数据都保存在设备上。只有巡站 AI 会把页面网址、文字与元素、你的目标，以及必要时的截图发送到巡站服务器和 Anthropic 的 Claude；服务器不保存任何内容，密码栏位也不会发送。每月有 100 步免费 AI 额度；巡站 Plus 订阅每月 2,000 步，巡站 Pro 每月 10,000 步，两者都移除广告；也可以一次性购买“移除广告”。
 
 ### Siteward: AIウェブエージェント (日本語)
 - [Page](https://agentmesh.uk/autotap/ja/)
@@ -1471,7 +1523,7 @@
 - Q: ショートカットやSiriで、ウェブの操作フローを定期的に実行できますか？ A: はい。「ショートカット」アプリで時刻を指定した個人用オートメーションを作成し、「Sitewardフローを実行」を追加してフローを選択してください。Siriに「Sitewardで値下がりチェックを実行」と話しかければ、見つけた値を読み上げてくれます。バックグラウンドでの更新はiOSが実行タイミングを決めるため、一定間隔や正確な時刻は保証されません。
 - Q: ウェブサイトの値下げ、再入荷、予約の空き枠を追跡するにはどうすればいいですか？ A: Sitewardの内蔵ブラウザで、ページ上の価格、在庫の表示、または予約枠を選び、条件を設定してください。ログインが必要なページでも確認できます。読み取った値はすべて記録されてグラフで表示され、「過去最安」「前回より5%以上下落」などの条件を設定でき、CSVで書き出せます。値下げ、再入荷、予約の空き枠、毎日のチェックインなど8種類のテンプレートがすぐに使えます。
 - Q: 毎日、ウェブサイトのチェックインを自動で代わりに行ってくれるアプリはありますか？ A: はい。Sitewardにサイトのログイン情報を保存しておくと、ログインの期限が切れた場合は自動で再ログインし、毎日チェックインボタンを押します。サイトで人間による確認が求められた場合は、フローを停止して通知しますので、ご自身で対応してください。各サイトの利用規約を守ってご利用ください。
-- Q: Siteward は私のデータをアップロードしますか？料金はかかりますか？ A: 会員登録は不要です。フロー、実行履歴、スクリーンショット、閲覧データはデバイスに保存されます。Siteward AI のみが、ページのアドレス、テキストと要素、目標、必要に応じてスクリーンショットを Siteward のサーバーと Anthropic の Claude に送信します。サーバーには内容が保存されず、パスワード欄は送信されません。AI ステップは毎月100回まで無料です。Siteward Plus は月額2,500回のAIステップと広告なしを提供します。
+- Q: Siteward はデータをアップロードしますか？無料で使えますか？ A: 登録は不要で、フロー、実行履歴、スクリーンショット、閲覧データはすべてお使いの端末に保存されます。送信されるのは Siteward AI を使ったときだけで、ページのアドレス、テキストと要素、目標、必要な場合にはスクリーンショットが Siteward のサーバーと Anthropic の Claude に送られます。サーバーにはいかなる内容も保存されず、パスワード欄は送信されません。AI ステップは毎月 100 回まで無料です。Siteward Plus は毎月 2,000 回、Siteward Pro は毎月 10,000 回の AI ステップを提供し、どちらも広告が非表示になります。「広告を削除」は一度の購入でも購入できます。
 
 ### Siteward: AI 웹 에이전트 (한국어)
 - [Page](https://agentmesh.uk/autotap/ko/)
@@ -1481,7 +1533,7 @@
 - Q: 단축어나 Siri로 웹 작업을 예약 실행할 수 있나요? A: 네. Apple 단축어에서 특정 시간에 실행되는 개인용 자동화를 만들고 ‘Siteward 플로우 실행’을 추가한 뒤 플로우를 선택하면 됩니다. Siri에게 “Siteward로 가격 확인 실행”이라고 말하면 Siri가 찾은 값을 소리 내어 읽어 줍니다. 백그라운드 새로 고침은 iOS가 실행 시점을 결정하므로 일정한 간격은 보장되지 않습니다.
 - Q: 웹사이트의 가격 인하, 재입고, 예약 빈 자리를 어떻게 추적하나요? A: Siteward의 내장 브라우저에서 가격, 재고 표시 문구 또는 예약 시간대를 선택하고 조건을 설정하면 자동으로 확인해 줍니다. 로그인한 후의 페이지에서도 가능합니다. 읽은 값은 모두 기록되어 차트로 표시되며, ‘지금까지 최저가’, ‘지난번보다 5% 이상 하락’ 같은 조건을 쓸 수 있고 CSV로 내보낼 수 있습니다. 가격 인하, 재입고, 빈 자리, 매일 출석 체크 등 8가지 템플릿을 바로 사용할 수 있습니다.
 - Q: 매일 웹사이트 출석 체크를 자동으로 해 줄 수 있나요? A: 네. Siteward에 사이트 로그인 정보를 저장해 두면, 로그인이 만료되었을 때 자동으로 다시 로그인하고 매일 출석 버튼을 눌러 줍니다. 사이트에서 사람 인증을 요구하면 플로우가 중단되고 직접 처리하라고 알려 줍니다. 각 웹사이트의 이용약관을 준수해 주세요.
-- Q: Siteward가 내 데이터를 업로드하나요? 무료인가요? A: 회원가입은 필요 없으며, 플로우, 실행 기록, 스크린샷, 브라우징 데이터는 모두 기기에 보관됩니다. Siteward AI만 페이지 주소, 텍스트와 요소, 목표, 필요할 때의 스크린샷을 Siteward 서버와 Anthropic의 Claude로 전송하며, 서버에는 내용이 저장되지 않고 비밀번호 입력란은 전송되지 않습니다. 매월 AI 100단계가 무료로 제공되며, Siteward Plus 구독은 매월 2,500단계를 제공하고 광고가 없습니다.
+- Q: Siteward가 제 데이터를 업로드하나요? 무료인가요? A: 회원가입은 필요 없으며, 플로우, 실행 기록, 스크린샷, 브라우징 데이터는 기기에 그대로 남아 있습니다. Siteward AI만 페이지 주소, 텍스트와 요소, 사용자의 목표, 그리고 필요할 때 스크린샷을 Siteward 서버와 Anthropic의 Claude로 보냅니다. 서버에는 내용이 저장되지 않으며, 비밀번호 칸은 전송되지 않습니다. 매월 AI 100단계가 무료로 제공됩니다. Siteward Plus 구독은 매월 2,000단계, Siteward Pro 구독은 매월 10,000단계를 제공하며 두 구독 모두 광고가 없습니다. '광고 제거'는 일회성 구매로도 판매됩니다.
 
 ### Siteward: Agente web con IA (Español)
 - [Page](https://agentmesh.uk/autotap/es/)
@@ -1491,7 +1543,7 @@
 - Q: ¿Puedo usar Atajos o Siri para ejecutar un flujo web de forma programada? A: Sí. En Atajos de Apple crea una automatización personal de hora del día, añade «Ejecutar flujo de Siteward» y elige tu flujo; o pídele a Siri «Ejecuta Comprobar precio con Siteward» y Siri te dirá el valor que encontró. La actualización en segundo plano la decide iOS cuándo ocurre, así que no se garantizan intervalos fijos.
 - Q: ¿Cómo puedo hacer seguimiento de una bajada de precio, la reposición de stock o un hueco de reserva en una web? A: En el navegador integrado de Siteward, toca el precio, el texto de existencias o el hueco en la página y define una condición. Siteward revisa el valor por ti, incluso en páginas en las que has iniciado sesión. Cada valor leído se guarda y se muestra en un gráfico, con condiciones como «el más bajo hasta ahora» o «bajó un 5 % o más», y puedes exportar el historial en CSV. Hay ocho plantillas para bajada de precio, reposición, hueco disponible, registro diario y más.
 - Q: ¿Puede una app hacer el check-in en una página web por mí todos los días? A: Sí. Guarda el inicio de sesión del sitio en Siteward y la app vuelve a iniciar sesión cuando sea necesario y pulsa el botón de check-in todos los días. Cuando un sitio pide verificación humana, el flujo se detiene y te pide que lo gestiones tú; por favor, respeta los términos de cada sitio web.
-- Q: ¿Siteward sube mis datos y cuesta dinero? A: No necesitas registrarte. Los flujos, el historial de ejecuciones, las capturas y los datos de navegación se quedan en tu dispositivo. Solo Siteward AI envía la dirección de la página, su texto y elementos, tu objetivo y, cuando hace falta, una captura a nuestro servidor y a Claude de Anthropic; el servidor no guarda nada de ello y los campos de contraseña nunca se envían. Incluye 100 pasos de IA gratis al mes; Siteward Plus ofrece 2.500 pasos al mes y sin anuncios.
+- Q: ¿Siteward sube mis datos y es gratis? A: No necesitas registrarte; los flujos, el historial de ejecuciones, las capturas de pantalla y los datos de navegación se quedan en tu dispositivo. Solo Siteward AI envía la dirección de la página, el texto y los elementos, tu objetivo y, cuando hace falta, una captura de pantalla al servidor de Siteward y a Claude de Anthropic; el servidor no guarda nada de ello y los campos de contraseña nunca se envían. Hay 100 pasos de IA gratis al mes; Siteward Plus incluye 2,000 al mes y Siteward Pro 10,000, ambos sin anuncios; «Quitar anuncios» también se vende como compra única.
 
 ### Siteward: Agent web IA (Français)
 - [Page](https://agentmesh.uk/autotap/fr/)
@@ -1501,7 +1553,7 @@
 - Q: Peut-on exécuter un flux web à heure fixe avec Raccourcis ou Siri ? A: Oui. Créez une automatisation personnelle « Heure de la journée » dans l’app Raccourcis, ajoutez « Exécuter un flux Siteward » et choisissez votre flux ; vous pouvez aussi demander à Siri « Exécuter Baisse de prix avec Siteward », et Siri vous lit la valeur trouvée. L’actualisation en arrière-plan est déclenchée par iOS selon ses propres règles, donc des intervalles fixes ne sont pas garantis.
 - Q: Comment suivre une baisse de prix, un réapprovisionnement ou un créneau de réservation sur un site ? A: Dans le navigateur intégré de Siteward, touchez le prix, le texte de stock ou le créneau sur la page et définissez une condition. Siteward vérifie pour vous, y compris sur les pages où vous êtes connecté. Chaque valeur lue est conservée et tracée en graphique, avec des conditions comme « au plus bas » ou « baisse de 5 % ou plus », et vous pouvez exporter en CSV. Huit modèles sont prêts à l’emploi : baisse de prix, retour en stock, créneau libre, pointage quotidien et plus.
 - Q: Est-ce qu'une application peut pointer chaque jour sur un site web à ma place ? A: Oui. Enregistrez l'accès au site dans Siteward ; l'application se reconnecte au besoin et clique chaque jour sur le bouton de pointage à votre place. Lorsqu'un site exige une vérification humaine, le processus s'arrête et vous demande de la faire vous-même ; veuillez respecter les conditions d'utilisation de chaque site web.
-- Q: Est-ce que Siteward téléverse mes données ? Est-ce payant ? A: Aucune inscription n'est nécessaire ; les flux, l'historique des exécutions, les captures d'écran et les données de navigation restent sur votre appareil. Seul Siteward AI envoie l'adresse de la page, son texte et ses éléments, votre objectif et, au besoin, une capture d'écran au serveur de Siteward et à Claude d'Anthropic ; le serveur ne conserve rien, et les champs de mot de passe ne sont jamais envoyés. Vous disposez de 100 étapes IA gratuites par mois ; l'abonnement Siteward Plus en offre 2 500 par mois et supprime les publicités.
+- Q: Siteward téléverse-t-il mes données, et est-ce gratuit ? A: Aucune inscription n’est requise ; les flux, l’historique d’exécution, les captures d’écran et les données de navigation restent sur votre appareil. Seul Siteward AI envoie l’adresse de la page, son texte et ses éléments, votre objectif et, au besoin, une capture d’écran au serveur de Siteward et à Claude d’Anthropic ; le serveur ne conserve rien et les champs de mot de passe ne sont jamais envoyés. Il y a 100 étapes IA gratuites par mois ; Siteward Plus en offre 2 000 par mois et Siteward Pro 10 000, sans publicité dans les deux cas ; « Supprimer les publicités » est aussi vendu en achat unique.
 
 ### Siteward: KI-Web-Agent (Deutsch)
 - [Page](https://agentmesh.uk/autotap/de/)
@@ -1511,7 +1563,7 @@
 - Q: Kann ich Webabläufe per Kurzbefehle oder Siri zeitgesteuert ausführen lassen? A: Ja. Erstelle in der Kurzbefehle-App eine persönliche Automatisierung für eine bestimmte Uhrzeit, füge „Siteward-Ablauf ausführen“ hinzu und wähle deinen Ablauf aus, oder frage Siri: „Preischeck mit Siteward ausführen“, und Siri liest dir den gefundenen Wert vor. Die Hintergrundaktualisierung läuft, wann iOS es entscheidet, daher sind feste Intervalle nicht garantiert.
 - Q: Wie kann ich auf einer Website eine Preissenkung, Wiederverfügbarkeit oder einen freien Buchungstermin verfolgen? A: Wähle im integrierten Browser von Siteward den Preis, den Lagerbestandstext oder den Termin auf der Seite aus und lege eine Bedingung fest. Jeder abgelesene Wert wird gespeichert und als Diagramm dargestellt, mit Bedingungen wie „so niedrig wie nie“ oder „um 5 % oder mehr gefallen“ sowie CSV-Export. Acht Vorlagen decken Preissenkung, Wieder-auf-Lager, freier Termin, tägliches Einchecken und mehr ab.
 - Q: Kann eine App für mich jeden Tag automatisch auf einer Website einchecken? A: Ja. Speichere die Anmeldung der Website in Siteward. Wird die Sitzung ungültig, meldet Siteward sich selbst neu an und tippt jeden Tag auf den Check-in-Button. Verlangt eine Website eine menschliche Verifizierung, hält der Ablauf an und fordert dich auf, sie selbst zu erledigen. Bitte halte dich an die Nutzungsbedingungen der jeweiligen Website.
-- Q: Lädt Siteward meine Daten hoch, und kostet die App etwas? A: Eine Registrierung ist nicht nötig. Abläufe, Ausführungsverlauf, Screenshots und Browserdaten bleiben auf deinem Gerät. Nur Siteward AI sendet die Adresse, den Text und die Elemente der Seite, dein Ziel und bei Bedarf einen Screenshot an den Server von Siteward und an Claude von Anthropic. Der Server speichert nichts davon, und Passwortfelder werden nie übertragen. Du erhältst monatlich 100 kostenlose KI-Schritte; Siteward Plus bietet 2.500 Schritte pro Monat und ist werbefrei.
+- Q: Lädt Siteward meine Daten hoch, und ist es kostenlos? A: Eine Anmeldung ist nicht nötig; Abläufe, Ausführungsverlauf, Screenshots und Browserdaten bleiben auf deinem Gerät. Nur Siteward AI sendet die Seitenadresse, Texte und Elemente, dein Ziel und bei Bedarf einen Screenshot an den Server von Siteward und an Anthropics Claude; der Server speichert nichts davon, und Passwortfelder werden nie gesendet. Es gibt monatlich 100 kostenlose KI-Schritte; Siteward Plus bietet 2.000 pro Monat und Siteward Pro 10.000, beide ohne Werbung; „Werbung entfernen“ ist außerdem als einmaliger Kauf erhältlich.
 
 ### 檐光 Eaveglow－圣诞灯饰规划 (简体中文)
 - [Page](https://agentmesh.uk/eaveglow/zh-Hans/)

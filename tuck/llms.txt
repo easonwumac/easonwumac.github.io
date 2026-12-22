@@ -35,10 +35,10 @@ Recognition is done on the iPhone by default, with Apple Intelligence support; a
 辨識預設在 iPhone 上完成，支援 Apple Intelligence；只有你自己選用 Claude 高階辨識時，才會把該張內容送去辨識。
 
 ### Does Tuck need an account or a subscription?
-No sign-in is needed. Tuck is free with ads, and a one-time purchase removes them. Advanced recognition is free once a day; the optional Tuck Pro and Tuck Max subscriptions add more uses and no ads.
+No sign-in is needed. Tuck is free with ads, and a one-time purchase removes them. Advanced recognition and Ask Tuck use AI points, 100 a month free; Tuck Pro is an optional monthly or yearly subscription with 2,000 points a month and no ads.
 
 ### 收好 Tuck 要登入或付費嗎？
-不用登入，免費使用並顯示廣告，一次購買即可移除廣告。高階辨識每天免費 1 次；收好 Pro 與收好 Max 是可選的訂閱，提供更多次高階辨識且沒有廣告。
+不用登入，免費使用並顯示廣告，一次購買即可移除廣告。高階辨識與「問收好」使用 AI 點數，每月免費 100 點；收好 Pro 是可選的訂閱（月繳或年繳），每月 2,000 點且沒有廣告。
 
 ### How can I keep flight, hotel and booking screenshots for a trip together?
 Save them to Tuck and the trip folder lists flights, stays and booking codes by date, and reminds you before a document expires; bookings and tickets can also be added to Calendar.
