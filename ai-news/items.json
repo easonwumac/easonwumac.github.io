@@ -2120,5 +2120,53 @@
   "more_sources": [],
   "date": "2026-12-22",
   "id": "2026-12-22-2"
+ },
+ {
+  "title": "Claude Opus 5.6 與 Sonnet 5.6 正式推出",
+  "what": "Anthropic 正式推出 Claude Opus 5.6 與 Sonnet 5.6 兩款模型，主打程式開發、分析與設計能力。兩款模型將推出於 Claude Duet 日常工作代理服務中。同時，Claude 新增 3D Builds 功能，可依使用者指令建立並修改 3D 模型。",
+  "sections": [
+   {
+    "heading": "新模型有哪些變化",
+    "text": "Opus 5.6 的視覺與空間理解能力明顯提升，在建立模擬與視覺化、前端網頁開發，以及讀取複雜圖表與文件方面表現更好。Sonnet 5.6 則成為免費方案的新預設模型。"
+   },
+   {
+    "heading": "價格與方案",
+    "text": "Opus 5.6 的價格與 Opus 5.5 相同。Sonnet 5.6 每個 token 的價格與 Sonnet 5.5 相同。節慶期間（12 月 21 日至 1 月 3 日），符合資格的付費方案用量上限最高提升為兩倍。"
+   },
+   {
+    "heading": "高風險領域的安全防護",
+    "text": "在生物、網路安全、部分 AI 研究與密碼學等高風險領域，系統設有安全防護機制。部分請求在防護機制下會被導向較早期的模型處理。安全防護初期設定較嚴格，之後會隨誤判減少而逐步放寬。Opus 5.6 的一般釋出曾延後，以加強部分防護措施。"
+   },
+   {
+    "heading": "安全測試與透明度",
+    "text": "此次文章附有完整的安全與對齊測試結果，並更新了 Claude 的行為準則文件，讓外界可以查看模型的測試依據與行為規範。"
+   }
+  ],
+  "impact": "一般使用者若使用免費方案，將直接使用 Sonnet 5.6；付費用戶的 Opus 5.6 價格未變，節慶期間用量上限也會提高。部分高風險領域的請求可能被導向較早期的模型處理。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Claude Opus 5.6 價格是多少？",
+    "a": "Opus 5.6 的價格與 Opus 5.5 相同。"
+   },
+   {
+    "q": "免費方案會使用哪個模型？",
+    "a": "Sonnet 5.6 成為免費方案的新預設模型，每個 token 的價格與 Sonnet 5.5 相同。"
+   }
+  ],
+  "company": "Anthropic",
+  "scene": "A row of glowing glass cubes arranged on a wooden table beside a soft blue light, abstract geometric shapes floating above.",
+  "source": "anthropic.com",
+  "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "source_title": "Opus 5.6 and Sonnet 5.6",
+  "more_sources": [
+   {
+    "source": "anthropic.com",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "title": "Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day \"speed limit\" waiting period aimed at slowing RSI (Anthropic)"
+   }
+  ],
+  "date": "2026-12-22",
+  "id": "2026-12-22-3"
  }
 ]
