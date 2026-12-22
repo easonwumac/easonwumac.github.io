@@ -32,12 +32,12 @@
     <section id="zh" lang="zh-Hant" aria-label="繁體中文">
       <h2>常見問題</h2>
       <h3>要怎麼開始？</h3>
-      <p>在 Mac 上安裝免費的 <a href="https://agentmesh.uk/lidlink/zh/">Mac 版 Lidlink</a>（需 macOS 14 以上），打開後 iPhone 或 iPad 上的 Lidlink 會在同一個網路找到它；點一下並在 Mac 上按「允許」即可配對。也可以掃描 Mac 視窗上的條碼。</p>
+      <p>在 Mac 上安裝免費的 <a href="https://agentmesh.uk/lidlink/zh/">Mac 版 Lidlink</a>（需 macOS 14 以上），打開後 iPhone 或 iPad 上的 Lidlink 會在同一個網路找到它；點一下並在 Mac 上按「允許」即可配對。也可以掃描 Mac 視窗上的條碼。圖解步驟請看 <a href="https://agentmesh.uk/lidlink/zh/setup/mac/">Mac 教學</a>；Windows 電腦請看 <a href="https://agentmesh.uk/lidlink/zh/setup/windows/">Windows 教學</a>。</p>
       <p>不想在 Mac 安裝任何東西時，可以改用 Mac 內建的「螢幕共享」：在「加入 Mac」選擇「螢幕共享」，輸入 Mac 的位址與帳號密碼。</p>
       <h3>Mac 版要開哪些權限？</h3>
       <p>Mac 版需要「螢幕錄製」（傳送畫面）與「輔助使用」（接收點按與打字）。第一次需要時，Mac 版會打開「系統設定」並顯示要開啟的項目。</p>
-      <h3>離家也能連回 Mac 嗎？</h3>
-      <p>可以。手機與 Mac 都登入同一個 Apple 帳號時，兩邊會透過你自己的 iCloud 私人資料庫交換目前的位址，再直接連線。若 Mac 在公司網路或防火牆後面無法直接連上，也可以使用 Tailscale 位址。</p>
+      <h3>離家也能連回電腦嗎？</h3>
+      <p>可以，先在家連線一次即可。手機和電腦會透過 Lidlink 的信箱服務交換密封的位址（使用 Mac 時也會同時走你自己的 iCloud），再直接連線。若防火牆擋住直接連線，兩台裝置都有 Tailscale 時也能透過它連上。更多說明請看<a href="https://agentmesh.uk/lidlink/zh/setup/away/">在外連線</a>。</p>
       <h3>連線安全嗎？</h3>
       <p>配對時每台裝置會產生自己的金鑰並存在「鑰匙圈」裡，之後的畫面、聲音、鍵盤、剪貼簿與檔案都以加密方式直接在你的裝置之間傳送，不經過我們的伺服器。沒有配對過的裝置無法連線，你也可以在 Mac 版移除任何一支手機。</p>
       <h3>助理是什麼？點數怎麼算？</h3>
@@ -48,17 +48,17 @@
       <p>在 App 的「設定 → 意見回饋」送出，或寄信給我們。請附上 App 與 Mac 版的版本、手機型號、iOS 與 macOS 版本，以及重現步驟；截圖請先遮蔽個人資料，不要提供密碼或付款資料。</p>
       <h2>聯絡我們</h2>
       <p><a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a></p>
-      <p class="meta">生效日期：<time datetime="2026-12-19">2026-12-19</time></p>
+      <p class="meta">生效日期：<time datetime="2026-12-22">2026-12-22</time></p>
     </section>
     <section id="en" lang="en" aria-label="English">
       <h2>FAQ</h2>
       <h3>How do I start?</h3>
-      <p>Install the free <a href="https://agentmesh.uk/lidlink/">Lidlink for Mac</a> (macOS 14 or later) and open it. Lidlink on your iPhone or iPad finds it on the same network; tap it and click Allow on the Mac to pair. You can also scan the code in the Mac window.</p>
+      <p>Install the free <a href="https://agentmesh.uk/lidlink/">Lidlink for Mac</a> (macOS 14 or later) and open it. Lidlink on your iPhone or iPad finds it on the same network; tap it and click Allow on the Mac to pair. You can also scan the code in the Mac window. The steps with pictures: <a href="https://agentmesh.uk/lidlink/setup/mac/">set up a Mac</a>, <a href="https://agentmesh.uk/lidlink/setup/windows/">set up a Windows PC</a>.</p>
       <p>To install nothing on the Mac, use its built-in Screen Sharing instead: in Add a Mac choose Screen Sharing and enter the Mac’s address, account name and password.</p>
       <h3>What does Lidlink for Mac need?</h3>
       <p>Screen Recording (to send the picture) and Accessibility (to take clicks and typing). The first time either is needed, the Mac app opens System Settings and shows which switch to turn on.</p>
-      <h3>Can I reach my Mac away from home?</h3>
-      <p>Yes. With the phone and the Mac signed in to the same Apple Account, they exchange their current address through your own private iCloud database, then connect directly. If a firewall blocks that, you can use the Mac’s Tailscale address.</p>
+      <h3>Can I reach my computer away from home?</h3>
+      <p>Yes, after connecting once at home. The phone and the computer exchange a sealed address through Lidlink’s mailbox service (with a Mac, through your own iCloud as well), then connect directly. If a firewall blocks that, Lidlink can connect through Tailscale when both devices have it. More in <a href="https://agentmesh.uk/lidlink/setup/away/">Connect away from home</a>.</p>
       <h3>Is the connection secure?</h3>
       <p>Pairing gives each device its own keys, kept in its Keychain. After that the picture, sound, keys, clipboard and files travel encrypted directly between your devices, never through our servers. A device that was never paired can’t connect, and you can remove any phone in Lidlink for Mac.</p>
       <h3>What is the assistant, and how do points work?</h3>
@@ -69,7 +69,7 @@
       <p>Use Settings → Send feedback in the app, or email us. Include the app and Mac app versions, phone model, iOS and macOS versions, and the steps that cause it; hide personal details in screenshots and never send passwords or payment details.</p>
       <h2>Contact</h2>
       <p><a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a></p>
-      <p class="meta">Effective date: <time datetime="2026-12-19">2026-12-19</time></p>
+      <p class="meta">Effective date: <time datetime="2026-12-22">2026-12-22</time></p>
     </section>
     <footer>
       <p>© 2026 AgentMesh · <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a></p>

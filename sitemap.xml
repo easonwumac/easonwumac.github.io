@@ -1530,13 +1530,6 @@
   <url><loc>https://agentmesh.uk/cashfold/fr/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://agentmesh.uk/cashfold/de/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://agentmesh.uk/lidlink/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/en/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/zh-Hans/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/ja/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/ko/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/es/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/fr/</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://agentmesh.uk/lidlink/de/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://agentmesh.uk/napwatch/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://agentmesh.uk/napwatch/en/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://agentmesh.uk/napwatch/zh-Hans/</loc><lastmod>2026-12-21</lastmod></url>
@@ -1551,4 +1544,19 @@
   <url><loc>https://agentmesh.uk/guides/es/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/fr/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/de/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://agentmesh.uk/lidlink/features/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/setup/mac/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/setup/windows/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/setup/away/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/setup/gestures/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/speed/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/open-source/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/features/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/setup/mac/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/setup/windows/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/setup/away/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/setup/gestures/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/speed/</loc></url>
+  <url><loc>https://agentmesh.uk/lidlink/zh/open-source/</loc></url>
 </urlset>

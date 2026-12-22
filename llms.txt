@@ -262,18 +262,12 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Deutsch: Cashfold: Trinkgeld-Tracker](https://agentmesh.uk/cashfold/de/)
 
 ## Lidlink - Remote Desktop / Lidlink - 遠端桌面
-- [Page](https://agentmesh.uk/lidlink/en/)
-- [中文頁面](https://agentmesh.uk/lidlink/)
+- [Page](https://agentmesh.uk/lidlink/)
+- [中文頁面](https://agentmesh.uk/lidlink/zh/)
 - [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
 - [Support and FAQ](https://agentmesh.uk/lidlink/support.html)
 - Your Mac, on your iPhone and iPad. Lidlink streams your Mac's screen at up to 60 frames a second with its sound, and lets you work it with touch, a trackpad, a keyboard or Apple Pencil, at home or away.
 - 你的 Mac，就在 iPhone 和 iPad 上。Lidlink 以每秒最高 60 格的畫面串流 Mac 的螢幕與聲音，讓你用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作，在家或在外都可以。
-- [简体中文: Lidlink - 远程桌面](https://agentmesh.uk/lidlink/zh-Hans/)
-- [日本語: Lidlink - リモートデスクトップ](https://agentmesh.uk/lidlink/ja/)
-- [한국어: Lidlink - 원격 데스크톱](https://agentmesh.uk/lidlink/ko/)
-- [Español: Lidlink - Escritorio remoto](https://agentmesh.uk/lidlink/es/)
-- [Français: Lidlink - Bureau à distance](https://agentmesh.uk/lidlink/fr/)
-- [Deutsch: Lidlink - Remote-Desktop](https://agentmesh.uk/lidlink/de/)
 
 ## Napwatch: Baby Monitor / 看顧 Napwatch－寶寶寵物監視器
 - [Page](https://agentmesh.uk/napwatch/en/)
