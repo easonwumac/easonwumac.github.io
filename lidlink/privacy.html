@@ -31,12 +31,12 @@
     </header>
     <section id="zh" lang="zh-Hant" aria-label="繁體中文">
       <h2>摘要</h2>
-      <p>本政策適用於 Lidlink iPhone／iPad App、Lidlink for Mac、Lidlink for Windows 與本網站。Lidlink 不需要帳號。你電腦的畫面、聲音、按鍵、剪貼簿與檔案只在你自己的裝置之間加密傳送，不經過我們的伺服器。只有你使用助理、送出意見或購買時，才會有下列資料離開你的裝置。</p>
+      <p>本政策適用於 Lidlink iPhone／iPad App、Lidlink for Mac、Lidlink for Windows 與本網站。Lidlink 不需要帳號。你電腦的畫面、聲音、按鍵、剪貼簿與檔案只在你自己的裝置之間加密傳送，不經過我們的伺服器。如果電腦沒有安裝 Lidlink、改用 Mac 內建的「螢幕共享」連線，它的標準模式不會加密畫面。只有你使用助理、送出意見或購買時，才會有下列資料離開你的裝置。</p>
       <h2>你的裝置之間</h2>
       <p>手機與電腦以一次性的配對建立專屬金鑰，存在各自的裝置上（iPhone、iPad 與 Mac 存在「鑰匙圈」）。在家時兩者透過區域網路連線。離家時，兩者透過我們在 Cloudflare 上的信箱服務交換目前位址：內容以該配對的金鑰密封，我們無法讀取，信箱也不傳送畫面、聲音、按鍵或檔案；使用 Mac 時，也會同時透過你自己 iCloud 帳號的私人資料庫交換，只有你的 Apple 帳號能讀取。為了得知自己的公開位址，裝置會詢問 Google 與 Cloudflare 的公開 STUN 伺服器。這些伺服器會看到裝置的 IP 位址。在 Windows 版可從通知區域的圖示關閉「在外也能連線」。使用 Mac 內建「螢幕共享」時，你輸入的帳號與密碼只存在這支手機的鑰匙圈，只傳給那台 Mac。</p>
       <p>把手機當成 Mac 的相機或麥克風時，畫面與聲音也只直接傳到你的 Mac。語音輸入使用 Apple 的語音辨識，在支援的裝置上於裝置上完成。</p>
       <h2>助理</h2>
-      <p>只有你交給助理一件工作時，App 才會把你的要求與 Mac 的螢幕截圖，經由我們在 Cloudflare 的伺服器送到 Anthropic 的 Claude 決定每一步。螢幕上的任何內容（例如信件或密碼）都可能出現在截圖中。伺服器不保存截圖或你的要求；它以 Apple App Attest 產生的匿名裝置金鑰記錄點數餘額，並在裝置驗證期間暫存你的 IP 位址約五分鐘。Anthropic 依其商業條款處理這些資料，不會拿來訓練模型。</p>
+      <p>只有你交給助理一件工作時，App 才會把你的要求與電腦的螢幕截圖，經由我們在 Cloudflare 的伺服器送到 Anthropic 的 Claude 決定每一步。螢幕上的任何內容（例如信件或密碼）都可能出現在截圖中。伺服器不保存截圖或你的要求；它以 Apple App Attest 產生的匿名裝置金鑰記錄點數餘額，並在裝置驗證期間暫存你的 IP 位址約五分鐘。Anthropic 依其商業條款處理這些資料，不會拿來訓練模型。</p>
       <h2>廣告與購買</h2>
       <p>免費版使用 Google AdMob 顯示橫幅與插頁廣告，並依法律要求先透過 Google UMP 徵求同意；App 會透過 App Tracking Transparency 詢問是否允許追蹤，只有你允許時才顯示個人化廣告，不允許就只顯示非個人化廣告，之後可在 iPhone 的「設定 › 隱私權與安全性 › 追蹤」更改。AdMob 可能處理裝置識別碼、IP 位址與廣告互動資料，詳見 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。購買由 Apple 處理，我們看不到付款資料。購買點數包時，App 以一個隨機的錢包代碼記錄點數，存在你的 iCloud 鑰匙圈，讓重新安裝或換手機後點數仍在。</p>
       <h2>其他連線</h2>
@@ -50,12 +50,12 @@
     </section>
     <section id="en" lang="en" aria-label="English">
       <h2>Summary</h2>
-      <p>This policy covers the Lidlink iPhone and iPad app, Lidlink for Mac, Lidlink for Windows and this website. Lidlink has no accounts. Your computer’s picture, sound, keystrokes, clipboard and files travel encrypted only between your own devices, never through our servers. Data leaves your devices only as described below, when you use the assistant, send feedback or buy something.</p>
+      <p>This policy covers the Lidlink iPhone and iPad app, Lidlink for Mac, Lidlink for Windows and this website. Lidlink has no accounts. Your computer’s picture, sound, keystrokes, clipboard and files travel encrypted only between your own devices, never through our servers. If you connect to a Mac through Apple’s own Screen Sharing instead of Lidlink for Mac, its standard mode does not encrypt the picture. Data leaves your devices only as described below, when you use the assistant, send feedback or buy something.</p>
       <h2>Between your devices</h2>
       <p>The phone and the computer pair once, which gives them a key of their own, kept on each device (in the Keychain on iPhone, iPad and Mac). At home they connect over your local network. Away from home they exchange their current address through our mailbox service on Cloudflare: it is sealed with that pairing’s key, so we cannot read it, and the mailbox never carries the picture, sound, keystrokes or files. With a Mac they also use your own private iCloud database, which only your Apple Account can read. To learn their public address, the devices ask public STUN servers of Google and Cloudflare. These servers see the device’s IP address. In Lidlink for Windows you can turn off Connect from away from the tray icon. With the Mac’s built-in Screen Sharing, the account name and password you enter stay in this phone’s Keychain and go only to that Mac.</p>
       <p>When the phone serves as the Mac’s camera or microphone, the picture and sound also go only to your Mac. Voice input uses Apple’s speech recognition, on the device where supported.</p>
       <h2>The assistant</h2>
-      <p>Only when you give the assistant a task does the app send your request and screenshots of the Mac through our server on Cloudflare to Anthropic’s Claude, which decides each step. Anything on the screen, like mail or passwords, can appear in those screenshots. Our server does not store the screenshots or your requests; it keeps your point balance against an anonymous device key from Apple’s App Attest and holds your IP address for about five minutes while a device proves itself. Anthropic handles the data under its commercial terms and does not train on it.</p>
+      <p>Only when you give the assistant a task does the app send your request and screenshots of the computer through our server on Cloudflare to Anthropic’s Claude, which decides each step. Anything on the screen, like mail or passwords, can appear in those screenshots. Our server does not store the screenshots or your requests; it keeps your point balance against an anonymous device key from Apple’s App Attest and holds your IP address for about five minutes while a device proves itself. Anthropic handles the data under its commercial terms and does not train on it.</p>
       <h2>Ads and purchases</h2>
       <p>The free app shows banner and interstitial ads from Google AdMob, after asking for consent through Google UMP where the law requires it; The app asks through App Tracking Transparency whether it may track you; ads are personalised only if you allow it, otherwise they are non-personalised, and you can change this in Settings › Privacy & Security › Tracking. AdMob may process device identifiers, IP addresses and ad interaction data; see <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. Purchases are handled by Apple; we never see payment details. When you buy a point pack, the app keeps your points under a random wallet code saved in your iCloud Keychain, so they survive a reinstall or a new phone.</p>
       <h2>Other connections</h2>
