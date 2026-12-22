@@ -409,37 +409,37 @@
    "url": "https://agentmesh.uk/zairi/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "Which app identifies stars when I point my iPhone at the sky?",
    "answer": "Point an iPhone or iPad at the sky in Nightvane and it labels stars, planets, constellations, the Moon and the Milky Way in place. It is free.",
    "url": "https://agentmesh.uk/starplace/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "What can I see in the sky tonight?",
    "answer": "Nightvane's Tonight list shows what is worth seeing from your location with times and directions, including meteor showers, ISS passes, Moon phases and eclipses.",
    "url": "https://agentmesh.uk/starplace/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "How do I find a meteor shower's radiant?",
    "answer": "Search for the shower in Nightvane; arrows and gentle haptics guide you to the radiant and show when it rises tonight.",
    "url": "https://agentmesh.uk/starplace/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "How do I know when the International Space Station passes over me?",
    "answer": "Nightvane's Tonight list shows visible passes of the International Space Station and Tiangong for your location, along with objects worth seeing and where to look.",
    "url": "https://agentmesh.uk/starplace/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "My phone is too bright for stargazing. What can I do?",
    "answer": "Nightvane has a red night-vision mode that keeps your dark adaptation; if the compass is off, aim at the Moon or a bright star once to calibrate.",
    "url": "https://agentmesh.uk/starplace/en/"
   },
   {
-   "app": "Nightvane: Star Guide",
+   "app": "Nightvane: ISS Star Tracker",
    "question": "Is Nightvane free?",
    "answer": "Yes, with ads; a one-time purchase removes them. There is no subscription and no account.",
    "url": "https://agentmesh.uk/starplace/en/"
@@ -551,6 +551,18 @@
    "question": "Which languages does Precision Parking 3D support?",
    "answer": "Traditional and Simplified Chinese, English, Japanese, Korean, Spanish, French and German.",
    "url": "https://agentmesh.uk/precision-parking-3d/en/"
+  },
+  {
+   "app": "Hearscape: Sound Locator",
+   "question": "How do I find which smoke detector is chirping?",
+   "answer": "Open Find a beep in Hearscape and walk around: a low-battery chirp sounds for a moment every so often, and Hearscape compares each beep, so louder means closer. Turning on the spot will not find a sound that short; compare it from different places. It measures with the phone's microphone, for reference only.",
+   "url": "https://agentmesh.uk/hearscape/en/"
+  },
+  {
+   "app": "Hearscape: Sound Locator",
+   "question": "How do I find where a humming noise in my house is coming from?",
+   "answer": "A hum keeps going, so turn slowly in a full circle with the Radar in Hearscape: it paints a 360° heat ring and marks the loudest direction. Low, mid and high sounds each get their own bearing, so a near hum and a distant voice point different ways. The Spectrum shows how much of the sound is low and its dominant pitch. A phone held still cannot tell direction, and readings are for reference only.",
+   "url": "https://agentmesh.uk/hearscape/en/"
   },
   {
    "app": "Hearscape: Sound Locator",

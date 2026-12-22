@@ -701,7 +701,7 @@
 ### Nightstead: 居住日数トラッカー (日本語)
 - [Page](https://agentmesh.uk/nightstead/ja/)
 - [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 二つの州をまたいで一年を過ごしていますか? Nightstadeは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
+- 二つの州をまたいで一年を過ごしていますか? Nightsteadは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
 - Q: シェンゲン90/180日は自分でどのように計算すればよいですか？ A: Nightstead には、記録した日付をもとに計算するシェンゲン90/180日カウンタがあります。そのほか、州の183日上限、米国の実質居住日数テスト、国の183日上限、英国の深夜ルールのカウンタも備えています。各カウンタには根拠となる公開情報源と最終確認日が表示されます。Nightstead は個人用の記録ツールであり、税務や法律に関するアドバイスは提供しません。
 - Q: Nightstead は位置情報を追跡しますか？料金はかかりますか？ A: 位置情報は追跡せず、アカウントも不要です。何を記録するかはご自身で決められ、記録は iPhone 内と iPhone 自体のバックアップにのみ保存されます。毎日の記録と1つのカウンタは無料で、小さなバナー広告が表示されます。「Nightstead フル版」を一度購入すると、すべてのカウンタ、PDF・CSVレポートが利用でき、広告も非表示になります。サブスクリプションではありません。
 
@@ -739,32 +739,32 @@
 ### 小费簿 Cashfold－小费记录 (简体中文)
 - [Page](https://agentmesh.uk/cashfold/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- 小费簿帮你保存每天的小费记录。几下就记好一班，看清这份工作实际赚多少。
+- 小费簿让你收班几秒就结好账：输入销售额和小费，分给谁多少、自己到手多少，马上算好。
 
 ### Cashfold: チップ記録 (日本語)
 - [Page](https://agentmesh.uk/cashfold/ja/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfoldで毎日のチップ記録を残せます。数回タップするだけで1シフトを記録し、実際の稼ぎを確認できます。
+- Cashfoldならシフトの締めは数秒。売上とチップを入力するだけで、誰にいくら渡すか、手取りがいくらかを計算します。
 
 ### Cashfold: 팁 트래커 (한국어)
 - [Page](https://agentmesh.uk/cashfold/ko/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold는 매일의 팁 기록을 보관해 드립니다. 몇 번의 탭으로 근무를 기록하고, 실제로 얼마를 버는지 확인하세요.
+- Cashfold로 몇 초 만에 근무를 마감하세요. 매출과 팁을 입력하면 누구에게 얼마가 가는지, 내 몫은 얼마인지 계산해 줍니다.
 
 ### Cashfold: Control de propinas (Español)
 - [Page](https://agentmesh.uk/cashfold/es/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold guarda tu registro diario de propinas. Anota cada turno en unos cuantos toques y mira lo que realmente te paga tu trabajo.
+- Cashfold cierra tu turno en segundos: escribe tus ventas y propinas, y calcula cuánto le toca a cada quien y cuánto te quedas.
 
 ### Cashfold: Suivi pourboires (Français)
 - [Page](https://agentmesh.uk/cashfold/fr/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold garde la trace de vos pourboires au quotidien. Notez chaque quart en quelques pressions et voyez ce que votre travail rapporte vraiment.
+- Cashfold clôture votre service en quelques secondes : saisissez ventes et pourboires, il calcule qui reçoit quoi et ce qu’il vous reste.
 
 ### Cashfold: Trinkgeld-Tracker (Deutsch)
 - [Page](https://agentmesh.uk/cashfold/de/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold hält dein tägliches Trinkgeld-Protokoll fest. Erfasse jede Schicht mit wenigen Tipps und sieh, was dein Job wirklich einbringt.
+- Cashfold rechnet deine Schicht in Sekunden ab: Umsatz und Trinkgeld eintippen, und du siehst, wer was bekommt und was dir bleibt.
 
 ### Napwatch: 婴儿宠物监视器 (简体中文)
 - [Page](https://agentmesh.uk/napwatch/zh-Hans/)
@@ -1078,10 +1078,21 @@
 - Q: Kann ich Lockwater auf dem iPad spielen? A: Ja. Gespielt wird im Querformat auf iPhone und iPad, auf dem iPhone Duo zugeklappt oder aufgeklappt.
 - Q: Wie bekomme ich in Lockwater drei Sterne? A: Ein Löser prüft, dass jedes Level in der angezeigten Zugzahl lösbar ist; schaffst du diese Zugzahl, gibt es drei Sterne.
 
+### 夜钓虾场 Prawnlight－钓虾场大亨 (简体中文)
+- [Page](https://agentmesh.uk/prawnlight/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
+- 《夜钓虾场》是一款以台湾室内钓虾场为背景的经营游戏，场子营业到深夜。你是老板，不用自己下竿：订货、放虾、规划场地、雇人帮忙，让客人一直钓到打烊。
+- Q: 有没有台湾钓虾场的经营游戏？ A: 夜钓虾场 Prawnlight 让你当台湾室内钓虾场的老板：选址、叫货放虾、摆设场地、请员工、办比赛，背着贷款把店经营到深夜，免费游玩。
+- Q: 夜钓虾场要付费吗？ A: 可免费游玩。广告只在你选择观看、换取奖励时播放；另有可选购的 App 内购买。
+- Q: 夜钓虾场可以做什么？ A: 你是钓虾场老板：在台湾地图上选址，摆放虾池和烤肉架、聘请员工、办钓虾比赛和整点放虾，再扩建或开分店；开店就背着贷款，扩张太快现金会断。
+- Q: 夜钓虾场怎么玩？要自己钓虾吗？ A: 不用自己下竿。你是老板：叫货、放虾、摆设场地、请人看店，让客人一路钓到深夜。开店就背着贷款，进货、租金和每周日的还款都比营收先到，扩张太快现金就会断。
+- Q: 夜钓虾场可以开分店吗？ A: 可以。租下或买下隔壁最多 10 块地扩建本馆，或盖停车场、热炒店、钓具店和凉亭，等级够了再开分店。
+- Q: 夜钓虾场有广告吗？ A: 广告只在你选择观看、换取奖励时播放。另有可选购的 App 内购买：礼包、月卡、钻石、收益加倍与 5 倍速。
+
 ### Prawnlight: エビ釣り堀経営 (日本語)
 - [Page](https://agentmesh.uk/prawnlight/ja/)
 - [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
-- Prawnlight は、台湾の屋内エビ釣り堀を舞台にした経営ゲームです。あなたは竿を握らないオーナー。仕入れ、エビの放流、店内のレイアウト、スタッフの採用をこなして、お客さんに夜更けまで釣りを楽しんでもらいましょう。
+- Prawnlight は、台湾の屋内エビ釣り堀を舞台にした経営ゲームです。あなたは竿を握らない店長。仕入れ、エビの放流、店内のレイアウト、スタッフの採用をこなして、お客さんに夜更けまで釣りを楽しんでもらいましょう。
 - Q: 台湾の釣りエビ園の経営ゲームはありますか？ A: 夜釣りエビ園「Prawnlight」では、台湾の屋内釣りエビ園のオーナーになれます。立地選び、エビの仕入れと放流、店内のレイアウト、スタッフの採用、大会の開催をこなしながら、借金を返して夜遅くまで店を経営します。無料で遊べます。
 - Q: Prawnlight は無料ですか？ A: はい、無料で遊べます。広告は、報酬と引き換えに自分で選んで見たときだけ流れます。任意のアプリ内課金もあります。
 - Q: Prawnlight では何ができますか？ A: 台湾の屋内エビ釣り堀のオーナーとして、台湾の地図から出店場所を選び、エビの池や焼き台を配置し、スタッフを雇い、釣り大会や毎正時のエビの放流を開催します。その後、店舗を拡張したり支店を開いたりできます。開店時には借金があるため、急速に拡大しすぎると資金が尽きてしまいます。
@@ -2058,6 +2069,7 @@
 - [Español: ¿Cómo funcionan las esclusas de canal? Subir y bajar barcos entre niveles de agua](https://agentmesh.uk/guides/canal-lock-how-it-works/es/)
 - [Français: Fonctionnement des écluses : faire monter et descendre les bateaux entre des niveaux d'eau](https://agentmesh.uk/guides/canal-lock-how-it-works/fr/)
 - [Deutsch: Wie funktionieren Schleusen? Boote heben und senken zwischen Wasserständen](https://agentmesh.uk/guides/canal-lock-how-it-works/de/)
+- [简体中文: 如何开始夜钓虾场：进货、现金流与扩张](https://agentmesh.uk/guides/prawnlight-management-beginners/zh-Hans/)
 - [日本語: Prawnlightの始め方：仕入れ、資金繰り、拡張](https://agentmesh.uk/guides/prawnlight-management-beginners/ja/)
 - [한국어: Prawnlight 시작하기: 재고, 현금 흐름, 확장](https://agentmesh.uk/guides/prawnlight-management-beginners/ko/)
 - [Español: Cómo empezar en Prawnlight: inventario, flujo de caja y expansión](https://agentmesh.uk/guides/prawnlight-management-beginners/es/)

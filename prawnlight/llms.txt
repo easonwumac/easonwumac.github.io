@@ -1,10 +1,10 @@
 # Prawnlight: Prawn Hall Tycoon / 夜釣蝦場 Prawnlight－釣蝦場大亨
 
-> Prawnlight is a management game set in a Taiwanese indoor prawn-fishing hall that stays open late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.
+> Prawnlight is a management game set in a Taiwanese shrimp-fishing hall: an indoor pond where people pay by the hour to fish for prawns, late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.
 
 夜釣蝦場是一款台灣室內釣蝦場的經營遊戲。你是老闆，不用自己下竿：叫貨、放蝦、擺設場地、請人顧店，讓客人一路釣到深夜。
 
-- iOS 16.0+ · v1.1.3 · 2026-12-19 · 184.2 MB
+- iOS 16.0+ · v1.2.0 · 2026-12-22 · 187.1 MB
 - [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
 - [Support](https://agentmesh.uk/prawnlight/support.html)
 

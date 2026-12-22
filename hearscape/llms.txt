@@ -4,11 +4,23 @@
 
 聲跡找出聲音從哪個方向來：樓上的腳步聲、住警器沒電的嗶嗶聲、半夜的嗡嗡聲。整夜記錄超標噪音，早上拿到一份可以交給管委會的 PDF 紀錄。
 
-- iOS 18.0+ · v1.5.3 · 2026-12-21 · 13.3 MB
+- iOS 18.0+ · v1.5.4 · 2026-12-22 · 13.6 MB
 - [App Store](https://apps.apple.com/app/id6836749497?pt=102436810&ct=llms_hearscape&mt=8)
 - [Support](https://agentmesh.uk/hearscape/support.html)
 
 ## FAQ
+
+### How do I find which smoke detector is chirping?
+Open Find a beep in Hearscape and walk around: a low-battery chirp sounds for a moment every so often, and Hearscape compares each beep, so louder means closer. Turning on the spot will not find a sound that short; compare it from different places. It measures with the phone's microphone, for reference only.
+
+### 住警器一直嗶，怎麼找出是哪一顆？
+打開聲跡 Hearscape 的「找嗶嗶聲」，在家裡邊走邊比：住警器沒電的嗶聲隔很久才響一次，聲跡會比較每一聲的大小，越大聲就越近。這麼短的聲音，站在原地轉一圈找不到，要走到不同位置比較。以手機麥克風量測，僅供參考。
+
+### How do I find where a humming noise in my house is coming from?
+A hum keeps going, so turn slowly in a full circle with the Radar in Hearscape: it paints a 360° heat ring and marks the loudest direction. Low, mid and high sounds each get their own bearing, so a near hum and a distant voice point different ways. The Spectrum shows how much of the sound is low and its dominant pitch. A phone held still cannot tell direction, and readings are for reference only.
+
+### 家裡有嗡嗡聲，怎麼找出從哪裡來？
+嗡嗡聲會持續響，所以可以用聲跡 Hearscape 的雷達慢慢轉一圈，畫出 360° 熱度環並標出最響的方向；低音、中音、高音各自標出方向，近處的嗡嗡聲和遠處的人聲能分開找。頻譜會顯示低音有多少，以及主要頻率。手機拿著不動分不出方向，讀數僅供參考。
 
 ### How can I find which direction a noise comes from?
 Open the Radar in Hearscape and turn slowly in a full circle: it paints a 360° heat ring and marks the loudest direction, with separate bearings for low, mid and high sounds. A phone held still cannot tell direction; turning finds it.

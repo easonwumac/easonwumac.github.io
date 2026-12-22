@@ -1,10 +1,10 @@
-# Nightvane: Star Guide / 尋星 Nightvane－星空導覽
+# Nightvane: ISS Star Tracker / 尋星 Nightvane－星空導覽
 
 > Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.
 
 舉起 iPhone 或 iPad 對著夜空，尋星就告訴你眼前是什麼：恆星、行星、星座、月亮與銀河，都在它們真正的位置上。
 
-- iOS 18.0+ · v1.5.0 · 2026-12-19 · 24.7 MB
+- iOS 18.0+ · v1.5.1 · 2026-12-22 · 24.8 MB
 - [App Store](https://apps.apple.com/app/id6826494660?pt=102436810&ct=llms_starplace&mt=8)
 - [Support](https://agentmesh.uk/starplace/support.html)
 

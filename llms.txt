@@ -258,8 +258,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/cashfold/)
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
 - [Support and FAQ](https://agentmesh.uk/cashfold/support.html)
-- Cashfold keeps your daily tip record. Log each shift in a few taps and see what your work really pays.
-- 小費簿幫你保存每天的小費記錄。幾下就記好一班，看清這份工作實際賺多少。
+- Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep.
+- 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
 - [简体中文: 小费簿 Cashfold－小费记录](https://agentmesh.uk/cashfold/zh-Hans/)
 - [日本語: Cashfold: チップ記録](https://agentmesh.uk/cashfold/ja/)
 - [한국어: Cashfold: 팁 트래커](https://agentmesh.uk/cashfold/ko/)
@@ -272,8 +272,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/lidlink/zh/)
 - [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
 - [Support and FAQ](https://agentmesh.uk/lidlink/support.html)
-- Your Mac, on your iPhone and iPad. Lidlink streams your Mac's screen at up to 60 frames a second with its sound, and lets you work it with touch, a trackpad, a keyboard or Apple Pencil, at home or away.
-- 你的 Mac，就在 iPhone 和 iPad 上。Lidlink 以每秒最高 60 格的畫面串流 Mac 的螢幕與聲音，讓你用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作，在家或在外都可以。
+- Use your Mac or Windows PC from your iPhone or iPad, wherever you are. Lidlink streams the computer's screen and sound efficiently, with low delay and little data, and you work it with touch, a trackpad, the keyboard or Apple Pencil.
+- 不論身在何處，都能用 iPhone 或 iPad 操作你的 Mac 或 Windows PC。Lidlink 以高效率串流電腦的螢幕與聲音，延遲低、流量省，可用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作。
 
 ## Napwatch: Baby Monitor / 看顧 Napwatch－寶寶寵物監視器
 - [Page](https://agentmesh.uk/napwatch/en/)
@@ -332,7 +332,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: ZaiRi: Rappel d’arrosage](https://agentmesh.uk/zairi/fr/)
 - [Deutsch: ZaiRi: Pflanzen gießen](https://agentmesh.uk/zairi/de/)
 
-## Nightvane: Star Guide / 尋星 Nightvane－星空導覽
+## Nightvane: ISS Star Tracker / 尋星 Nightvane－星空導覽
 - [Page](https://agentmesh.uk/starplace/en/)
 - [中文頁面](https://agentmesh.uk/starplace/)
 - [App Store](https://apps.apple.com/app/id6826494660?pt=102436810&ct=llms_starplace&mt=8)
@@ -377,7 +377,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/prawnlight/)
 - [App Store](https://apps.apple.com/app/id6828219014?pt=102436810&ct=llms_prawnlight&mt=8)
 - [Support and FAQ](https://agentmesh.uk/prawnlight/support.html)
-- Prawnlight is a management game set in a Taiwanese indoor prawn-fishing hall that stays open late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.
+- Prawnlight is a management game set in a Taiwanese shrimp-fishing hall: an indoor pond where people pay by the hour to fish for prawns, late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.
 - 夜釣蝦場是一款台灣室內釣蝦場的經營遊戲。你是老闆，不用自己下竿：叫貨、放蝦、擺設場地、請人顧店，讓客人一路釣到深夜。
 - Q: Is there a game about running a Taiwanese prawn-fishing hall? A: Prawnlight puts you in charge of an indoor prawn-fishing hall in Taiwan: choose a site, stock prawns, lay out the hall, hire staff and run contests while paying off a loan. Free to play.
 - Q: Is Prawnlight free? A: Yes. Ads play only when you choose to watch one for a reward; optional in-app purchases are available.
@@ -385,6 +385,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: How do you play Prawnlight? Do I fish myself? A: You are the boss, not the angler: order stock, release prawns, lay out the floor and hire staff to keep guests fishing until closing. The hall opens on a loan, and stock, rent and every Sunday's repayment come due before the takings, so growing too fast can empty the till.
 - Q: Can I open more halls in Prawnlight? A: Yes. Rent or buy up to 10 neighboring lots to enlarge the hall or build a parking lot, a stir-fry restaurant, a tackle shop or a pavilion, then open branches as you level up.
 - Q: Does Prawnlight have ads? A: Ads play only when you choose to watch one for a reward. Optional in-app purchases include bundles, a monthly card, diamonds, double earnings while you're away and 5× speed.
+- [简体中文: 夜钓虾场 Prawnlight－钓虾场大亨](https://agentmesh.uk/prawnlight/zh-Hans/)
 - [日本語: Prawnlight: エビ釣り堀経営](https://agentmesh.uk/prawnlight/ja/)
 - [한국어: Prawnlight: 새우낚시터 타이쿤](https://agentmesh.uk/prawnlight/ko/)
 - [Español: Prawnlight: Rey del camarón](https://agentmesh.uk/prawnlight/es/)
@@ -418,6 +419,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/hearscape/support.html)
 - Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning.
 - 聲跡找出聲音從哪個方向來：樓上的腳步聲、住警器沒電的嗶嗶聲、半夜的嗡嗡聲。整夜記錄超標噪音，早上拿到一份可以交給管委會的 PDF 紀錄。
+- Q: How do I find which smoke detector is chirping? A: Open Find a beep in Hearscape and walk around: a low-battery chirp sounds for a moment every so often, and Hearscape compares each beep, so louder means closer. Turning on the spot will not find a sound that short; compare it from different places. It measures with the phone's microphone, for reference only.
+- Q: How do I find where a humming noise in my house is coming from? A: A hum keeps going, so turn slowly in a full circle with the Radar in Hearscape: it paints a 360° heat ring and marks the loudest direction. Low, mid and high sounds each get their own bearing, so a near hum and a distant voice point different ways. The Spectrum shows how much of the sound is low and its dominant pitch. A phone held still cannot tell direction, and readings are for reference only.
 - Q: How can I find which direction a noise comes from? A: Open the Radar in Hearscape and turn slowly in a full circle: it paints a 360° heat ring and marks the loudest direction, with separate bearings for low, mid and high sounds. A phone held still cannot tell direction; turning finds it.
 - Q: Can I log noise from upstairs or outside all night? A: Yes. Hearscape keeps monitoring with the screen locked and records the whole night’s decibel curve. Thresholds follow the Ministry of Environment’s Noise Control Standards and can be customised; when one is passed it records a clip starting 5 seconds earlier, and you can export a PDF report. It measures with the phone’s microphone, for reference only, and is not a certified sound level meter.
 - Q: Can a phone work as a decibel meter, and how accurate is it? A: Hearscape measures with the phone's microphone, with A, C and Z weighting, fast or slow response, Leq, Lmax, Lmin, L10 and L90, and a custom calibration offset. Readings are for reference only; it is not a certified sound level meter.
@@ -704,3 +707,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [iPhone apps keep crashing or won't open? Apple's five steps](https://agentmesh.uk/guides/iphone-apps-crashing/en/) / [iPhone App 一直閃退或打不開？Apple 建議的 5 個步驟](https://agentmesh.uk/guides/iphone-apps-crashing/)
 - [AirDrop not working on iPhone? A checklist](https://agentmesh.uk/guides/airdrop-not-working-iphone/en/) / [AirDrop 無法使用或找不到對方？iPhone 檢查清單](https://agentmesh.uk/guides/airdrop-not-working-iphone/)
 - [iPhone System Data too large? What Apple says about storage](https://agentmesh.uk/guides/iphone-system-data-storage/en/) / [iPhone「系統資料」太大怎麼辦？Apple 對儲存空間的說明](https://agentmesh.uk/guides/iphone-system-data-storage/)
+- [How to find which smoke detector is chirping](https://agentmesh.uk/guides/find-which-smoke-detector-is-chirping/en/) / [住警器嗶嗶叫，怎麼找出是哪一顆？](https://agentmesh.uk/guides/find-which-smoke-detector-is-chirping/)
+- [How to find the source of a humming noise in your house](https://agentmesh.uk/guides/find-humming-noise-in-house/en/) / [家裡一直有嗡嗡聲，怎麼找出聲音來源？](https://agentmesh.uk/guides/find-humming-noise-in-house/)
+- [New York's 183-day rule: how days are counted](https://agentmesh.uk/guides/new-york-183-day-rule/en/) / [紐約 183 天規則怎麼算？待多久算一天](https://agentmesh.uk/guides/new-york-183-day-rule/)
+- [US substantial presence test: how to calculate the 183 days](https://agentmesh.uk/guides/us-substantial-presence-test/en/) / [美國 183 天怎麼算？實際居住測試的加權算法](https://agentmesh.uk/guides/us-substantial-presence-test/)
+- [How to calculate the Schengen 90/180-day rule](https://agentmesh.uk/guides/schengen-90-180-day-rule/en/) / [申根 90/180 天數怎麼計算？往回數 180 天的算法](https://agentmesh.uk/guides/schengen-90-180-day-rule/)
