@@ -11,37 +11,37 @@
 ## FAQ
 
 ### Is there a phone game for practising parking?
-Precision Parking 3D has three tutorial levels and 40 levels in five chapters to practise steering, pedals and gears, playable offline.
+Precision Parking 3D has nine driving-school lessons and 18 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
 
 ### 有沒有練習停車的手機遊戲？
-極限停車場：都市挑戰有三個教學關卡和五章 40 關，練習轉向、踏板與換檔，可離線遊玩。
+極限停車場：都市挑戰有 9 堂駕訓班課程和 18 座停車場，練習轉向、倒車入庫、坡道與升降機，可離線遊玩。
 
 ### Can Precision Parking 3D be played offline?
-All core levels work offline, and progress and achievements stay on your device; advertising and privacy services need a connection.
+All levels work offline, and progress stays on your device; advertising and privacy services need a connection.
 
 ### 極限停車場可以離線玩嗎？
-所有核心關卡都可以離線遊玩，進度與成就保存在裝置上；廣告與隱私服務需要網路。
+所有關卡都可以離線遊玩，進度保存在裝置上；廣告與隱私服務需要網路。
 
 ### Is there a parking game with a steering wheel control?
-Precision Parking 3D lets you choose left/right buttons, sliding steering or a rotating wheel, and switch between third-person and overhead views; each level has three objectives: park, avoid collisions and an extra challenge.
+Precision Parking 3D drives with a thumb stick and one gear lever by default; in Settings you can change to left/right buttons or a steering wheel, and you can switch between chase, overhead and driver’s-seat views.
 
 ### 有沒有可以用方向盤操作的停車遊戲？
-極限停車場可以選擇左右按鈕、滑動轉向或旋轉方向盤，並切換第三人稱與俯視視角；每關有完成停車、零碰撞與額外挑戰三個目標。
+極限停車場預設用方向搖桿和一根排檔推桿駕駛，設定裡可以改用左右按鈕或方向盤，並能在追車、俯視與駕駛座視角間切換。
 
 ### How many levels does Precision Parking 3D have?
-Three introductory levels teach steering, pedals and gear changes, then 40 fixed challenges across five chapters, with 120 stars to collect.
+The driving school has nine lessons and the city has 18 car parks. Each has three difficulties, played entering and leaving, for 108 challenges, with 351 stars in all; the licence also opens three hell-tier car parks.
 
 ### 極限停車場有幾關？
-先有三個教學關卡練習轉向、踏板與換檔，再挑戰五章共 40 個固定關卡，累積最多 120 顆星。
+駕訓班有 9 堂課，城市裡有 18 座停車場。每座有輕鬆、普通、尖峰三種難度，各分進場和出場，共 108 個挑戰，全部共 351 顆星；考到駕照後另有三座地獄級停車場。
 
 ### How do the three stars work in Precision Parking 3D?
-Each level has three objectives: park successfully, finish without a collision and complete an extra challenge. Replay to earn missing objectives across separate attempts.
+Each challenge has three stars: park, park without a collision, and the level’s extra challenge. Hit a car and the attempt is over.
 
 ### 極限停車場每關的三顆星怎麼拿？
-每關有三個目標：完成停車、零碰撞，以及該關額外挑戰。重玩可以分次補齊目標，不必一次全部完成。
+每個挑戰有三顆星：完成停車、零碰撞，以及該關的額外挑戰。撞到車，這次挑戰就結束。
 
 ### Which languages does Precision Parking 3D support?
-English, Traditional Chinese, Simplified Chinese, Japanese and Korean.
+Traditional and Simplified Chinese, English, Japanese, Korean, Spanish, French and German.
 
 ### 極限停車場支援哪些語言？
-支援繁體中文、簡體中文、英文、日文與韓文。
+支援繁體中文、簡體中文、英文、日文、韓文、西班牙文、法文與德文。

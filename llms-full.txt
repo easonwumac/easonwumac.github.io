@@ -258,6 +258,7 @@
 - 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
 - Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
 - Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
+- Q: 透墙要付费吗？ A: 每天有 3 次免费扫描，自愿观看一则短广告可以再多一次（每天最多 3 次）。透墙 Pro 为一次性买断，价格 US$9.99，不是订阅：无限次扫描，没有广告。无需注册。
 
 ### Wallglass: 壁の中スキャナー (日本語)
 - [Page](https://agentmesh.uk/wallglass/ja/)
@@ -265,6 +266,7 @@
 - Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
 - Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
 - Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
+- Q: Wallglassは無料で使えますか？ A: 1日3回まで無料でスキャンできます。短い広告を任意で見ると、さらに1回増やせます（1日最大3回）。Wallglass Proは1回限りのUS$9.99の買い切りで、サブスクリプションではありません。スキャン無制限・広告なしになります。アカウント登録は不要です。
 
 ### Wallglass: 벽 속 스캐너 (한국어)
 - [Page](https://agentmesh.uk/wallglass/ko/)
@@ -272,6 +274,7 @@
 - Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
 - Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
 - Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
+- Q: Wallglass는 무료인가요? A: 하루 3번 무료 스캔이 제공되며, 원하시면 짧은 광고를 볼 때마다 한 번씩 더 스캔할 수 있습니다(하루 최대 3번). Wallglass Pro는 US$9.99를 한 번만 결제하는 제품이며 구독이 아닙니다. 무제한 스캔과 광고 없음이 포함됩니다. 계정은 필요하지 않습니다.
 
 ### Wallglass: Detector de muros (Español)
 - [Page](https://agentmesh.uk/wallglass/es/)
@@ -279,6 +282,7 @@
 - Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
 - Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
 - Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
+- Q: ¿Wallglass cuesta algo? A: Obtienes 3 escaneos gratis al día, más uno extra por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro es una compra única de US$9.99, no una suscripción: escaneos ilimitados y sin anuncios. No necesitas crear una cuenta.
 
 ### Wallglass: Scanner mural (Français)
 - [Page](https://agentmesh.uk/wallglass/fr/)
@@ -286,6 +290,7 @@
 - Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
 - Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
 - Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
+- Q: Wallglass est-il gratuit ? A: Vous obtenez 3 scans gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro est un achat unique de 9,99 $ US, sans abonnement : scans illimités et sans publicité. Aucun compte n'est nécessaire.
 
 ### Wallglass: Wandscanner (Deutsch)
 - [Page](https://agentmesh.uk/wallglass/de/)
@@ -293,6 +298,7 @@
 - Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
 - Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
 - Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
+- Q: Ist Wallglass kostenlos? A: Du erhältst täglich 3 kostenlose Scans, dazu einen weiteren für jede kurze Werbung, die du dir freiwillig ansiehst (maximal 3 pro Tag). Wallglass Pro ist ein Einmalkauf für US$9.99, kein Abo: unbegrenzte Scans und keine Werbung. Ein Konto ist nicht nötig.
 
 ### 展页 Unfoldling－立体书解谜 (简体中文)
 - [Page](https://agentmesh.uk/unfoldling/zh-Hans/)
@@ -1079,67 +1085,67 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 一整座城市的停车场，等你一格一格停进去。
-- Q: 有没有练习停车的手机游戏？ A: 《极限停车场：都市挑战》有三个教学关卡和五章共 40 关，可练习转向、踏板与换挡，支持离线游玩。
-- Q: 极限停车场可以离线玩吗？ A: 所有核心关卡都可以离线游玩，进度与成就保存在设备上；广告与隐私服务需要网络连接。
-- Q: 有没有可以用方向盘操作的停车游戏？ A: 《极限停车场：都市挑战》可以选择左右按钮、滑动转向或旋转方向盘，并切换第三人称与俯视视角；每关有完成停车、零碰撞与额外挑战三个目标。
-- Q: 极限停车场有几关？ A: 先有三个教学关卡练习转向、踏板与换挡，再挑战五章共 40 个固定关卡，累计最多 120 颗星。
-- Q: 极限停车场每关的三颗星怎么拿？ A: 每关有三个目标：完成停车、零碰撞，以及该关的额外挑战。重玩时可以分次补齐目标，不必一次全部完成。
-- Q: 极限停车场支持哪些语言？ A: 支持繁体中文、简体中文、英语、日语和韩语。
+- Q: 有没有练习停车的手机游戏？ A: 极限停车场：都市挑战有 9 堂驾校课程和 18 座停车场，可练习转向、倒车入库、坡道与升降机，并可离线游玩。
+- Q: 极限停车场可以离线玩吗？ A: 所有关卡都可以离线游玩，进度保存在设备上；广告与隐私服务需要网络。
+- Q: 有没有可以用方向盘操作的停车游戏？ A: 极限停车场默认用方向摇杆和一根挡杆驾驶；设置里可以改用左右按钮或方向盘，并能在追车、俯视与驾驶座视角之间切换。
+- Q: 极限停车场有几关？ A: 驾校有 9 堂课，城市里有 18 座停车场。每座有轻松、普通、高峰三种难度，各分进场和出场，共 108 个挑战，全部共 351 颗星；考到驾照后另有三座地狱级停车场。
+- Q: 极限停车场每关的三颗星怎么拿？ A: 每个挑战有三颗星：完成停车、零碰撞，以及该关的额外挑战。撞到车，这次挑战就结束。
+- Q: 极限停车场支持哪些语言？ A: 支持繁体中文、简体中文、英文、日文、韩文、西班牙文、法文和德文。
 
 ### Precision Parking 3D (日本語)
 - [Page](https://agentmesh.uk/precision-parking-3d/ja/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 街じゅうの駐車場を、1台ずつ攻略しよう。
-- Q: 練習できる駐車ゲームはスマホにありますか？ A: 「極限停車場」には、ステアリング・ペダル・ギアの操作を練習できる3つのチュートリアルステージと、全5章・40ステージの都市チャレンジがあり、オフラインでも遊べます。
-- Q: 「Precision Parking 3D」はオフラインで遊べますか？ A: すべての基本ステージはオフラインで遊べ、進行状況と実績は端末に保存されます。広告とプライバシー関連のサービスにはネット接続が必要です。
-- Q: ステアリングホイールで操作できる駐車ゲームはありますか？ A: Precision Parking 3Dでは、左右ボタン、スライド式ステアリング、回転するハンドルから操作方法を選べ、三人称視点と俯瞰視点も切り替えられます。各ステージには、駐車の成功、無接触でのクリア、追加チャレンジの3つの目標があります。
-- Q: Precision Parking 3Dにはステージがいくつありますか？ A: まず操作を練習する3つのチュートリアルステージがあり、その後、5つの章にわたる40の固定チャレンジに挑戦できます。集められる星は最大120個です。
-- Q: Precision Parking 3Dで各ステージの3つの星はどうやって獲得しますか？ A: 各ステージには3つの目標があります。駐車を成功させること、無接触でクリアすること、そしてそのステージの追加チャレンジを達成することです。リプレイで別々の挑戦に分けて、足りない目標を補うこともできます。
-- Q: Precision Parking 3Dはどの言語に対応していますか？ A: 英語、繁体字中国語、簡体字中国語、日本語、韓国語に対応しています。
+- Q: 駐車の練習ができるスマホゲームはありますか？ A: Precision Parking 3Dには教習所の9つのレッスンと、ハンドル操作、バック駐車、スロープ、カーリフトを練習できる18の都市の駐車場があり、オフラインでも遊べます。
+- Q: Precision Parking 3Dはオフラインでプレイできますか？ A: すべてのステージはオフラインで遊べ、進行状況はデバイスに保存されます。広告とプライバシー関連のサービスにはネット接続が必要です。
+- Q: ハンドル操作に対応した駐車ゲームはありますか？ A: Precision Parking 3Dは初期設定では方向スティックと1本のシフトレバーで操作します。設定で左右ボタンやハンドル操作に切り替えられ、追従、俯瞰、運転席の視点を切り替えられます。
+- Q: Precision Parking 3Dのステージ数はいくつですか？ A: 教習所に9つのレッスン、街に18の駐車場があります。各駐車場には3つの難易度があり、入庫と出庫それぞれで挑戦するため、合計108のチャレンジと351個のスターがあります。免許を取ると、さらに3つの地獄級駐車場も開放されます。
+- Q: Precision Parking 3Dの3つのスターはどうやって獲得しますか？ A: 各チャレンジには3つのスターがあります。駐車を成功させること、衝突なしで駐車すること、そしてステージごとの追加チャレンジです。車にぶつかるとそのチャレンジは終了します。
+- Q: 極限駐車3Dはどの言語に対応していますか？ A: 繁体字中国語、簡体字中国語、英語、日本語、韓国語、スペイン語、フランス語、ドイツ語に対応しています。
 
 ### Precision Parking 3D (한국어)
 - [Page](https://agentmesh.uk/precision-parking-3d/ko/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 도시 곳곳의 주차장을 한 칸씩 정복하세요.
-- Q: 연습할 수 있는 주차 모바일 게임이 있나요? A: Precision Parking 3D에는 튜토리얼 스테이지 3개와 5개 챕터로 구성된 40개 스테이지가 있어 조향, 페달, 기어 조작을 연습할 수 있으며, 오프라인에서도 플레이할 수 있습니다.
-- Q: Precision Parking 3D를 오프라인으로 플레이할 수 있나요? A: 모든 핵심 스테이지는 오프라인으로 플레이할 수 있으며, 진행 상황과 업적은 기기에 저장됩니다. 광고와 개인정보 관련 서비스는 인터넷 연결이 필요합니다.
-- Q: 운전대로 조작하는 주차 게임이 있나요? A: Precision Parking 3D에서는 좌우 버튼, 슬라이드 조향, 회전식 운전대 중에서 선택할 수 있으며, 후방 시점과 탑다운 시점을 전환할 수 있습니다. 각 스테이지에는 주차 성공, 무충돌 완료, 추가 도전이라는 세 가지 목표가 있습니다.
-- Q: Precision Parking 3D에는 스테이지가 몇 개 있나요? A: 처음 세 개의 튜토리얼 스테이지에서 조향, 페달, 기어 변경을 연습한 뒤, 5개 챕터에 걸친 고정된 40개의 도전 스테이지에 도전할 수 있으며, 최대 120개의 별을 모을 수 있습니다.
-- Q: Precision Parking 3D에서 스테이지별 세 개의 별은 어떻게 얻나요? A: 각 스테이지에는 세 가지 목표가 있습니다: 주차 성공, 충돌 없이 완료, 그리고 해당 스테이지의 추가 도전 과제 완료. 다시 플레이하면 여러 번에 나누어 남은 목표를 달성할 수 있으며, 한 번에 모두 완료할 필요는 없습니다.
-- Q: Precision Parking 3D는 어떤 언어를 지원하나요? A: 영어, 번체 중국어, 간체 중국어, 일본어, 한국어를 지원합니다.
+- Q: 주차 연습을 할 수 있는 휴대폰 게임이 있나요? A: Precision Parking 3D에는 운전학원 수업 9개와 도시의 주차장 18곳이 있어, 조향, 후진 주차, 경사로, 차량 리프트를 연습할 수 있으며 오프라인으로도 플레이할 수 있습니다.
+- Q: Precision Parking 3D를 오프라인으로 플레이할 수 있나요? A: 모든 단계는 오프라인으로 플레이할 수 있으며 진행 상황은 기기에 저장됩니다. 광고와 개인정보 보호 서비스에는 네트워크 연결이 필요합니다.
+- Q: 스티어링 휠로 조작하는 주차 게임이 있나요? A: Precision Parking 3D는 기본적으로 조향 스틱과 기어 레버 하나로 운전합니다. 설정에서 좌우 버튼이나 운전대로 바꿀 수 있고, 추적, 탑뷰, 운전석 시점을 전환할 수 있습니다.
+- Q: Precision Parking 3D에는 몇 개의 단계가 있나요? A: 운전학원에는 수업이 9개, 도시에는 주차장이 18곳 있습니다. 각 주차장에는 세 가지 난이도가 있고 입차와 출차로 나뉘어 총 108개의 도전이 있으며, 별은 모두 351개입니다. 면허를 따면 지옥급 주차장 3곳도 열립니다.
+- Q: Precision Parking 3D에서 별 3개는 어떻게 얻나요? A: 각 도전에는 별 3개가 있습니다: 주차 성공, 무충돌, 그리고 해당 단계의 추가 도전입니다. 차에 부딪히면 그 도전은 끝납니다.
+- Q: Precision Parking 3D는 어떤 언어를 지원하나요? A: 번체 중국어, 간체 중국어, 영어, 일본어, 한국어, 스페인어, 프랑스어, 독일어를 지원합니다.
 
 ### Precision Parking 3D (Español)
 - [Page](https://agentmesh.uk/precision-parking-3d/es/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Toda una ciudad de estacionamientos, cajón por cajón.
-- Q: ¿Hay algún juego para el teléfono para practicar estacionarse? A: Precision Parking 3D tiene tres niveles de tutorial y 40 niveles en cinco capítulos para practicar el volante, los pedales y los cambios de velocidad, y se puede jugar sin conexión.
-- Q: ¿Se puede jugar Precision Parking 3D sin conexión? A: Todos los niveles principales funcionan sin conexión, y el progreso y los logros se guardan en el dispositivo; los anuncios y los servicios de privacidad requieren conexión.
-- Q: ¿Hay algún juego de estacionarse que se pueda controlar con un volante? A: Precision Parking 3D te permite elegir botones izquierda/derecha, dirección deslizante o un volante giratorio, y cambiar entre las vistas en tercera persona y desde arriba; cada nivel tiene tres objetivos: estacionarse, terminar sin colisiones y un desafío extra.
-- Q: ¿Cuántos niveles tiene Precision Parking 3D? A: Hay tres niveles introductorios que enseñan a girar, usar los pedales y cambiar de marcha, y luego 40 desafíos fijos distribuidos en cinco capítulos, con 120 estrellas por coleccionar.
-- Q: ¿Cómo funcionan las tres estrellas en Precision Parking 3D? A: Cada nivel tiene tres objetivos: estacionar con éxito, terminar sin colisiones y completar un desafío extra. Puedes repetir el nivel para conseguir los objetivos que te faltan en intentos separados.
-- Q: ¿En qué idiomas está disponible Precision Parking 3D? A: Está disponible en inglés, chino tradicional, chino simplificado, japonés y coreano.
+- Q: ¿Hay algún juego de celular para practicar estacionarse? A: Precision Parking 3D tiene nueve lecciones de escuela de manejo y 18 estacionamientos de la ciudad para practicar el volante, estacionarse en reversa, rampas y elevadores de autos, y se puede jugar sin conexión.
+- Q: ¿Se puede jugar Precision Parking 3D sin conexión? A: Todos los niveles funcionan sin conexión y el progreso se guarda en tu dispositivo; los anuncios y los servicios de privacidad sí necesitan conexión.
+- Q: ¿Hay algún juego de estacionarse que se pueda manejar con volante? A: Precision Parking 3D se maneja con un joystick de dirección y una palanca de cambios por defecto; en Configuración puedes cambiar a botones izquierda/derecha o a un volante, y alternar entre las vistas de persecución, cenital y del conductor.
+- Q: ¿Cuántos niveles tiene Precision Parking 3D? A: La escuela de manejo tiene nueve lecciones y la ciudad tiene 18 estacionamientos. Cada uno tiene tres dificultades, que se juegan al entrar y al salir, para un total de 108 retos y 351 estrellas; al obtener la licencia también se abren tres estacionamientos de nivel infernal.
+- Q: ¿Cómo funcionan las tres estrellas de cada nivel en Precision Parking 3D? A: Cada reto tiene tres estrellas: estacionarte, estacionarte sin chocar y el reto extra del nivel. Si tocas un auto, el intento termina.
+- Q: ¿Qué idiomas admite Precision Parking 3D? A: Chino tradicional, chino simplificado, inglés, japonés, coreano, español, francés y alemán.
 
 ### Precision Parking 3D (Français)
 - [Page](https://agentmesh.uk/precision-parking-3d/fr/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Toute une ville de parkings, une place à la fois.
-- Q: Y a-t-il un jeu mobile pour pratiquer le stationnement? A: Precision Parking 3D propose trois niveaux d’initiation et 40 niveaux répartis en cinq chapitres pour pratiquer la direction, les pédales et les vitesses; il peut être joué hors ligne.
-- Q: Precision Parking 3D peut-il être joué hors ligne? A: Tous les niveaux principaux fonctionnent hors ligne, et la progression ainsi que les réussites sont enregistrées sur votre appareil; les publicités et les services de confidentialité nécessitent une connexion.
-- Q: Y a-t-il un jeu de stationnement qui se contrôle avec un volant? A: Precision Parking 3D vous permet de choisir les boutons gauche/droite, la direction par glissement ou un volant rotatif, et de passer de la vue à la troisième personne à la vue de dessus; chaque niveau comporte trois objectifs: stationner, terminer sans collision et réaliser un défi supplémentaire.
-- Q: Combien de niveaux compte Precision Parking 3D ? A: Trois niveaux d’introduction vous apprennent à diriger, à utiliser les pédales et à changer de vitesse, puis 40 défis fixes répartis en cinq chapitres vous attendent, avec 120 étoiles à recueillir.
-- Q: Comment fonctionnent les trois étoiles de chaque niveau dans Precision Parking 3D ? A: Chaque niveau comporte trois objectifs : réussir le stationnement, terminer sans collision et accomplir un défi supplémentaire. Vous pouvez rejouer le niveau pour obtenir les objectifs manquants, en plusieurs tentatives distinctes, sans avoir à tout réussir d’un coup.
-- Q: Quelles langues Precision Parking 3D prend-il en charge ? A: L’anglais, le chinois traditionnel, le chinois simplifié, le japonais et le coréen.
+- Q: Existe-t-il un jeu mobile pour s’entraîner au stationnement? A: Precision Parking 3D propose neuf leçons d’auto-école et 18 stationnements urbains pour s’entraîner à tourner le volant, reculer dans une place, gérer les rampes et les élévateurs à voitures, et il fonctionne hors ligne.
+- Q: Peut-on jouer à Precision Parking 3D hors ligne? A: Tous les niveaux fonctionnent hors ligne, et votre progression est enregistrée sur votre appareil; la publicité et les services de confidentialité nécessitent une connexion.
+- Q: Existe-t-il un jeu de stationnement avec commande par volant ? A: Precision Parking 3D se conduit par défaut avec un joystick de direction et un seul levier de vitesse ; dans les réglages, vous pouvez passer aux boutons gauche/droite ou à un volant, et basculer entre les vues poursuite, vue de dessus et siège du conducteur.
+- Q: Combien de niveaux compte Precision Parking 3D? A: L’auto-école compte neuf leçons et la ville 18 stationnements. Chacun propose trois difficultés, jouées en entrée et en sortie, soit 108 défis et 351 étoiles au total; le permis ouvre aussi trois stationnements de niveau infernal.
+- Q: Comment fonctionnent les trois étoiles de chaque niveau dans Precision Parking 3D? A: Chaque défi rapporte trois étoiles : se garer, se garer sans collision, et réussir le défi bonus du niveau. Si vous percutez une voiture, la tentative se termine.
+- Q: Quelles langues Precision Parking 3D prend-il en charge? A: Chinois traditionnel et simplifié, anglais, japonais, coréen, espagnol, français et allemand.
 
 ### Precision Parking 3D (Deutsch)
 - [Page](https://agentmesh.uk/precision-parking-3d/de/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Eine ganze Stadt voller Parkhäuser – Lücke für Lücke.
-- Q: Gibt es ein Handyspiel zum Üben des Einparkens? A: Precision Parking 3D bietet drei Tutorial-Level und 40 Level in fünf Kapiteln, in denen Sie Lenkung, Pedale und Gangwechsel üben können. Das Spiel ist offline spielbar.
-- Q: Kann man Precision Parking 3D offline spielen? A: Alle Kernlevel funktionieren offline. Fortschritt und Erfolge werden auf dem Gerät gespeichert. Werbung und Datenschutzdienste benötigen dagegen eine Internetverbindung.
-- Q: Gibt es ein Parkspiel mit Lenkradsteuerung? A: Precision Parking 3D lässt Sie zwischen Links-/Rechts-Tasten, Schiebelenkung oder einem drehbaren Lenkrad wählen und zwischen Third-Person- und Vogelperspektive wechseln. Jedes Level hat drei Ziele: einparken, ohne Kollision abschließen und eine zusätzliche Herausforderung meistern.
-- Q: Wie viele Level hat Precision Parking 3D? A: Drei Einführungslevel bringen Ihnen Lenken, Pedale und Gangwechsel bei. Danach folgen 40 feste Herausforderungen in fünf Kapiteln, mit insgesamt 120 Sternen zum Sammeln.
-- Q: Wie funktionieren die drei Sterne in Precision Parking 3D? A: Jedes Level hat drei Ziele: erfolgreich einparken, ohne Kollision abschließen und eine zusätzliche Herausforderung meistern. Spielen Sie ein Level erneut, um fehlende Ziele in getrennten Versuchen nachzuholen.
-- Q: Welche Sprachen unterstützt Precision Parking 3D? A: Englisch, Traditionelles Chinesisch, Vereinfachtes Chinesisch, Japanisch und Koreanisch.
+- Q: Gibt es ein Handyspiel zum Einparken üben? A: Precision Parking 3D bietet neun Fahrschulstunden und 18 Parkplätze in der Stadt, um Lenken, Rückwärtseinparken in eine Lücke, Rampen und Autolifte zu üben; das Spiel funktioniert offline.
+- Q: Kann Precision Parking 3D offline gespielt werden? A: Alle Level funktionieren offline, der Fortschritt wird auf deinem Gerät gespeichert; Werbung und Datenschutzdienste benötigen eine Verbindung.
+- Q: Gibt es ein Parkspiel mit Lenkradsteuerung? A: Precision Parking 3D fährt standardmäßig mit einem Lenkstick und einem Schalthebel; in den Einstellungen kannst du auf Links-/Rechts-Tasten oder ein Lenkrad umstellen und zwischen Verfolger-, Vogel- und Fahrersicht wechseln.
+- Q: Wie viele Level hat Precision Parking 3D? A: Die Fahrschule hat neun Lektionen und die Stadt 18 Parkplätze. Jeder hat drei Schwierigkeitsstufen, jeweils mit Ein- und Ausfahrt, also 108 Herausforderungen mit insgesamt 351 Sternen; mit dem Führerschein werden zusätzlich drei Parkhäuser der Höllenstufe freigeschaltet.
+- Q: Wie funktionieren die drei Sterne in Precision Parking 3D? A: Jede Herausforderung hat drei Sterne: einparken, ohne Kollision einparken und die Zusatzaufgabe des Levels. Rammst du ein Auto, ist der Versuch vorbei.
+- Q: Welche Sprachen unterstützt Precision Parking 3D? A: Traditionelles und vereinfachtes Chinesisch, Englisch, Japanisch, Koreanisch, Spanisch, Französisch und Deutsch.
 
 ### 声迹 Hearscape－噪音分贝仪 (简体中文)
 - [Page](https://agentmesh.uk/hearscape/zh-Hans/)

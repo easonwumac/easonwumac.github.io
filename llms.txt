@@ -389,12 +389,12 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/precision-parking-3d/support.html)
 - A whole city of car parks, one space at a time.
 - 一整座城市的停車場，等你一格一格停進去。
-- Q: Is there a phone game for practising parking? A: Precision Parking 3D has three tutorial levels and 40 levels in five chapters to practise steering, pedals and gears, playable offline.
-- Q: Can Precision Parking 3D be played offline? A: All core levels work offline, and progress and achievements stay on your device; advertising and privacy services need a connection.
-- Q: Is there a parking game with a steering wheel control? A: Precision Parking 3D lets you choose left/right buttons, sliding steering or a rotating wheel, and switch between third-person and overhead views; each level has three objectives: park, avoid collisions and an extra challenge.
-- Q: How many levels does Precision Parking 3D have? A: Three introductory levels teach steering, pedals and gear changes, then 40 fixed challenges across five chapters, with 120 stars to collect.
-- Q: How do the three stars work in Precision Parking 3D? A: Each level has three objectives: park successfully, finish without a collision and complete an extra challenge. Replay to earn missing objectives across separate attempts.
-- Q: Which languages does Precision Parking 3D support? A: English, Traditional Chinese, Simplified Chinese, Japanese and Korean.
+- Q: Is there a phone game for practising parking? A: Precision Parking 3D has nine driving-school lessons and 18 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
+- Q: Can Precision Parking 3D be played offline? A: All levels work offline, and progress stays on your device; advertising and privacy services need a connection.
+- Q: Is there a parking game with a steering wheel control? A: Precision Parking 3D drives with a thumb stick and one gear lever by default; in Settings you can change to left/right buttons or a steering wheel, and you can switch between chase, overhead and driver’s-seat views.
+- Q: How many levels does Precision Parking 3D have? A: The driving school has nine lessons and the city has 18 car parks. Each has three difficulties, played entering and leaving, for 108 challenges, with 351 stars in all; the licence also opens three hell-tier car parks.
+- Q: How do the three stars work in Precision Parking 3D? A: Each challenge has three stars: park, park without a collision, and the level’s extra challenge. Hit a car and the attempt is over.
+- Q: Which languages does Precision Parking 3D support? A: Traditional and Simplified Chinese, English, Japanese, Korean, Spanish, French and German.
 - [简体中文: 极限停车场：都市挑战](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
 - [日本語: Precision Parking 3D](https://agentmesh.uk/precision-parking-3d/ja/)
 - [한국어: Precision Parking 3D](https://agentmesh.uk/precision-parking-3d/ko/)
