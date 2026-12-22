@@ -2168,5 +2168,57 @@
   ],
   "date": "2026-12-22",
   "id": "2026-12-22-3"
+ },
+ {
+  "title": "ChatGPT 金融版整合 GPT-6.3 Astra 功能更新",
+  "what": "OpenAI 推出新版 ChatGPT for Financial Services，整合 GPT-6.3 Astra 模型，強化金融推理與判斷能力。新版新增公司篩選器、金融搜尋索引改進、LSEG 市場一致預期數據與 Grata Intelligence 私營公司資料等功能。目前開放銀行、資產管理與投資公司使用。",
+  "sections": [
+   {
+    "heading": "新功能有哪些",
+    "text": "新版新增公司篩選器，協助投資人依條件找出符合標準的公司。金融搜尋索引經過改進，可更精準找到文件與附註中的細節。系統也新增 LSEG 市場一致預期數據，可比較財報表現與市場預期。Grata Intelligence 的私營公司資料則便於企業發展團隊篩選併購標的。"
+   },
+   {
+    "heading": "模型表現與成本",
+    "text": "在內部投資銀行測試中，GPT-6.3 Astra 平均得分為 50.9%，高於對照模型的 46.8%。每項任務成本約比對照模型低 70%。"
+   },
+   {
+    "heading": "文件與會議工具",
+    "text": "Email 功能可比較貸方原始與修訂條款書，並標示利率、費用等變動。Excel、Word、PowerPoint 外掛程式可共用對話紀錄與記憶功能。財報會議與直播可連結至逐字稿對應的錄音片段。"
+   },
+   {
+    "heading": "企業管理與取得方式",
+    "text": "企業可設定應用程式權限與資料保留政策，並以獨立工作區維持資訊隔離。目前開放銀行、資產管理與投資公司使用。現有 ChatGPT Enterprise 客戶可向客戶經理申請。"
+   },
+   {
+    "heading": "實際應用案例",
+    "text": "Hebbia 為併購業務打造 AI 代理人，其產品可分析財務報表、審閱合約，並將每項答案追溯至來源引用。根據 Hebbia 的測試，先前 OpenAI 模型完成特定財務分析約需九個步驟，GPT-6.3 Astra 同樣的分析約只需五個步驟。"
+   }
+  ],
+  "impact": "一般使用者目前無法直接使用此服務，其開放對象為銀行、資產管理與投資公司等金融機構。現有 ChatGPT Enterprise 客戶可向客戶經理申請使用。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "ChatGPT for Financial Services 誰可以使用？",
+    "a": "目前開放銀行、資產管理與投資公司使用，現有 ChatGPT Enterprise 客戶可向客戶經理申請。"
+   },
+   {
+    "q": "GPT-6.3 Astra 的成本比較如何？",
+    "a": "每項任務成本約比對照模型低 70%，在內部投資銀行測試中平均得分為 50.9%，高於對照模型的 46.8%。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with stacked paper documents, a closed ledger, a brass calculator and a small potted plant beside a window.",
+  "source": "OpenAI",
+  "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "more_sources": [
+   {
+    "source": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+   }
+  ],
+  "date": "2026-12-23",
+  "id": "2026-12-23-1"
  }
 ]
