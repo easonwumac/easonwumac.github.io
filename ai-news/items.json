@@ -2078,5 +2078,47 @@
   ],
   "date": "2026-12-22",
   "id": "2026-12-22-1"
+ },
+ {
+  "title": "OpenAI Voyager 計畫與 GPT-Ada 模型",
+  "what": "OpenAI 推出名為 Voyager 的新計畫，讓企業與研究機構更早接觸前沿 AI 能力。計畫首款開放的模型為 GPT-Ada，文章稱它在軟體優化與晶片設計等工程工作上表現出色。",
+  "sections": [
+   {
+    "heading": "Voyager 計畫是什麼",
+    "text": "Voyager 讓參與的企業與研究機構可以更早取得新興 AI 功能。參與的夥伴也能與 OpenAI 合作開發新的能力。計畫採取「迭代部署」原則，把合作中累積的經驗用來改進之後向大眾開放的模型。"
+   },
+   {
+    "heading": "GPT-Ada 的軟體表現",
+    "text": "文章稱 GPT-Ada 能大幅改進已高度優化的軟體，效果超過預期的新一代硬體提升。文中提到一名工程師在兩天內用 GPT-Ada 建成一個 JavaScript 引擎，目前供內部使用。文章也指出，GPT-Ada 的軟體可能將一筆 1 億美元的硬體費用降至 2,800 萬美元，視目標生成速度而定。"
+   },
+   {
+    "heading": "晶片設計與測試成績",
+    "text": "在晶片設計方面，GPT-Ada 根據規格書設計出高效能 64 位元 RISC-V CPU 核心，其中 90% 通過測試的設計表現優於參考核心。通過測試的設計平均估計吞吐量為參考核心的 5.0 倍，高於 GPT-6.3 Astra 的 2.1 倍。在 GDPx 晶片設計基準測試中，GPT-Ada 得分 37.1，超過 Claude Fable 5.2 的 15.6。"
+   },
+   {
+    "heading": "GPU 核心優化成果",
+    "text": "在 GPU 核心優化方面，團隊使用 GPT-Ada 讓 GPT-6.3 Astra 在 Codex 中的吞吐量提升逾 30%。這顯示 GPT-Ada 不只能寫程式，也能協助改善既有模型的運作效率。"
+   }
+  ],
+  "impact": "對一般使用者而言，目前 GPT-Ada 是透過 Voyager 計畫提供給參與的夥伴，文章並未說明一般大眾何時能直接使用。未來 Voyager 合作經驗會用於改進向大眾開放的模型。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Voyager 計畫是什麼？",
+    "a": "Voyager 是 OpenAI 推出的新計畫，讓企業與研究機構更早接觸前沿 AI 能力，參與夥伴可取得新興功能並與 OpenAI 合作開發。"
+   },
+   {
+    "q": "GPT-Ada 是哪一款模型？",
+    "a": "GPT-Ada 是 Voyager 計畫目前首款開放的模型，文章稱它能大幅改進已高度優化的軟體，並在晶片設計與 GPU 核心優化上有良好表現。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet workbench with a glowing circuit board, a stack of blueprints, and a small brass gear beside a window.",
+  "source": "openai.com",
+  "source_url": "https://openai.com/index/voyager/",
+  "source_title": "OpenAI Voyager",
+  "more_sources": [],
+  "date": "2026-12-22",
+  "id": "2026-12-22-2"
  }
 ]
