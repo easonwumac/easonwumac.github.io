@@ -4,8 +4,81 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-23T07:01:15Z</updated>
+  <updated>2026-12-23T21:35:41Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Roomory: Floor Plans 2.14.0</title><id>https://agentmesh.uk/roomory/#2.14.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-23T21:35:41Z</updated><summary>Place piece after piece: The furniture list stays open, or hold a piece and drag it onto the plan.
+Copy, size, color: Right there when you tap a piece; select several to copy, turn or align them together.
+Snapping in 3D too: Pieces line up with walls as you drag; turn the orange ring to rotate.
+425 pieces of furniture: 41 new pieces; save favorites, or see only what fits.
+
+一件接一件擺：選了家具目錄不會關，也可以長按直接拖到平面圖上。
+複製、尺寸、換色：點一下家具就看得到；框選多件還能一起複製、旋轉、對齊。
+3D 裡也會貼齊：拖曳時靠牆對齊，轉動橘圈就能旋轉。
+425 件家具：新增 41 件，常用的可以收藏，也能只看放得下的。</summary></entry>
+  <entry><title>Stillreel: Film Still Camera 1.3.2</title><id>https://agentmesh.uk/stillreel/#1.3.2</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-23T19:59:49Z</updated><summary>Fixes:
+• Pressing Stop in the Dynamic Island while a trailer is being cut no longer crashes Stillreel, and the screen stays on until the cut is done.
+• A slow press on the shutter now takes a still, and a moving shot stays even if you edit it right away.
+• A sideways drag in the darkroom no longer leaves it.
+• Widgets and shortcuts open the right place when Stillreel starts.
+• A shared film includes every still in it, and when sharing ends, the stills you took stay in your reel.
+• Settings tells you when iCloud is full.
+
+修正：
+• 剪預告片時從動態島按停止，App 不會再閃退；剪輯完成前螢幕也不會自動鎖定。
+• 按快門稍微久一點才放開，現在也會拍下一張劇照；剛拍完就修改，動態鏡頭也會留著。
+• 在暗房左右拖曳不會再跳出暗房。
+• 從小工具或捷徑開啟時，會直接到正確的畫面。
+• 分享的影片會包含所有劇照；停止分享後，你自己拍的劇照會留在你的片庫。
+• iCloud 空間已滿時，設定裡會告訴你。</summary></entry>
+  <entry><title>Peekless: Hidden Cam Detector 1.0.6</title><id>https://agentmesh.uk/peekless/#1.0.6</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-23T17:20:35Z</updated><summary>• A check reads as clear only when it really ran: the lens turn counts only while the camera can see, and a Wi-Fi that hides its devices or is too large to finish says so.
+• Tags and AirPods with their owner nearby are no longer reported as trackers away from their owner.
+• You can save a check card or a report photo to Photos.
+• Reports show the time at the place you checked.
+• Canceling a room scan asks first.
+
+• 真的檢查過才會顯示沒有異狀：找鏡頭時，相機看得到才算轉到；Wi-Fi 不讓你看到其他裝置，或大到掃不完，都會直接說明。
+• 主人就在附近的追蹤標籤和 AirPods，不再被當成離開主人的追蹤器。
+• 檢查結果卡片和報告照片可以存到「照片」。
+• 報告顯示檢查地點的當地時間。
+• 取消房間掃描前會先問你。</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.0.2</title><id>https://agentmesh.uk/lidlink/#1.0.2</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-23T17:14:40Z</updated><summary>• Keyboard styles for the drawn keyboard and trackpad: MacBook, Silver, Gaming RGB, Typewriter and Retro PC. With the Duo bent like a laptop, window controls sit left of the trackpad and mouse controls on the right.
+• Remote Desktop fits your screen, or pick a fixed resolution. A computer’s address and sign-in can be changed in its settings.
+• PCs get Windows shortcuts such as Lock and Force Quit, and two fingers scroll or zoom without mixing them up.
+• Files sent together all arrive, a refused password is no longer resent on its own, and many smaller fixes.
+
+• 畫面鍵盤與觸控板新增多種樣式：MacBook、銀色、電競 RGB、打字機與復古 PC。Duo 彎折成筆電時，觸控板左側是視窗操作，右側是滑鼠操作。
+• 遠端桌面會配合螢幕大小，也可以設定固定解析度；電腦的位址與登入資料可在其設定中修改。
+• 連 PC 時提供鎖定、強制結束等 Windows 快速鍵；雙指捲動與縮放不再互相誤判。
+• 一次傳多個檔案都會完整送達，被拒絕的密碼不再自動重送，並修正多項小問題。</summary></entry>
+  <entry><title>Folkline: PTT Forum Reader 1.3.7</title><id>https://agentmesh.uk/folkline/#1.3.7</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-23T17:13:25Z</updated><summary>Templates, phrases and hidden words now merge across your devices one by one, so a new phone no longer replaces the lists you had. A post you share as an image can be saved straight to Photos. The editor says when PTT will cut a long title, and Folkline tells you if a post or backup couldn’t be saved because storage is full.
+
+發文範本、常用語和隱藏關鍵字改為逐項同步，換新手機不會再蓋掉原本的清單。分享成圖片時可以直接存進照片。標題太長會被 PTT 切掉時，發文前就會提醒；儲存空間不足而沒存成文章或備份時，也會告訴你。</summary></entry>
+  <entry><title>Hearscape: Sound Locator 1.5.5</title><id>https://agentmesh.uk/hearscape/#1.5.5</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-23T17:10:17Z</updated><summary>Fixes and polish:
+• If a night stops early, a notification tells you within minutes, if notifications are allowed.
+• Footsteps from above are still counted when a fan or rain starts during the night.
+• Loud nights open at once, and a long noise complaint report keeps every night.
+• With the phone sideways, the radar shows its whole reading.
+
+Good to know: Max is now the meter&#x27;s fast reading, up to about 6 dB higher than before. An event lasts only for the seconds over your limit. Levels, events and footsteps don&#x27;t compare with nights from earlier versions.
+
+修正與改進：
+• 整夜監測中途停止時，幾分鐘內就會通知你（需允許通知）。
+• 半夜開了電扇或下起雨，樓上的腳步聲照樣計數。
+• 吵鬧的夜晚馬上就能打開；夜數很多的申訴資料包，每一晚都會完整列出。
+• 手機橫放時，雷達的數字不再被遮住。
+
+請留意：「最大」改用噪音計的快速（Fast）讀數，最多會比以前高約 6 dB；事件的長度只算超過門檻的秒數。音量、事件和腳步聲次數，不能和舊版本記錄的夜晚直接比較。</summary></entry>
+  <entry><title>Wallglass: Stud Finder 1.4.2</title><id>https://agentmesh.uk/wallglass/#1.4.2</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-23T17:02:59Z</updated><summary>• Live wires are missed less: a weak one near a strong one, one you crossed only once and one you held the phone on now stay marked.
+• Saved walls with a name, a note, marks or outlets are never removed to make room.
+• A phone held slightly crooked at the start no longer loses part of the wall.
+• Finding your phone’s sensor works at either end, and a scan with no metal offers it.
+• Save a shared wall image straight to Photos.
+
+• 更不容易漏掉通電的電線：旁邊有強訊號的弱電線、只掃過一次的電線、手機停在上面的電線，現在都會留下標示。
+• 有名稱、備註、標記或插座的牆，不會再為了騰出空間被刪掉。
+• 開始時手機稍微歪一點，也不會少掉一部分牆面。
+• 感測器在手機哪一端都找得到；掃描沒發現金屬時，也會提供這個功能。
+• 分享的牆面圖片可以直接存到「照片」。</summary></entry>
   <entry><title>Inside: Phone Check 2.1.3</title><id>https://agentmesh.uk/inside/#2.1.3</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-23T07:01:15Z</updated><summary>• Fixed: the app could close when you tapped a notification.
 • The touch check uses a finer grid, and cells that do not respond can be recorded.
 • The morning summary counts the whole night’s charge.
@@ -85,18 +158,6 @@ Step packs bought while the connection was down now arrive, and text reads bette
 • 輸入字、注音或拼音，就能找到要練的字
 • 「重寫上一字」可以復原；寫到一半轉向或摺疊裝置，筆跡都會留著
 • iPhone 橫放時，書寫格也放得下</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.13.0</title><id>https://agentmesh.uk/roomory/#2.13.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-22T21:40:06Z</updated><summary>205 samples: Apartments, townhouses, villas and courtyard homes: make one your own, or add it to a project.
-384 pieces of furniture: 263 new pieces, with lawns, pools and more for outdoors. Basic ones are free, the rest come with Roomory Pro.
-
-205 個範例：公寓、透天、別墅到四合院，挑一個改成自己的，或加進現有專案。
-384 件家具：新增 263 件，還有草坪、泳池等戶外用品；基本款免費，其餘隨居圖 Pro 解鎖。</summary></entry>
-  <entry><title>Peekless: Hidden Cam Detector 1.0.5</title><id>https://agentmesh.uk/peekless/#1.0.5</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-22T21:34:00Z</updated><summary>• Going back to a step keeps what it found. Checks, names and notes are saved as you go.
-• Photos in a report open full screen, and you can share them.
-• A scan that was cut short or got no answer now says “not checked” instead of looking clear.
-
-• 回到做過的步驟，先前找到的東西都會保留；檢查、房名和筆記會邊做邊存。
-• 報告裡的照片可以放大看，也可以分享。
-• 沒掃完或沒有裝置回應的項目，現在會標成「未檢查」，不再顯示沒問題。</summary></entry>
   <entry><title>PuzzSpot: Jigsaw Finder 1.1.1</title><id>https://agentmesh.uk/puzzspot/#1.1.1</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-22T21:30:27Z</updated><summary>• Undo takes back a piece that was found in the wrong place.
 • The answer fades once the camera no longer sees a match, so the last piece’s place is never mistaken for the new one’s.
 • Type any piece count from 20 to 9,999.
@@ -115,15 +176,6 @@ Step packs bought while the connection was down now arrive, and text reads bette
 • 從太空站通知打開時，過境一開始，星空就會回到即時位置。
 •「今晚」與「搜尋」最下面幾列不再被廣告擋住。
 • 修正點通知後 App 會關閉的問題。</summary></entry>
-  <entry><title>Wallglass: Stud Finder 1.4.1</title><id>https://agentmesh.uk/wallglass/#1.4.1</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-22T20:03:49Z</updated><summary>• A long line of metal now reads “Drill with care”: it may be a steel stud, but also a pipe or conduit. A single screw no longer counts as a stud.
-• Leave the app in the middle of a scan and the part you scanned is kept.
-• A shared image or PDF includes the marks you just made.
-• Fixes for scanning more of a wall, the zoomed map and saving.
-
-• 長條金屬現在會提醒「小心鑽」：可能是輕鋼架，也可能是鐵管或穿線管。單獨一顆螺絲不再當成龍骨。
-• 掃到一半離開 App，已經掃過的部分會留著。
-• 分享的圖片和 PDF 會帶上剛記下的點。
-• 修正接著掃同一面牆、放大地圖和儲存時的問題。</summary></entry>
   <entry><title>Shatterbox: Smash Your Photos 1.2.1</title><id>https://agentmesh.uk/shatterbox/#1.2.1</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-22T19:44:38Z</updated><summary>• The ad banner no longer covers buttons, tools or spilled books
 • If camera access is off, “Take a photo” now tells you and can open Settings
 • Traveling a few time zones away no longer resets your daily streak
@@ -137,19 +189,6 @@ Step packs bought while the connection was down now arrive, and text reads bette
 • 離開 App 時，搖書櫃的計時會暫停
 • 選錯照片時，圈選畫面現在可以關閉
 • 要分享的影片無法產生時，App 會告訴你</summary></entry>
-  <entry><title>Hearscape: Sound Locator 1.5.4</title><id>https://agentmesh.uk/hearscape/#1.5.4</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-22T19:42:11Z</updated><summary>Fixes and polish:
-• After a call or an alarm, night monitoring goes on, and the summary counts the whole night.
-• Tapping the morning summary opens that night instead of closing the app.
-• On loud nights, clips are kept through to the morning.
-• A night opens as soon as you save it.
-• Noise rules: pick a city or your own limit in one list.
-
-修正與改進：
-• 來電或鬧鐘過後，夜間監測會繼續，摘要也會計算整個晚上。
-• 點早上的摘要通知會打開當晚的紀錄，不再讓 App 關閉。
-• 整晚吵鬧時，片段會一路存到早上。
-• 儲存後直接打開當晚的紀錄。
-• 噪音管制標準：城市與自訂門檻放在同一個選單。</summary></entry>
   <entry><title>Handsnap: Mahjong Scorer 1.2.1</title><id>https://agentmesh.uk/handsnap/#1.2.1</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-22T19:34:14Z</updated><summary>• Mark the sets you declared with one tap, so an open hand no longer scores as concealed. Kongs are recognized too.
 • Tap any hand in the ledger to correct it; the hands after it settle again.
 • Several winners in one hand, and Sichuan bloody battle to the third win.
@@ -178,9 +217,6 @@ Step packs bought while the connection was down now arrive, and text reads bette
 ・舊款 iPhone 晚上人多時更順
 ・新增 13 種語言，現在共 20 種
 ・修正熟客不再上門、分店還沒開張就收房租等問題</summary></entry>
-  <entry><title>Folkline: PTT Forum Reader 1.3.6</title><id>https://agentmesh.uk/folkline/#1.3.6</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-22T17:16:59Z</updated><summary>Editing a post now starts from the latest text on PTT, so a second edit no longer undoes the first. Unsent pushes and mail are kept, and you can try again when a push from Bao doesn’t go through.
-
-編輯文章時會先讀取 PTT 上最新的內文，連續修改不會再蓋掉前一次的內容。沒送出的推文和信件都會保留；Bao 的推文沒送成功時可以再試一次。</summary></entry>
   <entry><title>Tuck: Warranty Tracker 3.10.3</title><id>https://agentmesh.uk/tuck/#3.10.3</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-22T15:03:35Z</updated><summary>Reminders set on one device now stay when you open the item on another, and cancelling one works from either.
 A call or an unplugged headset pauses a recording and says so; it goes on in the same file.
 Receipts in pounds, won and yuan are read correctly, and you can pick any currency when you edit an amount.
@@ -206,13 +242,6 @@ Tapping a notification no longer closes the app.
   <entry><title>Unfoldling: Storybook Puzzles 1.0.5</title><id>https://agentmesh.uk/unfoldling/#1.0.5</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-22T13:40:42Z</updated><summary>• Now in 12 more languages, from Arabic to Vietnamese
 
 • 新增 12 種語言，包括泰文、越南文與印尼文</summary></entry>
-  <entry><title>Lidlink - Remote Desktop 1.0.1</title><id>https://agentmesh.uk/lidlink/#1.0.1</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-22T13:36:37Z</updated><summary>• Windows without installing anything: Lidlink finds PCs with Remote Desktop or a VNC server on your Wi-Fi. Pick one and sign in.
-• Add a Computer is simpler: everything it finds in one list, each saying what it needs, with the QR code scanner a tap away.
-• Clearer wording for Windows PCs throughout, and many small fixes.
-
-• 不用安裝就能連 Windows：Lidlink 會找到同一個 Wi-Fi 上開啟遠端桌面或 VNC 伺服器的電腦。選一台並登入即可。
-• 「加入電腦」更簡單：找到的裝置都在同一份清單，每台標示需要什麼，點一下就能開啟 QR 碼掃描器。
-• 全面改善 Windows 電腦的相關說明文字，並修正多項小問題。</summary></entry>
   <entry><title>Cashfold: Tip Tracker 2.0.0</title><id>https://agentmesh.uk/cashfold/#2.0.0</id><link href="https://agentmesh.uk/cashfold/"/><updated>2026-12-22T09:45:07Z</updated><summary>Cashfold 2.0, rebuilt around the end of your shift.
 • Close out in seconds: tip-outs worked out by your house rules, and what you keep
 • Check your pay stub and find the shift that is missing
@@ -261,15 +290,6 @@ Smoother purchases, restores and Settings.
 • 移除廣告會隨退款或更換 Apple 帳號更新
 • 廣告載入更穩定，折疊或旋轉後橫幅版面正確
 • 意見回饋送出時不會遺失內容</summary></entry>
-  <entry><title>Stillreel: Film Still Camera 1.3.0</title><id>https://agentmesh.uk/stillreel/#1.3.0</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-19T14:13:04Z</updated><summary>Big screens: on iPad and an unfolded iPhone Duo, your films and the chosen film sit side by side, and the darkroom puts the picture beside its adjustments.
-Stillreel now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
-Stillreel now asks once whether ads may be personalized; saying no changes nothing else.
-Fixes: safer iCloud updates, posters always share what you see, and quicker, steadier picking.
-
-大螢幕：在 iPad 和展開的 iPhone Duo 上，影片清單與選中的影片並排顯示，暗房也把照片和調整工具並排。
-新增 12 種語言，現在支援 20 種，包括阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文和越南文。
-首次開啟時會詢問一次廣告是否個人化；選擇不要也不影響任何功能。
-修正：iCloud 更新更安全、海報分享的就是你看到的那張、挑片連點更穩定。</summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
 Water from Control Center: log today&#x27;s watering without opening the app.
 Your garden&#x27;s year: from December, Today sums up your care days, longest streak, photos and plants in a card to share.

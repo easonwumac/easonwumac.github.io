@@ -4,7 +4,7 @@
 
 不論身在何處，都能用 iPhone 或 iPad 操作你的 Mac 或 Windows PC。Lidlink 以高效率串流電腦的螢幕與聲音，延遲低、流量省，可用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作。
 
-- iOS 18.0+ · v1.0.1 · 2026-12-22 · 20.8 MB
+- iOS 18.0+ · v1.0.2 · 2026-12-23 · 22.4 MB
 - [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
 - [Support](https://agentmesh.uk/lidlink/support.html)
 
