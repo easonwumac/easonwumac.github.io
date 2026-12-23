@@ -4,8 +4,87 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-22T21:40:06Z</updated>
+  <updated>2026-12-23T07:01:15Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Inside: Phone Check 2.1.3</title><id>https://agentmesh.uk/inside/#2.1.3</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-23T07:01:15Z</updated><summary>• Fixed: the app could close when you tapped a notification.
+• The touch check uses a finer grid, and cells that do not respond can be recorded.
+• The morning summary counts the whole night’s charge.
+• Monthly photo review loads photos whose originals are in iCloud.
+• A call or headphones during the speaker test no longer count as a fault.
+
+• 修正點開通知後 App 可能關閉的問題。
+• 觸控檢查的格子更細，沒反應的格子也能記下來。
+• 整晚充電的早晨摘要會算進整段充電。
+• 逐月整理照片時，原檔在 iCloud 的照片也會載入。
+• 測試揚聲器時來電或接上耳機，不會再被當成故障。</summary></entry>
+  <entry><title>Nightstead: Residency Tracker 1.1.3</title><id>https://agentmesh.uk/nightstead/#1.1.3</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-23T07:00:22Z</updated><summary>• When one stay follows another, the travel day now counts for both places. Each hand-over counted one day too few.
+• The limit is now 182 days for Canada, Maryland, Minnesota and Utah, where day 183 already meets the test. Counters still at 183 are updated.
+• The report page shows every counter as it stood on the period’s last day.
+• A counter of nights says how many days it leaves out because no night was chosen.
+• The evening reminder names the place its button logs, and skips days you have already planned.
+
+• 兩段停留接在一起時，移動那天現在兩地都會計入；之前每次交接都少算一天。
+• 加拿大、馬里蘭、明尼蘇達和猶他的上限改為 182 天，因為滿 183 天就符合測試；仍設為 183 的計數器會自動更新。
+• 報表頁會列出每個計數器在期間最後一天的數字。
+• 以過夜計算的計數器，會說明有幾天因為沒選過夜地點而沒算進去。
+• 傍晚提醒會寫出按鈕要記錄的地點，已經排好行程的日子不再提醒。</summary></entry>
+  <entry><title>Daikon: Period Tracker 1.10.1</title><id>https://agentmesh.uk/daikon/#1.10.1</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-23T06:54:45Z</updated><summary>• Fixed: the app could close when you tapped a reminder.
+• If you write the same day on two devices, the page now keeps the words, photos and recordings from both.
+• Logged days and diary pages stay on the right date after you travel to another time zone.
+• An unfinished diary page is kept when you switch to another app, and the screen stays on while you record.
+• A new period is logged from a reminder or Siri even if the last one was never marked as ended.
+
+• 修正點提醒後 App 可能關閉的問題。
+• 同一天在兩台裝置上寫日記，兩邊的文字、照片和錄音現在都會留下。
+• 跨時區旅行後，紀錄和日記的日期不會再跑掉。
+• 日記寫到一半切換到其他 App，內容會保留；錄音時螢幕會保持開啟。
+• 上次經期忘了按結束，從提醒或 Siri 記錄新的一次也會記下。</summary></entry>
+  <entry><title>Napwatch: Baby Monitor 1.0.2</title><id>https://agentmesh.uk/napwatch/#1.0.2</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-23T06:48:39Z</updated><summary>• After pairing, connecting no longer gets stuck.
+• The lost-connection alarm also sounds when the link keeps dropping and coming back, or when your Wi-Fi returns without the camera phone.
+• The camera starts again by itself if the system stops it.
+• Away from home, an alert that fails to send is tried again.
+• Night recordings no longer fill your iCloud backup.
+• On iPad held upright, you can name the camera phone&#x27;s room again.
+
+• 配對後不再卡在連線中。
+• 連線反覆中斷，或家裡 Wi-Fi 恢復但看顧機沒回來時，斷線警報也會響。
+• 相機被系統中斷後會自動重新啟動。
+• 出門在外時，沒送出的警報會再試一次。
+• 夜間錄影不再占用 iCloud 備份空間。
+• iPad 直放時，又可以為看顧機的房間命名了。</summary></entry>
+  <entry><title>Siteward: AI Web Agent 1.4.0</title><id>https://agentmesh.uk/autotap/#1.4.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-23T00:48:52Z</updated><summary>Flows that use Siteward AI now start at once a day, so your AI steps last longer. Change it in the flow, under Run every.
+A failed run tells you why.
+Siteward AI works again after you reinstall the app.
+Share a run’s result as a picture, or save it to Photos.
+Step packs bought while the connection was down now arrive, and text reads better in several languages.
+
+使用巡站 AI 的流程現在預設一天執行一次，AI 步數用得更久。可在流程的「執行間隔」更改。
+執行失敗時會告訴你原因。
+重新安裝 App 後，巡站 AI 恢復正常使用。
+執行結果可做成圖片分享，或存到「照片」。
+連線中斷時購買的 AI 步數現在會補上，多種語言的文字也更通順。</summary></entry>
+  <entry><title>Tidypoint: Family Chore Chart 1.1.1</title><id>https://agentmesh.uk/tidypoint/#1.1.1</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-22T23:32:00Z</updated><summary>• The ad banner no longer covers the last row on Home, Coins and Family.
+• Chores you check off on the widget are left out of that evening&#x27;s reminder, and they sync to your family without opening the app.
+• A form you&#x27;ve started filling in stays open when you swipe down.
+• “Use this layout” keeps the rooms your new layout still has, with their names and chores, and asks before deleting any.
+• If your home can&#x27;t be read right after your iPhone restarts, Tidypoint says so and lets you try again instead of starting setup over.
+• Save Image now appears when you share the podium or your week.
+
+• 廣告橫幅不再擋住「家」、「家事幣」和「家人」頁面的最後一列。
+• 在小工具上打勾的家事，不會再出現在當晚的提醒裡；不用打開 App，也會同步給家人。
+• 表單填到一半往下滑，不會再關掉，填好的內容都還在。
+• 「使用這個格局」會保留新格局裡仍有的房間，連同名稱和家事；要刪除房間時會先問你。
+• iPhone 重新開機後如果一時讀不到你的家，家事幣會告訴你，並讓你再試一次，不會再跳回初始設定。
+• 分享排行或這週成果時，可以選「儲存影像」了。</summary></entry>
+  <entry><title>Kaiwell: Chinese Handwriting 1.2.0</title><id>https://agentmesh.uk/kaiwell/#1.2.0</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-22T23:32:00Z</updated><summary>• Stroke order in the copybook: every character you copy shows its strokes in order and marks each one as you write
+• Find any practice character by the character itself, its pinyin or its meaning
+• Rewrite last can be undone, and a half-written character stays when you turn or fold the device
+• The writing board fits an iPhone held sideways
+
+• 抄寫本也看得到筆順：每個字的筆畫依序列出，寫一筆就標一筆
+• 輸入字、注音或拼音，就能找到要練的字
+• 「重寫上一字」可以復原；寫到一半轉向或摺疊裝置，筆跡都會留著
+• iPhone 橫放時，書寫格也放得下</summary></entry>
   <entry><title>Roomory: Floor Plans 2.13.0</title><id>https://agentmesh.uk/roomory/#2.13.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-22T21:40:06Z</updated><summary>205 samples: Apartments, townhouses, villas and courtyard homes: make one your own, or add it to a project.
 384 pieces of furniture: 263 new pieces, with lawns, pools and more for outdoors. Basic ones are free, the rest come with Roomory Pro.
 
@@ -45,17 +124,6 @@
 • 掃到一半離開 App，已經掃過的部分會留著。
 • 分享的圖片和 PDF 會帶上剛記下的點。
 • 修正接著掃同一面牆、放大地圖和儲存時的問題。</summary></entry>
-  <entry><title>Napwatch: Baby Monitor 1.0.1</title><id>https://agentmesh.uk/napwatch/#1.0.1</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-22T19:49:51Z</updated><summary>• The live screen now says when the room can&#x27;t be heard, and you get a notification.
-• It also warns you when notifications are off or the volume is at zero, so an alert can&#x27;t slip past.
-• The live picture stays on when you fold iPhone Duo.
-• With Pro on a parent&#x27;s phone, its camera phones show no ads either.
-• Pairing is more reliable.
-
-• 聽不到房間的聲音時，即時畫面會直接告訴你，也會發通知。
-• 通知關閉或音量為零時也會提醒，不讓你漏掉任何警報。
-• 折起 iPhone Duo 時，即時畫面不會變黑。
-• 家長手機有 Pro 時，看顧機也不再顯示廣告。
-• 配對更穩定。</summary></entry>
   <entry><title>Shatterbox: Smash Your Photos 1.2.1</title><id>https://agentmesh.uk/shatterbox/#1.2.1</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-22T19:44:38Z</updated><summary>• The ad banner no longer covers buttons, tools or spilled books
 • If camera access is off, “Take a photo” now tells you and can open Settings
 • Traveling a few time zones away no longer resets your daily streak
@@ -82,17 +150,6 @@
 • 整晚吵鬧時，片段會一路存到早上。
 • 儲存後直接打開當晚的紀錄。
 • 噪音管制標準：城市與自訂門檻放在同一個選單。</summary></entry>
-  <entry><title>Nightstead: Residency Tracker 1.1.2</title><id>https://agentmesh.uk/nightstead/#1.1.2</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-22T19:37:23Z</updated><summary>• Fill a whole gap of missing days in one go. Each counter shows the days before your log began.
-• Tap a counter to change its place or limit, or to remove it.
-• The evening reminder logs the day it asked about, even when you answer the next morning, and keeps coming after that.
-• The UK limit is now 182 days, because day 183 meets the test. Puerto Rico no longer counts in the US presence test.
-• Reports keep the time zone each day was logged in.
-
-• 一段沒記錄的日子可以一次補完；開始記錄之前缺的天數，會顯示在各個計數器上。
-• 點一下計數器，就能改地點、上限或移除它。
-• 傍晚提醒會記到它問的那一天，隔天早上才按也一樣，之後也會繼續提醒。
-• 英國上限改為 182 天，因為滿 183 天就符合測試；波多黎各不再計入美國實際居住測試。
-• 報表會保留每一天記錄當時的時區。</summary></entry>
   <entry><title>Handsnap: Mahjong Scorer 1.2.1</title><id>https://agentmesh.uk/handsnap/#1.2.1</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-22T19:34:14Z</updated><summary>• Mark the sets you declared with one tap, so an open hand no longer scores as concealed. Kongs are recognized too.
 • Tap any hand in the ledger to correct it; the hands after it settle again.
 • Several winners in one hand, and Sichuan bloody battle to the third win.
@@ -124,13 +181,6 @@
   <entry><title>Folkline: PTT Forum Reader 1.3.6</title><id>https://agentmesh.uk/folkline/#1.3.6</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-22T17:16:59Z</updated><summary>Editing a post now starts from the latest text on PTT, so a second edit no longer undoes the first. Unsent pushes and mail are kept, and you can try again when a push from Bao doesn’t go through.
 
 編輯文章時會先讀取 PTT 上最新的內文，連續修改不會再蓋掉前一次的內容。沒送出的推文和信件都會保留；Bao 的推文沒送成功時可以再試一次。</summary></entry>
-  <entry><title>Siteward: AI Web Agent 1.3.3</title><id>https://agentmesh.uk/autotap/#1.3.3</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-22T16:56:04Z</updated><summary>Siteward now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
-Tapping a notification no longer closes the app.
-Losing the connection no longer pauses a schedule, and deleting a flow asks first.
-
-巡站支援 20 種語言，新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。
-修正點通知後 App 會關閉的問題。
-斷網不再讓排程停掉；刪除流程前會先確認。</summary></entry>
   <entry><title>Tuck: Warranty Tracker 3.10.3</title><id>https://agentmesh.uk/tuck/#3.10.3</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-22T15:03:35Z</updated><summary>Reminders set on one device now stay when you open the item on another, and cancelling one works from either.
 A call or an unplugged headset pauses a recording and says so; it goes on in the same file.
 Receipts in pounds, won and yuan are read correctly, and you can pick any currency when you edit an amount.
@@ -189,35 +239,9 @@ Tapping a notification no longer closes the app.
 ・撞得越重震動越強
 ・看廣告可修好撞壞的車，或讓過關獎金加倍
 ・商店：去除廣告、新手禮包、鍍鉻烤漆包與車庫獎金</summary></entry>
-  <entry><title>Inside: Phone Check 2.1.2</title><id>https://agentmesh.uk/inside/#2.1.2</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-21T20:34:49Z</updated><summary>• On an iPad held upright, Checks, Charging and History use the whole width, side by side.
-• On iPhone Duo, the tabs sit in the status column, and folding or unfolding keeps your place.
-
-• iPad 直拿時，健檢、充電與紀錄頁並排使用整個寬度。
-• iPhone Duo 的分頁移到狀態欄，摺疊或展開都停在原本的位置。</summary></entry>
-  <entry><title>Daikon: Period Tracker 1.10.0</title><id>https://agentmesh.uk/daikon/#1.10.0</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-21T16:27:41Z</updated><summary>Daikon now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
-
-On iPad and iPhone Duo, an upright screen keeps one roomy page, and sideways shows today and the calendar side by side.
-
-蘿蔔日記現在支援 20 種語言，新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。
-
-在 iPad 與 iPhone Duo 上，直拿是一整頁寬敞的畫面，橫放時今天與月曆並排顯示。</summary></entry>
-  <entry><title>Kaiwell: Chinese Handwriting 1.1.1</title><id>https://agentmesh.uk/kaiwell/#1.1.1</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-21T13:49:03Z</updated><summary>• The ad banner no longer covers the bottom of any screen, on iPhone, iPad and foldable layouts
-• After a character is scored, Write again and Next scroll into view
-• Layout and stability improvements
-
-• 橫幅廣告不再蓋住任何畫面的底部（iPhone、iPad 與折疊版面）
-• 單字評分後，「再寫一次」與「下一個」會自動捲入畫面
-• 版面與穩定性改進</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.3</title><id>https://agentmesh.uk/autopgo/#1.0.3</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-19T20:31:38Z</updated><summary>Smoother sharing and problem reports, plus small fixes.
 
 分享與問題回報更順暢，並修正了一些小問題。</summary></entry>
-  <entry><title>Tidypoint: Family Chore Chart 1.1.0</title><id>https://agentmesh.uk/tidypoint/#1.1.0</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-19T20:10:59Z</updated><summary>Tidypoint now speaks 20 languages, adding Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese.
-
-On a wide iPad or an open iPhone Duo, today&#x27;s chores and the rooms sit side by side, and on iPhone Duo the side bar holds the add buttons. Settings now has a Write a review row.
-
-家事幣現在支援 20 種語言，新增阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文和越南文。
-
-在橫放的 iPad 或展開的 iPhone Duo 上，今天的家事和房間左右並排；iPhone Duo 的側欄放新增按鈕。設定裡多了「寫評價」。</summary></entry>
   <entry><title>AutoCombo 2.2.0</title><id>https://agentmesh.uk/autocombo/#2.2.0</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-19T19:31:47Z</updated><summary>AutoCombo now speaks 12 more languages: Arabic, Hebrew, Hindi, Indonesian, Malay, Norwegian, Portuguese, Russian, Thai, Turkish, Ukrainian and Vietnamese. On iPad and iPhone Duo, the board and its controls sit side by side only when there is room for both.
 
 AutoCombo 新增 12 種語言：阿拉伯文、希伯來文、印地文、印尼文、馬來文、挪威文、葡萄牙文、俄文、泰文、土耳其文、烏克蘭文與越南文。在 iPad 與 iPhone Duo 上，只有空間足夠時才會把盤面和條件並排顯示。</summary></entry>

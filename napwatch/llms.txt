@@ -4,7 +4,7 @@
 
 看顧把舊的 iPhone 或 iPad 變成寶寶或寵物的看顧機，你的手機就是監視器。在同一個 Wi-Fi 掃一次 QR code 就能開始看：不用帳號、不用另買主機、沒有月費。
 
-- iOS 15.0+ · v1.0.1 · 2026-12-22 · 15.2 MB
+- iOS 15.0+ · v1.0.2 · 2026-12-23 · 15.3 MB
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
 - [Support](https://agentmesh.uk/napwatch/support.html)
 

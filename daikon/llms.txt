@@ -4,7 +4,7 @@
 
 每天一點，溫柔照顧。
 
-- iOS 18.0+ · v1.10.0 · 2026-12-21 · 11.0 MB
+- iOS 18.0+ · v1.10.1 · 2026-12-23 · 11.2 MB
 - [App Store](https://apps.apple.com/app/id6822485511?pt=102436810&ct=llms_daikon&mt=8)
 - [Support](https://agentmesh.uk/daikon/support.html)
 
