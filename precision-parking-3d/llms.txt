@@ -4,7 +4,7 @@
 
 一整座城市的停車場，等你一格一格停進去。
 
-- iOS 16.0+ · v2.1.0 · 2026-12-22 · 226.7 MB
+- iOS 16.0+ · v2.1.1 · 2026-12-24 · 227.5 MB
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - [Support](https://agentmesh.uk/precision-parking-3d/support.html)
 

@@ -4,7 +4,7 @@
 
 聲跡找出聲音從哪個方向來：樓上的腳步聲、住警器沒電的嗶嗶聲、半夜的嗡嗡聲。整夜記錄超標噪音，早上拿到一份可以交給管委會的 PDF 紀錄。
 
-- iOS 18.0+ · v1.5.5 · 2026-12-23 · 14.1 MB
+- iOS 18.0+ · v1.6.0 · 2026-12-24 · 15.1 MB
 - [App Store](https://apps.apple.com/app/id6836749497?pt=102436810&ct=llms_hearscape&mt=8)
 - [Support](https://agentmesh.uk/hearscape/support.html)
 

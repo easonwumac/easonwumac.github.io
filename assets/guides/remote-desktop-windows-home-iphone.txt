@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide remote-desktop-windows-home-iphone
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden desk at dusk, an open laptop beside a steaming mug, an iPhone propped on a stand, a small potted plant glowing in lamplight. Soft textured shading, warm palette with graphite and orange accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.

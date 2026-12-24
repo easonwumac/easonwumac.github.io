@@ -1,0 +1,11 @@
+# Sidedash: Car Dashboard / 副儀表 Sidedash－導航時速表
+
+> Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware.
+
+副儀表把 iPhone 變成任何車都能用的第二個儀表板：時速、下一個轉彎和前方的測速照相，一眼就看到。免帳號，不用額外硬體。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-24 · 39.2 MB
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- [Support](https://agentmesh.uk/sidedash/support.html)
+
+## FAQ

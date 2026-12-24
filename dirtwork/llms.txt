@@ -1,0 +1,11 @@
+# Dirtwork: Excavator Jobs / 土方人生：挖土機接案
+
+> Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
+
+坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-24 · 484.2 MB
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- [Support](https://agentmesh.uk/dirtwork/support.html)
+
+## FAQ

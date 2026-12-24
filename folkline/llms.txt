@@ -4,7 +4,7 @@
 
 鄉民是 iPhone 和 iPad 上的 PTT 閱讀器：AI 幫你看懂一整串推文的風向，各方立場、在吵什麼、風向怎麼變；推文像聊天室一樣順著讀，文章、推文與發文畫面永遠零廣告。
 
-- iOS 18.0+ · v1.3.7 · 2026-12-23 · 17.1 MB
+- iOS 18.0+ · v1.3.9 · 2026-12-24 · 17.1 MB
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - [Support](https://agentmesh.uk/folkline/support.html)
 
