@@ -2220,5 +2220,51 @@
   ],
   "date": "2026-12-23",
   "id": "2026-12-23-1"
+ },
+ {
+  "title": "GPT-5.6 Sol 將從 ChatGPT 付費方案退役",
+  "what": "OpenAI 宣布 GPT-5.6 Sol 將從 ChatGPT 付費方案中退役，目標退役時間為太平洋時間 12 月 23 日上午 10 點，約為台灣時間 12 月 24 日凌晨 2 點。此消息與 11 月 23 日的公告相符。",
+  "sections": [
+   {
+    "heading": "哪些用戶受影響",
+    "text": "受影響的是 Plus、Pro、Business 和 Enterprise 訂閱用戶。免費方案與 Go 方案從來沒有提供 Sol。"
+   },
+   {
+    "heading": "哪些服務會改變",
+    "text": "Sol 會退出 Chat。在 Work 與 Codex 中，Sol 與 GPT-5.6 Terra 也會一併退出，較小的 GPT-5.6 Luna 則保留在 Work 與 Codex 中。Sol 仍可透過 Daybreak Blue 使用，這是為經審核的資安防禦人員設計的等級，需要通過核准的申請。"
+   },
+   {
+    "heading": "Codex 中的切換方式",
+    "text": "在 Codex 中，受影響的對話會在用戶下一則訊息送出時自動切換。Sol 會變成 GPT-6.2 Sol，Terra 會變成 GPT-6.1 Terra。"
+   },
+   {
+    "heading": "既有對話如何處理",
+    "text": "OpenAI 尚未說明 ChatGPT 中現有的 Sol 對話會如何處理，目前只表示這些對話會維持在 Sol，除非用戶自行更換模型。"
+   },
+   {
+    "heading": "與先前版本的比較",
+    "text": "GPT-5.6 於 7 月 9 日推出，因此它在 ChatGPT 中的服務期間不到六個月。OpenAI 尚未公布 GPT-5.6 Sol 在 API 的退役日期。"
+   }
+  ],
+  "impact": "付費方案的 ChatGPT 用戶將無法在 Chat 中繼續使用 Sol，在 Work 與 Codex 中也會失去 Sol 與 Terra。Plus 與 Pro 用戶可在退役前從設定中申請完整資料匯出，下載連結會寄到電子郵件。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "GPT-5.6 Sol 什麼時候退役？",
+    "a": "目標退役時間為太平洋時間 12 月 23 日上午 10 點，約為台灣時間 12 月 24 日凌晨 2 點。"
+   },
+   {
+    "q": "哪些方案的用戶會受影響？",
+    "a": "Plus、Pro、Business 和 Enterprise 訂閱用戶會受影響。免費方案與 Go 方案從來沒有提供 Sol。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet desk with a closed laptop, a single paper calendar page turned, and a soft light through a window",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+  "source_title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol，既有對話去向仍未明",
+  "more_sources": [],
+  "date": "2026-12-24",
+  "id": "2026-12-24-1"
  }
 ]
