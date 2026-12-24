@@ -144,7 +144,6 @@
 - 从重新摆放家具，到规划全屋装修，居图陪你把现有空间变成心中的布局。扫描房间或手动开始，在平面图上调整，再用 3D 预览看看效果。
 - Q: 有没有 App 可以用 iPhone 扫描房间做出平面图？ A: 居图 Roomory 可用配备 LiDAR 的 iPhone 或 iPad 扫描房间，记录墙面、门窗与家具，生成可编辑的平面图和 3D 预览；没有 LiDAR 的设备也能手动绘制。
 - Q: 搬家或重新摆家具前，怎么先在手机上试摆？ A: 在居图 Roomory 的平面图上调整家具尺寸、位置与角度，切换到 3D 查看摆放、材质与日照时段的效果，还可以保存多个设计版本进行比较。
-- Q: 居图 Roomory 免费吗？ A: 扫描、建模、平面编辑、多项目、备份、iCloud 同步以及基本 3D 家具材质均可免费使用（含广告）。居图 Pro 为月付或年付订阅，提供 PDF、DXF、SVG、USDZ 等专业导出、全部家具材质、每月 2,000 点 AI 点数（免费版每月 100 点）以及无广告。
 - Q: 没有 LiDAR 的 iPhone 可以绘制平面图吗？ A: 可以。居图在不支持 LiDAR 的设备上仍可手动创建和编辑平面图，包括多房间、多楼层项目；只有扫描房间才需要配备 LiDAR 的 iPhone 或 iPad。
 - Q: 装修前怎样把布局方案展示给设计师或师傅看？ A: 在居图中可分别调整建筑、家具和设备图层，切换到 3D 查看不同材质和日照时段；居图 Pro 可导出 A3 PDF 图集、可编辑的 DXF 文件和 3D 模型。
 - Q: 手机扫描房间的尺寸准确吗？可以直接据此施工吗？ A: 居图扫描的尺寸需要现场复测；施工前，图纸仍须由合格的专业人员审核，居图不提供专业签核。
@@ -155,7 +154,6 @@
 - ソファの模様替えから住まい全体のリフォームまで。Roomory で今の空間を記録し、思い描く間取りへ。部屋をスキャンするか手描きで始めて、平面図を調整し、3D でアイデアを確かめられます。
 - Q: iPhoneで部屋をスキャンして間取り図を作れるアプリはありますか？ A: Roomory（ルーモリー）は、LiDAR搭載のiPhoneまたはiPadで部屋をスキャンし、壁・ドア・窓・家具を記録して、編集可能な間取り図と3Dプレビューを作成できます。LiDARのない端末でも、手描きで間取り図を作成できます。
 - Q: 引っ越しや家具の配置換えの前に、スマホで模様替えを試すにはどうすればいいですか？ A: Roomoryの平面図で家具のサイズ・位置・角度を調整し、3Dに切り替えてレイアウト、素材、日照の時間帯による見え方を確認できます。複数のデザイン案を保存して比較することもできます。
-- Q: Roomory は無料で使えますか？ A: スキャン、モデリング、平面図の編集、複数プロジェクト、バックアップ、iCloud 同期、基本の 3D 家具素材は無料です（広告あり）。Roomory Pro は月額または年額のサブスクリプションで、PDF、DXF、SVG、USDZ などのプロ向け書き出し、すべての家具素材、毎月 2,000 AI ポイント（無料版は毎月 100 ポイント）、広告なしが利用できます。
 - Q: LiDARのないiPhoneでも間取り図を描けますか？ A: はい。Roomoryは、LiDARのない端末でも間取り図を手動で作成・編集できます。複数の部屋や複数階のプロジェクトにも対応しています。部屋のスキャンのみ、LiDAR搭載のiPhoneまたはiPadが必要です。
 - Q: リフォーム前に、設計士や施工業者に配置のアイデアを伝えるにはどうすればよいですか？ A: Roomoryでは建築、家具、設備のレイヤーを個別に調整し、3Dで素材や日照の時間帯を確認できます。Roomory Proでは、A3 PDF図面一式、編集可能なDXF、3Dモデルを書き出せます。
 - Q: スマホでスキャンした部屋の寸法は正確ですか？施工に使えますか？ A: Roomoryのスキャン寸法は、現場での再計測が必要です。施工を始める前に、有資格の専門家による図面の確認が必要です。Roomoryは専門家による承認や証明は行っていません。
@@ -166,7 +164,6 @@
 - 소파 위치를 바꾸는 일부터 집 전체 리모델링까지. Roomory로 지금의 공간을 기록하고 원하는 배치를 그려 보세요. 방을 스캔하거나 직접 시작한 뒤 평면도를 편집하고 3D로 아이디어를 확인할 수 있어요.
 - Q: iPhone으로 방을 스캔해서 평면도를 만들 수 있는 앱이 있나요? A: Roomory는 LiDAR가 탑재된 iPhone 또는 iPad로 방을 스캔해 벽, 문, 창문과 가구를 기록하고, 편집 가능한 평면도와 3D 미리보기를 만들어 줍니다. LiDAR가 없는 기기에서도 평면도를 직접 그릴 수 있습니다.
 - Q: 이사하거나 가구를 옮기기 전에 휴대폰에서 미리 배치해 볼 수 있는 방법이 있나요? A: Roomory 평면도에서 가구의 크기, 위치와 각도를 조정하고, 3D로 전환해 배치, 재질과 햇빛 시간대를 확인할 수 있습니다. 여러 설계 버전을 저장해 서로 비교할 수도 있습니다.
-- Q: Roomory 무료로 사용할 수 있나요? A: 스캔, 모델링, 평면도 편집, 여러 프로젝트, 백업, iCloud 동기화와 기본 3D 가구 재질은 무료입니다(광고 포함). 루모리 Pro는 월간 또는 연간 구독으로, PDF, DXF, SVG, USDZ 등 전문 내보내기, 모든 가구 재질, 매월 2,000 AI 포인트(무료 버전은 매월 100포인트)와 광고 없음을 제공합니다.
 - Q: LiDAR가 없는 iPhone으로도 평면도를 그릴 수 있나요? A: 네. Roomory는 LiDAR를 지원하지 않는 기기에서도 여러 방과 여러 층으로 구성된 프로젝트를 포함해 평면도를 직접 만들고 편집할 수 있습니다. 방 스캔만 LiDAR가 탑재된 iPhone 또는 iPad가 필요합니다.
 - Q: 공사 전에 제가 생각한 배치를 디자이너나 기술자에게 어떻게 보여줄 수 있나요? A: Roomory에서 건축, 가구, 설비 레이어를 각각 조정한 뒤 3D로 전환해 재질을 바꾸고 햇빛 시간대를 확인할 수 있어요. Roomory Pro를 사용하면 A3 PDF 도면 세트, 편집 가능한 DXF와 3D 모델을 내보낼 수 있어요.
 - Q: 휴대폰으로 스캔한 방 치수는 시공에 쓸 만큼 정확한가요? A: Roomory로 스캔한 치수는 현장에서 다시 측정해 확인해야 합니다. 공사를 시작하기 전에 자격을 갖춘 전문가가 도면을 검토해야 하며, Roomory는 전문 인증이나 승인을 제공하지 않습니다.
@@ -177,7 +174,6 @@
 - Desde mover el sofá hasta planear una remodelación, Roomory te ayuda a convertir tu espacio en la distribución que imaginas. Escanea una habitación o empieza a mano, edita el plano y comprueba tus ideas en 3D.
 - Q: ¿Qué aplicación escanea una habitación con el iPhone para hacer un plano? A: Roomory escanea habitaciones con un iPhone o iPad con LiDAR, capturando muros, puertas, ventanas y muebles en un plano editable con vista previa 3D; los dispositivos sin LiDAR también pueden dibujar planos a mano.
 - Q: ¿Cómo puedo probar la distribución de muebles en mi teléfono antes de mudarme o cambiar las cosas de lugar? A: En Roomory puedes ajustar el tamaño, la posición y el ángulo de los muebles en el plano, cambiar a 3D para ver la distribución, los materiales y la luz solar, y guardar versiones del diseño para compararlas.
-- Q: ¿Roomory es gratis? A: Escanear, modelar, editar planos, varios proyectos, copias de seguridad, sincronización con iCloud y materiales básicos de muebles 3D son gratis, con anuncios. Roomory Pro es una suscripción mensual o anual que añade exportación profesional en PDF, DXF, SVG y USDZ, todos los materiales de muebles, 2,000 puntos de IA al mes (100 al mes en la versión gratuita) y sin anuncios.
 - Q: ¿Puedo dibujar un plano en un iPhone sin LiDAR? A: Sí. Roomory permite crear y editar planos a mano en dispositivos sin LiDAR, incluidos proyectos de varias habitaciones y varios pisos; solo el escaneo de habitaciones requiere un iPhone o iPad con LiDAR.
 - Q: ¿Cómo puedo mostrar mi idea de remodelación a un diseñador o a un contratista? A: En Roomory puedes ajustar por separado las capas de arquitectura, muebles e instalaciones, y cambiar a 3D para probar materiales y la luz solar; Roomory Pro exporta juegos de planos en PDF A3, DXF editable y modelos 3D.
 - Q: ¿Las medidas del escaneo de la habitación son lo bastante precisas para construir con ellas? A: Las dimensiones escaneadas en Roomory deben volver a medirse en el lugar, y los planos aún deben ser revisados por un profesional cualificado antes de empezar cualquier obra; Roomory no ofrece aval profesional.
@@ -188,7 +184,6 @@
 - Du déplacement d’un canapé à la préparation d’une rénovation, Roomory vous aide à imaginer un nouvel aménagement. Scannez une pièce ou commencez à la main, modifiez le plan et découvrez vos idées en 3D.
 - Q: Quelle application permet de scanner une pièce avec un iPhone pour créer un plan d'étage? A: Roomory peut scanner une pièce avec un iPhone ou un iPad équipé de LiDAR et capter murs, portes, fenêtres et meubles dans un plan modifiable avec aperçu 3D; les appareils sans LiDAR peuvent dessiner le plan à la main.
 - Q: Comment puis-je essayer une disposition de meubles sur mon téléphone avant de déplacer les choses ? A: Dans Roomory, ajustez la taille, la position et l’angle des meubles sur le plan, passez à la 3D pour voir la disposition, les matériaux et l’ensoleillement, et enregistrez des versions de conception pour les comparer.
-- Q: Roomory est-il gratuit? A: Le balayage, la modélisation, la modification de plans, les projets multiples, les sauvegardes, la synchronisation iCloud et les matières de base des meubles 3D sont gratuits, avec publicités. Roomory Pro est un abonnement mensuel ou annuel qui ajoute l’exportation professionnelle en PDF, DXF, SVG et USDZ, toutes les matières des meubles, 2 000 points IA par mois (100 par mois en version gratuite) et l’absence de publicité.
 - Q: Peut-on dessiner un plan d'étage sur un iPhone sans LiDAR? A: Oui. Roomory permet de créer et de modifier des plans à la main sur les appareils sans LiDAR, y compris des projets à plusieurs pièces et plusieurs étages; seul le scan d'une pièce nécessite un iPhone ou un iPad équipé de LiDAR.
 - Q: Comment montrer mon projet d'aménagement à un designer ou à un entrepreneur avant les travaux? A: Dans Roomory, ajustez séparément les calques du bâti, des meubles et des équipements, puis passez en 3D pour essayer des matières et l'éclairage naturel; Roomory Pro exporte des ensembles de plans PDF A3, des fichiers DXF modifiables et des modèles 3D.
 - Q: Les mesures de pièce obtenues par scan sont-elles assez précises pour construire? A: Les dimensions issues du scan Roomory doivent être revérifiées sur place, et les plans doivent être examinés par un professionnel qualifié avant le début des travaux; Roomory ne fournit pas de validation professionnelle.
@@ -199,7 +194,6 @@
 - Vom Umstellen des Sofas bis zur Renovierung: Mit Roomory wird aus deinem Raum die Einrichtung, die du dir vorstellst. Scanne einen Raum oder beginne von Hand, bearbeite den Grundriss und sieh dir deine Ideen in 3D an.
 - Q: Welche App scannt einen Raum mit dem iPhone und erstellt einen Grundriss? A: Roomory scannt Räume mit einem iPhone oder iPad mit LiDAR und erfasst Wände, Türen, Fenster und Möbel in einen bearbeitbaren Grundriss mit 3D-Vorschau; Geräte ohne LiDAR können Grundrisse von Hand zeichnen.
 - Q: Wie kann ich eine Möbelanordnung vor dem Umzug auf dem Handy ausprobieren? A: In Roomory passt du Größe, Position und Winkel der Möbel im Grundriss an, wechselst in die 3D-Ansicht, um Anordnung, Materialien und Tageslicht zu sehen, und speicherst Entwurfsversionen zum Vergleich.
-- Q: Ist Roomory kostenlos? A: Scannen, Modellieren, Grundrissbearbeitung, mehrere Projekte, Projektsicherungen, iCloud-Sync und eine Grundauswahl an 3D-Möbelmaterialien sind kostenlos (mit Werbung). Roomory Pro ist ein monatliches oder jährliches Abo und bietet professionellen PDF-, DXF-, SVG- und USDZ-Export, alle Möbelmaterialien, 2.000 KI-Punkte pro Monat (kostenlos 100 pro Monat) und keine Werbung.
 - Q: Kann ich auf einem iPhone ohne LiDAR einen Grundriss zeichnen? A: Ja. Roomory erlaubt es, Grundrisse auch auf Geräten ohne LiDAR von Hand zu erstellen und zu bearbeiten, einschließlich Projekten mit mehreren Räumen und Geschossen; nur das Scannen von Räumen erfordert ein iPhone oder iPad mit LiDAR.
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
