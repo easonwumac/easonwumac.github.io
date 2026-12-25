@@ -2360,5 +2360,47 @@
   "more_sources": [],
   "date": "2026-12-25",
   "id": "2026-12-25-1"
+ },
+ {
+  "title": "OpenAI 籌建 AI 轉型學院 招募負責人",
+  "what": "OpenAI 正在籌建一個名為 AI 轉型學院的機構，定位為研究、教學與公開討論組織如何隨 AI 改變的中心。目前相關職位出現在 OpenAI 官網列出的 884 個職缺之中。",
+  "sections": [
+   {
+    "heading": "學院要做什麼",
+    "text": "根據職缺說明，學院負責人將設立「教學據點」，並與 OpenAI 內外的教職人員合作設計課程。課程可依不同產業調整，並由各機構安排的講師授課。職缺強調其他機構的高階主管團隊，但並未明確指出授課對象。"
+   },
+   {
+    "heading": "職位與條件",
+    "text": "此職位的薪資上限為每年 40.5 萬美元，另加股權配套。應徵者需具備學術背景，並有教導資深主管的經驗。"
+   },
+   {
+    "heading": "培訓 AI 整合者",
+    "text": "學院的重要目標之一，是培訓所謂的「AI 整合者」，即在同事間推動 AI 使用的員工，並從他們身上學習，藉此改進課程。負責人也將透過文章、社群媒體與演講公開分享研究與見解。"
+   },
+   {
+    "heading": "既有與新設機構",
+    "text": "2026 年 5 月，據報導 OpenAI 另設一家獨立運作的 OpenAI Deployment Company，初期資金超過 40 億美元，用於派駐前線部署工程師至其他公司。OpenAI 與 Anthropic 已提供 AI 使用的線上課程，兩家公司也都是 Horowitz Andreessen Academy 的創始合作夥伴。OpenAI 尚未回應置評請求。"
+   }
+  ],
+  "impact": "目前資料只顯示這是一項職缺與規畫，尚無學院開課、價格或課程內容的資訊，一般使用者暫時不會直接感受到變化。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "OpenAI AI 轉型學院是什麼？",
+    "a": "根據報導，這是 OpenAI 正在籌建的機構，定位為研究、教學與公開討論組織如何隨 AI 改變的中心。"
+   },
+   {
+    "q": "AI 轉型學院負責人的薪資是多少？",
+    "a": "職缺列出的薪資上限為每年 40.5 萬美元，另加股權配套。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A quiet wooden lecture table with a stack of open notebooks, a pencil, and a small potted plant by a window.",
+  "source": "TechNews 科技新報",
+  "source_url": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+  "source_title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
+  "more_sources": [],
+  "date": "2026-12-25",
+  "id": "2026-12-25-2"
  }
 ]
