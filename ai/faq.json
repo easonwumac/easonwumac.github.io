@@ -93,7 +93,7 @@
   {
    "app": "Roomory: Floor Plans",
    "question": "Is Roomory free?",
-   "answer": "Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro is a monthly or yearly subscription that adds professional PDF, DXF, SVG and USDZ export, all furniture materials, 6,000 AI points a month (100 a month free) and no ads.",
+   "answer": "Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro comes monthly, yearly or as a one-time purchase, and adds professional PDF, DXF, SVG and USDZ export, all furniture materials and no ads. The subscription also includes 6,000 AI points a month; the one-time purchase has no monthly points (100 a month free).",
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
@@ -112,6 +112,18 @@
    "app": "Roomory: Floor Plans",
    "question": "Are room scan measurements accurate enough to build from?",
    "answer": "Roomory's scanned dimensions should be re-measured on site, and drawings still need review by a qualified professional before work starts; Roomory does not provide professional sign-off.",
+   "url": "https://agentmesh.uk/roomory/en/"
+  },
+  {
+   "app": "Roomory: Floor Plans",
+   "question": "How do I turn a floor plan image into 3D?",
+   "answer": "Import the plan into Roomory as a screenshot, photo, PDF, DXF, SVG or IFC and select your unit. Its walls, doors, windows, columns and furniture are drawn on the device, and you can switch to the 3D preview. Anything hard to read is marked with a “?” that you tap to correct; sizes still need checking on site.",
+   "url": "https://agentmesh.uk/roomory/en/"
+  },
+  {
+   "app": "Roomory: Floor Plans",
+   "question": "Can I buy Roomory Pro without a subscription?",
+   "answer": "Yes. Roomory Pro can be bought once for all furniture, materials and professional exports, with no ads; that purchase has no monthly AI points. For 6,000 AI points a month, choose the monthly or yearly subscription.",
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
@@ -151,24 +163,6 @@
    "url": "https://agentmesh.uk/kaiwell/en/"
   },
   {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
-   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Can Peekless guarantee it finds every hidden camera?",
-   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Is Peekless free, and are my scans uploaded?",
-   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
    "app": "PuzzSpot: Jigsaw Finder",
    "question": "Can my phone help me find where a jigsaw piece goes?",
    "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
@@ -185,6 +179,24 @@
    "question": "Does PuzzSpot upload my photos?",
    "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
    "url": "https://agentmesh.uk/puzzspot/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
+   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Can Peekless guarantee it finds every hidden camera?",
+   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Is Peekless free, and are my scans uploaded?",
+   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
+   "url": "https://agentmesh.uk/peekless/en/"
   },
   {
    "app": "Stillreel: Film Still Camera",

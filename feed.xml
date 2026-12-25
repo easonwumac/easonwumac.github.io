@@ -4,8 +4,17 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-24T22:00:10Z</updated>
+  <updated>2026-12-24T23:14:34Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Roomory: Floor Plans 2.16.0</title><id>https://agentmesh.uk/roomory/#2.16.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-24T23:14:34Z</updated><summary>Floor plan straight to 3D: Import a floor plan and its walls, doors, windows, columns and furniture are drawn in one go.
+Unsure spots are marked: What was hard to read gets a “?”; tap it to correct it.
+A clearer view while furnishing: The plan is larger while the furniture list is open, so you see where each piece lands.
+Buy Roomory Pro once: Pay once for all furniture, materials and pro exports, with no ads.
+
+格局圖直接變 3D：匯入格局圖，牆、門窗、柱子和家具一次畫好。
+不確定的地方會標出來：讀不準的地方標上「？」，點一下就能改。
+加家具時看得更清楚：家具清單打開時，平面圖更大，選好就看到放在哪裡。
+居圖 Pro 可以買斷：一次付費，全部家具、材質和專業匯出都能用，也沒有廣告。</summary></entry>
   <entry><title>Peekless: Hidden Cam Detector 1.0.7</title><id>https://agentmesh.uk/peekless/#1.0.7</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-24T22:00:10Z</updated><summary>• Turning the phone during a camera check no longer freezes the screen.
 • Deleting an open report with a room map no longer closes the app on iPad.
 • When you scan live with the camera, the picture and the boxes turn with the phone.
@@ -74,13 +83,6 @@ Good to know: Max is now the meter&#x27;s fast reading, up to about 6 dB higher 
 
 • 畫面更順：搭配 Mac 版 Lidlink 1.0.2，在家用 Wi-Fi 更穩定；行動網路下也較少停頓。
 • 在外面能從更多種網路連回來；修正觸控模式的兩指點按與捲動，以及遠端桌面的貼上。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.15.0</title><id>https://agentmesh.uk/roomory/#2.15.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-24T11:22:15Z</updated><summary>Name every space: Tap a space on the plan, then its name at the top; pick a common name or type your own.
-Names keep to their space: On the plan and in shared pictures, names no longer cover walls or other spaces.
-Importing plans: A damaged DXF, SVG or IFC file no longer freezes the app.
-
-每個空間都能取名：點平面圖上的空間，再點上方的名稱；常用名稱可以直接選。
-名稱留在自己的空間裡：平面圖和分享出去的圖片上，名稱不再蓋住牆或別的空間。
-匯入圖檔：損壞的 DXF、SVG 或 IFC 檔不會再讓 App 卡住。</summary></entry>
   <entry><title>Napwatch: Baby Monitor 1.0.3</title><id>https://agentmesh.uk/napwatch/#1.0.3</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-24T11:21:27Z</updated><summary>• The lost-connection alarm now sounds in time when the camera phone drops out right after pairing or just after you start listening.
 • Deleting a recording no longer closes the app.
 • A new or reset camera phone can take the place of the old one without Pro: tap Add a camera phone, then Replace.

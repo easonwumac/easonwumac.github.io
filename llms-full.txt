@@ -144,10 +144,12 @@
 - 从重新摆放家具，到规划全屋装修，居图陪你把现有空间变成心中的布局。扫描房间或手动开始，在平面图上调整，再用 3D 预览看看效果。
 - Q: 有没有 App 可以用 iPhone 扫描房间做出平面图？ A: 居图 Roomory 可用配备 LiDAR 的 iPhone 或 iPad 扫描房间，记录墙面、门窗与家具，生成可编辑的平面图和 3D 预览；没有 LiDAR 的设备也能手动绘制。
 - Q: 搬家或重新摆家具前，怎么先在手机上试摆？ A: 在居图 Roomory 的平面图上调整家具尺寸、位置与角度，切换到 3D 查看摆放、材质与日照时段的效果，还可以保存多个设计版本进行比较。
-- Q: 居图 Roomory 免费吗？ A: 扫描、建模、平面编辑、多项目、备份、iCloud 同步以及基本 3D 家具材质都免费（含广告）。居图 Pro 为按月或按年订阅，提供 PDF、DXF、SVG、USDZ 等专业导出、全部家具材质、每月 6,000 点 AI 点数（免费版每月 100 点）以及无广告。
+- Q: 居图 Roomory 免费吗？ A: 扫描、建模、平面编辑、多项目、备份、iCloud 同步以及基本 3D 家具材质都免费（含广告）。居图 Pro 可选按月、按年订阅或一次性买断，提供 PDF、DXF、SVG、USDZ 等专业导出、全部家具材质以及无广告；订阅另含每月 6,000 点 AI 点数，买断不含每月点数（免费版每月 100 点）。
 - Q: 没有 LiDAR 的 iPhone 可以绘制平面图吗？ A: 可以。居图在不支持 LiDAR 的设备上仍可手动创建和编辑平面图，包括多房间、多楼层项目；只有扫描房间才需要配备 LiDAR 的 iPhone 或 iPad。
 - Q: 装修前怎样把布局方案展示给设计师或师傅看？ A: 在居图中可分别调整建筑、家具和设备图层，切换到 3D 查看不同材质和日照时段；居图 Pro 可导出 A3 PDF 图集、可编辑的 DXF 文件和 3D 模型。
 - Q: 手机扫描房间的尺寸准确吗？可以直接据此施工吗？ A: 居图扫描的尺寸需要现场复测；施工前，图纸仍须由合格的专业人员审核，居图不提供专业签核。
+- Q: 怎样把户型图或平面图变成 3D？ A: 在居图 Roomory 中导入户型图（截图、照片、PDF、DXF、SVG 或 IFC），选择你所在的那一户，墙、门、窗、柱子和家具会直接在手机上绘制好，然后切换到 3D 预览。难以识别的地方会标上“？”，点一下即可修改；尺寸仍需现场复测。
+- Q: 居图 Pro 可以买断、不订阅吗？ A: 可以。居图 Pro 可以一次性买断，全部家具、材质和专业导出都能使用，也没有广告；买断不含每月 AI 点数。如果想要每月 6,000 点 AI 点数，请选择按月或按年订阅。
 
 ### Roomory: 間取りと3D (日本語)
 - [Page](https://agentmesh.uk/roomory/ja/)
@@ -155,10 +157,12 @@
 - ソファの模様替えから住まい全体のリフォームまで。Roomory で今の空間を記録し、思い描く間取りへ。部屋をスキャンするか手描きで始めて、平面図を調整し、3D でアイデアを確かめられます。
 - Q: iPhoneで部屋をスキャンして間取り図を作れるアプリはありますか？ A: Roomory（ルーモリー）は、LiDAR搭載のiPhoneまたはiPadで部屋をスキャンし、壁・ドア・窓・家具を記録して、編集可能な間取り図と3Dプレビューを作成できます。LiDARのない端末でも、手描きで間取り図を作成できます。
 - Q: 引っ越しや家具の配置換えの前に、スマホで模様替えを試すにはどうすればいいですか？ A: Roomoryの平面図で家具のサイズ・位置・角度を調整し、3Dに切り替えてレイアウト、素材、日照の時間帯による見え方を確認できます。複数のデザイン案を保存して比較することもできます。
-- Q: 居圖 Roomory は無料で使えますか？ A: スキャン、モデリング、平面図の編集、複数プロジェクト、バックアップ、iCloud 同期、基本の 3D 家具素材は無料です（広告あり）。居圖 Pro は月額または年額のサブスクリプションで、PDF、DXF、SVG、USDZ などのプロ向け書き出し、すべての家具素材、毎月 6,000 AI ポイント（無料版は毎月 100 ポイント）、広告なしが利用できます。
+- Q: 居圖 Roomory は無料で使えますか？ A: スキャン、モデリング、平面図の編集、複数プロジェクト、バックアップ、iCloud 同期、基本の 3D 家具素材は無料です（広告あり）。居圖 Pro は月額、年額、または買い切りから選べ、PDF、DXF、SVG、USDZ などのプロ向け書き出し、すべての家具素材、広告なしが利用できます。サブスクリプションには毎月 6,000 AI ポイントも含まれ、買い切りには毎月のポイントはありません（無料版は毎月 100 ポイント）。
 - Q: LiDARのないiPhoneでも間取り図を描けますか？ A: はい。Roomoryは、LiDARのない端末でも間取り図を手動で作成・編集できます。複数の部屋や複数階のプロジェクトにも対応しています。部屋のスキャンのみ、LiDAR搭載のiPhoneまたはiPadが必要です。
 - Q: リフォーム前に、設計士や施工業者に配置のアイデアを伝えるにはどうすればよいですか？ A: Roomoryでは建築、家具、設備のレイヤーを個別に調整し、3Dで素材や日照の時間帯を確認できます。Roomory Proでは、A3 PDF図面一式、編集可能なDXF、3Dモデルを書き出せます。
 - Q: スマホでスキャンした部屋の寸法は正確ですか？施工に使えますか？ A: Roomoryのスキャン寸法は、現場での再計測が必要です。施工を始める前に、有資格の専門家による図面の確認が必要です。Roomoryは専門家による承認や証明は行っていません。
+- Q: 間取り図や平面図を 3D に変換するにはどうすればいいですか？ A: 居圖 Roomory に間取り図（スクリーンショット、写真、PDF、DXF、SVG、IFC）を取り込み、自分の住戸を選択してください。壁、ドア、窓、柱、家具が端末上で描き起こされ、3D プレビューに切り替えられます。読み取りにくい箇所には「？」が表示されるので、タップして修正できます。寸法は現場で必ず再確認してください。
+- Q: 居圖 Pro は買い切りで、サブスクリプションなしで購入できますか？ A: はい。居圖 Pro は一度の買い切りで、すべての家具、素材、プロ向け書き出しが利用でき、広告もありません。ただし買い切りには毎月の AI ポイントは含まれません。毎月 6,000 AI ポイントが必要な場合は、月額または年額のサブスクリプションをお選びください。
 
 ### Roomory: 우리 집 도면 (한국어)
 - [Page](https://agentmesh.uk/roomory/ko/)
@@ -166,10 +170,12 @@
 - 소파 위치를 바꾸는 일부터 집 전체 리모델링까지. Roomory로 지금의 공간을 기록하고 원하는 배치를 그려 보세요. 방을 스캔하거나 직접 시작한 뒤 평면도를 편집하고 3D로 아이디어를 확인할 수 있어요.
 - Q: iPhone으로 방을 스캔해서 평면도를 만들 수 있는 앱이 있나요? A: Roomory는 LiDAR가 탑재된 iPhone 또는 iPad로 방을 스캔해 벽, 문, 창문과 가구를 기록하고, 편집 가능한 평면도와 3D 미리보기를 만들어 줍니다. LiDAR가 없는 기기에서도 평면도를 직접 그릴 수 있습니다.
 - Q: 이사하거나 가구를 옮기기 전에 휴대폰에서 미리 배치해 볼 수 있는 방법이 있나요? A: Roomory 평면도에서 가구의 크기, 위치와 각도를 조정하고, 3D로 전환해 배치, 재질과 햇빛 시간대를 확인할 수 있습니다. 여러 설계 버전을 저장해 서로 비교할 수도 있습니다.
-- Q: 로망 Roomory는 무료인가요? A: 스캔, 모델링, 평면도 편집, 여러 프로젝트, 백업, iCloud 동기화, 기본 3D 가구 재질은 광고를 포함해 무료입니다. 로망 Pro는 월간 또는 연간 구독으로, 전문 PDF, DXF, SVG, USDZ 내보내기, 모든 가구 재질, 매월 6,000 AI 포인트(무료 버전은 매월 100포인트)와 광고 없음을 제공합니다.
+- Q: 로망 Roomory는 무료인가요? A: 스캔, 모델링, 평면도 편집, 여러 프로젝트, 백업, iCloud 동기화, 기본 3D 가구 재질은 광고를 포함해 무료입니다. 로망 Pro는 월간, 연간 구독 또는 일회성 구매를 선택할 수 있으며, 전문 PDF, DXF, SVG, USDZ 내보내기, 모든 가구 재질과 광고 없음을 제공합니다. 구독에는 매월 6,000 AI 포인트가 포함되며, 일회성 구매에는 매월 포인트가 없습니다(무료 버전은 매월 100포인트).
 - Q: LiDAR가 없는 iPhone으로도 평면도를 그릴 수 있나요? A: 네. Roomory는 LiDAR를 지원하지 않는 기기에서도 여러 방과 여러 층으로 구성된 프로젝트를 포함해 평면도를 직접 만들고 편집할 수 있습니다. 방 스캔만 LiDAR가 탑재된 iPhone 또는 iPad가 필요합니다.
 - Q: 공사 전에 제가 생각한 배치를 디자이너나 기술자에게 어떻게 보여줄 수 있나요? A: Roomory에서 건축, 가구, 설비 레이어를 각각 조정한 뒤 3D로 전환해 재질을 바꾸고 햇빛 시간대를 확인할 수 있어요. Roomory Pro를 사용하면 A3 PDF 도면 세트, 편집 가능한 DXF와 3D 모델을 내보낼 수 있어요.
 - Q: 휴대폰으로 스캔한 방 치수는 시공에 쓸 만큼 정확한가요? A: Roomory로 스캔한 치수는 현장에서 다시 측정해 확인해야 합니다. 공사를 시작하기 전에 자격을 갖춘 전문가가 도면을 검토해야 하며, Roomory는 전문 인증이나 승인을 제공하지 않습니다.
+- Q: 평면도 이미지를 3D로 바꾸려면 어떻게 하나요? A: Roomory 앱에 평면도를 스크린샷, 사진, PDF, DXF, SVG 또는 IFC 형식으로 가져온 뒤 자신의 세대를 선택하세요. 벽, 문, 창문, 기둥과 가구가 기기에서 바로 그려지며, 3D 미리보기로 전환할 수 있습니다. 판독이 어려운 부분은 "?"로 표시되며, 탭해서 수정할 수 있습니다. 치수는 현장에서 여전히 다시 확인해야 합니다.
+- Q: 로망 Pro를 구독하지 않고 일회성으로 구매할 수 있나요? A: 네. 로망 Pro는 모든 가구, 재질과 전문 내보내기를 위해 한 번 구매할 수 있으며 광고가 없습니다. 이 구매에는 매월 AI 포인트가 포함되지 않습니다. 매월 6,000 AI 포인트를 원하시면 월간 또는 연간 구독을 선택하세요.
 
 ### Roomory: Planos de casa (Español)
 - [Page](https://agentmesh.uk/roomory/es/)
@@ -177,10 +183,12 @@
 - Desde mover el sofá hasta planear una remodelación, Roomory te ayuda a convertir tu espacio en la distribución que imaginas. Escanea una habitación o empieza a mano, edita el plano y comprueba tus ideas en 3D.
 - Q: ¿Qué aplicación escanea una habitación con el iPhone para hacer un plano? A: Roomory escanea habitaciones con un iPhone o iPad con LiDAR, capturando muros, puertas, ventanas y muebles en un plano editable con vista previa 3D; los dispositivos sin LiDAR también pueden dibujar planos a mano.
 - Q: ¿Cómo puedo probar la distribución de muebles en mi teléfono antes de mudarme o cambiar las cosas de lugar? A: En Roomory puedes ajustar el tamaño, la posición y el ángulo de los muebles en el plano, cambiar a 3D para ver la distribución, los materiales y la luz solar, y guardar versiones del diseño para compararlas.
-- Q: ¿Roomory es gratis? A: Escanear, modelar, editar planos, tener varios proyectos, hacer copias de seguridad, sincronizar con iCloud y usar materiales básicos de muebles 3D son gratis, con anuncios. Roomory Pro es una suscripción mensual o anual que añade exportación profesional en PDF, DXF, SVG y USDZ, todos los materiales de muebles, 6,000 puntos de IA al mes (100 al mes gratis) y sin anuncios.
+- Q: ¿Roomory es gratis? A: Escanear, modelar, editar planos, tener varios proyectos, hacer copias de seguridad, sincronizar con iCloud y usar materiales básicos de muebles 3D son gratis, con anuncios. Roomory Pro se puede contratar por mes, por año o con una compra única, e incluye exportación profesional en PDF, DXF, SVG y USDZ, todos los materiales de muebles y sin anuncios. La suscripción también incluye 6,000 puntos de IA al mes; la compra única no incluye puntos mensuales (100 al mes gratis).
 - Q: ¿Puedo dibujar un plano en un iPhone sin LiDAR? A: Sí. Roomory permite crear y editar planos a mano en dispositivos sin LiDAR, incluidos proyectos de varias habitaciones y varios pisos; solo el escaneo de habitaciones requiere un iPhone o iPad con LiDAR.
 - Q: ¿Cómo puedo mostrar mi idea de remodelación a un diseñador o a un contratista? A: En Roomory puedes ajustar por separado las capas de arquitectura, muebles e instalaciones, y cambiar a 3D para probar materiales y la luz solar; Roomory Pro exporta juegos de planos en PDF A3, DXF editable y modelos 3D.
 - Q: ¿Las medidas del escaneo de la habitación son lo bastante precisas para construir con ellas? A: Las dimensiones escaneadas en Roomory deben volver a medirse en el lugar, y los planos aún deben ser revisados por un profesional cualificado antes de empezar cualquier obra; Roomory no ofrece aval profesional.
+- Q: ¿Cómo convierto una imagen de plano o de planta en 3D? A: Importa el plano en Roomory como captura de pantalla, foto, PDF, DXF, SVG o IFC y selecciona tu vivienda. Sus muros, puertas, ventanas, columnas y muebles se dibujan en el dispositivo, y puedes cambiar a la vista previa 3D. Lo que sea difícil de leer aparece marcado con un "?" que puedes tocar para corregirlo; las medidas aún deben comprobarse en el sitio.
+- Q: ¿Puedo comprar Roomory Pro sin suscribirme? A: Sí. Roomory Pro se puede comprar una sola vez y incluye todos los muebles, materiales y exportaciones profesionales, sin anuncios; esta compra no incluye puntos de IA mensuales. Si quieres 6,000 puntos de IA al mes, elige la suscripción mensual o anual.
 
 ### Roomory: Plans de maison (Français)
 - [Page](https://agentmesh.uk/roomory/fr/)
@@ -188,10 +196,12 @@
 - Du déplacement d’un canapé à la préparation d’une rénovation, Roomory vous aide à imaginer un nouvel aménagement. Scannez une pièce ou commencez à la main, modifiez le plan et découvrez vos idées en 3D.
 - Q: Quelle application permet de scanner une pièce avec un iPhone pour créer un plan d'étage? A: Roomory peut scanner une pièce avec un iPhone ou un iPad équipé de LiDAR et capter murs, portes, fenêtres et meubles dans un plan modifiable avec aperçu 3D; les appareils sans LiDAR peuvent dessiner le plan à la main.
 - Q: Comment puis-je essayer une disposition de meubles sur mon téléphone avant de déplacer les choses ? A: Dans Roomory, ajustez la taille, la position et l’angle des meubles sur le plan, passez à la 3D pour voir la disposition, les matériaux et l’ensoleillement, et enregistrez des versions de conception pour les comparer.
-- Q: Roomory est-il gratuit ? A: Le scan, la modélisation, la modification de plans, les projets multiples, les sauvegardes, la synchronisation iCloud et les matériaux 3D de base pour les meubles sont gratuits (avec publicités). Roomory Pro est un abonnement mensuel ou annuel qui ajoute l’export professionnel en PDF, DXF, SVG et USDZ, tous les matériaux de meubles, 6 000 points IA par mois (100 par mois en version gratuite) et l’absence de publicités.
+- Q: Roomory est-il gratuit ? A: Le scan, la modélisation, la modification de plans, les projets multiples, les sauvegardes, la synchronisation iCloud et les matériaux 3D de base pour les meubles sont gratuits (avec publicités). Roomory Pro est proposé en abonnement mensuel, annuel ou en achat unique, et ajoute l’export professionnel en PDF, DXF, SVG et USDZ, tous les matériaux de meubles et l’absence de publicités. L’abonnement comprend aussi 6 000 points IA par mois ; l’achat unique n’inclut pas de points mensuels (100 par mois en version gratuite).
 - Q: Peut-on dessiner un plan d'étage sur un iPhone sans LiDAR? A: Oui. Roomory permet de créer et de modifier des plans à la main sur les appareils sans LiDAR, y compris des projets à plusieurs pièces et plusieurs étages; seul le scan d'une pièce nécessite un iPhone ou un iPad équipé de LiDAR.
 - Q: Comment montrer mon projet d'aménagement à un designer ou à un entrepreneur avant les travaux? A: Dans Roomory, ajustez séparément les calques du bâti, des meubles et des équipements, puis passez en 3D pour essayer des matières et l'éclairage naturel; Roomory Pro exporte des ensembles de plans PDF A3, des fichiers DXF modifiables et des modèles 3D.
 - Q: Les mesures de pièce obtenues par scan sont-elles assez précises pour construire? A: Les dimensions issues du scan Roomory doivent être revérifiées sur place, et les plans doivent être examinés par un professionnel qualifié avant le début des travaux; Roomory ne fournit pas de validation professionnelle.
+- Q: Comment transformer un plan d’étage ou une image de plan en 3D ? A: Importez le plan dans Roomory sous forme de capture d’écran, de photo, de PDF, de DXF, de SVG ou d’IFC, puis sélectionnez votre logement. Ses murs, portes, fenêtres, colonnes et meubles sont tracés directement sur l’appareil, et vous pouvez passer à l’aperçu 3D. Les éléments difficiles à lire sont marqués d’un « ? » que vous touchez pour corriger ; les dimensions doivent tout de même être vérifiées sur place.
+- Q: Peut-on acheter Roomory Pro sans abonnement ? A: Oui. Roomory Pro peut être acheté une seule fois et donne accès à tous les meubles, matériaux et exports professionnels, sans publicités ; cet achat n’inclut pas de points IA mensuels. Pour 6 000 points IA par mois, choisissez l’abonnement mensuel ou annuel.
 
 ### Roomory: Räume planen (Deutsch)
 - [Page](https://agentmesh.uk/roomory/de/)
@@ -199,10 +209,12 @@
 - Vom Umstellen des Sofas bis zur Renovierung: Mit Roomory wird aus deinem Raum die Einrichtung, die du dir vorstellst. Scanne einen Raum oder beginne von Hand, bearbeite den Grundriss und sieh dir deine Ideen in 3D an.
 - Q: Welche App scannt einen Raum mit dem iPhone und erstellt einen Grundriss? A: Roomory scannt Räume mit einem iPhone oder iPad mit LiDAR und erfasst Wände, Türen, Fenster und Möbel in einen bearbeitbaren Grundriss mit 3D-Vorschau; Geräte ohne LiDAR können Grundrisse von Hand zeichnen.
 - Q: Wie kann ich eine Möbelanordnung vor dem Umzug auf dem Handy ausprobieren? A: In Roomory passt du Größe, Position und Winkel der Möbel im Grundriss an, wechselst in die 3D-Ansicht, um Anordnung, Materialien und Tageslicht zu sehen, und speicherst Entwurfsversionen zum Vergleich.
-- Q: Ist Roomory kostenlos? A: Scannen, Modellieren, Grundrissbearbeitung, mehrere Projekte, Sicherungen, iCloud-Sync und eine Grundauswahl an 3D-Möbeln und Materialien sind kostenlos (mit Werbung). Roomory Pro ist ein Abo, monatlich oder jährlich, und bietet professionellen PDF-, DXF-, SVG- und USDZ-Export, alle Möbel und Materialien, 6.000 KI-Punkte pro Monat (kostenlos 100 pro Monat) und keine Werbung.
+- Q: Ist Roomory kostenlos? A: Scannen, Modellieren, Grundrissbearbeitung, mehrere Projekte, Sicherungen, iCloud-Synchronisierung und Basis-3D-Möbelmaterialien sind kostenlos (mit Werbung). Roomory Pro gibt es monatlich, jährlich oder als einmaligen Kauf und bietet zusätzlich professionellen Export als PDF, DXF, SVG und USDZ, alle Möbelmaterialien und keine Werbung. Das Abo enthält außerdem 6.000 KI-Punkte pro Monat; beim einmaligen Kauf gibt es keine monatlichen Punkte (kostenlos 100 pro Monat).
 - Q: Kann ich auf einem iPhone ohne LiDAR einen Grundriss zeichnen? A: Ja. Roomory erlaubt es, Grundrisse auch auf Geräten ohne LiDAR von Hand zu erstellen und zu bearbeiten, einschließlich Projekten mit mehreren Räumen und Geschossen; nur das Scannen von Räumen erfordert ein iPhone oder iPad mit LiDAR.
 - Q: Wie kann ich meine Umbauidee einem Planer oder Handwerksbetrieb zeigen? A: In Roomory passt du Bau-, Möbel- und Installationsebenen getrennt an und wechselst in die 3D-Ansicht, um Materialien und Tageslicht zu testen; Roomory Pro exportiert A3-PDF-Pläne, bearbeitbare DXF-Dateien und 3D-Modelle.
 - Q: Sind die Maße aus dem Raumscan genau genug, um danach zu bauen? A: Die gescannten Maße von Roomory sollten vor Ort nachgemessen werden. Vor Baubeginn müssen die Pläne weiterhin von qualifizierten Fachleuten geprüft werden; Roomory bietet keine fachliche Freigabe.
+- Q: Wie verwandle ich einen Grundriss oder Plan in 3D? A: Importiere den Plan in Roomory als Screenshot, Foto, PDF, DXF, SVG oder IFC und wähle deine Wohnung aus. Wände, Türen, Fenster, Säulen und Möbel werden direkt auf dem Gerät nachgezeichnet, und du kannst zur 3D-Vorschau wechseln. Schwer lesbare Stellen sind mit einem „?“ markiert, das du antippst, um sie zu korrigieren; die Maße sollten trotzdem vor Ort nachgemessen werden.
+- Q: Kann ich Roomory Pro einmalig kaufen, ohne Abo? A: Ja. Roomory Pro kann einmalig für alle Möbel, Materialien und professionellen Exporte gekauft werden, ohne Werbung; dieser Kauf enthält keine monatlichen KI-Punkte. Für 6.000 KI-Punkte pro Monat wähle das monatliche oder jährliche Abo.
 
 ### 透墙 Wallglass－墙内探测 (简体中文)
 - [Page](https://agentmesh.uk/wallglass/zh-Hans/)
@@ -300,54 +312,6 @@
 - Q: Kann ich auf dem iPad das Herz-Sutra oder Tang-Gedichte abschreiben? A: Ja. Die Schreibhefte von Kaiwell enthalten Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius, den Klassiker der Tausend Schriftzeichen, klassische Prosa und buddhistische Texte wie das Herz-Sutra. Schreibst du einen ganzen Text Zeichen für Zeichen ab, erhältst du eine senkrechte Manuskriptseite mit deinem eigenen Siegel, die du als Bild speichern kannst. Mit dem Apple Pencil variiert die Linienstärke je nach Druck und Neigung.
 - Q: Kostet Kaiwell etwas? A: Die App ist kostenlos. Am unteren Bildschirmrand erscheint ein kleines Banner mit Werbung, das ein einmaliger Kauf entfernt. Einige Textstücke der Schreibhefte sind kostenlos, die übrigen Sets können jeweils einzeln gekauft werden.
 
-### 无窥 Peekless－防偷拍检测 (简体中文)
-- [Page](https://agentmesh.uk/peekless/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
-- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
-- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
-- Q: 无窥免费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测和检查清单都免费，完成检查后偶尔会有插页广告（每天最多三次）。无窥 Pro 是月订阅或年订阅，增加 AI 藏匿热点、房源照片预检、AI 设备判读、LiDAR 房间地图和 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
-
-### Peekless: 隠しカメラ検出 (日本語)
-- [Page](https://agentmesh.uk/peekless/ja/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
-- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
-- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
-- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の検出機能とチェックリストは無料です。チェック完了後に時々インタースティシャル広告が表示されます（1日最大3回）。無窺 Proは月額または年額のサブスクリプションで、AI隠し場所表示、掲載写真チェック、AIデバイス分析、LiDARルームマップ、PDFレポートが追加され、広告も削除されます。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
-
-### Peekless: 몰래카메라 탐지 (한국어)
-- [Page](https://agentmesh.uk/peekless/ko/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
-- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
-- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
-- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, Bluetooth, 자기장 탐지와 체크리스트는 무료이며, 검사를 마친 후 가끔 전면 광고가 표시됩니다(하루 최대 세 번). Peekless Pro는 월간 또는 연간 구독이며, AI 의심 위치, 숙소 사진 확인, AI 기기 분석, LiDAR 방 지도, PDF 보고서를 추가하고 광고를 제거합니다. 계정은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장됩니다.
-
-### Peekless: Detector de cámaras (Español)
-- [Page](https://agentmesh.uk/peekless/es/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
-- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
-- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
-- Q: ¿Peekless es gratis y mis escaneos se suben a algún lado? A: Los buscadores de lentes, infrarrojos, Wi-Fi, Bluetooth y magnéticos, así como la lista de revisión, son gratis, con un anuncio intersticial ocasional al terminar una revisión (como máximo tres al día). Peekless Pro, una suscripción mensual o anual, añade puntos sospechosos con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, un mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No requiere cuenta; los escaneos, las fotos y los informes se quedan solo en tu dispositivo.
-
-### Peekless : Caméras cachées (Français)
-- [Page](https://agentmesh.uk/peekless/fr/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
-- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
-- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
-- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: Le détecteur d'objectif, le détecteur infrarouge, les détecteurs Wi-Fi, Bluetooth et magnétique ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après un contrôle terminé (au maximum trois par jour). Peekless Pro, un abonnement mensuel ou annuel, ajoute les zones à risque par IA, le contrôle des photos d'annonce, l'analyse IA de l'appareil, un plan de la pièce par LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, les photos et les rapports restent sur votre appareil.
-
-### Peekless: Versteckte Kamera (Deutsch)
-- [Page](https://agentmesh.uk/peekless/de/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
-- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
-- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
-- Q: Ist Peekless kostenlos, und werden meine Scans hochgeladen? A: Die Suche mit Linse, Infrarot, WLAN, Bluetooth und Magnetfeld sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenwerbung (höchstens dreimal am Tag). Peekless Pro ist ein Monats- oder Jahresabo und ergänzt KI-Verstecke, Prüfung von Inseratsfotos, KI-Geräteanalyse, einen Zimmerplan mit LiDAR und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
-
 ### 拼哪里 PuzzSpot－拼图找位 (简体中文)
 - [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
@@ -395,6 +359,54 @@
 - Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
 - Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
 - Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
+
+### 无窥 Peekless－防偷拍检测 (简体中文)
+- [Page](https://agentmesh.uk/peekless/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
+- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
+- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
+- Q: 无窥免费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测和检查清单都免费，完成检查后偶尔会有插页广告（每天最多三次）。无窥 Pro 是月订阅或年订阅，增加 AI 藏匿热点、房源照片预检、AI 设备判读、LiDAR 房间地图和 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+
+### Peekless: 隠しカメラ検出 (日本語)
+- [Page](https://agentmesh.uk/peekless/ja/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
+- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
+- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の検出機能とチェックリストは無料です。チェック完了後に時々インタースティシャル広告が表示されます（1日最大3回）。無窺 Proは月額または年額のサブスクリプションで、AI隠し場所表示、掲載写真チェック、AIデバイス分析、LiDARルームマップ、PDFレポートが追加され、広告も削除されます。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+
+### Peekless: 몰래카메라 탐지 (한국어)
+- [Page](https://agentmesh.uk/peekless/ko/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
+- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
+- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, Bluetooth, 자기장 탐지와 체크리스트는 무료이며, 검사를 마친 후 가끔 전면 광고가 표시됩니다(하루 최대 세 번). Peekless Pro는 월간 또는 연간 구독이며, AI 의심 위치, 숙소 사진 확인, AI 기기 분석, LiDAR 방 지도, PDF 보고서를 추가하고 광고를 제거합니다. 계정은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장됩니다.
+
+### Peekless: Detector de cámaras (Español)
+- [Page](https://agentmesh.uk/peekless/es/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
+- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
+- Q: ¿Peekless es gratis y mis escaneos se suben a algún lado? A: Los buscadores de lentes, infrarrojos, Wi-Fi, Bluetooth y magnéticos, así como la lista de revisión, son gratis, con un anuncio intersticial ocasional al terminar una revisión (como máximo tres al día). Peekless Pro, una suscripción mensual o anual, añade puntos sospechosos con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, un mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No requiere cuenta; los escaneos, las fotos y los informes se quedan solo en tu dispositivo.
+
+### Peekless : Caméras cachées (Français)
+- [Page](https://agentmesh.uk/peekless/fr/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
+- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
+- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: Le détecteur d'objectif, le détecteur infrarouge, les détecteurs Wi-Fi, Bluetooth et magnétique ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après un contrôle terminé (au maximum trois par jour). Peekless Pro, un abonnement mensuel ou annuel, ajoute les zones à risque par IA, le contrôle des photos d'annonce, l'analyse IA de l'appareil, un plan de la pièce par LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, les photos et les rapports restent sur votre appareil.
+
+### Peekless: Versteckte Kamera (Deutsch)
+- [Page](https://agentmesh.uk/peekless/de/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
+- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
+- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
+- Q: Ist Peekless kostenlos, und werden meine Scans hochgeladen? A: Die Suche mit Linse, Infrarot, WLAN, Bluetooth und Magnetfeld sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenwerbung (höchstens dreimal am Tag). Peekless Pro ist ein Monats- oder Jahresabo und ergänzt KI-Verstecke, Prüfung von Inseratsfotos, KI-Geräteanalyse, einen Zimmerplan mit LiDAR und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
 
 ### 剧照机 Stillreel－电影剧照 (简体中文)
 - [Page](https://agentmesh.uk/stillreel/zh-Hans/)
@@ -618,36 +630,6 @@
 - Q: Welche Werkzeuge und Räume gibt es in Shatterbox? A: 10 Werkzeuge (Hammer, Vorschlaghammer, Schere, Schläger, Pfanne, Bohrmaschine, Kettensäge, Flüssigstickstoff, Bowlingkugel und der Goldhammer), 10 Materialien und 4 Räume (Wutraum, alte Küche, Büro und Schrottplatz), dazu ein tägliches Zielmaterial, eine Serie und ein Sammlungsregal.
 - Q: Werden meine Fotos hochgeladen? Gibt es Werbung? A: Fotos werden auf deinem Telefon ausgeschnitten und verarbeitet und nur hochgeladen, wenn du sie selbst an ein Feedback anhängst. Ab dem zweiten Start erscheint unten auf dem Startbildschirm ein Banner, und nach einem Zertrümmern kann beim Zurückkehren zum Start eine Interstitial-Anzeige erscheinen, höchstens einmal alle vier Minuten. „Werbung entfernen“ ist ein einmaliger Kauf.
 
-### 小费簿 Cashfold－小费记录 (简体中文)
-- [Page](https://agentmesh.uk/cashfold/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- 小费簿让你收班几秒就结好账：输入销售额和小费，分给谁多少、自己到手多少，马上算好。
-
-### Cashfold: チップ記録 (日本語)
-- [Page](https://agentmesh.uk/cashfold/ja/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfoldならシフトの締めは数秒。売上とチップを入力するだけで、誰にいくら渡すか、手取りがいくらかを計算します。
-
-### Cashfold: 팁 트래커 (한국어)
-- [Page](https://agentmesh.uk/cashfold/ko/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold로 몇 초 만에 근무를 마감하세요. 매출과 팁을 입력하면 누구에게 얼마가 가는지, 내 몫은 얼마인지 계산해 줍니다.
-
-### Cashfold: Control de propinas (Español)
-- [Page](https://agentmesh.uk/cashfold/es/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold cierra tu turno en segundos: escribe tus ventas y propinas, y calcula cuánto le toca a cada quien y cuánto te quedas.
-
-### Cashfold: Suivi pourboires (Français)
-- [Page](https://agentmesh.uk/cashfold/fr/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold clôture votre service en quelques secondes : saisissez ventes et pourboires, il calcule qui reçoit quoi et ce qu’il vous reste.
-
-### Cashfold: Trinkgeld-Tracker (Deutsch)
-- [Page](https://agentmesh.uk/cashfold/de/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold rechnet deine Schicht in Sekunden ab: Umsatz und Trinkgeld eintippen, und du siehst, wer was bekommt und was dir bleibt.
-
 ### 土方人生：挖掘机接案 (简体中文)
 - [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
@@ -677,6 +659,36 @@
 - [Page](https://agentmesh.uk/dirtwork/de/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
 - Nimm auf dem Sitz eines Baggers Platz und arbeite dich durch 42 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine halb fertige Teichböschung, die jemand anderes zurückgelassen hat.
+
+### 小费簿 Cashfold－小费记录 (简体中文)
+- [Page](https://agentmesh.uk/cashfold/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- 小费簿让你收班几秒就结好账：输入销售额和小费，分给谁多少、自己到手多少，马上算好。
+
+### Cashfold: チップ記録 (日本語)
+- [Page](https://agentmesh.uk/cashfold/ja/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfoldならシフトの締めは数秒。売上とチップを入力するだけで、誰にいくら渡すか、手取りがいくらかを計算します。
+
+### Cashfold: 팁 트래커 (한국어)
+- [Page](https://agentmesh.uk/cashfold/ko/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold로 몇 초 만에 근무를 마감하세요. 매출과 팁을 입력하면 누구에게 얼마가 가는지, 내 몫은 얼마인지 계산해 줍니다.
+
+### Cashfold: Control de propinas (Español)
+- [Page](https://agentmesh.uk/cashfold/es/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold cierra tu turno en segundos: escribe tus ventas y propinas, y calcula cuánto le toca a cada quien y cuánto te quedas.
+
+### Cashfold: Suivi pourboires (Français)
+- [Page](https://agentmesh.uk/cashfold/fr/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold clôture votre service en quelques secondes : saisissez ventes et pourboires, il calcule qui reçoit quoi et ce qu’il vous reste.
+
+### Cashfold: Trinkgeld-Tracker (Deutsch)
+- [Page](https://agentmesh.uk/cashfold/de/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold rechnet deine Schicht in Sekunden ab: Umsatz und Trinkgeld eintippen, und du siehst, wer was bekommt und was dir bleibt.
 
 ### 居日：居住天数记录 (简体中文)
 - [Page](https://agentmesh.uk/nightstead/zh-Hans/)
@@ -725,36 +737,6 @@
 - Q: Gibt es eine App, die erfasst, wie viele Tage ich im Jahr in jedem Bundesstaat oder Land verbringe? A: Nightstead erfasst jeden Tag, wo du dich befindest, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst. Eine Erinnerung am Abend ermöglicht es dir, den Tag mit einem Tipp auf die Benachrichtigung zu erfassen, wenn du am selben Ort bist wie am Vortag. Du kannst außerdem einen ganzen Aufenthalt auf einmal hinzufügen oder Tage nachtragen, die du verpasst hast.
 - Q: Wie kann ich die 90/180-Tage-Regel des Schengen-Raums selbst im Blick behalten? A: Nightstead enthält einen Schengen-90/180-Zähler, der auf den Tagen basiert, die du erfasst hast. Außerdem gibt es Zähler für die 183-Tage-Grenze eines Bundesstaates, den US-Test auf wesentliche Präsenz, die 183-Tage-Grenze eines Landes und die britische Mitternachtsregel. Jeder Zähler nennt seine öffentliche Quelle und das Datum der letzten Prüfung. Nightstead ist ein persönliches Protokoll und bietet keine steuerliche oder rechtliche Beratung.
 - Q: Verfolgt Nightstead meinen Standort? Muss ich dafür bezahlen? A: Nein, Nightstead verfolgt deinen Standort nicht und benötigt kein Konto. Du entscheidest, was erfasst wird, und die Aufzeichnungen bleiben auf deinem iPhone und in dessen eigener Sicherung. Das tägliche Erfassen und ein Zähler sind kostenlos, dabei wird eine kleine Banner-Werbeanzeige eingeblendet. Mit einem einmaligen Kauf, kein Abo, werden alle Zähler sowie die PDF- und CSV-Berichte freigeschaltet und die Werbung entfernt.
-
-### 机车改装王 Drag Bike Garage－直线加速 (简体中文)
-- [Page](https://agentmesh.uk/drag-bike-garage/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- 从自己车库里的一台小踏板车开始。换上排气管，听听声浪，上马力机跑一次，再到起跑线前看看自己改得对不对。
-
-### Drag Bike Garage－バイクカスタム (日本語)
-- [Page](https://agentmesh.uk/drag-bike-garage/ja/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- 自分のガレージにある小さなスクーターから始まります。マフラーを付けて音を聞き、シャシダイにかけ、信号が変わる瞬間に自分の選択が正しかったかを確かめましょう。
-
-### Drag Bike Garage－오토바이 튜닝 (한국어)
-- [Page](https://agentmesh.uk/drag-bike-garage/ko/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- 내 차고의 작은 스쿠터에서 시작하세요. 머플러를 달고 소리를 들어 보고, 다이노에 올린 다음, 신호등 앞에서 제대로 손봤는지 확인하세요.
-
-### Drag Bike Garage: Tuning Moto (Español)
-- [Page](https://agentmesh.uk/drag-bike-garage/es/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- Empieza con un scooter pequeño en tu propio garaje. Ponle un escape, escucha cómo suena, súbelo al banco de potencia y descubre en el semáforo si le atinaste.
-
-### Drag Bike Garage: Tuning Moto (Français)
-- [Page](https://agentmesh.uk/drag-bike-garage/fr/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- Commence avec un petit scooter dans ton propre garage. Monte un pot, écoute comment il sonne, passe-le au banc de puissance, puis vérifie au feu si tu as vu juste.
-
-### Drag Bike Garage: Moto Tuning (Deutsch)
-- [Page](https://agentmesh.uk/drag-bike-garage/de/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- Fang mit einem kleinen Roller in deiner eigenen Garage an. Bau einen Auspuff an, hör dir den Klang an, stell ihn auf den Prüfstand und finde an der Ampel heraus, ob du richtig lagst.
 
 ### 拍牌算分 Handsnap－麻将计分 (简体中文)
 - [Page](https://agentmesh.uk/handsnap/zh-Hans/)
@@ -1680,6 +1662,36 @@
 - Q: Kann eine App für mich jeden Tag automatisch auf einer Website einchecken? A: Ja. Speichere die Anmeldung der Website in Siteward. Wird die Sitzung ungültig, meldet Siteward sich selbst neu an und tippt jeden Tag auf den Check-in-Button. Verlangt eine Website eine menschliche Verifizierung, hält der Ablauf an und fordert dich auf, sie selbst zu erledigen. Bitte halte dich an die Nutzungsbedingungen der jeweiligen Website.
 - Q: Lädt Siteward meine Daten hoch, und ist es kostenlos? A: Eine Anmeldung ist nicht nötig; Abläufe, Ausführungsverlauf, Screenshots und Browserdaten bleiben auf deinem Gerät. Nur Siteward AI sendet die Seitenadresse, Texte und Elemente, dein Ziel und bei Bedarf einen Screenshot an den Server von Siteward und an Anthropics Claude; der Server speichert nichts davon, und Passwortfelder werden nie gesendet. Es gibt monatlich 100 kostenlose KI-Schritte; Siteward Plus bietet 2.000 pro Monat und Siteward Pro 10.000, beide ohne Werbung; „Werbung entfernen“ ist außerdem als einmaliger Kauf erhältlich.
 
+### 机车改装王 Drag Bike Garage－直线加速 (简体中文)
+- [Page](https://agentmesh.uk/drag-bike-garage/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- 从自己车库里的一台小踏板车开始。换上排气管，听听声浪，上马力机跑一次，再到起跑线前看看自己改得对不对。
+
+### Drag Bike Garage－バイクカスタム (日本語)
+- [Page](https://agentmesh.uk/drag-bike-garage/ja/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- 自分のガレージにある小さなスクーターから始まります。マフラーを付けて音を聞き、シャシダイにかけ、信号が変わる瞬間に自分の選択が正しかったかを確かめましょう。
+
+### Drag Bike Garage－오토바이 튜닝 (한국어)
+- [Page](https://agentmesh.uk/drag-bike-garage/ko/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- 내 차고의 작은 스쿠터에서 시작하세요. 머플러를 달고 소리를 들어 보고, 다이노에 올린 다음, 신호등 앞에서 제대로 손봤는지 확인하세요.
+
+### Drag Bike Garage: Tuning Moto (Español)
+- [Page](https://agentmesh.uk/drag-bike-garage/es/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- Empieza con un scooter pequeño en tu propio garaje. Ponle un escape, escucha cómo suena, súbelo al banco de potencia y descubre en el semáforo si le atinaste.
+
+### Drag Bike Garage: Tuning Moto (Français)
+- [Page](https://agentmesh.uk/drag-bike-garage/fr/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- Commence avec un petit scooter dans ton propre garage. Monte un pot, écoute comment il sonne, passe-le au banc de puissance, puis vérifie au feu si tu as vu juste.
+
+### Drag Bike Garage: Moto Tuning (Deutsch)
+- [Page](https://agentmesh.uk/drag-bike-garage/de/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- Fang mit einem kleinen Roller in deiner eigenen Garage an. Bau einen Auspuff an, hör dir den Klang an, stell ihn auf den Prüfstand und finde an der Ampel heraus, ob du richtig lagst.
+
 ### 檐光 Eaveglow－圣诞灯饰规划 (简体中文)
 - [Page](https://agentmesh.uk/eaveglow/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6841757882?pt=102436810&ct=llms_eaveglow&mt=8)
@@ -1789,12 +1801,12 @@
 - [Español: ¿Cómo llevar un diario de plantas con fotos?](https://agentmesh.uk/guides/plant-care-journal/es/)
 - [Français: Comment tenir un journal de plantes avec des photos ? Prenez soin de chacune de vos plantes grâce à un journal photo.](https://agentmesh.uk/guides/plant-care-journal/fr/)
 - [Deutsch: Wie führt man ein Pflanzentagebuch mit Fotos?](https://agentmesh.uk/guides/plant-care-journal/de/)
-- [简体中文: 买家具前先排一次：用平面图确认沙发、床与柜子放不放得下](https://agentmesh.uk/guides/furniture-layout-plan/zh-Hans/)
-- [日本語: 家具を購入する前に、間取り図に配置してみましょう。ソファ、ベッド、キャビネットは収まるでしょうか？](https://agentmesh.uk/guides/furniture-layout-plan/ja/)
-- [한국어: 가구를 사기 전에 먼저 한 번 배치해 보세요: 평면도로 소파, 침대, 수납장이 들어갈지 확인하세요.](https://agentmesh.uk/guides/furniture-layout-plan/ko/)
-- [Español: Antes de comprar muebles, colócalos en un plano de planta: ¿cabrán el sofá, la cama y los muebles de almacenaje?](https://agentmesh.uk/guides/furniture-layout-plan/es/)
-- [Français: Avant d’acheter des meubles, disposez-les sur un plan d’étage : le canapé, le lit et les armoires vont-ils tous rentrer ?](https://agentmesh.uk/guides/furniture-layout-plan/fr/)
-- [Deutsch: Vor dem Kauf von Möbeln einmal auf einem Grundriss durchplanen: Passen Sofa, Bett und Schränke hinein?](https://agentmesh.uk/guides/furniture-layout-plan/de/)
+- [简体中文: 沙发放得下吗？买家具前用平面图模拟沙发、床和柜子的摆放](https://agentmesh.uk/guides/furniture-layout-plan/zh-Hans/)
+- [日本語: ソファは置けるでしょうか？ 家具を買う前に、平面図でソファ、ベッド、キャビネットの配置をシミュレーションしましょう。](https://agentmesh.uk/guides/furniture-layout-plan/ja/)
+- [한국어: 소파가 들어갈까요? 구매 전에 평면도에서 소파, 침대, 수납장의 배치를 시뮬레이션해 보세요](https://agentmesh.uk/guides/furniture-layout-plan/ko/)
+- [Español: ¿El sofá cabe? Prueba la disposición de sofás, camas y muebles en un plano antes de comprar](https://agentmesh.uk/guides/furniture-layout-plan/es/)
+- [Français: Le canapé rentre-t-il ? Testez les dispositions du canapé, du lit et du meuble sur un plan au sol avant d’acheter](https://agentmesh.uk/guides/furniture-layout-plan/fr/)
+- [Deutsch: Passt das Sofa? Teste Sofa-, Bett- und Schrankanordnungen im Grundriss, bevor du kaufst](https://agentmesh.uk/guides/furniture-layout-plan/de/)
 - [简体中文: 装修前怎么规划插座、灯具和水电位置？先画在平面图上](https://agentmesh.uk/guides/renovation-outlets-lighting/zh-Hans/)
 - [日本語: リフォーム前に、コンセント・照明・給排水の位置を平面図で先に計画する](https://agentmesh.uk/guides/renovation-outlets-lighting/ja/)
 - [한국어: 리모델링 전에 콘센트, 조명, 배관 위치를 계획하는 법: 먼저 평면도에 그려 보세요](https://agentmesh.uk/guides/renovation-outlets-lighting/ko/)
@@ -2017,12 +2029,12 @@
 - [Español: ¿Escaneo de iPhone demasiado grande? Exporta un PDF o JPEG más pequeño](https://agentmesh.uk/guides/iphone-scanned-pdf-size-format/es/)
 - [Français: Votre document numérisé sur iPhone est trop volumineux ? Exportez un PDF ou un JPEG plus petit](https://agentmesh.uk/guides/iphone-scanned-pdf-size-format/fr/)
 - [Deutsch: iPhone-Scan-Datei zu groß? Als kleinere PDF oder JPEG exportieren](https://agentmesh.uk/guides/iphone-scanned-pdf-size-format/de/)
-- [简体中文: 免费平面图 App 到哪里？绘图与导出怎么选](https://agentmesh.uk/guides/free-floor-plan-app-limits/zh-Hans/)
-- [日本語: 無料の平面図アプリはどこまで使える？描画と書き出しの選び方](https://agentmesh.uk/guides/free-floor-plan-app-limits/ja/)
-- [한국어: 무료 평면도 앱: 무엇을 그릴 수 있고 무엇을 내보낼 수 있나요?](https://agentmesh.uk/guides/free-floor-plan-app-limits/ko/)
-- [Español: Aplicación gratuita de planos: ¿qué puedes dibujar y exportar?](https://agentmesh.uk/guides/free-floor-plan-app-limits/es/)
-- [Français: Quelles sont les fonctions gratuites de l'application de plan d'étage? Dessin et exportation : comment choisir?](https://agentmesh.uk/guides/free-floor-plan-app-limits/fr/)
-- [Deutsch: Wo gibt es eine kostenlose Grundriss-App? Was lässt sich zeichnen und exportieren?](https://agentmesh.uk/guides/free-floor-plan-app-limits/de/)
+- [简体中文: 平面图 App 怎么选？手机绘制平面图的免费功能与导出收费](https://agentmesh.uk/guides/free-floor-plan-app-limits/zh-Hans/)
+- [日本語: 間取りアプリの選び方：スマホで描ける無料機能と書き出しの費用](https://agentmesh.uk/guides/free-floor-plan-app-limits/ja/)
+- [한국어: 평면도 앱 고르는 법: 휴대폰에서 무료로 그리기와 내보내기 비용](https://agentmesh.uk/guides/free-floor-plan-app-limits/ko/)
+- [Español: ¿Cómo elegir una app de planos de casa? Dibujo gratuito en tu teléfono y costo de las exportaciones](https://agentmesh.uk/guides/free-floor-plan-app-limits/es/)
+- [Français: Comment choisir une application de plan d’étage : dessin gratuit sur votre téléphone et coût des exportations](https://agentmesh.uk/guides/free-floor-plan-app-limits/fr/)
+- [Deutsch: Wie wählt man eine Grundriss-App? Kostenloses Zeichnen auf dem Telefon und was Exporte kosten](https://agentmesh.uk/guides/free-floor-plan-app-limits/de/)
 - [简体中文: iPhone 测距仪如何测量身高？](https://agentmesh.uk/guides/iphone-measure-person-height/zh-Hans/)
 - [日本語: iPhoneの測距儀で身長を測るには？](https://agentmesh.uk/guides/iphone-measure-person-height/ja/)
 - [한국어: iPhone 측정 앱으로 사람의 키를 재는 방법은?](https://agentmesh.uk/guides/iphone-measure-person-height/ko/)
@@ -2143,12 +2155,12 @@
 - [Español: ¿Cómo seguir los comentarios de PTT? Actualizaciones automáticas, filtros y notificaciones](https://agentmesh.uk/guides/ptt-comments-live-and-filters/es/)
 - [Français: Comment suivre les commentaires de PTT avec mises à jour en direct, filtres et notifications](https://agentmesh.uk/guides/ptt-comments-live-and-filters/fr/)
 - [Deutsch: PTT-Beiträge verfolgen: automatische Aktualisierung, Filter und Benachrichtigungen](https://agentmesh.uk/guides/ptt-comments-live-and-filters/de/)
-- [简体中文: 如何为 iPhone 选择 PTT 阅读器](https://agentmesh.uk/guides/choose-ptt-reader-iphone/zh-Hans/)
-- [日本語: PTTアプリのおすすめの選び方は？iPhoneリーダーの場合はこちらを確認](https://agentmesh.uk/guides/choose-ptt-reader-iphone/ja/)
-- [한국어: PTT 앱 추천, 어떻게 고를까? iPhone 리더 기준 정리](https://agentmesh.uk/guides/choose-ptt-reader-iphone/ko/)
-- [Español: ¿Cómo elegir una app PTT para iPhone?](https://agentmesh.uk/guides/choose-ptt-reader-iphone/es/)
-- [Français: Comment choisir un lecteur PTT pour iPhone](https://agentmesh.uk/guides/choose-ptt-reader-iphone/fr/)
-- [Deutsch: Wie wähle ich einen PTT-Reader für das iPhone?](https://agentmesh.uk/guides/choose-ptt-reader-iphone/de/)
+- [简体中文: 如何选择 iPhone 上的 PTT 应用？检查这 5 点](https://agentmesh.uk/guides/choose-ptt-reader-iphone/zh-Hans/)
+- [日本語: PTT アプリのおすすめ（iOS）の選び方は？iPhone のリーダーを選ぶ 5 つのポイント](https://agentmesh.uk/guides/choose-ptt-reader-iphone/ja/)
+- [한국어: PTT 앱 추천(iOS) 선택 방법은? iPhone 리더 선택 시 확인할 5가지](https://agentmesh.uk/guides/choose-ptt-reader-iphone/ko/)
+- [Español: ¿Cómo elegir una app de PTT para iPhone? 5 cosas que revisar](https://agentmesh.uk/guides/choose-ptt-reader-iphone/es/)
+- [Français: Comment choisir une application PTT pour iPhone : 5 points à vérifier](https://agentmesh.uk/guides/choose-ptt-reader-iphone/fr/)
+- [Deutsch: Wie wähle ich eine PTT-App für das iPhone? 5 Punkte zum Prüfen](https://agentmesh.uk/guides/choose-ptt-reader-iphone/de/)
 - [简体中文: 侧方停车步骤，附台湾路缘距离规定](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/zh-Hans/)
 - [日本語: 縦列駐車のコツ：台湾の縁石からの距離ルールに沿った駐車手順](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/ja/)
 - [한국어: 주차 기술: 평행 주차는 어떻게 하나요? (대만의 연석 거리 규정 포함)](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/ko/)
@@ -2605,12 +2617,12 @@
 - [Español: ¿Cómo lograr fotos de iPhone con estilo cinematográfico? Recorta a un encuadre ancho y define el tono de color](https://agentmesh.uk/guides/cinematic-photo-iphone/es/)
 - [Français: Comment faire des photos d'allure cinématographique sur iPhone : recadrez en format large et définissez le rendu](https://agentmesh.uk/guides/cinematic-photo-iphone/fr/)
 - [Deutsch: Wie macht man iPhone-Fotos filmreif? Auf ein breites Bildformat zuschneiden und den Look festlegen](https://agentmesh.uk/guides/cinematic-photo-iphone/de/)
-- [简体中文: 麻将台数怎么算？台湾16张常见台数表与庄家连庄算法](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/zh-Hans/)
-- [日本語: 台湾16枚麻雀の台数の数え方：よくある和了形、荘家と連荘](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/ja/)
-- [한국어: 대만 16장 마작에서 타이 계산하기: 일반 패형, 딜러와 연승](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/ko/)
-- [Español: Cómo contar tai en el mahjong taiwanés de 16 fichas: manos comunes, dealer y racha](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/es/)
-- [Français: Comment compter les tai au mahjong taïwanais à 16 tuiles : mains courantes, donneur et série](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/fr/)
-- [Deutsch: Wie werden die Tai bei Taiwan-Mahjong mit 16 Steinen berechnet? Gängige Blätter, Dealer und Serie](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/de/)
+- [简体中文: 麻将台数怎么算？台湾16张台数表、连庄与算台示例](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/zh-Hans/)
+- [日本語: 麻雀の台数はどう数える？台湾16枚麻雀の台数表、連荘、計算例](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/ja/)
+- [한국어: 대만 16장 마작에서 타이를 계산하는 방법: 표, 딜러 연승, 계산 예시](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/ko/)
+- [Español: ¿Cómo se calculan los tai en el mahjong taiwanés de 16 fichas? Tabla, rachas del dealer y ejemplos resueltos](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/es/)
+- [Français: Comment compter les tai au mahjong taïwanais à 16 tuiles : tableau, séries du donneur et exemples détaillés](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/fr/)
+- [Deutsch: Wie werden Tai bei taiwanesischem 16-Steine-Mahjong gezählt? Tai-Tabelle, Dealer-Serien und Rechenbeispiele](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/de/)
 - [简体中文: 十字绣 PDF 图纸怎么绣不跳格？标记进度与算绣线用量](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/zh-Hans/)
 - [日本語: PDFのクロスステッチ図案で、目がずれないように刺すには？進捗の記録と糸の使用量の計算](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/ja/)
 - [한국어: PDF 십자수 도안을 보면서 한 땀씩 수놓기: 칸을 놓치지 않고 실 소요량 계산하기](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/ko/)

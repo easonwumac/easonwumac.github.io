@@ -54,10 +54,12 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - 從重新擺放家具，到準備整戶裝潢，居圖陪你把現有的空間，整理成心中的配置。掃描房間或手動開始，在平面圖上調整，再用 3D 預覽看看想法。
 - Q: Which app scans a room with an iPhone to make a floor plan? A: Roomory scans rooms with a LiDAR iPhone or iPad, capturing walls, doors, windows and furniture into an editable floor plan with a 3D preview; devices without LiDAR can draw plans by hand.
 - Q: How can I try a furniture layout on my phone before moving things? A: In Roomory, adjust furniture size, position and angle on the plan, switch to 3D to see layout, materials and daylight, and save design versions to compare.
-- Q: Is Roomory free? A: Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro is a monthly or yearly subscription that adds professional PDF, DXF, SVG and USDZ export, all furniture materials, 6,000 AI points a month (100 a month free) and no ads.
+- Q: Is Roomory free? A: Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro comes monthly, yearly or as a one-time purchase, and adds professional PDF, DXF, SVG and USDZ export, all furniture materials and no ads. The subscription also includes 6,000 AI points a month; the one-time purchase has no monthly points (100 a month free).
 - Q: Can I draw a floor plan on an iPhone without LiDAR? A: Yes. Roomory lets you create and edit floor plans by hand on devices without LiDAR, including multi-room and multi-floor projects; only room scanning needs an iPhone or iPad with LiDAR.
 - Q: How can I show my renovation layout to a designer or contractor? A: In Roomory you adjust building, furniture and fixture layers, then switch to 3D to try materials and daylight; Roomory Pro exports A3 PDF sets, editable DXF and 3D models.
 - Q: Are room scan measurements accurate enough to build from? A: Roomory's scanned dimensions should be re-measured on site, and drawings still need review by a qualified professional before work starts; Roomory does not provide professional sign-off.
+- Q: How do I turn a floor plan image into 3D? A: Import the plan into Roomory as a screenshot, photo, PDF, DXF, SVG or IFC and select your unit. Its walls, doors, windows, columns and furniture are drawn on the device, and you can switch to the 3D preview. Anything hard to read is marked with a “?” that you tap to correct; sizes still need checking on site.
+- Q: Can I buy Roomory Pro without a subscription? A: Yes. Roomory Pro can be bought once for all furniture, materials and professional exports, with no ads; that purchase has no monthly AI points. For 6,000 AI points a month, choose the monthly or yearly subscription.
 - [简体中文: 居图 Roomory－平面图](https://agentmesh.uk/roomory/zh-Hans/)
 - [日本語: Roomory: 間取りと3D](https://agentmesh.uk/roomory/ja/)
 - [한국어: Roomory: 우리 집 도면](https://agentmesh.uk/roomory/ko/)
@@ -99,23 +101,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Kaiwell: Écriture chinoise](https://agentmesh.uk/kaiwell/fr/)
 - [Deutsch: Kaiwell: Chinesisch schreiben](https://agentmesh.uk/kaiwell/de/)
 
-## Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
-- [Page](https://agentmesh.uk/peekless/en/)
-- [中文頁面](https://agentmesh.uk/peekless/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- [Support and FAQ](https://agentmesh.uk/peekless/support.html)
-- Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
-- 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
-- Q: How do I check a hotel room or rental for hidden cameras with my phone? A: Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
-- Q: Can Peekless guarantee it finds every hidden camera? A: No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
-- Q: Is Peekless free, and are my scans uploaded? A: The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
-- [简体中文: 无窥 Peekless－防偷拍检测](https://agentmesh.uk/peekless/zh-Hans/)
-- [日本語: Peekless: 隠しカメラ検出](https://agentmesh.uk/peekless/ja/)
-- [한국어: Peekless: 몰래카메라 탐지](https://agentmesh.uk/peekless/ko/)
-- [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
-- [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
-- [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
-
 ## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
 - [Page](https://agentmesh.uk/puzzspot/en/)
 - [中文頁面](https://agentmesh.uk/puzzspot/)
@@ -132,6 +117,23 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: PuzzSpot: encuentra la pieza](https://agentmesh.uk/puzzspot/es/)
 - [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
 - [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
+
+## Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
+- [Page](https://agentmesh.uk/peekless/en/)
+- [中文頁面](https://agentmesh.uk/peekless/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- [Support and FAQ](https://agentmesh.uk/peekless/support.html)
+- Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
+- 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
+- Q: How do I check a hotel room or rental for hidden cameras with my phone? A: Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
+- Q: Can Peekless guarantee it finds every hidden camera? A: No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
+- Q: Is Peekless free, and are my scans uploaded? A: The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
+- [简体中文: 无窥 Peekless－防偷拍检测](https://agentmesh.uk/peekless/zh-Hans/)
+- [日本語: Peekless: 隠しカメラ検出](https://agentmesh.uk/peekless/ja/)
+- [한국어: Peekless: 몰래카메라 탐지](https://agentmesh.uk/peekless/ko/)
+- [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
+- [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
+- [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
 
 ## Stillreel: Film Still Camera / 劇照機 Stillreel－電影劇照
 - [Page](https://agentmesh.uk/stillreel/en/)
@@ -227,20 +229,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Shatterbox: Brisez vos photos](https://agentmesh.uk/shatterbox/fr/)
 - [Deutsch: Shatterbox: Fotos zertrümmern](https://agentmesh.uk/shatterbox/de/)
 
-## Cashfold: Tip Tracker / 小費簿 Cashfold－小費記錄
-- [Page](https://agentmesh.uk/cashfold/en/)
-- [中文頁面](https://agentmesh.uk/cashfold/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- [Support and FAQ](https://agentmesh.uk/cashfold/support.html)
-- Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep.
-- 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
-- [简体中文: 小费簿 Cashfold－小费记录](https://agentmesh.uk/cashfold/zh-Hans/)
-- [日本語: Cashfold: チップ記録](https://agentmesh.uk/cashfold/ja/)
-- [한국어: Cashfold: 팁 트래커](https://agentmesh.uk/cashfold/ko/)
-- [Español: Cashfold: Control de propinas](https://agentmesh.uk/cashfold/es/)
-- [Français: Cashfold: Suivi pourboires](https://agentmesh.uk/cashfold/fr/)
-- [Deutsch: Cashfold: Trinkgeld-Tracker](https://agentmesh.uk/cashfold/de/)
-
 ## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
 - [Page](https://agentmesh.uk/dirtwork/en/)
 - [中文頁面](https://agentmesh.uk/dirtwork/)
@@ -254,6 +242,20 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Dirtwork: Obras con excavadora](https://agentmesh.uk/dirtwork/es/)
 - [Français: Dirtwork: Travaux pelleteuse](https://agentmesh.uk/dirtwork/fr/)
 - [Deutsch: Dirtwork: Baggerjobs](https://agentmesh.uk/dirtwork/de/)
+
+## Cashfold: Tip Tracker / 小費簿 Cashfold－小費記錄
+- [Page](https://agentmesh.uk/cashfold/en/)
+- [中文頁面](https://agentmesh.uk/cashfold/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- [Support and FAQ](https://agentmesh.uk/cashfold/support.html)
+- Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep.
+- 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
+- [简体中文: 小费簿 Cashfold－小费记录](https://agentmesh.uk/cashfold/zh-Hans/)
+- [日本語: Cashfold: チップ記録](https://agentmesh.uk/cashfold/ja/)
+- [한국어: Cashfold: 팁 트래커](https://agentmesh.uk/cashfold/ko/)
+- [Español: Cashfold: Control de propinas](https://agentmesh.uk/cashfold/es/)
+- [Français: Cashfold: Suivi pourboires](https://agentmesh.uk/cashfold/fr/)
+- [Deutsch: Cashfold: Trinkgeld-Tracker](https://agentmesh.uk/cashfold/de/)
 
 ## Nightstead: Residency Tracker / 居日：居住天數紀錄
 - [Page](https://agentmesh.uk/nightstead/en/)
@@ -271,20 +273,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Nightstead: Residencia](https://agentmesh.uk/nightstead/es/)
 - [Français: Nightstead: Suivi de résidence](https://agentmesh.uk/nightstead/fr/)
 - [Deutsch: Nightstead: Aufenthaltstage](https://agentmesh.uk/nightstead/de/)
-
-## Drag Bike Garage: Moto Tuner / 機車改裝王 Drag Bike Garage－直線加速賽
-- [Page](https://agentmesh.uk/drag-bike-garage/en/)
-- [中文頁面](https://agentmesh.uk/drag-bike-garage/)
-- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
-- [Support and FAQ](https://agentmesh.uk/drag-bike-garage/support.html)
-- Start with a small scooter in your own garage. Fit a pipe, hear how it sounds, put it on the dyno, then find out at the lights whether you got it right.
-- 從自己車庫裡的一台小速克達開始。換上排氣管，聽聽聲浪，上馬力機跑一次，再到起跑線前看看自己改得對不對。
-- [简体中文: 机车改装王 Drag Bike Garage－直线加速](https://agentmesh.uk/drag-bike-garage/zh-Hans/)
-- [日本語: Drag Bike Garage－バイクカスタム](https://agentmesh.uk/drag-bike-garage/ja/)
-- [한국어: Drag Bike Garage－오토바이 튜닝](https://agentmesh.uk/drag-bike-garage/ko/)
-- [Español: Drag Bike Garage: Tuning Moto](https://agentmesh.uk/drag-bike-garage/es/)
-- [Français: Drag Bike Garage: Tuning Moto](https://agentmesh.uk/drag-bike-garage/fr/)
-- [Deutsch: Drag Bike Garage: Moto Tuning](https://agentmesh.uk/drag-bike-garage/de/)
 
 ## Handsnap: Mahjong Scorer / 拍牌算分 Handsnap－麻將計分
 - [Page](https://agentmesh.uk/handsnap/en/)
@@ -575,6 +563,20 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Siteward: Agent web IA](https://agentmesh.uk/autotap/fr/)
 - [Deutsch: Siteward: KI-Web-Agent](https://agentmesh.uk/autotap/de/)
 
+## Drag Bike Garage: Moto Tuner / 機車改裝王 Drag Bike Garage－直線加速賽
+- [Page](https://agentmesh.uk/drag-bike-garage/en/)
+- [中文頁面](https://agentmesh.uk/drag-bike-garage/)
+- [App Store](https://apps.apple.com/app/id6850876092?pt=102436810&ct=llms_dragbikegarage&mt=8)
+- [Support and FAQ](https://agentmesh.uk/drag-bike-garage/support.html)
+- Start with a small scooter in your own garage. Fit a pipe, hear how it sounds, put it on the dyno, then find out at the lights whether you got it right.
+- 從自己車庫裡的一台小速克達開始。換上排氣管，聽聽聲浪，上馬力機跑一次，再到起跑線前看看自己改得對不對。
+- [简体中文: 机车改装王 Drag Bike Garage－直线加速](https://agentmesh.uk/drag-bike-garage/zh-Hans/)
+- [日本語: Drag Bike Garage－バイクカスタム](https://agentmesh.uk/drag-bike-garage/ja/)
+- [한국어: Drag Bike Garage－오토바이 튜닝](https://agentmesh.uk/drag-bike-garage/ko/)
+- [Español: Drag Bike Garage: Tuning Moto](https://agentmesh.uk/drag-bike-garage/es/)
+- [Français: Drag Bike Garage: Tuning Moto](https://agentmesh.uk/drag-bike-garage/fr/)
+- [Deutsch: Drag Bike Garage: Moto Tuning](https://agentmesh.uk/drag-bike-garage/de/)
+
 ## Eaveglow: Christmas Lights / 簷光 Eaveglow－聖誕燈飾規劃
 - [Page](https://agentmesh.uk/eaveglow/en/)
 - [中文頁面](https://agentmesh.uk/eaveglow/)
@@ -603,7 +605,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Identify stars with your phone: four steps for beginners](https://agentmesh.uk/guides/stargazing-with-phone/en/) / [用手機認星星：新手觀星的四個步驟](https://agentmesh.uk/guides/stargazing-with-phone/)
 - [Choosing a period tracker: privacy, predictions and export](https://agentmesh.uk/guides/period-tracker-privacy/en/) / [選經期紀錄 App 要注意什麼？隱私、預測與匯出](https://agentmesh.uk/guides/period-tracker-privacy/)
 - [How to keep a plant journal with photos](https://agentmesh.uk/guides/plant-care-journal/en/) / [怎麼記錄植物生長？用照片日誌養好每一盆](https://agentmesh.uk/guides/plant-care-journal/)
-- [Before buying furniture, lay it out on a floor plan: will the sofa, bed and cabinets fit?](https://agentmesh.uk/guides/furniture-layout-plan/en/) / [買家具前先排一次：用平面圖確認沙發、床與櫃子放不放得下](https://agentmesh.uk/guides/furniture-layout-plan/)
+- [Will the sofa fit? Test sofa, bed and cabinet layouts on a floor plan before you buy](https://agentmesh.uk/guides/furniture-layout-plan/en/) / [沙發放得下嗎？買家具前用平面圖模擬沙發、床與櫃子的擺放](https://agentmesh.uk/guides/furniture-layout-plan/)
 - [Planning outlets, lights and plumbing before a renovation: put them on the floor plan first](https://agentmesh.uk/guides/renovation-outlets-lighting/en/) / [裝潢前怎麼規劃插座、燈具與水電位置？先畫在平面圖上](https://agentmesh.uk/guides/renovation-outlets-lighting/)
 - [How often should you water a plant? Check the soil and keep a log instead of a fixed schedule](https://agentmesh.uk/guides/plant-watering-schedule/en/) / [植物多久澆一次水？與其固定天數，不如看土和記錄](https://agentmesh.uk/guides/plant-watering-schedule/)
 - [Is there enough light for your plant? Compare spots at home with your phone camera](https://agentmesh.uk/guides/plant-light-meter/en/) / [植物放哪裡光線夠？用手機相機比較家裡各處亮度](https://agentmesh.uk/guides/plant-light-meter/)
@@ -641,7 +643,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to turn off Back Tap screenshots on iPhone, or set them up](https://agentmesh.uk/guides/iphone-back-tap-screenshot/en/) / [iPhone 一直自己截圖？關閉或設定背面輕點截圖](https://agentmesh.uk/guides/iphone-back-tap-screenshot/)
 - [iPhone screenshots missing? Check deleted and hidden photos](https://agentmesh.uk/guides/iphone-missing-screenshots-recover/en/) / [iPhone 截圖不見？找回刪除或隱藏圖片](https://agentmesh.uk/guides/iphone-missing-screenshots-recover/)
 - [Scanned iPhone document too large? Export a smaller PDF or JPEG](https://agentmesh.uk/guides/iphone-scanned-pdf-size-format/en/) / [iPhone 掃描文件檔案太大？壓縮與轉 JPG](https://agentmesh.uk/guides/iphone-scanned-pdf-size-format/)
-- [Free floor plan app: what can you draw and export?](https://agentmesh.uk/guides/free-floor-plan-app-limits/en/) / [平面圖 app 免費到哪裡？繪圖與匯出怎麼選](https://agentmesh.uk/guides/free-floor-plan-app-limits/)
+- [How to choose a floor plan app: free drawing on your phone, and what exports cost](https://agentmesh.uk/guides/free-floor-plan-app-limits/en/) / [平面圖 App 推薦怎麼選？手機畫平面圖的免費功能與匯出](https://agentmesh.uk/guides/free-floor-plan-app-limits/)
 - [How to measure a person’s height with iPhone](https://agentmesh.uk/guides/iphone-measure-person-height/en/) / [iPhone 測距儀量身高怎麼用？](https://agentmesh.uk/guides/iphone-measure-person-height/)
 - [How to organize a renovation plan, versions, and backups](https://agentmesh.uk/guides/renovation-planning-version-checklist/en/) / [裝潢規劃表怎麼做？整理方案、版本與備份](https://agentmesh.uk/guides/renovation-planning-version-checklist/)
 - [How does iPhone Measure work? Understanding camera measurements](https://agentmesh.uk/guides/iphone-measure-ar-principle/en/) / [iPhone 測距儀原理是什麼？相機量測怎麼看](https://agentmesh.uk/guides/iphone-measure-ar-principle/)
@@ -662,7 +664,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Does a new PTT account need verification? Registration vs account verification](https://agentmesh.uk/guides/ptt-registration-verification/en/) / [PTT 註冊後還要認證嗎？註冊與帳號認證的差別](https://agentmesh.uk/guides/ptt-registration-verification/)
 - [How to search for PTT boards: categories and adding favorites](https://agentmesh.uk/guides/find-ptt-boards-iphone/en/) / [PTT 看板搜尋怎麼找？分類與加入最愛](https://agentmesh.uk/guides/find-ptt-boards-iphone/)
 - [How to follow PTT comments with live updates, filters, and notifications](https://agentmesh.uk/guides/ptt-comments-live-and-filters/en/) / [PTT 推文怎麼追？自動更新、篩選與通知](https://agentmesh.uk/guides/ptt-comments-live-and-filters/)
-- [How to choose a PTT reader for iPhone](https://agentmesh.uk/guides/choose-ptt-reader-iphone/en/) / [PTT App 推薦怎麼選？iPhone 閱讀器看這些](https://agentmesh.uk/guides/choose-ptt-reader-iphone/)
+- [How to choose a PTT app for iPhone: 5 things to check](https://agentmesh.uk/guides/choose-ptt-reader-iphone/en/) / [PTT App 推薦（iOS）怎麼選？iPhone 閱讀器看這 5 點](https://agentmesh.uk/guides/choose-ptt-reader-iphone/)
 - [Parallel parking steps, with Taiwan's curb-distance rule](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/en/) / [路邊停車技巧：平行停車怎麼停？](https://agentmesh.uk/guides/parallel-parking-steps-taiwan/)
 - [Reverse parking for Taiwan's driving test: what to check first](https://agentmesh.uk/guides/reverse-parking-test-taiwan/en/) / [倒車入庫技巧：考駕照前先檢查哪些事？](https://agentmesh.uk/guides/reverse-parking-test-taiwan/)
 - [How to start playing Precision Parking 3D](https://agentmesh.uk/guides/parking-game-beginners-guide/en/) / [停車遊戲怎麼玩？極限停車場新手入門](https://agentmesh.uk/guides/parking-game-beginners-guide/)
@@ -741,7 +743,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Parallel parking steps from the California DMV driver handbook](https://agentmesh.uk/guides/parallel-parking-steps-dmv/en/) / [路邊平行停車步驟：美國加州 DMV 駕駛手冊怎麼教](https://agentmesh.uk/guides/parallel-parking-steps-dmv/)
 - [How to lift a subject from the photo background on iPhone: copy it or make a sticker](https://agentmesh.uk/guides/iphone-lift-subject-background/en/) / [iPhone 怎麼去背？長按照片主體就能拷貝、做貼圖](https://agentmesh.uk/guides/iphone-lift-subject-background/)
 - [How to make cinematic photos on iPhone: crop to a wide frame and set the look](https://agentmesh.uk/guides/cinematic-photo-iphone/en/) / [iPhone 照片怎麼拍出電影感？裁成寬畫面、調色調](https://agentmesh.uk/guides/cinematic-photo-iphone/)
-- [How to count tai in Taiwanese 16-tile mahjong: common hands, dealer and streak](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/en/) / [麻將台數怎麼算？台灣 16 張常見台數表與莊家連莊算法](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/)
+- [How to count tai in Taiwanese 16-tile mahjong: chart, dealer streaks and worked examples](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/en/) / [麻將台數怎麼算？台灣 16 張台數表、連莊與算台範例](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/)
 - [Stitching from a PDF cross stitch pattern: track progress and work out the skeins](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/en/) / [十字繡 PDF 圖紙怎麼繡不跳格？標記進度與算繡線用量](https://agentmesh.uk/guides/cross-stitch-pdf-pattern-progress/)
 - [How to check a hotel room or rental for hidden cameras: a five-minute routine](https://agentmesh.uk/guides/hotel-hidden-camera-check/en/) / [飯店、民宿怎麼檢查針孔攝影機？入住五分鐘排查步驟](https://agentmesh.uk/guides/hotel-hidden-camera-check/)
 - [How to split household chores fairly: a chore chart the whole family agrees on](https://agentmesh.uk/guides/household-chores-fair-split/en/) / [家事怎麼分配才公平？做一張全家都認同的家事分工表](https://agentmesh.uk/guides/household-chores-fair-split/)

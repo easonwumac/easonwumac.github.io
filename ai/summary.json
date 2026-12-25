@@ -45,20 +45,20 @@
    "description": "Copy Tang and Song dynasty poems, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix."
   },
   {
-   "name": "Peekless: Hidden Cam Detector",
-   "alternateName": "無窺 Peekless－防偷拍偵測",
-   "url": "https://agentmesh.uk/peekless/",
-   "appStore": "https://apps.apple.com/app/id6840893950",
-   "category": "Utilities",
-   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
-  },
-  {
    "name": "PuzzSpot: Jigsaw Finder",
    "alternateName": "拼哪裡 PuzzSpot－拼圖找位",
    "url": "https://agentmesh.uk/puzzspot/",
    "appStore": "https://apps.apple.com/app/id6837792655",
    "category": "Utilities",
    "description": "Staring at the box lid with a piece in your hand? PuzzSpot looks for you."
+  },
+  {
+   "name": "Peekless: Hidden Cam Detector",
+   "alternateName": "無窺 Peekless－防偷拍偵測",
+   "url": "https://agentmesh.uk/peekless/",
+   "appStore": "https://apps.apple.com/app/id6840893950",
+   "category": "Utilities",
+   "description": "Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections."
   },
   {
    "name": "Stillreel: Film Still Camera",
@@ -109,14 +109,6 @@
    "description": "Bad day? Take a photo of what's bugging you, then smash it."
   },
   {
-   "name": "Cashfold: Tip Tracker",
-   "alternateName": "小費簿 Cashfold－小費記錄",
-   "url": "https://agentmesh.uk/cashfold/",
-   "appStore": "https://apps.apple.com/app/id6843907019",
-   "category": "Finance",
-   "description": "Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep."
-  },
-  {
    "name": "Dirtwork: Excavator Jobs",
    "alternateName": "土方人生：挖土機接案",
    "url": "https://agentmesh.uk/dirtwork/",
@@ -125,20 +117,20 @@
    "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
   },
   {
+   "name": "Cashfold: Tip Tracker",
+   "alternateName": "小費簿 Cashfold－小費記錄",
+   "url": "https://agentmesh.uk/cashfold/",
+   "appStore": "https://apps.apple.com/app/id6843907019",
+   "category": "Finance",
+   "description": "Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep."
+  },
+  {
    "name": "Nightstead: Residency Tracker",
    "alternateName": "居日：居住天數紀錄",
    "url": "https://agentmesh.uk/nightstead/",
    "appStore": "https://apps.apple.com/app/id6843869952",
    "category": "Finance",
    "description": "Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose."
-  },
-  {
-   "name": "Drag Bike Garage: Moto Tuner",
-   "alternateName": "機車改裝王 Drag Bike Garage－直線加速賽",
-   "url": "https://agentmesh.uk/drag-bike-garage/",
-   "appStore": "https://apps.apple.com/app/id6850876092",
-   "category": "Games",
-   "description": "Start with a small scooter in your own garage. Fit a pipe, hear how it sounds, put it on the dyno, then find out at the lights whether you got it right."
   },
   {
    "name": "Handsnap: Mahjong Scorer",
@@ -259,6 +251,14 @@
    "appStore": "https://apps.apple.com/app/id6825339272",
    "category": "Productivity",
    "description": "Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about."
+  },
+  {
+   "name": "Drag Bike Garage: Moto Tuner",
+   "alternateName": "機車改裝王 Drag Bike Garage－直線加速賽",
+   "url": "https://agentmesh.uk/drag-bike-garage/",
+   "appStore": "https://apps.apple.com/app/id6850876092",
+   "category": "Games",
+   "description": "Start with a small scooter in your own garage. Fit a pipe, hear how it sounds, put it on the dyno, then find out at the lights whether you got it right."
   },
   {
    "name": "Eaveglow: Christmas Lights",

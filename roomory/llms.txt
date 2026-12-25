@@ -4,7 +4,7 @@
 
 從重新擺放家具，到準備整戶裝潢，居圖陪你把現有的空間，整理成心中的配置。掃描房間或手動開始，在平面圖上調整，再用 3D 預覽看看想法。
 
-- iOS 17.0+ · v2.15.0 · 2026-12-24 · 150.4 MB
+- iOS 17.0+ · v2.16.0 · 2026-12-24 · 160.3 MB
 - [App Store](https://apps.apple.com/app/id6825348801?pt=102436810&ct=llms_roomory&mt=8)
 - [Support](https://agentmesh.uk/roomory/support.html)
 
@@ -23,10 +23,10 @@ In Roomory, adjust furniture size, position and angle on the plan, switch to 3D 
 在居圖 Roomory 的平面圖上調整家具尺寸、位置與角度，切到 3D 看擺放、材質與日照時段的效果，也能保存多個設計版本比較。
 
 ### Is Roomory free?
-Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro is a monthly or yearly subscription that adds professional PDF, DXF, SVG and USDZ export, all furniture materials, 6,000 AI points a month (100 a month free) and no ads.
+Scanning, modelling, plan editing, multiple projects, backups, iCloud sync and basic 3D furniture materials are free, with ads. Roomory Pro comes monthly, yearly or as a one-time purchase, and adds professional PDF, DXF, SVG and USDZ export, all furniture materials and no ads. The subscription also includes 6,000 AI points a month; the one-time purchase has no monthly points (100 a month free).
 
 ### 居圖 Roomory 免費嗎？
-掃描、建模、平面編修、多專案、備份、iCloud 同步與基本 3D 家具材質都免費（含廣告）。居圖 Pro 為月繳或年繳訂閱，提供 PDF、DXF、SVG、USDZ 等專業匯出、全部家具材質、每月 6,000 點 AI 點數（免費版每月 100 點）與無廣告。
+掃描、建模、平面編修、多專案、備份、iCloud 同步與基本 3D 家具材質都免費（含廣告）。居圖 Pro 可選月繳、年繳或一次買斷，提供 PDF、DXF、SVG、USDZ 等專業匯出、全部家具材質與無廣告；訂閱另含每月 6,000 點 AI 點數，買斷不含每月點數（免費版每月 100 點）。
 
 ### Can I draw a floor plan on an iPhone without LiDAR?
 Yes. Roomory lets you create and edit floor plans by hand on devices without LiDAR, including multi-room and multi-floor projects; only room scanning needs an iPhone or iPad with LiDAR.
@@ -45,3 +45,15 @@ Roomory's scanned dimensions should be re-measured on site, and drawings still n
 
 ### 手機掃描房間的尺寸準嗎？
 居圖的掃描尺寸需要現場複測；施工前，圖面仍須由合格專業人員審核，居圖不提供專業簽核。
+
+### How do I turn a floor plan image into 3D?
+Import the plan into Roomory as a screenshot, photo, PDF, DXF, SVG or IFC and select your unit. Its walls, doors, windows, columns and furniture are drawn on the device, and you can switch to the 3D preview. Anything hard to read is marked with a “?” that you tap to correct; sizes still need checking on site.
+
+### 怎麼把格局圖或平面圖變成 3D？
+在居圖 Roomory 匯入格局圖（截圖、照片、PDF、DXF、SVG 或 IFC），選取你那一戶，牆、門、窗、柱子和家具會直接在手機上畫好，再切換到 3D 預覽。讀不準的地方會標上「？」，點一下就能改；尺寸仍要現場複測。
+
+### Can I buy Roomory Pro without a subscription?
+Yes. Roomory Pro can be bought once for all furniture, materials and professional exports, with no ads; that purchase has no monthly AI points. For 6,000 AI points a month, choose the monthly or yearly subscription.
+
+### 居圖 Pro 可以買斷、不訂閱嗎？
+可以。居圖 Pro 可以一次買斷，全部家具、材質和專業匯出都能用，也沒有廣告；買斷不含每月 AI 點數。想要每月 6,000 點 AI 點數，請選月繳或年繳訂閱。
