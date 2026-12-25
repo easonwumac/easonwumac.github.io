@@ -216,246 +216,6 @@
 - Q: Wie verwandle ich einen Grundriss oder Plan in 3D? A: Importiere den Plan in Roomory als Screenshot, Foto, PDF, DXF, SVG oder IFC und wähle deine Wohnung aus. Wände, Türen, Fenster, Säulen und Möbel werden direkt auf dem Gerät nachgezeichnet, und du kannst zur 3D-Vorschau wechseln. Schwer lesbare Stellen sind mit einem „?“ markiert, das du antippst, um sie zu korrigieren; die Maße sollten trotzdem vor Ort nachgemessen werden.
 - Q: Kann ich Roomory Pro einmalig kaufen, ohne Abo? A: Ja. Roomory Pro kann einmalig für alle Möbel, Materialien und professionellen Exporte gekauft werden, ohne Werbung; dieser Kauf enthält keine monatlichen KI-Punkte. Für 6.000 KI-Punkte pro Monat wähle das monatliche oder jährliche Abo.
 
-### 透墙 Wallglass－墙内探测 (简体中文)
-- [Page](https://agentmesh.uk/wallglass/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
-- Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
-- Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
-- Q: 透墙要付费吗？ A: 每天有 3 次免费扫描，自愿观看一则短广告可以再多一次（每天最多 3 次）。透墙 Pro 为一次性买断，价格 US$9.99，不是订阅：无限次扫描，没有广告。无需注册。
-
-### Wallglass: 壁の中スキャナー (日本語)
-- [Page](https://agentmesh.uk/wallglass/ja/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
-- Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
-- Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
-- Q: Wallglassは無料で使えますか？ A: 1日3回まで無料でスキャンできます。短い広告を任意で見ると、さらに1回増やせます（1日最大3回）。Wallglass Proは1回限りのUS$9.99の買い切りで、サブスクリプションではありません。スキャン無制限・広告なしになります。アカウント登録は不要です。
-
-### Wallglass: 벽 속 스캐너 (한국어)
-- [Page](https://agentmesh.uk/wallglass/ko/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
-- Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
-- Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
-- Q: Wallglass는 무료인가요? A: 하루 3번 무료 스캔이 제공되며, 원하시면 짧은 광고를 볼 때마다 한 번씩 더 스캔할 수 있습니다(하루 최대 3번). Wallglass Pro는 US$9.99를 한 번만 결제하는 제품이며 구독이 아닙니다. 무제한 스캔과 광고 없음이 포함됩니다. 계정은 필요하지 않습니다.
-
-### Wallglass: Detector de muros (Español)
-- [Page](https://agentmesh.uk/wallglass/es/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
-- Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
-- Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
-- Q: ¿Wallglass cuesta algo? A: Obtienes 3 escaneos gratis al día, más uno extra por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro es una compra única de US$9.99, no una suscripción: escaneos ilimitados y sin anuncios. No necesitas crear una cuenta.
-
-### Wallglass: Scanner mural (Français)
-- [Page](https://agentmesh.uk/wallglass/fr/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
-- Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
-- Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
-- Q: Wallglass est-il gratuit ? A: Vous obtenez 3 scans gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro est un achat unique de 9,99 $ US, sans abonnement : scans illimités et sans publicité. Aucun compte n'est nécessaire.
-
-### Wallglass: Wandscanner (Deutsch)
-- [Page](https://agentmesh.uk/wallglass/de/)
-- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
-- Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
-- Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
-- Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
-- Q: Ist Wallglass kostenlos? A: Du erhältst täglich 3 kostenlose Scans, dazu einen weiteren für jede kurze Werbung, die du dir freiwillig ansiehst (maximal 3 pro Tag). Wallglass Pro ist ein Einmalkauf für US$9.99, kein Abo: unbegrenzte Scans und keine Werbung. Ein Konto ist nicht nötig.
-
-### 一笔一画：繁体字书写练习 (简体中文)
-- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
-- Q: 有没有可以练硬笔字、按笔顺评分的 App？ A: 一笔一画 Kaiwell 让你在米字格里照着范字写，每个字都依字形和台湾的标准笔顺评分，并直接指出最该修正的地方，例如少写一笔或哪几笔写偏了。收录 700 个常用字，每个字都有注音和拼音。
-- Q: 可以在 iPad 上抄心经或唐诗吗？ A: 可以。一笔一画的抄写本收录唐诗、宋词、论语、千字文、古文和心经等佛经，一个字一个字抄完整篇，就得到一张盖上你印章的竖排稿纸作品，可以存成图片分享。用 Apple Pencil 写时，笔迹粗细会随压力和角度变化。
-- Q: 一笔一画 Kaiwell 要付费吗？ A: 免费使用，画面下方有小型横幅广告，一次购买即可移除。抄写本有几篇免费，其余每一组可以单独购买解锁。
-
-### Kaiwell: 繁体字の手書き (日本語)
-- [Page](https://agentmesh.uk/kaiwell/ja/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
-- Q: 硬筆の練習ができて、筆順で採点してくれるアプリはありますか？ A: Kaiwellは、薄く表示されたお手本の上から文字を書いて練習できるアプリです。すべての文字は字形と台湾の標準筆順で採点され、画の書き忘れや画がずれている箇所など、最初に直すべき点を指摘します。700の常用字を収録し、それぞれに注音とピンインが付いています。
-- Q: iPadで般若心経や唐詩を書き写すことはできますか？ A: はい、できます。一筆一画の書き写し帳には、唐詩、宋詞、論語、千字文、古文、般若心経などの仏典が収録されています。一文字ずつ書き写して全文を完成させると、自分の印を押した縦書きの原稿用紙作品になり、画像として保存できます。Apple Pencilで書くと、筆圧や傾きに応じて線の太さが変わります。
-- Q: Kaiwellは有料ですか？ A: 無料です。画面下部に小さなバナー広告が表示されますが、一度の購入で削除できます。書き写し帳には無料で読める文章があり、それ以外の各セットは個別に一度の購入で解除できます。
-
-### Kaiwell: 중국어 손글씨 (한국어)
-- [Page](https://agentmesh.uk/kaiwell/ko/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
-- Q: 중국어 획순 채점이 되는 손글씨 연습 앱이 있나요? A: Kaiwell 일획일획은 미자격(米字格) 안에서 본보기 글자를 따라 쓸 수 있게 해 줍니다. 모든 글자는 글자 모양과 대만 표준 획순에 따라 채점되며, 빠뜨린 획이나 벗어난 획 등 가장 먼저 고쳐야 할 부분을 짚어 줍니다. 자주 쓰는 한자 700자를 수록하고, 각 글자에 주음과 병음이 함께 나옵니다.
-- Q: iPad에서 반야심경이나 당시를 필사할 수 있나요? A: 네, 가능합니다. Kaiwell 일획일획의 필사 모음에는 당시, 송사, 논어, 천자문, 고문, 그리고 반야심경 같은 불경이 들어 있습니다. 글을 한 글자씩 끝까지 옮겨 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성되며, 이미지로 저장할 수 있습니다. Apple Pencil로 쓰면 압력과 기울기에 따라 선의 굵기가 달라집니다.
-- Q: Kaiwell 일획일획은 유료인가요? A: 무료입니다. 화면 하단에 작은 배너 광고가 표시되며, 한 번 구매하면 광고를 없앨 수 있습니다. 필사 모음 중 일부는 무료이고, 나머지 모음은 각각 따로 한 번 구매해 잠금을 해제할 수 있습니다.
-
-### Kaiwell: Escritura china (Español)
-- [Page](https://agentmesh.uk/kaiwell/es/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
-- Q: ¿Hay alguna app para practicar la escritura china a mano que califique el orden de los trazos? A: Kaiwell te permite escribir encima de un carácter modelo tenue en una cuadrícula de práctica. Cada carácter se califica según su forma y según el orden de trazos estándar de Taiwán, y la app señala qué corregir primero, como un trazo que falta o trazos que se desviaron. Incluye 700 caracteres comunes, cada uno con zhuyin y pinyin.
-- Q: ¿Puedo copiar el Sutra del Corazón o poemas Tang en un iPad? A: Sí. Los cuadernos de copia de Kaiwell incluyen poemas Tang, letras Song, los Analectas, el Clásico de los mil caracteres, prosa clásica y textos budistas como el Sutra del Corazón. Copia un texto completo, un carácter a la vez, y obtendrás una hoja manuscrita en vertical con tu propio sello, que puedes guardar como imagen. Con Apple Pencil, el trazo varía según la presión y la inclinación.
-- Q: ¿Kaiwell: Escritura china es gratis? A: Sí, es gratis, con un pequeño anuncio tipo banner en la parte inferior de la pantalla que se quita con una compra única. Algunas piezas del cuaderno de copia son gratuitas, y cada uno de los otros conjuntos se puede comprar por separado.
-
-### Kaiwell: Écriture chinoise (Français)
-- [Page](https://agentmesh.uk/kaiwell/fr/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
-- Q: Y a-t-il une application pour s’exercer à l’écriture des caractères chinois et qui note l’ordre des traits ? A: Kaiwell vous permet d’écrire par-dessus un caractère modèle pâle dans une grille d’exercice. Chaque caractère est noté selon sa forme et selon l’ordre standard des traits enseigné à Taïwan, et l’application indique ce qu’il faut corriger en premier, par exemple un trait manquant ou des traits qui s’écartent du modèle. Elle contient 700 caractères courants, chacun accompagné de son zhuyin et de son pinyin.
-- Q: Puis-je recopier le Sûtra du cœur ou des poèmes des Tang sur un iPad ? A: Oui. Les cahiers de calligraphie de Kaiwell comprennent des poèmes des Tang, des lyriques des Song, les Entretiens de Confucius, le Classique des mille caractères, de la prose classique et des textes bouddhiques comme le Sûtra du cœur. Recopiez un texte entier caractère par caractère et vous obtenez une page manuscrite verticale portant votre propre sceau, que vous pouvez enregistrer sous forme d’image. Avec l’Apple Pencil, l’épaisseur du trait varie selon la pression et l’inclinaison.
-- Q: Kaiwell est-il payant ? A: L’application est gratuite. Une petite bannière publicitaire apparaît au bas de l’écran, et un achat unique la supprime. Quelques pièces des cahiers sont gratuites, et chacun des autres ensembles peut être acheté séparément.
-
-### Kaiwell: Chinesisch schreiben (Deutsch)
-- [Page](https://agentmesh.uk/kaiwell/de/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
-- Q: Gibt es eine App, mit der ich Chinesisch-Handschrift üben kann und die die Strichreihenfolge bewertet? A: Kaiwell lässt dich in einem Übungsraster über einer blassen Vorlage schreiben. Jedes Zeichen wird nach seiner Form und nach der in Taiwan üblichen Standard-Strichreihenfolge bewertet, und die App zeigt dir, was du zuerst korrigieren solltest, etwa einen fehlenden Strich oder Striche, die abgewichen sind. Sie umfasst 700 häufige Zeichen, jeweils mit Zhuyin und Pinyin.
-- Q: Kann ich auf dem iPad das Herz-Sutra oder Tang-Gedichte abschreiben? A: Ja. Die Schreibhefte von Kaiwell enthalten Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius, den Klassiker der Tausend Schriftzeichen, klassische Prosa und buddhistische Texte wie das Herz-Sutra. Schreibst du einen ganzen Text Zeichen für Zeichen ab, erhältst du eine senkrechte Manuskriptseite mit deinem eigenen Siegel, die du als Bild speichern kannst. Mit dem Apple Pencil variiert die Linienstärke je nach Druck und Neigung.
-- Q: Kostet Kaiwell etwas? A: Die App ist kostenlos. Am unteren Bildschirmrand erscheint ein kleines Banner mit Werbung, das ein einmaliger Kauf entfernt. Einige Textstücke der Schreibhefte sind kostenlos, die übrigen Sets können jeweils einzeln gekauft werden.
-
-### 拼哪里 PuzzSpot－拼图找位 (简体中文)
-- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
-- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
-- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
-- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
-
-### PuzzSpot：ジグソーパズル位置探し (日本語)
-- [Page](https://agentmesh.uk/puzzspot/ja/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
-- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
-- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
-- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
-
-### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
-- [Page](https://agentmesh.uk/puzzspot/ko/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
-- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
-- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
-- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
-
-### PuzzSpot: encuentra la pieza (Español)
-- [Page](https://agentmesh.uk/puzzspot/es/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
-- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
-- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
-- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
-
-### PuzzSpot : trouver sa place (Français)
-- [Page](https://agentmesh.uk/puzzspot/fr/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
-- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
-- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
-- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
-
-### PuzzSpot: Puzzleteile finden (Deutsch)
-- [Page](https://agentmesh.uk/puzzspot/de/)
-- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
-- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
-- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
-- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
-- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
-
-### 无窥 Peekless－防偷拍检测 (简体中文)
-- [Page](https://agentmesh.uk/peekless/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
-- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
-- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
-- Q: 无窥免费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测和检查清单都免费，完成检查后偶尔会有插页广告（每天最多三次）。无窥 Pro 是月订阅或年订阅，增加 AI 藏匿热点、房源照片预检、AI 设备判读、LiDAR 房间地图和 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
-
-### Peekless: 隠しカメラ検出 (日本語)
-- [Page](https://agentmesh.uk/peekless/ja/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
-- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
-- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
-- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の検出機能とチェックリストは無料です。チェック完了後に時々インタースティシャル広告が表示されます（1日最大3回）。無窺 Proは月額または年額のサブスクリプションで、AI隠し場所表示、掲載写真チェック、AIデバイス分析、LiDARルームマップ、PDFレポートが追加され、広告も削除されます。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
-
-### Peekless: 몰래카메라 탐지 (한국어)
-- [Page](https://agentmesh.uk/peekless/ko/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
-- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
-- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
-- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, Bluetooth, 자기장 탐지와 체크리스트는 무료이며, 검사를 마친 후 가끔 전면 광고가 표시됩니다(하루 최대 세 번). Peekless Pro는 월간 또는 연간 구독이며, AI 의심 위치, 숙소 사진 확인, AI 기기 분석, LiDAR 방 지도, PDF 보고서를 추가하고 광고를 제거합니다. 계정은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장됩니다.
-
-### Peekless: Detector de cámaras (Español)
-- [Page](https://agentmesh.uk/peekless/es/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
-- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
-- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
-- Q: ¿Peekless es gratis y mis escaneos se suben a algún lado? A: Los buscadores de lentes, infrarrojos, Wi-Fi, Bluetooth y magnéticos, así como la lista de revisión, son gratis, con un anuncio intersticial ocasional al terminar una revisión (como máximo tres al día). Peekless Pro, una suscripción mensual o anual, añade puntos sospechosos con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, un mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No requiere cuenta; los escaneos, las fotos y los informes se quedan solo en tu dispositivo.
-
-### Peekless : Caméras cachées (Français)
-- [Page](https://agentmesh.uk/peekless/fr/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
-- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
-- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
-- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: Le détecteur d'objectif, le détecteur infrarouge, les détecteurs Wi-Fi, Bluetooth et magnétique ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après un contrôle terminé (au maximum trois par jour). Peekless Pro, un abonnement mensuel ou annuel, ajoute les zones à risque par IA, le contrôle des photos d'annonce, l'analyse IA de l'appareil, un plan de la pièce par LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, les photos et les rapports restent sur votre appareil.
-
-### Peekless: Versteckte Kamera (Deutsch)
-- [Page](https://agentmesh.uk/peekless/de/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
-- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
-- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
-- Q: Ist Peekless kostenlos, und werden meine Scans hochgeladen? A: Die Suche mit Linse, Infrarot, WLAN, Bluetooth und Magnetfeld sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenwerbung (höchstens dreimal am Tag). Peekless Pro ist ein Monats- oder Jahresabo und ergänzt KI-Verstecke, Prüfung von Inseratsfotos, KI-Geräteanalyse, einen Zimmerplan mit LiDAR und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
-
-### 剧照机 Stillreel－电影剧照 (简体中文)
-- [Page](https://agentmesh.uk/stillreel/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- 剧照机把相机变成片场。每张照片都会拍成一帧电影剧照：套上电影色调、裁成电影画面比例，下方再加一句字幕台词。
-- Q: 怎样把照片拍成带字幕的电影剧照？ A: 打开剧照机 Stillreel，选择一种以电影类型命名的片种（例如日系夏日、黑色电影、公路电影），按下快门，照片就会套上电影色调，并裁成 1.37 到 2.39 的电影比例；再从推荐台词中挑一句，或自己写一句，放在画面下方作为字幕。相册里的旧照片也可以导入后重新冲洗。
-- Q: 手机拍的照片可以剪成电影预告片吗？ A: 可以。剧照机会按拍摄日期把剧照分成一部部作品，一键剪出带片名卡、配乐和节奏的预告片；“本周预告片”会把最近七天的剧照剪成一支，还能制作多种风格的电影海报。
-- Q: 剧照机免费吗？Pro 版增加了什么？ A: 相机、12 种片种、台词、预告片和海报都免费，拍摄时没有广告。剧照机 Pro 提供按月或按年订阅，可解锁全部片种、海报和预告片风格、3D 景深预告片、无广告，以及经你同意后由 Anthropic 的 Claude 根据画面撰写台词的 AI 功能。
-
-### Stillreel: 映画風カメラ (日本語)
-- [Page](https://agentmesh.uk/stillreel/ja/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- Stillreelはカメラを映画のセットに変えます。撮影したすべての写真が映画の劇照になります。フィルムの色調で仕上げ、シネマのアスペクト比で切り取り、下部に字幕の一行を加えます。
-- Q: 写真を字幕付きの映画のスチルにするにはどうすればいいですか？ A: Stillreelを開き、ジャンル名にちなんだルック（夏のドラマ、ノワール、ロードムービーなど）を選んでシャッターを押してください。写真はそのルックの色調で仕上げられ、1.37から2.39までのシネマ比率で切り取られます。提案されたセリフから一行を選ぶか、自分で書いたセリフを画面下部に字幕として入れられます。すでに持っている写真も読み込んで現像できます。
-- Q: スマホで撮った写真を映画の予告編に編集できますか？ A: はい、できます。Stillreelは撮影日ごとにスチルを作品にまとめ、タイトルカード、音楽、テンポを合わせた予告編をワンタップで作成します。「今週の予告編」は過去7日間を1本にまとめ、ポスターもさまざまなスタイルで作れます。
-- Q: Stillreelは無料で使えますか？Proでは何が追加されますか？ A: カメラ、12種のルック、セリフ、予告編、ポスターは無料で使えます。撮影中の広告もありません。Stillreel Proは月額または年額の定期購読で、すべてのルック、ポスターと予告編のスタイル、3Dの奥行きのある予告編、広告なしに加え、同意のもとでAnthropicのClaudeが画面からセリフを書くAI機能が利用できるようになります。
-
-### Stillreel: 영화 스틸 카메라 (한국어)
-- [Page](https://agentmesh.uk/stillreel/ko/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- Stillreel은 카메라를 영화 촬영장으로 바꿔 줍니다. 모든 사진이 영화의 스틸컷으로 완성됩니다. 필름 룩으로 색을 입히고, 시네마 화면비로 프레임을 잡고, 하단에 자막 한 줄을 더합니다.
-- Q: 사진을 자막이 있는 영화 스틸컷으로 바꾸려면 어떻게 하나요? A: Stillreel을 열고 여름 드라마, 누아르, 로드 무비처럼 영화 장르 이름을 딴 룩을 고른 뒤 셔터를 누르세요. 사진은 그 룩으로 색이 입혀지고 1.37에서 2.39 사이의 시네마 비율로 프레임이 잡힙니다. 추천 대사 중 하나를 고르거나 직접 작성한 대사를 화면 하단에 자막으로 넣을 수 있습니다. 이미 가지고 있는 사진도 가져와서 현상할 수 있습니다.
-- Q: 휴대폰으로 찍은 사진을 영화 예고편으로 편집할 수 있나요? A: 네, 가능합니다. Stillreel은 촬영한 날짜별로 스틸컷을 영화 단위로 묶고, 한 번의 탭으로 타이틀 카드, 음악, 리듬이 담긴 예고편을 만들어 줍니다. '이번 주 예고편'은 최근 7일의 스틸컷을 하나의 영상으로 모아 주며, 여러 스타일의 포스터도 만들 수 있습니다.
-- Q: Stillreel은 무료인가요? Pro에는 무엇이 추가되나요? A: 카메라, 12가지 룩, 대사, 예고편, 포스터는 무료이며 촬영 중에는 광고가 없습니다. Stillreel Pro는 월간 또는 연간 구독으로, 모든 룩과 포스터 및 예고편 스타일, 3D 심도 예고편, 광고 없음 기능을 제공합니다. 또한 동의하신 경우 프레임을 바탕으로 Anthropic의 Claude가 대사를 작성하는 AI 기능이 포함됩니다.
-
-### Stillreel: cámara de cine (Español)
-- [Page](https://agentmesh.uk/stillreel/es/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- Stillreel convierte la cámara en un set de filmación. Cada foto sale como un fotograma de película: con color de cine, en una relación de aspecto cinematográfica y con una línea de subtítulo abajo.
-- Q: ¿Cómo convierto una foto en un fotograma de película con subtítulo? A: Abre Stillreel, elige un estilo con nombre de género cinematográfico (drama de verano, cine negro, road movie y más) y presiona el obturador: la foto recibe el color de ese estilo y se encuadra en una proporción de cine de 1.37 a 2.39. Elige una línea sugerida o escribe la tuya para colocarla en la parte inferior como subtítulo. También puedes importar fotos que ya tienes y revelarlas.
-- Q: ¿Puedo convertir mis fotos del celular en un tráiler de película? A: Sí. Stillreel agrupa los fotogramas en películas por día y crea un tráiler con tarjetas de título, música y ritmo con un solo toque; «El tráiler de esta semana» reúne los últimos siete días en un solo corte, y los pósters vienen en muchos estilos.
-- Q: ¿Stillreel es gratis y qué incluye Pro? A: La cámara, 12 estilos, líneas, tráileres y pósters son gratuitos, y no hay anuncios mientras tomas fotos. Stillreel Pro, con suscripción mensual o anual, añade todos los estilos, pósters y formatos de tráiler, tráileres con profundidad 3D, sin anuncios, y líneas de IA escritas a partir del cuadro por Claude de Anthropic, con tu consentimiento.
-
-### Stillreel : caméra de cinéma (Français)
-- [Page](https://agentmesh.uk/stillreel/fr/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- Stillreel transforme l’appareil photo en plateau de tournage. Chaque photo devient un plan de film : étalonnée dans un style cinéma, cadrée au format cinéma, avec une ligne de sous-titre en bas.
-- Q: Comment transformer une photo en plan de film avec un sous-titre ? A: Ouvrez Stillreel, choisissez un style nommé d’après un genre de film (chronique estivale, film noir, road movie et plus) et appuyez sur le déclencheur : la photo reçoit l’étalonnage de ce style et est recadrée dans un format cinéma de 1,37 à 2,39. Choisissez une réplique suggérée ou rédigez la vôtre pour la placer en bas de l’image comme sous-titre. Vos photos existantes peuvent aussi être importées et développées.
-- Q: Puis-je monter mes photos prises avec le téléphone en bande-annonce de film? A: Oui. Stillreel regroupe les images en films selon le jour de prise de vue et monte une bande-annonce avec cartons de titre, musique et rythme en une seule pression; la bande-annonce de la semaine rassemble les sept derniers jours en un seul montage, et les affiches existent dans de nombreux styles.
-- Q: Stillreel est-il gratuit, et qu’apporte Pro? A: L’appareil photo, les 12 styles, les répliques, les bandes-annonces et les affiches sont gratuits, sans publicité pendant la prise de vue. Stillreel Pro, en abonnement mensuel ou annuel, ajoute tous les styles, affiches et styles de bande-annonce, les bandes-annonces en profondeur 3D, l’absence de publicité, et des répliques IA rédigées à partir de l’image par Claude d’Anthropic, avec votre consentement.
-
-### Stillreel: Filmstill-Kamera (Deutsch)
-- [Page](https://agentmesh.uk/stillreel/de/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- Stillreel verwandelt die Kamera in ein Filmset. Jedes Foto wird zu einem Standbild aus einem Film: im Filmlook abgestimmt, in einem Kino-Seitenverhältnis gerahmt und unten mit einer Untertitelzeile versehen.
-- Q: Wie verwandle ich ein Foto in ein Filmstill mit Untertitel? A: Öffne Stillreel, wähle einen Look, der nach einem Filmgenre benannt ist (Sommerdrama, Film noir, Roadmovie und mehr), und drücke den Auslöser: Das Foto wird im gewählten Look abgestimmt und in einem Kinoformat von 1,37 bis 2,39 gerahmt. Wähle eine vorgeschlagene Zeile oder schreibe eine eigene, die als Untertitel unten im Bild erscheint. Vorhandene Fotos kannst du ebenfalls importieren und in einem Look entwickeln.
-- Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
-- Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
-
 ### 家事币 Tidypoint－家务分工 (简体中文)
 - [Page](https://agentmesh.uk/tidypoint/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
@@ -503,6 +263,54 @@
 - Q: Gibt es eine App, mit der man Hausarbeit fair aufteilen und im Wechsel erledigen kann? A: Tidypoint zeigt, welche Hausarbeiten jetzt anstehen und wer jeweils dran ist. Der faire Modus gibt die nächste Aufgabe an die Person, die am weitesten zurückliegt. Ihr könnt auch abwechselnd erledigen, Aufgaben zuweisen oder jedem erlauben, sie sich zu schnappen. Eine nicht erledigte Runde geht automatisch an die nächste Person weiter.
 - Q: Wie funktionieren die Münzen in Tidypoint? A: Jede Aufgabe zahlt Münzen aus der Familienkasse. Damit könnt ihr Belohnungen einlösen, auf die sich die Familie geeinigt hat, etwa die Wahl des Abendessens; die ausgegebenen Münzen fließen zurück in die Familienkasse. Eine Aufgabe, die niemand machen will, kann versteigert werden: Wer die wenigsten Münzen verlangt, übernimmt sie. Auf dem Podium sieht man, wer am meisten verdient hat.
 - Q: Wie nutzt meine Familie Tidypoint gemeinsam? A: Ladet eure Familie per QR-Code oder Link über iCloud ein. Dann sehen alle dasselbe Zuhause und dieselben Münzen, und Erinnerungen gehen nur an die Person, die dran ist. Es gibt Widgets zum Abhaken per Tipp, Unterstützung für Siri und Kurzbefehle sowie NFC-Sticker. In Taiwan könnt ihr zudem die Müllwagen live in Neu-Taipeh, Taichung, Tainan und Kaohsiung verfolgen.
+
+### 透墙 Wallglass－墙内探测 (简体中文)
+- [Page](https://agentmesh.uk/wallglass/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- 透墙把你的 iPhone 变成墙面扫描仪。手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，墙内的地图就一边滑一边画出来。
+- Q: iPhone 能当找龙骨的探测器吗？ A: 可以。透墙 Wallglass 让你把手机平放、一端贴着墙滑过去：磁力计感应铁和钢，相机看着地板算出位置，画出墙内地图。螺丝、铁钉和轻钢龙骨会发亮，每根龙骨都标出距起点几厘米；木龙骨则靠上面的螺丝与铁钉显示出来。
+- Q: 透墙能找到墙里的电线和水管吗？ A: 通电中、而且线上有电器正在用电的电线会以红色显示，能沿着它从天花板跟到地板。没通电的电线、塑料水管和木头本身都照不到，钢筋混凝土墙整面读数会偏高。钻孔前请务必先关电。
+- Q: 透墙要付费吗？ A: 每天有 3 次免费扫描，自愿观看一则短广告可以再多一次（每天最多 3 次）。透墙 Pro 为一次性买断，价格 US$9.99，不是订阅：无限次扫描，没有广告。无需注册。
+
+### Wallglass: 壁の中スキャナー (日本語)
+- [Page](https://agentmesh.uk/wallglass/ja/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglassは、iPhoneを壁のスキャナーに変えます。スマホを平らに置いて端を壁に当て、そのまま滑らせるだけ。磁力計が鉄と鋼を検知し、カメラが床を見て現在位置を割り出し、動かすほどに壁の地図ができあがっていきます。
+- Q: iPhoneで壁の中の間柱を探せますか？ A: はい。Wallglassでは、スマホを平らに置いて端を壁に当て、そのまま滑らせます。磁力計が鉄と鋼を検知し、カメラが床を見て位置を追跡し、壁の地図ができあがっていきます。ネジ、釘、軽量鉄骨の間柱は光って表示され、それぞれ開始点からの距離も示されます。木の間柱は、中にあるネジや釘を通して表示されます。
+- Q: Wallglassで壁の中の電線や配管を見つけられますか？ A: 電流が流れていて、その線につながった機器が電気を使っている電線は赤で表示され、天井から床まで電線をたどることができます。電流の流れていない電線、樹脂製の配管、木材自体は表示されません。鉄筋の多いコンクリート壁は、全体的に高い値になります。穴をあける前に、必ず電源を切ってください。
+- Q: Wallglassは無料で使えますか？ A: 1日3回まで無料でスキャンできます。短い広告を任意で見ると、さらに1回増やせます（1日最大3回）。Wallglass Proは1回限りのUS$9.99の買い切りで、サブスクリプションではありません。スキャン無制限・広告なしになります。アカウント登録は不要です。
+
+### Wallglass: 벽 속 스캐너 (한국어)
+- [Page](https://agentmesh.uk/wallglass/ko/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass는 iPhone을 벽 스캐너로 바꿔 줍니다. 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 그대로 밀어 보세요. 자력계가 철과 강철을 감지하고, 카메라가 바닥을 보며 위치를 파악해서, 움직일수록 벽의 지도가 그려집니다.
+- Q: iPhone으로 벽 속 기둥(스터드) 찾기도 할 수 있나요? A: 네. Wallglass로 폰을 평평하게 놓고 한쪽 끝을 벽에 댄 채 밀면, 자력계가 철과 강철을 감지하고 카메라가 바닥을 보며 위치를 추적해서 벽의 지도를 그려 줍니다. 나사, 못, 경량철골 스터드는 빛나게 표시되며, 각 스터드마다 시작점으로부터의 거리가 나타납니다. 나무 스터드는 그 안의 나사와 못을 통해 표시됩니다.
+- Q: Wallglass로 벽 속의 전선과 배관을 찾을 수 있나요? A: 전류가 흐르고 있고 그 선에 연결된 기기가 전기를 사용 중일 때 전선은 빨간색으로 표시되며, 천장에서 바닥까지 따라갈 수 있습니다. 전류가 흐르지 않는 전선, 플라스틱 배관, 나무 자체는 표시되지 않으며, 철근이 많은 콘크리트 벽은 전체적으로 수치가 높게 나옵니다. 드릴 작업 전에는 반드시 전원을 끄세요.
+- Q: Wallglass는 무료인가요? A: 하루 3번 무료 스캔이 제공되며, 원하시면 짧은 광고를 볼 때마다 한 번씩 더 스캔할 수 있습니다(하루 최대 3번). Wallglass Pro는 US$9.99를 한 번만 결제하는 제품이며 구독이 아닙니다. 무제한 스캔과 광고 없음이 포함됩니다. 계정은 필요하지 않습니다.
+
+### Wallglass: Detector de muros (Español)
+- [Page](https://agentmesh.uk/wallglass/es/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass convierte tu iPhone en un escáner de muros. Coloca el celular en plano con un extremo contra el muro y deslízalo: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber dónde estás y, mientras avanzas, se va dibujando un mapa del muro.
+- Q: ¿Un iPhone puede servir como detector de postes en un muro? A: Sí. Con Wallglass pones el teléfono plano con un extremo contra el muro y lo deslizas: el magnetómetro detecta hierro y acero, la cámara vigila el piso para saber en qué punto estás, y se va dibujando un mapa del muro. Los tornillos, clavos y postes de acero brillan, y cada poste muestra su distancia desde tu punto de partida; los postes de madera se ven a través de los tornillos y clavos que tienen.
+- Q: ¿Wallglass puede encontrar cables y tuberías dentro de la pared? A: Los cables con corriente se muestran en rojo mientras algo conectado a ellos consume energía, y puedes seguir uno desde el techo hasta el piso. Los cables sin corriente, las tuberías de plástico y la madera no aparecen, y las paredes de concreto con mucha varilla dan lecturas altas en todas partes. Antes de taladrar, corta siempre la luz.
+- Q: ¿Wallglass cuesta algo? A: Obtienes 3 escaneos gratis al día, más uno extra por cada anuncio corto que decidas ver (hasta 3 al día). Wallglass Pro es una compra única de US$9.99, no una suscripción: escaneos ilimitados y sin anuncios. No necesitas crear una cuenta.
+
+### Wallglass: Scanner mural (Français)
+- [Page](https://agentmesh.uk/wallglass/fr/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass transforme votre iPhone en scanner mural. Posez le téléphone à plat, un bord contre le mur, et faites-le glisser : le magnétomètre repère le fer et l'acier, la caméra surveille le sol pour savoir où vous êtes, et une carte du mur se dessine au fil de votre geste.
+- Q: Est-ce qu'un iPhone peut servir de détecteur de montants pour cloison? A: Oui. Avec Wallglass, vous posez le téléphone à plat, un bord contre le mur, et vous le faites glisser : le magnétomètre détecte le fer et l'acier, la caméra surveille le sol pour suivre votre position, et une carte du mur se construit au fur et à mesure. Les vis, clous et montants en acier apparaissent en lumière, chaque montant étant accompagné de sa distance par rapport à votre point de départ; les montants en bois se révèlent par les vis et clous qui s'y trouvent.
+- Q: Wallglass peut-il trouver les fils et les tuyaux dans le mur ? A: Les fils sous tension s'affichent en rouge tant qu'un appareil branché dessus consomme du courant, et vous pouvez en suivre un du plafond jusqu'au sol. Les fils hors tension, les tuyaux en plastique et le bois lui-même n'apparaissent pas, et les murs en béton armé affichent des valeurs élevées partout. Coupez toujours le courant avant de percer.
+- Q: Wallglass est-il gratuit ? A: Vous obtenez 3 scans gratuits par jour, plus un de plus pour chaque courte publicité que vous choisissez de regarder (jusqu'à 3 par jour). Wallglass Pro est un achat unique de 9,99 $ US, sans abonnement : scans illimités et sans publicité. Aucun compte n'est nécessaire.
+
+### Wallglass: Wandscanner (Deutsch)
+- [Page](https://agentmesh.uk/wallglass/de/)
+- [App Store](https://apps.apple.com/app/id6841034590?pt=102436810&ct=llms_wallglass&mt=8)
+- Wallglass verwandelt dein iPhone in einen Wandscanner. Leg das Handy flach hin, mit einer Kante an der Wand, und schieb es entlang: Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um deine Position zu bestimmen, und währenddessen entsteht eine Karte der Wand.
+- Q: Kann ein iPhone als Ortungsgerät für Holzbalken und Metall in der Wand verwendet werden? A: Ja. Mit Wallglass: Wandscanner legst du das iPhone flach hin, mit einer Kante an der Wand, und schiebst es entlang. Das Magnetometer erkennt Eisen und Stahl, die Kamera beobachtet den Boden, um die Position zu bestimmen, und so entsteht nach und nach eine Karte der Wand. Schrauben, Nägel und Stahlprofile leuchten auf, und jedes Profil wird mit seinem Abstand zu deinem Startpunkt angezeigt; Holzbalken werden über die Schrauben und Nägel darin sichtbar.
+- Q: Findet Wallglass Stromleitungen und Wasserrohre in der Wand? A: Stromführende Leitungen werden rot angezeigt, solange an ihnen ein Verbraucher Strom zieht, und du kannst einer solchen Leitung von der Decke bis zum Boden folgen. Stromlose Leitungen, Kunststoffrohre und das Holz selbst werden nicht angezeigt, und Betonwände mit viel Bewehrung ergeben überall hohe Werte. Schalte vor dem Bohren unbedingt den Strom ab.
+- Q: Ist Wallglass kostenlos? A: Du erhältst täglich 3 kostenlose Scans, dazu einen weiteren für jede kurze Werbung, die du dir freiwillig ansiehst (maximal 3 pro Tag). Wallglass Pro ist ein Einmalkauf für US$9.99, kein Abo: unbegrenzte Scans und keine Werbung. Ein Konto ist nicht nötig.
 
 ### 展页 Unfoldling－立体书解谜 (简体中文)
 - [Page](https://agentmesh.uk/unfoldling/zh-Hans/)
@@ -552,35 +360,53 @@
 - Q: Was mache ich, wenn ich in Unfoldling festhänge? A: Du kannst Schritt für Schritt einen Zug zurücknehmen oder die Tipp-Taste drücken, die dir die nächste Lasche zeigt. Zu Beginn hast du drei Tipps, ein optionales Video bringt drei weitere, und Pakete mit 10 oder 40 Tipps sind erhältlich. Jedes Teil trägt die Farbe und Form seiner Lasche, und blasse Vorschauen zeigen, wohin es schwenkt und wo das Mädchen landet.
 - Q: Ist Unfoldling kostenlos? Gibt es Werbung? A: Das Spiel ist kostenlos spielbar. Werbung erscheint nur zwischen den Seiten und in der Seitenliste, nie während du löst; ein einmaliger Kauf entfernt sie. Nur ein gescheiterter Versuch kostet ein Herz, und Herzen kommen stündlich eins zurück, bis zu 24.
 
-### 副仪表 Sidedash－车载仪表盘 (简体中文)
-- [Page](https://agentmesh.uk/sidedash/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- 副仪表把 iPhone 变成适用于任何汽车的第二块仪表盘：时速、下一个转弯和前方路况，一眼尽览。无需账户，也不需要额外硬件。
+### 拼哪里 PuzzSpot－拼图找位 (简体中文)
+- [Page](https://agentmesh.uk/puzzspot/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 拿着一片拼图，盯着盒盖找半天？拼哪里帮你看。
+- Q: 拼图找不到某一片的位置，手机可以帮忙吗？ A: 可以。用拼哪里 PuzzSpot 把盒盖平放拍一张并选好片数，再把手上的拼图片放到镜头下，盒盖图上会亮出它最可能的位置并框出那一格；找到的位置会记在进度里，下次接着拼。
+- Q: 怎么快速挑出边框片？ A: 打开“找边框片”，从正上方对着摊开的拼图片，边框片会亮青绿色、四个角亮黄色，不用一片片翻看。
+- Q: 拼哪里会上传我的照片吗？ A: 不会。不需要账户，盒盖照片与进度都存在设备上，所有识别都在 iPhone 或 iPad 上完成，照片不会上传。
 
-### Sidedash: 車のメーター (日本語)
-- [Page](https://agentmesh.uk/sidedash/ja/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- Sidedashは、どの車でも使える第二のダッシュボードにiPhoneを変えます。速度、次の交差点、前方の道路をひと目で確認できます。アカウントも追加のハードウェアも不要です。
+### PuzzSpot：ジグソーパズル位置探し (日本語)
+- [Page](https://agentmesh.uk/puzzspot/ja/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ピースを手に、箱のふたとにらめっこ。PuzzSpot が代わりに探します。
+- Q: ジグソーパズルのピースがどこにはまるのか分からないとき、スマホで探せますか？ A: はい。PuzzSpotで箱のふたを平らに置いて撮影し、ピース数を選んでください。次に手持ちのピースをカメラの下にかざすと、箱の絵の上で最も可能性の高い場所が光り、そのマスが枠で示されます。見つかった場所は進捗に残るので、次回も続きから再開できます。
+- Q: 端のピースを素早く選り分けるにはどうすればいいですか？ A: 「端のピースを探す」を開き、広げたピースの真上からカメラを向けてください。端のピースは青緑色、角のピースは金色に光ります。1枚ずつ裏返して確認する必要はありません。
+- Q: PuzzSpotは写真をアップロードしますか？ A: いいえ。アカウントは不要です。箱のふたの写真と進捗はデバイス内に保存され、すべての認識はiPhoneまたはiPad上で行われるため、写真がアップロードされることはありません。
 
-### Sidedash: 자동차 계기판 (한국어)
-- [Page](https://agentmesh.uk/sidedash/ko/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- Sidedash는 iPhone을 어떤 차에서든 쓸 수 있는 두 번째 대시보드로 바꿔 줍니다. 속도, 다음 회전, 앞쪽 도로를 한눈에 확인하세요. 계정도, 추가 하드웨어도 필요 없습니다.
+### PuzzSpot: 직소 퍼즐 위치 찾기 (한국어)
+- [Page](https://agentmesh.uk/puzzspot/ko/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- 조각을 손에 들고 상자 뚜껑만 한참 보고 있나요? PuzzSpot이 대신 찾아 줍니다.
+- Q: 퍼즐 조각이 어디에 들어갈지 못 찾겠는데, 휴대폰으로 도와줄 수 있나요? A: 네. PuzzSpot에서 상자 뚜껑을 평평하게 놓고 사진을 찍은 뒤 조각 수를 선택하세요. 그다음 손에 든 조각을 카메라 아래에 비추면, 상자 그림에서 가장 가능성 높은 자리가 밝게 표시되고 해당 칸에 테두리가 그려집니다. 찾은 자리는 진행 상황에 저장되어 다음에 이어서 맞출 수 있습니다.
+- Q: 테두리 조각을 빨리 골라내려면 어떻게 하나요? A: '테두리 조각 찾기'를 열고 펼쳐 놓은 조각을 바로 위에서 비추세요. 테두리 조각은 청록색으로, 모서리 조각은 금색으로 표시되므로 조각을 하나씩 뒤집어 볼 필요가 없습니다.
+- Q: 퍼즐 사진이 서버에 업로드되나요? A: 아니요. 계정이 필요 없으며, 상자 뚜껑 사진과 진행 상황은 기기에 저장됩니다. 모든 인식은 iPhone 또는 iPad에서 이루어지므로 사진은 업로드되지 않습니다.
 
-### Sidedash: Tablero para el auto (Español)
-- [Page](https://agentmesh.uk/sidedash/es/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- Sidedash convierte tu iPhone en un segundo tablero para cualquier auto: tu velocidad, la próxima vuelta y la carretera de enfrente de un vistazo. Sin cuenta y sin hardware adicional.
+### PuzzSpot: encuentra la pieza (Español)
+- [Page](https://agentmesh.uk/puzzspot/es/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- ¿Con una pieza en la mano y la vista fija en la tapa? PuzzSpot busca por ti.
+- Q: ¿Mi teléfono puede ayudarme a encontrar dónde va una pieza de rompecabezas? A: Sí. En PuzzSpot, fotografía la tapa de la caja acostada y elige el número de piezas; luego pon una pieza bajo la cámara: su lugar más probable se ilumina en la imagen de la caja con esa casilla marcada. Los lugares encontrados se guardan, así que puedes seguir donde lo dejaste.
+- Q: ¿Cómo puedo separar las piezas de borde rápidamente? A: Abre «Buscar bordes» y apunta la cámara directamente desde arriba a las piezas sueltas: las piezas de borde se iluminan en turquesa y las esquinas en dorado, sin tener que voltear cada una.
+- Q: ¿PuzzSpot sube mis fotos? A: No. No se necesita cuenta; las fotos de la caja y el progreso se quedan en tu dispositivo, y todo el reconocimiento se hace en tu iPhone o iPad, así que las fotos nunca se suben.
 
-### Sidedash: Tableau de bord auto (Français)
-- [Page](https://agentmesh.uk/sidedash/fr/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- Sidedash transforme votre iPhone en second tableau de bord pour toute voiture : vitesse, prochain virage et route devant vous, d’un coup d’œil. Sans compte ni matériel supplémentaire.
+### PuzzSpot : trouver sa place (Français)
+- [Page](https://agentmesh.uk/puzzspot/fr/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Une pièce à la main, les yeux rivés sur le couvercle ? PuzzSpot cherche pour vous.
+- Q: Mon téléphone peut-il m'aider à trouver où va une pièce de puzzle ? A: Oui. Dans PuzzSpot, photographiez le couvercle de la boîte posé à plat et choisissez le nombre de pièces, puis placez une pièce sous la caméra : son emplacement le plus probable s'allume sur l'image de la boîte, et la case est encadrée. Les places trouvées sont conservées, vous pouvez donc reprendre là où vous en étiez.
+- Q: Comment trier rapidement les pièces de bord ? A: Ouvrez « Trouver les bords » et pointez la caméra à la verticale sur les pièces étalées : les pièces de bord s'allument en turquoise et les coins en doré, sans avoir à retourner chaque pièce.
+- Q: PuzzSpot téléverse-t-il mes photos ? A: Non. Aucun compte n'est nécessaire ; les photos de la boîte et la progression restent sur votre appareil, et toute la reconnaissance se fait sur votre iPhone ou iPad. Les photos ne sont jamais envoyées.
 
-### Sidedash: Cockpit fürs Auto (Deutsch)
-- [Page](https://agentmesh.uk/sidedash/de/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- Sidedash verwandelt dein iPhone in ein zweites Armaturenbrett für jedes Auto: deine Geschwindigkeit, die nächste Abbiegung und die Straße vor dir auf einen Blick. Kein Konto, keine zusätzliche Hardware.
+### PuzzSpot: Puzzleteile finden (Deutsch)
+- [Page](https://agentmesh.uk/puzzspot/de/)
+- [App Store](https://apps.apple.com/app/id6837792655?pt=102436810&ct=llms_puzzspot&mt=8)
+- Ein Teil in der Hand und der Blick klebt am Kartondeckel? PuzzSpot sucht für dich.
+- Q: Kann mein Handy mir helfen herauszufinden, wohin ein Puzzleteil gehört? A: Ja. Fotografiere in PuzzSpot den flach liegenden Deckel und wähle die Teilezahl, halte dann ein Puzzleteil unter die Kamera: Seine wahrscheinlichste Stelle leuchtet im Deckelbild auf und das Feld wird umrandet. Gefundene Stellen werden gespeichert, sodass du dort weitermachen kannst, wo du aufgehört hast.
+- Q: Wie sortiere ich die Randteile schnell aus? A: Öffne „Randteile finden“ und richte die Kamera senkrecht auf die verteilten Teile: Randteile leuchten türkis, Ecken golden. Du musst nicht jedes Teil einzeln umdrehen.
+- Q: Lädt PuzzSpot meine Fotos hoch? A: Nein. Es ist kein Konto nötig; Deckelfotos und Fortschritt bleiben auf deinem Gerät, und die gesamte Erkennung läuft auf deinem iPhone oder iPad. Fotos werden nie hochgeladen.
 
 ### 碎碎平安 Shatterbox－解压砸东西 (简体中文)
 - [Page](https://agentmesh.uk/shatterbox/zh-Hans/)
@@ -630,113 +456,53 @@
 - Q: Welche Werkzeuge und Räume gibt es in Shatterbox? A: 10 Werkzeuge (Hammer, Vorschlaghammer, Schere, Schläger, Pfanne, Bohrmaschine, Kettensäge, Flüssigstickstoff, Bowlingkugel und der Goldhammer), 10 Materialien und 4 Räume (Wutraum, alte Küche, Büro und Schrottplatz), dazu ein tägliches Zielmaterial, eine Serie und ein Sammlungsregal.
 - Q: Werden meine Fotos hochgeladen? Gibt es Werbung? A: Fotos werden auf deinem Telefon ausgeschnitten und verarbeitet und nur hochgeladen, wenn du sie selbst an ein Feedback anhängst. Ab dem zweiten Start erscheint unten auf dem Startbildschirm ein Banner, und nach einem Zertrümmern kann beim Zurückkehren zum Start eine Interstitial-Anzeige erscheinen, höchstens einmal alle vier Minuten. „Werbung entfernen“ ist ein einmaliger Kauf.
 
-### 土方人生：挖掘机接案 (简体中文)
-- [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 驾驶挖掘机，完成 42 个小工程：给积水的院子挖排水沟，给枫树挖种植坑，还有别人没做完一半的池塘堤岸。
+### 剧照机 Stillreel－电影剧照 (简体中文)
+- [Page](https://agentmesh.uk/stillreel/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- 剧照机把相机变成片场。每张照片都会拍成一帧电影剧照：套上电影色调、裁成电影画面比例，下方再加一句字幕台词。
+- Q: 怎样把照片拍成带字幕的电影剧照？ A: 打开剧照机 Stillreel，选择一种以电影类型命名的片种（例如日系夏日、黑色电影、公路电影），按下快门，照片就会套上电影色调，并裁成 1.37 到 2.39 的电影比例；再从推荐台词中挑一句，或自己写一句，放在画面下方作为字幕。相册里的旧照片也可以导入后重新冲洗。
+- Q: 手机拍的照片可以剪成电影预告片吗？ A: 可以。剧照机会按拍摄日期把剧照分成一部部作品，一键剪出带片名卡、配乐和节奏的预告片；“本周预告片”会把最近七天的剧照剪成一支，还能制作多种风格的电影海报。
+- Q: 剧照机免费吗？Pro 版增加了什么？ A: 相机、12 种片种、台词、预告片和海报都免费，拍摄时没有广告。剧照机 Pro 提供按月或按年订阅，可解锁全部片种、海报和预告片风格、3D 景深预告片、无广告，以及经你同意后由 Anthropic 的 Claude 根据画面撰写台词的 AI 功能。
 
-### Dirtwork: 油圧ショベルの仕事 (日本語)
-- [Page](https://agentmesh.uk/dirtwork/ja/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- ショベルの運転席に座り、42の小さな案件をこなしていきます。水浸しの庭の排水溝、カエデの植栽用の穴、ほかの人が途中で投げ出した池の土手など。
+### Stillreel: 映画風カメラ (日本語)
+- [Page](https://agentmesh.uk/stillreel/ja/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreelはカメラを映画のセットに変えます。撮影したすべての写真が映画の劇照になります。フィルムの色調で仕上げ、シネマのアスペクト比で切り取り、下部に字幕の一行を加えます。
+- Q: 写真を字幕付きの映画のスチルにするにはどうすればいいですか？ A: Stillreelを開き、ジャンル名にちなんだルック（夏のドラマ、ノワール、ロードムービーなど）を選んでシャッターを押してください。写真はそのルックの色調で仕上げられ、1.37から2.39までのシネマ比率で切り取られます。提案されたセリフから一行を選ぶか、自分で書いたセリフを画面下部に字幕として入れられます。すでに持っている写真も読み込んで現像できます。
+- Q: スマホで撮った写真を映画の予告編に編集できますか？ A: はい、できます。Stillreelは撮影日ごとにスチルを作品にまとめ、タイトルカード、音楽、テンポを合わせた予告編をワンタップで作成します。「今週の予告編」は過去7日間を1本にまとめ、ポスターもさまざまなスタイルで作れます。
+- Q: Stillreelは無料で使えますか？Proでは何が追加されますか？ A: カメラ、12種のルック、セリフ、予告編、ポスターは無料で使えます。撮影中の広告もありません。Stillreel Proは月額または年額の定期購読で、すべてのルック、ポスターと予告編のスタイル、3Dの奥行きのある予告編、広告なしに加え、同意のもとでAnthropicのClaudeが画面からセリフを書くAI機能が利用できるようになります。
 
-### Dirtwork: 굴삭기 작업 (한국어)
-- [Page](https://agentmesh.uk/dirtwork/ko/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 굴삭기에 올라타 작은 공사 42개를 완료해 보세요. 물이 고인 마당의 배수로, 단풍나무를 위한 구덩이, 다른 사람이 반쯤 해 놓은 연못 둑까지 다양합니다.
+### Stillreel: 영화 스틸 카메라 (한국어)
+- [Page](https://agentmesh.uk/stillreel/ko/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel은 카메라를 영화 촬영장으로 바꿔 줍니다. 모든 사진이 영화의 스틸컷으로 완성됩니다. 필름 룩으로 색을 입히고, 시네마 화면비로 프레임을 잡고, 하단에 자막 한 줄을 더합니다.
+- Q: 사진을 자막이 있는 영화 스틸컷으로 바꾸려면 어떻게 하나요? A: Stillreel을 열고 여름 드라마, 누아르, 로드 무비처럼 영화 장르 이름을 딴 룩을 고른 뒤 셔터를 누르세요. 사진은 그 룩으로 색이 입혀지고 1.37에서 2.39 사이의 시네마 비율로 프레임이 잡힙니다. 추천 대사 중 하나를 고르거나 직접 작성한 대사를 화면 하단에 자막으로 넣을 수 있습니다. 이미 가지고 있는 사진도 가져와서 현상할 수 있습니다.
+- Q: 휴대폰으로 찍은 사진을 영화 예고편으로 편집할 수 있나요? A: 네, 가능합니다. Stillreel은 촬영한 날짜별로 스틸컷을 영화 단위로 묶고, 한 번의 탭으로 타이틀 카드, 음악, 리듬이 담긴 예고편을 만들어 줍니다. '이번 주 예고편'은 최근 7일의 스틸컷을 하나의 영상으로 모아 주며, 여러 스타일의 포스터도 만들 수 있습니다.
+- Q: Stillreel은 무료인가요? Pro에는 무엇이 추가되나요? A: 카메라, 12가지 룩, 대사, 예고편, 포스터는 무료이며 촬영 중에는 광고가 없습니다. Stillreel Pro는 월간 또는 연간 구독으로, 모든 룩과 포스터 및 예고편 스타일, 3D 심도 예고편, 광고 없음 기능을 제공합니다. 또한 동의하신 경우 프레임을 바탕으로 Anthropic의 Claude가 대사를 작성하는 AI 기능이 포함됩니다.
 
-### Dirtwork: Obras con excavadora (Español)
-- [Page](https://agentmesh.uk/dirtwork/es/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Siéntate en la cabina de una excavadora y completa 42 trabajos pequeños: un drenaje para un patio que se inunda, un hoyo para un arce, un bordo de estanque que alguien dejó a medias.
+### Stillreel: cámara de cine (Español)
+- [Page](https://agentmesh.uk/stillreel/es/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel convierte la cámara en un set de filmación. Cada foto sale como un fotograma de película: con color de cine, en una relación de aspecto cinematográfica y con una línea de subtítulo abajo.
+- Q: ¿Cómo convierto una foto en un fotograma de película con subtítulo? A: Abre Stillreel, elige un estilo con nombre de género cinematográfico (drama de verano, cine negro, road movie y más) y presiona el obturador: la foto recibe el color de ese estilo y se encuadra en una proporción de cine de 1.37 a 2.39. Elige una línea sugerida o escribe la tuya para colocarla en la parte inferior como subtítulo. También puedes importar fotos que ya tienes y revelarlas.
+- Q: ¿Puedo convertir mis fotos del celular en un tráiler de película? A: Sí. Stillreel agrupa los fotogramas en películas por día y crea un tráiler con tarjetas de título, música y ritmo con un solo toque; «El tráiler de esta semana» reúne los últimos siete días en un solo corte, y los pósters vienen en muchos estilos.
+- Q: ¿Stillreel es gratis y qué incluye Pro? A: La cámara, 12 estilos, líneas, tráileres y pósters son gratuitos, y no hay anuncios mientras tomas fotos. Stillreel Pro, con suscripción mensual o anual, añade todos los estilos, pósters y formatos de tráiler, tráileres con profundidad 3D, sin anuncios, y líneas de IA escritas a partir del cuadro por Claude de Anthropic, con tu consentimiento.
 
-### Dirtwork: Travaux pelleteuse (Français)
-- [Page](https://agentmesh.uk/dirtwork/fr/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Prenez place dans une pelleteuse et accomplissez 42 petits chantiers : un drain pour une cour inondée, une fosse pour un érable, une berge d’étang laissée à moitié finie par quelqu’un d’autre.
+### Stillreel : caméra de cinéma (Français)
+- [Page](https://agentmesh.uk/stillreel/fr/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel transforme l’appareil photo en plateau de tournage. Chaque photo devient un plan de film : étalonnée dans un style cinéma, cadrée au format cinéma, avec une ligne de sous-titre en bas.
+- Q: Comment transformer une photo en plan de film avec un sous-titre ? A: Ouvrez Stillreel, choisissez un style nommé d’après un genre de film (chronique estivale, film noir, road movie et plus) et appuyez sur le déclencheur : la photo reçoit l’étalonnage de ce style et est recadrée dans un format cinéma de 1,37 à 2,39. Choisissez une réplique suggérée ou rédigez la vôtre pour la placer en bas de l’image comme sous-titre. Vos photos existantes peuvent aussi être importées et développées.
+- Q: Puis-je monter mes photos prises avec le téléphone en bande-annonce de film? A: Oui. Stillreel regroupe les images en films selon le jour de prise de vue et monte une bande-annonce avec cartons de titre, musique et rythme en une seule pression; la bande-annonce de la semaine rassemble les sept derniers jours en un seul montage, et les affiches existent dans de nombreux styles.
+- Q: Stillreel est-il gratuit, et qu’apporte Pro? A: L’appareil photo, les 12 styles, les répliques, les bandes-annonces et les affiches sont gratuits, sans publicité pendant la prise de vue. Stillreel Pro, en abonnement mensuel ou annuel, ajoute tous les styles, affiches et styles de bande-annonce, les bandes-annonces en profondeur 3D, l’absence de publicité, et des répliques IA rédigées à partir de l’image par Claude d’Anthropic, avec votre consentement.
 
-### Dirtwork: Baggerjobs (Deutsch)
-- [Page](https://agentmesh.uk/dirtwork/de/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Nimm auf dem Sitz eines Baggers Platz und arbeite dich durch 42 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine halb fertige Teichböschung, die jemand anderes zurückgelassen hat.
-
-### 小费簿 Cashfold－小费记录 (简体中文)
-- [Page](https://agentmesh.uk/cashfold/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- 小费簿让你收班几秒就结好账：输入销售额和小费，分给谁多少、自己到手多少，马上算好。
-
-### Cashfold: チップ記録 (日本語)
-- [Page](https://agentmesh.uk/cashfold/ja/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfoldならシフトの締めは数秒。売上とチップを入力するだけで、誰にいくら渡すか、手取りがいくらかを計算します。
-
-### Cashfold: 팁 트래커 (한국어)
-- [Page](https://agentmesh.uk/cashfold/ko/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold로 몇 초 만에 근무를 마감하세요. 매출과 팁을 입력하면 누구에게 얼마가 가는지, 내 몫은 얼마인지 계산해 줍니다.
-
-### Cashfold: Control de propinas (Español)
-- [Page](https://agentmesh.uk/cashfold/es/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold cierra tu turno en segundos: escribe tus ventas y propinas, y calcula cuánto le toca a cada quien y cuánto te quedas.
-
-### Cashfold: Suivi pourboires (Français)
-- [Page](https://agentmesh.uk/cashfold/fr/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold clôture votre service en quelques secondes : saisissez ventes et pourboires, il calcule qui reçoit quoi et ce qu’il vous reste.
-
-### Cashfold: Trinkgeld-Tracker (Deutsch)
-- [Page](https://agentmesh.uk/cashfold/de/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- Cashfold rechnet deine Schicht in Sekunden ab: Umsatz und Trinkgeld eintippen, und du siehst, wer was bekommt und was dir bleibt.
-
-### 居日：居住天数记录 (简体中文)
-- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 经常出国，或两地居住？居日逐日记下你身在何处，并按你设定的上限，统计你在每个国家和美国各州待了多少天。
-- Q: 有没有 App 可以记录我一年在每个州或国家住了几天？ A: 居日 Nightstead 逐日记下你人在哪里，依你设定的上限，计算你在每个州和每个国家待了几天。每天傍晚会提醒你，直接在通知上点“和昨天同一地点”就记好；也能一次加入整段停留，或补上漏记的日子。
-- Q: 申根 90/180 天要怎么自己计算？ A: 居日有申根 90/180 计数器，会依你记下的日子计算；另外还有州 183 天上限、美国实际居住测试、国家 183 天上限和英国午夜规则。每个计数器都注明依据的公开来源与最后核对日期。居日是个人记录工具，不提供税务或法律建议。
-- Q: 居日 Nightstead 会追踪定位吗？要付费吗？ A: 不会追踪定位，也不用账户，记什么由你决定；记录只存在你的 iPhone 与它自己的备份里。每天记录和一个计数器免费，会显示小横幅广告；一次购买“居日完整版”可使用所有计数器、PDF 与 CSV 报告，并移除广告，不是订阅。
-
-### Nightstead: 居住日数トラッカー (日本語)
-- [Page](https://agentmesh.uk/nightstead/ja/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 二つの州をまたいで一年を過ごしていますか? Nightsteadは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
-- Q: 二つの州や国それぞれで一年に何日過ごしたかを記録できるアプリはありますか？ A: Nightsteadは、いつどこにいたかを日ごとに記録し、設定した上限に照らして、各州と各国で何日過ごしたかを数えます。毎晩届くリマインダーの通知で「昨日と同じ場所」をタップすれば、その日の記録が一度で済みます。滞在期間をまとめて追加したり、記録し忘れた日を埋めたりすることもできます。
-- Q: シェンゲン90/180日は自分でどのように計算すればよいですか？ A: Nightstead には、記録した日付をもとに計算するシェンゲン90/180日カウンタがあります。そのほか、州の183日上限、米国の実質居住日数テスト、国の183日上限、英国の深夜ルールのカウンタも備えています。各カウンタには根拠となる公開情報源と最終確認日が表示されます。Nightstead は個人用の記録ツールであり、税務や法律に関するアドバイスは提供しません。
-- Q: Nightstead は位置情報を追跡しますか？料金はかかりますか？ A: 位置情報は追跡せず、アカウントも不要です。何を記録するかはご自身で決められ、記録は iPhone 内と iPhone 自体のバックアップにのみ保存されます。毎日の記録と1つのカウンタは無料で、小さなバナー広告が表示されます。「Nightstead フル版」を一度購入すると、すべてのカウンタ、PDF・CSVレポートが利用でき、広告も非表示になります。サブスクリプションではありません。
-
-### Nightstead: 거주 기간 추적기 (한국어)
-- [Page](https://agentmesh.uk/nightstead/ko/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
-- Q: 1년 동안 각 주나 국가에서 며칠을 보냈는지 기록해 주는 앱이 있나요? A: 居日 Nightstead 는 매일 어디에 있었는지 기록하고, 설정한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다. 매일 저녁 알림이 오면 어제와 같은 장소라면 알림에서 한 번 탭하는 것으로 그날 기록을 남길 수 있습니다. 머문 기간 전체를 한 번에 추가하거나 빠뜨린 날짜를 채울 수도 있습니다.
-- Q: 신겐 90/180일은 어떻게 직접 계산하나요? A: Nightstead에는 기록한 날짜를 기준으로 작동하는 신겐 90/180 계산기가 있으며, 주 183일 한도, 미국 실질 거주 테스트, 국가 183일 한도, 영국 자정 규칙 계산기도 함께 제공합니다. 각 계산기는 근거가 되는 공개 출처와 마지막 확인 날짜를 표시합니다. Nightstead는 개인 기록 도구이며 세금 또는 법률 자문을 제공하지 않습니다.
-- Q: 居日 Nightstead 는 위치를 추적하나요? 유료인가요? A: 위치를 추적하지 않으며 계정도 필요하지 않습니다. 무엇을 기록할지는 사용자가 결정하고, 기록은 iPhone과 그 개인 백업에만 저장됩니다. 매일 기록과 계산기 하나는 무료이며 작은 배너 광고가 표시됩니다. 일회성 구매인 '居日 완전판'을 구매하면 모든 계산기, PDF 및 CSV 보고서를 이용할 수 있고 광고가 제거되며, 구독이 아닙니다.
-
-### Nightstead: Residencia (Español)
-- [Page](https://agentmesh.uk/nightstead/es/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
-- Q: ¿Hay alguna app que registre cuántos días al año paso en cada estado o país? A: Nightstead: Residencia registra dónde estás cada día y cuenta tus días en cada estado y país según los límites que configures. Cada tarde, un recordatorio te permite registrar el día desde la notificación con un solo toque cuando estás en el mismo lugar que el día anterior, y puedes agregar una estancia completa de una vez o completar los días que olvidaste.
-- Q: ¿Cómo puedo llevar la cuenta de los 90/180 días de Schengen por mi cuenta? A: Nightstead: Residencia tiene un contador de 90/180 días de Schengen que funciona con los días que registras. También incluye contadores para el límite de 183 días por estado, la prueba de presencia sustancial de EE. UU., el límite de 183 días por país y la regla de medianoche del Reino Unido. Cada uno indica su fuente pública y la fecha de la última revisión. Nightstead: Residencia es un registro personal y no ofrece asesoría fiscal ni legal.
-- Q: ¿Nightstead: Residencia rastrea mi ubicación? ¿Tiene costo? A: No rastrea tu ubicación y no requiere cuenta; tú decides qué se registra, y el registro se queda en tu iPhone y en su propia copia de seguridad. Registrar cada día y un contador son gratis, con un pequeño anuncio tipo banner. La compra única de Nightstead completo, que no es una suscripción, desbloquea todos los contadores y los informes en PDF y CSV, y quita el anuncio.
-
-### Nightstead: Suivi de résidence (Français)
-- [Page](https://agentmesh.uk/nightstead/fr/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
-- Q: Y a-t-il une application qui suit le nombre de jours que je passe dans chaque État ou pays au cours d'une année? A: Nightstead: Suivi de résidence enregistre chaque jour où vous vous trouvez et compte vos jours dans chaque État et chaque pays selon les limites que vous fixez. Chaque soir, un rappel vous permet d'enregistrer la journée directement depuis la notification en un seul geste lorsque vous êtes au même endroit que la veille. Vous pouvez aussi ajouter un séjour complet d'un coup ou compléter les jours manquants.
-- Q: Comment puis-je suivre moi-même les 90 jours sur 180 de l'espace Schengen? A: Nightstead: Suivi de résidence dispose d'un compteur Schengen 90/180 qui se base sur les jours que vous avez enregistrés. Il propose également des compteurs pour la limite de 183 jours par État, le test de présence substantielle aux États-Unis, la limite de 183 jours par pays et la règle de minuit britannique. Chaque compteur indique sa source publique et la date de sa dernière vérification. Nightstead: Suivi de résidence est un outil personnel de tenue de registres et ne fournit ni conseil fiscal ni conseil juridique.
-- Q: Nightstead: Suivi de résidence suit-il ma localisation et faut-il payer pour l'utiliser? A: Non, l'application ne suit pas votre localisation et ne nécessite aucun compte; vous décidez de ce qui est enregistré, et les données restent sur votre iPhone et dans sa propre sauvegarde. La saisie quotidienne et un compteur sont gratuits, avec une petite bannière publicitaire. Un achat unique, sans abonnement, débloque tous les compteurs ainsi que les rapports PDF et CSV, et supprime la publicité.
-
-### Nightstead: Aufenthaltstage (Deutsch)
-- [Page](https://agentmesh.uk/nightstead/de/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
-- Q: Gibt es eine App, die erfasst, wie viele Tage ich im Jahr in jedem Bundesstaat oder Land verbringe? A: Nightstead erfasst jeden Tag, wo du dich befindest, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst. Eine Erinnerung am Abend ermöglicht es dir, den Tag mit einem Tipp auf die Benachrichtigung zu erfassen, wenn du am selben Ort bist wie am Vortag. Du kannst außerdem einen ganzen Aufenthalt auf einmal hinzufügen oder Tage nachtragen, die du verpasst hast.
-- Q: Wie kann ich die 90/180-Tage-Regel des Schengen-Raums selbst im Blick behalten? A: Nightstead enthält einen Schengen-90/180-Zähler, der auf den Tagen basiert, die du erfasst hast. Außerdem gibt es Zähler für die 183-Tage-Grenze eines Bundesstaates, den US-Test auf wesentliche Präsenz, die 183-Tage-Grenze eines Landes und die britische Mitternachtsregel. Jeder Zähler nennt seine öffentliche Quelle und das Datum der letzten Prüfung. Nightstead ist ein persönliches Protokoll und bietet keine steuerliche oder rechtliche Beratung.
-- Q: Verfolgt Nightstead meinen Standort? Muss ich dafür bezahlen? A: Nein, Nightstead verfolgt deinen Standort nicht und benötigt kein Konto. Du entscheidest, was erfasst wird, und die Aufzeichnungen bleiben auf deinem iPhone und in dessen eigener Sicherung. Das tägliche Erfassen und ein Zähler sind kostenlos, dabei wird eine kleine Banner-Werbeanzeige eingeblendet. Mit einem einmaligen Kauf, kein Abo, werden alle Zähler sowie die PDF- und CSV-Berichte freigeschaltet und die Werbung entfernt.
+### Stillreel: Filmstill-Kamera (Deutsch)
+- [Page](https://agentmesh.uk/stillreel/de/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- Stillreel verwandelt die Kamera in ein Filmset. Jedes Foto wird zu einem Standbild aus einem Film: im Filmlook abgestimmt, in einem Kino-Seitenverhältnis gerahmt und unten mit einer Untertitelzeile versehen.
+- Q: Wie verwandle ich ein Foto in ein Filmstill mit Untertitel? A: Öffne Stillreel, wähle einen Look, der nach einem Filmgenre benannt ist (Sommerdrama, Film noir, Roadmovie und mehr), und drücke den Auslöser: Das Foto wird im gewählten Look abgestimmt und in einem Kinoformat von 1,37 bis 2,39 gerahmt. Wähle eine vorgeschlagene Zeile oder schreibe eine eigene, die als Untertitel unten im Bild erscheint. Vorhandene Fotos kannst du ebenfalls importieren und in einem Look entwickeln.
+- Q: Kann ich meine Handyfotos zu einem Filmtrailer schneiden? A: Ja. Stillreel gruppiert die Standbilder nach Tag zu Filmen und schneidet mit einem Tipp einen Trailer mit Titelkarten, Musik und passendem Tempo. Der Wochentrailer fasst die letzten sieben Tage in einem Schnitt zusammen, und Poster gibt es in vielen Stilen.
+- Q: Ist Stillreel kostenlos und was bietet Pro zusätzlich? A: Kamera, 12 Looks, Zeilen, Trailer und Poster sind kostenlos, und beim Fotografieren gibt es keine Werbung. Stillreel Pro gibt es monatlich oder jährlich und schaltet alle Looks, alle Poster- und Trailerstile, 3D-Tiefen-Trailer und keine Werbung frei sowie KI-Zeilen, die Claude von Anthropic anhand des Bildes schreibt, mit deiner Zustimmung.
 
 ### 拍牌算分 Handsnap－麻将计分 (简体中文)
 - [Page](https://agentmesh.uk/handsnap/zh-Hans/)
@@ -840,6 +606,180 @@
 - Q: Kostet Needlemark etwas? A: Deine erste Vorlage ist kostenlos. Mit einem einmaligen Kauf schaltest du unbegrenzt viele weitere Vorlagen frei. Es gibt kein Abo und keine Werbung.
 - Q: Werden meine Vorlagen irgendwohin hochgeladen? A: Nein. Vorlagen und Fortschritt bleiben auf deinem Gerät, ein Konto ist nicht nötig. Nur Feedback, das du in den Einstellungen absendest, verlässt das Gerät.
 
+### 无窥 Peekless－防偷拍检测 (简体中文)
+- [Page](https://agentmesh.uk/peekless/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- 无窥用手机相机帮你找出房间里的针孔摄像头。关灯、开手电筒、慢慢转一圈：针孔镜头会把手电筒的光反射回来，无窥会标出这些亮点，并自动关掉手电筒比对两次，排除灯具和反光造成的误报。
+- Q: 住酒店或民宿时，怎么用手机检查有没有针孔摄像头？ A: 关灯、打开手电筒，用无窥 Peekless 的镜头检测慢慢转一圈：针孔镜头会把光反射回来，无窥会标出这些亮点，并关掉手电筒比对两次，排除灯具和反光。画面上一圈 12 格记录你看过哪些方向，整圈扫完才算完成。完整检查约五分钟，另外还包括 Wi-Fi、蓝牙、磁场扫描以及常见藏机位置清单。
+- Q: 无窥能保证找到所有偷拍装置吗？ A: 不能，没有任何 App 能保证。无窥能找出常见的装置并告诉你该看哪里，仔细亲眼检查房间仍是检查的一部分。发现可疑亮点时，App 会一步步教你近看确认、拍照存证，再决定找前台、房东或警方。
+- Q: 无窥免费吗？扫描结果会上传吗？ A: 镜头、红外线、Wi-Fi、蓝牙、磁场检测和检查清单都免费，完成检查后偶尔会有插页广告（每天最多三次）。无窥 Pro 是月订阅或年订阅，增加 AI 藏匿热点、房源照片预检、AI 设备判读、LiDAR 房间地图和 PDF 报告，并移除广告。无需注册，扫描、照片和报告都只保存在你的设备上。
+
+### Peekless: 隠しカメラ検出 (日本語)
+- [Page](https://agentmesh.uk/peekless/ja/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peeklessはスマートフォンのカメラで、部屋に隠されたカメラを見つけます。照明を消し、ライトを点けて、ゆっくり回ってください。ピンホールレンズはライトの光をそのまま返すため、Peeklessがその点を表示します。ライトを2回消して、照明や反射による誤検出を除外します。
+- Q: ホテルや民泊に隠しカメラがないか、スマホでどうやって確認できますか？ A: 照明を消してライトを点け、無窺 Peekless のレンズ検出でゆっくり一周してください。ピンホールレンズはライトの光をそのまま返すため、Peekless がその点を表示します。照明や反射を除外するため、ライトを2回オフにして比較します。画面の12個のセグメントリングで、どの方向を見たかを記録します。リングを一周すると完了です。完全なチェックは約5分で、Wi-Fi、Bluetooth、磁気スキャンと、よくある隠し場所のチェックリストも含まれます。
+- Q: 無窺を使えば、隠しカメラを必ずすべて見つけられますか？ A: いいえ、どのアプリでも完全な保証はできません。無窺は一般的な機器を見つけ、どこを確認すべきかを示します。部屋を自分の目で丁寧に確認することも、チェックの一部です。不審な光点が見つかった場合は、近くで確認する手順を案内し、写真を証拠として保存してから、フロント、ホスト、警察への連絡を判断できます。
+- Q: 無窺は有料ですか？スキャン結果はアップロードされますか？ A: レンズ、赤外線、Wi-Fi、Bluetooth、磁気の検出機能とチェックリストは無料です。チェック完了後に時々インタースティシャル広告が表示されます（1日最大3回）。無窺 Proは月額または年額のサブスクリプションで、AI隠し場所表示、掲載写真チェック、AIデバイス分析、LiDARルームマップ、PDFレポートが追加され、広告も削除されます。アカウント登録は不要で、スキャン、写真、レポートはデバイス内にのみ保存されます。
+
+### Peekless: 몰래카메라 탐지 (한국어)
+- [Page](https://agentmesh.uk/peekless/ko/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless는 휴대폰 카메라로 방 안에 숨겨진 카메라를 찾습니다. 불을 끄고 손전등을 켠 채 천천히 돌아보세요. 핀홀 렌즈는 손전등 빛을 그대로 되돌려 보내며, Peekless가 그 지점을 표시합니다. 손전등을 두 번 꺼서 조명과 반사로 인한 오탐을 걸러 냅니다.
+- Q: 호텔이나 숙소에 몰래카메라가 있는지 휴대폰으로 어떻게 확인하나요? A: 조명을 끄고 손전등을 켠 다음, Peekless의 렌즈 탐지 기능으로 천천히 한 바퀴 돌아보세요. 핀홀 렌즈는 빛을 그대로 되돌려 보내는데, Peekless가 그런 지점을 표시하고 손전등을 두 번 꺼서 조명이나 반사에 의한 오탐을 걸러 냅니다. 화면의 12칸짜리 링은 어느 방향을 확인했는지 보여 주며, 한 바퀴를 모두 돌아야 검사가 끝납니다. 전체 검사는 약 5분 정도 걸리며, Wi-Fi, 블루투스, 자기장 스캔과 흔히 숨기는 위치 체크리스트가 함께 제공됩니다.
+- Q: Peekless로 숨은 몰래카메라를 전부 찾을 수 있다고 보장되나요? A: 아니요, 어떤 앱도 그렇게 보장할 수는 없습니다. Peekless는 흔한 기기를 찾고 어디를 살펴볼지 알려 주지만, 방을 직접 꼼꼼히 살펴보는 것도 검사의 일부입니다. 의심스러운 지점이 발견되면 가까이에서 확인하는 방법과 증거로 사진을 찍는 방법을 단계별로 안내하며, 그 뒤에 프런트, 호스트 또는 경찰 중 어디에 연락할지 결정하시면 됩니다.
+- Q: Peekless는 무료인가요? 스캔 결과가 업로드되나요? A: 렌즈, 적외선, Wi-Fi, Bluetooth, 자기장 탐지와 체크리스트는 무료이며, 검사를 마친 후 가끔 전면 광고가 표시됩니다(하루 최대 세 번). Peekless Pro는 월간 또는 연간 구독이며, AI 의심 위치, 숙소 사진 확인, AI 기기 분석, LiDAR 방 지도, PDF 보고서를 추가하고 광고를 제거합니다. 계정은 필요 없으며, 스캔, 사진, 보고서는 모두 기기에만 저장됩니다.
+
+### Peekless: Detector de cámaras (Español)
+- [Page](https://agentmesh.uk/peekless/es/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless usa la cámara de tu celular para encontrar cámaras ocultas en el cuarto. Apaga las luces, prende la linterna y gira despacio: un lente diminuto regresa directo la luz de la linterna, y Peekless marca esos puntos. Apaga la linterna dos veces para descartar lámparas y reflejos.
+- Q: ¿Cómo reviso con mi celular si hay cámaras ocultas en un cuarto de hotel o de renta? A: Apaga las luces, enciende la linterna y gira despacio con el buscador de lentes de Peekless: un lente diminuto regresa la luz directamente, y Peekless marca esos puntos, apagando la linterna dos veces para descartar lámparas y reflejos. Un anillo de doce segmentos muestra hacia qué direcciones ya miraste. La revisión completa toma unos cinco minutos e incluye escaneos de Wi-Fi, Bluetooth y magnéticos, además de una lista de los escondites más comunes.
+- Q: ¿Peekless puede garantizar que encuentre todas las cámaras ocultas? A: No. Ninguna app puede garantizarlo. Peekless encuentra las cámaras más comunes y te indica dónde mirar; una revisión cuidadosa del cuarto sigue siendo parte del proceso. Cuando aparece algo, la app te guía para confirmarlo de cerca, tomar fotos como evidencia y luego decidir si avisas a recepción, al anfitrión o a la policía.
+- Q: ¿Peekless es gratis y mis escaneos se suben a algún lado? A: Los buscadores de lentes, infrarrojos, Wi-Fi, Bluetooth y magnéticos, así como la lista de revisión, son gratis, con un anuncio intersticial ocasional al terminar una revisión (como máximo tres al día). Peekless Pro, una suscripción mensual o anual, añade puntos sospechosos con IA, revisión de fotos de anuncios, análisis de dispositivos con IA, un mapa del cuarto con LiDAR e informes en PDF, y quita los anuncios. No requiere cuenta; los escaneos, las fotos y los informes se quedan solo en tu dispositivo.
+
+### Peekless : Caméras cachées (Français)
+- [Page](https://agentmesh.uk/peekless/fr/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless utilise l’appareil photo de votre téléphone pour trouver les caméras cachées dans la pièce. Éteignez la lumière, allumez la lampe torche et tournez lentement : un objectif minuscule renvoie directement la lumière de la lampe, et Peekless marque ces points. Il éteint la lampe deux fois pour écarter les lampes et les reflets.
+- Q: Comment puis-je vérifier avec mon téléphone si une chambre d'hôtel ou une location contient des caméras cachées? A: Éteignez les lumières, allumez la lampe de poche et tournez lentement avec le détecteur d'objectif de Peekless : un objectif sténopé renvoie la lumière directement vers la source, et Peekless marque ces points, en éteignant la lampe de poche deux fois pour écarter les lampes et les reflets. Un anneau de douze segments indique les directions déjà couvertes. Une vérification complète prend environ cinq minutes et comprend aussi des analyses Wi-Fi, Bluetooth et magnétiques, ainsi qu'une liste de contrôle des cachettes courantes.
+- Q: Peekless peut-il garantir qu'il trouvera toutes les caméras cachées? A: Non, aucune application ne peut le garantir. Peekless détecte les appareils courants et vous indique où regarder; un examen attentif de la pièce fait toujours partie de la vérification. Lorsqu'un élément apparaît, l'application vous guide pour le confirmer de près et prendre des photos comme preuve, avant d'appeler la réception, l'hôte ou la police.
+- Q: Peekless est-il gratuit, et mes analyses sont-elles téléversées? A: Le détecteur d'objectif, le détecteur infrarouge, les détecteurs Wi-Fi, Bluetooth et magnétique ainsi que la liste de contrôle sont gratuits, avec une publicité interstitielle occasionnelle après un contrôle terminé (au maximum trois par jour). Peekless Pro, un abonnement mensuel ou annuel, ajoute les zones à risque par IA, le contrôle des photos d'annonce, l'analyse IA de l'appareil, un plan de la pièce par LiDAR et des rapports PDF, et supprime les publicités. Aucun compte n'est requis; les analyses, les photos et les rapports restent sur votre appareil.
+
+### Peekless: Versteckte Kamera (Deutsch)
+- [Page](https://agentmesh.uk/peekless/de/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- Peekless nutzt die Kamera deines iPhone, um versteckte Kameras im Zimmer zu finden. Licht aus, Taschenlampe an, langsam drehen: Eine winzige Linse wirft das Licht der Taschenlampe direkt zurück, und Peekless markiert diese Punkte. Die Taschenlampe wird zweimal ausgeschaltet, um Lampen und Spiegelungen auszuschließen.
+- Q: Wie kann ich mit meinem Handy ein Hotelzimmer oder eine Ferienwohnung auf versteckte Kameras prüfen? A: Schalte das Licht aus, aktiviere die Taschenlampe und drehe dich langsam mit der Linsensuche von Peekless: Eine Pinhole-Linse wirft das Licht direkt zurück, und Peekless markiert diese Punkte. Dabei schaltest du die Taschenlampe zweimal aus, um Lampen und Spiegelungen auszuschließen. Ein Ring aus zwölf Segmenten zeigt dir, in welche Richtungen du bereits geschaut hast. Eine vollständige Prüfung dauert etwa fünf Minuten und umfasst zusätzlich WLAN-, Bluetooth- und Magnetscans sowie eine Checkliste der üblichen Verstecke.
+- Q: Kann Peekless garantieren, dass alle versteckten Kameras gefunden werden? A: Nein, keine App kann das garantieren. Peekless findet die gängigen Geräte und zeigt dir, wo du suchen solltest; eine sorgfältige Sichtprüfung des Zimmers gehört trotzdem zur Kontrolle dazu. Wenn etwas auftaucht, führt dich die App Schritt für Schritt durch die Nahbestätigung und das Fotografieren als Beweis, bevor du dich an die Rezeption, den Gastgeber oder die Polizei wendest.
+- Q: Ist Peekless kostenlos, und werden meine Scans hochgeladen? A: Die Suche mit Linse, Infrarot, WLAN, Bluetooth und Magnetfeld sowie die Checkliste sind kostenlos; nach einer abgeschlossenen Prüfung erscheint gelegentlich eine Zwischenwerbung (höchstens dreimal am Tag). Peekless Pro ist ein Monats- oder Jahresabo und ergänzt KI-Verstecke, Prüfung von Inseratsfotos, KI-Geräteanalyse, einen Zimmerplan mit LiDAR und PDF-Berichte und entfernt die Werbung. Ein Konto ist nicht nötig; Scans, Fotos und Berichte bleiben auf deinem Gerät.
+
+### 一笔一画：繁体字书写练习 (简体中文)
+- [Page](https://agentmesh.uk/kaiwell/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 用繁体字一字一字抄写唐诗、宋词、论语与心经，写完整篇就是一张盖上你印章的竖排稿纸作品。每个字都按字形和台湾的标准笔顺评分，写完马上知道哪一笔要改。
+- Q: 有没有可以练硬笔字、按笔顺评分的 App？ A: 一笔一画 Kaiwell 让你在米字格里照着范字写，每个字都依字形和台湾的标准笔顺评分，并直接指出最该修正的地方，例如少写一笔或哪几笔写偏了。收录 700 个常用字，每个字都有注音和拼音。
+- Q: 可以在 iPad 上抄心经或唐诗吗？ A: 可以。一笔一画的抄写本收录唐诗、宋词、论语、千字文、古文和心经等佛经，一个字一个字抄完整篇，就得到一张盖上你印章的竖排稿纸作品，可以存成图片分享。用 Apple Pencil 写时，笔迹粗细会随压力和角度变化。
+- Q: 一笔一画 Kaiwell 要付费吗？ A: 免费使用，画面下方有小型横幅广告，一次购买即可移除。抄写本有几篇免费，其余每一组可以单独购买解锁。
+
+### Kaiwell: 繁体字の手書き (日本語)
+- [Page](https://agentmesh.uk/kaiwell/ja/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 唐詩、宋詞、論語、般若心経を繁体字で一字ずつ書き写し、書き終えると自分の印を押した縦書きの作品が一枚できあがります。一字ごとに字形と台湾の標準筆順で採点し、直すべき一画がすぐにわかります。
+- Q: 硬筆の練習ができて、筆順で採点してくれるアプリはありますか？ A: Kaiwellは、薄く表示されたお手本の上から文字を書いて練習できるアプリです。すべての文字は字形と台湾の標準筆順で採点され、画の書き忘れや画がずれている箇所など、最初に直すべき点を指摘します。700の常用字を収録し、それぞれに注音とピンインが付いています。
+- Q: iPadで般若心経や唐詩を書き写すことはできますか？ A: はい、できます。一筆一画の書き写し帳には、唐詩、宋詞、論語、千字文、古文、般若心経などの仏典が収録されています。一文字ずつ書き写して全文を完成させると、自分の印を押した縦書きの原稿用紙作品になり、画像として保存できます。Apple Pencilで書くと、筆圧や傾きに応じて線の太さが変わります。
+- Q: Kaiwellは有料ですか？ A: 無料です。画面下部に小さなバナー広告が表示されますが、一度の購入で削除できます。書き写し帳には無料で読める文章があり、それ以外の各セットは個別に一度の購入で解除できます。
+
+### Kaiwell: 중국어 손글씨 (한국어)
+- [Page](https://agentmesh.uk/kaiwell/ko/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- 당시, 송사, 논어, 반야심경을 번체 한자로 한 글자씩 필사하고, 다 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성됩니다. 글자마다 모양과 대만 표준 획순을 채점해 어느 획을 고칠지 바로 알려 줍니다.
+- Q: 중국어 획순 채점이 되는 손글씨 연습 앱이 있나요? A: Kaiwell 일획일획은 미자격(米字格) 안에서 본보기 글자를 따라 쓸 수 있게 해 줍니다. 모든 글자는 글자 모양과 대만 표준 획순에 따라 채점되며, 빠뜨린 획이나 벗어난 획 등 가장 먼저 고쳐야 할 부분을 짚어 줍니다. 자주 쓰는 한자 700자를 수록하고, 각 글자에 주음과 병음이 함께 나옵니다.
+- Q: iPad에서 반야심경이나 당시를 필사할 수 있나요? A: 네, 가능합니다. Kaiwell 일획일획의 필사 모음에는 당시, 송사, 논어, 천자문, 고문, 그리고 반야심경 같은 불경이 들어 있습니다. 글을 한 글자씩 끝까지 옮겨 쓰면 내 도장이 찍힌 세로쓰기 원고지 작품이 완성되며, 이미지로 저장할 수 있습니다. Apple Pencil로 쓰면 압력과 기울기에 따라 선의 굵기가 달라집니다.
+- Q: Kaiwell 일획일획은 유료인가요? A: 무료입니다. 화면 하단에 작은 배너 광고가 표시되며, 한 번 구매하면 광고를 없앨 수 있습니다. 필사 모음 중 일부는 무료이고, 나머지 모음은 각각 따로 한 번 구매해 잠금을 해제할 수 있습니다.
+
+### Kaiwell: Escritura china (Español)
+- [Page](https://agentmesh.uk/kaiwell/es/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Copia a mano poemas Tang, letras Song, las Analectas y el Sutra del Corazón en caracteres chinos tradicionales, uno por uno, y termina con una página manuscrita en vertical con tu propio sello. Cada carácter se califica por su forma y por el orden de trazos que se enseña en Taiwán, para que sepas de inmediato qué trazo corregir.
+- Q: ¿Hay alguna app para practicar la escritura china a mano que califique el orden de los trazos? A: Kaiwell te permite escribir encima de un carácter modelo tenue en una cuadrícula de práctica. Cada carácter se califica según su forma y según el orden de trazos estándar de Taiwán, y la app señala qué corregir primero, como un trazo que falta o trazos que se desviaron. Incluye 700 caracteres comunes, cada uno con zhuyin y pinyin.
+- Q: ¿Puedo copiar el Sutra del Corazón o poemas Tang en un iPad? A: Sí. Los cuadernos de copia de Kaiwell incluyen poemas Tang, letras Song, los Analectas, el Clásico de los mil caracteres, prosa clásica y textos budistas como el Sutra del Corazón. Copia un texto completo, un carácter a la vez, y obtendrás una hoja manuscrita en vertical con tu propio sello, que puedes guardar como imagen. Con Apple Pencil, el trazo varía según la presión y la inclinación.
+- Q: ¿Kaiwell: Escritura china es gratis? A: Sí, es gratis, con un pequeño anuncio tipo banner en la parte inferior de la pantalla que se quita con una compra única. Algunas piezas del cuaderno de copia son gratuitas, y cada uno de los otros conjuntos se puede comprar por separado.
+
+### Kaiwell: Écriture chinoise (Français)
+- [Page](https://agentmesh.uk/kaiwell/fr/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Recopiez à la main des poèmes Tang, des poèmes Song, les Entretiens de Confucius et le Sûtra du Cœur en caractères chinois traditionnels, un caractère à la fois, et obtenez une page manuscrite verticale marquée de votre propre sceau. Chaque caractère est noté pour sa forme et pour l'ordre des traits enseigné à Taïwan : vous savez tout de suite quel trait corriger.
+- Q: Y a-t-il une application pour s’exercer à l’écriture des caractères chinois et qui note l’ordre des traits ? A: Kaiwell vous permet d’écrire par-dessus un caractère modèle pâle dans une grille d’exercice. Chaque caractère est noté selon sa forme et selon l’ordre standard des traits enseigné à Taïwan, et l’application indique ce qu’il faut corriger en premier, par exemple un trait manquant ou des traits qui s’écartent du modèle. Elle contient 700 caractères courants, chacun accompagné de son zhuyin et de son pinyin.
+- Q: Puis-je recopier le Sûtra du cœur ou des poèmes des Tang sur un iPad ? A: Oui. Les cahiers de calligraphie de Kaiwell comprennent des poèmes des Tang, des lyriques des Song, les Entretiens de Confucius, le Classique des mille caractères, de la prose classique et des textes bouddhiques comme le Sûtra du cœur. Recopiez un texte entier caractère par caractère et vous obtenez une page manuscrite verticale portant votre propre sceau, que vous pouvez enregistrer sous forme d’image. Avec l’Apple Pencil, l’épaisseur du trait varie selon la pression et l’inclinaison.
+- Q: Kaiwell est-il payant ? A: L’application est gratuite. Une petite bannière publicitaire apparaît au bas de l’écran, et un achat unique la supprime. Quelques pièces des cahiers sont gratuites, et chacun des autres ensembles peut être acheté séparément.
+
+### Kaiwell: Chinesisch schreiben (Deutsch)
+- [Page](https://agentmesh.uk/kaiwell/de/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- Schreibe Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius und das Herz-Sutra in traditionellen chinesischen Schriftzeichen ab, Zeichen für Zeichen, und erhalte am Ende ein senkrecht beschriebenes Manuskriptblatt mit deinem eigenen Siegel. Jedes Zeichen wird nach Form und nach der in Taiwan gelehrten Strichfolge bewertet, damit du sofort weißt, welchen Strich du verbessern solltest.
+- Q: Gibt es eine App, mit der ich Chinesisch-Handschrift üben kann und die die Strichreihenfolge bewertet? A: Kaiwell lässt dich in einem Übungsraster über einer blassen Vorlage schreiben. Jedes Zeichen wird nach seiner Form und nach der in Taiwan üblichen Standard-Strichreihenfolge bewertet, und die App zeigt dir, was du zuerst korrigieren solltest, etwa einen fehlenden Strich oder Striche, die abgewichen sind. Sie umfasst 700 häufige Zeichen, jeweils mit Zhuyin und Pinyin.
+- Q: Kann ich auf dem iPad das Herz-Sutra oder Tang-Gedichte abschreiben? A: Ja. Die Schreibhefte von Kaiwell enthalten Tang-Gedichte, Song-Lyrik, die Gespräche des Konfuzius, den Klassiker der Tausend Schriftzeichen, klassische Prosa und buddhistische Texte wie das Herz-Sutra. Schreibst du einen ganzen Text Zeichen für Zeichen ab, erhältst du eine senkrechte Manuskriptseite mit deinem eigenen Siegel, die du als Bild speichern kannst. Mit dem Apple Pencil variiert die Linienstärke je nach Druck und Neigung.
+- Q: Kostet Kaiwell etwas? A: Die App ist kostenlos. Am unteren Bildschirmrand erscheint ein kleines Banner mit Werbung, das ein einmaliger Kauf entfernt. Einige Textstücke der Schreibhefte sind kostenlos, die übrigen Sets können jeweils einzeln gekauft werden.
+
+### 居日：居住天数记录 (简体中文)
+- [Page](https://agentmesh.uk/nightstead/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 经常出国，或两地居住？居日逐日记下你身在何处，并按你设定的上限，统计你在每个国家和美国各州待了多少天。
+- Q: 有没有 App 可以记录我一年在每个州或国家住了几天？ A: 居日 Nightstead 逐日记下你人在哪里，依你设定的上限，计算你在每个州和每个国家待了几天。每天傍晚会提醒你，直接在通知上点“和昨天同一地点”就记好；也能一次加入整段停留，或补上漏记的日子。
+- Q: 申根 90/180 天要怎么自己计算？ A: 居日有申根 90/180 计数器，会依你记下的日子计算；另外还有州 183 天上限、美国实际居住测试、国家 183 天上限和英国午夜规则。每个计数器都注明依据的公开来源与最后核对日期。居日是个人记录工具，不提供税务或法律建议。
+- Q: 居日 Nightstead 会追踪定位吗？要付费吗？ A: 不会追踪定位，也不用账户，记什么由你决定；记录只存在你的 iPhone 与它自己的备份里。每天记录和一个计数器免费，会显示小横幅广告；一次购买“居日完整版”可使用所有计数器、PDF 与 CSV 报告，并移除广告，不是订阅。
+
+### Nightstead: 居住日数トラッカー (日本語)
+- [Page](https://agentmesh.uk/nightstead/ja/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 二つの州をまたいで一年を過ごしていますか? Nightsteadは、いつどこにいたかを日ごとに記録し、選んだ上限に照らして、各州と各国で何日過ごしたかを数えます。
+- Q: 二つの州や国それぞれで一年に何日過ごしたかを記録できるアプリはありますか？ A: Nightsteadは、いつどこにいたかを日ごとに記録し、設定した上限に照らして、各州と各国で何日過ごしたかを数えます。毎晩届くリマインダーの通知で「昨日と同じ場所」をタップすれば、その日の記録が一度で済みます。滞在期間をまとめて追加したり、記録し忘れた日を埋めたりすることもできます。
+- Q: シェンゲン90/180日は自分でどのように計算すればよいですか？ A: Nightstead には、記録した日付をもとに計算するシェンゲン90/180日カウンタがあります。そのほか、州の183日上限、米国の実質居住日数テスト、国の183日上限、英国の深夜ルールのカウンタも備えています。各カウンタには根拠となる公開情報源と最終確認日が表示されます。Nightstead は個人用の記録ツールであり、税務や法律に関するアドバイスは提供しません。
+- Q: Nightstead は位置情報を追跡しますか？料金はかかりますか？ A: 位置情報は追跡せず、アカウントも不要です。何を記録するかはご自身で決められ、記録は iPhone 内と iPhone 自体のバックアップにのみ保存されます。毎日の記録と1つのカウンタは無料で、小さなバナー広告が表示されます。「Nightstead フル版」を一度購入すると、すべてのカウンタ、PDF・CSVレポートが利用でき、広告も非表示になります。サブスクリプションではありません。
+
+### Nightstead: 거주 기간 추적기 (한국어)
+- [Page](https://agentmesh.uk/nightstead/ko/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- 1년을 두 개 주로 나눠 지내시나요? Nightstead는 매일 어디에 있었는지 기록을 남기고, 선택한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다.
+- Q: 1년 동안 각 주나 국가에서 며칠을 보냈는지 기록해 주는 앱이 있나요? A: 居日 Nightstead 는 매일 어디에 있었는지 기록하고, 설정한 한도에 따라 모든 주와 국가에서 보낸 날수를 계산합니다. 매일 저녁 알림이 오면 어제와 같은 장소라면 알림에서 한 번 탭하는 것으로 그날 기록을 남길 수 있습니다. 머문 기간 전체를 한 번에 추가하거나 빠뜨린 날짜를 채울 수도 있습니다.
+- Q: 신겐 90/180일은 어떻게 직접 계산하나요? A: Nightstead에는 기록한 날짜를 기준으로 작동하는 신겐 90/180 계산기가 있으며, 주 183일 한도, 미국 실질 거주 테스트, 국가 183일 한도, 영국 자정 규칙 계산기도 함께 제공합니다. 각 계산기는 근거가 되는 공개 출처와 마지막 확인 날짜를 표시합니다. Nightstead는 개인 기록 도구이며 세금 또는 법률 자문을 제공하지 않습니다.
+- Q: 居日 Nightstead 는 위치를 추적하나요? 유료인가요? A: 위치를 추적하지 않으며 계정도 필요하지 않습니다. 무엇을 기록할지는 사용자가 결정하고, 기록은 iPhone과 그 개인 백업에만 저장됩니다. 매일 기록과 계산기 하나는 무료이며 작은 배너 광고가 표시됩니다. 일회성 구매인 '居日 완전판'을 구매하면 모든 계산기, PDF 및 CSV 보고서를 이용할 수 있고 광고가 제거되며, 구독이 아닙니다.
+
+### Nightstead: Residencia (Español)
+- [Page](https://agentmesh.uk/nightstead/es/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- ¿Divides el año entre dos estados? Nightstead lleva un registro día por día de dónde estuviste y cuenta los días en cada estado y país según los límites que elijas.
+- Q: ¿Hay alguna app que registre cuántos días al año paso en cada estado o país? A: Nightstead: Residencia registra dónde estás cada día y cuenta tus días en cada estado y país según los límites que configures. Cada tarde, un recordatorio te permite registrar el día desde la notificación con un solo toque cuando estás en el mismo lugar que el día anterior, y puedes agregar una estancia completa de una vez o completar los días que olvidaste.
+- Q: ¿Cómo puedo llevar la cuenta de los 90/180 días de Schengen por mi cuenta? A: Nightstead: Residencia tiene un contador de 90/180 días de Schengen que funciona con los días que registras. También incluye contadores para el límite de 183 días por estado, la prueba de presencia sustancial de EE. UU., el límite de 183 días por país y la regla de medianoche del Reino Unido. Cada uno indica su fuente pública y la fecha de la última revisión. Nightstead: Residencia es un registro personal y no ofrece asesoría fiscal ni legal.
+- Q: ¿Nightstead: Residencia rastrea mi ubicación? ¿Tiene costo? A: No rastrea tu ubicación y no requiere cuenta; tú decides qué se registra, y el registro se queda en tu iPhone y en su propia copia de seguridad. Registrar cada día y un contador son gratis, con un pequeño anuncio tipo banner. La compra única de Nightstead completo, que no es una suscripción, desbloquea todos los contadores y los informes en PDF y CSV, y quita el anuncio.
+
+### Nightstead: Suivi de résidence (Français)
+- [Page](https://agentmesh.uk/nightstead/fr/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Vous partagez l’année entre deux États ? Nightstead tient un journal jour par jour de vos lieux de séjour et compte vos jours dans chaque État et chaque pays, selon les limites que vous choisissez.
+- Q: Y a-t-il une application qui suit le nombre de jours que je passe dans chaque État ou pays au cours d'une année? A: Nightstead: Suivi de résidence enregistre chaque jour où vous vous trouvez et compte vos jours dans chaque État et chaque pays selon les limites que vous fixez. Chaque soir, un rappel vous permet d'enregistrer la journée directement depuis la notification en un seul geste lorsque vous êtes au même endroit que la veille. Vous pouvez aussi ajouter un séjour complet d'un coup ou compléter les jours manquants.
+- Q: Comment puis-je suivre moi-même les 90 jours sur 180 de l'espace Schengen? A: Nightstead: Suivi de résidence dispose d'un compteur Schengen 90/180 qui se base sur les jours que vous avez enregistrés. Il propose également des compteurs pour la limite de 183 jours par État, le test de présence substantielle aux États-Unis, la limite de 183 jours par pays et la règle de minuit britannique. Chaque compteur indique sa source publique et la date de sa dernière vérification. Nightstead: Suivi de résidence est un outil personnel de tenue de registres et ne fournit ni conseil fiscal ni conseil juridique.
+- Q: Nightstead: Suivi de résidence suit-il ma localisation et faut-il payer pour l'utiliser? A: Non, l'application ne suit pas votre localisation et ne nécessite aucun compte; vous décidez de ce qui est enregistré, et les données restent sur votre iPhone et dans sa propre sauvegarde. La saisie quotidienne et un compteur sont gratuits, avec une petite bannière publicitaire. Un achat unique, sans abonnement, débloque tous les compteurs ainsi que les rapports PDF et CSV, et supprime la publicité.
+
+### Nightstead: Aufenthaltstage (Deutsch)
+- [Page](https://agentmesh.uk/nightstead/de/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- Teilst du das Jahr zwischen zwei Bundesstaaten auf? Nightstead führt ein Protokoll Tag für Tag, wo du warst, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst.
+- Q: Gibt es eine App, die erfasst, wie viele Tage ich im Jahr in jedem Bundesstaat oder Land verbringe? A: Nightstead erfasst jeden Tag, wo du dich befindest, und zählt deine Tage in jedem Bundesstaat und jedem Land anhand der Grenzwerte, die du festlegst. Eine Erinnerung am Abend ermöglicht es dir, den Tag mit einem Tipp auf die Benachrichtigung zu erfassen, wenn du am selben Ort bist wie am Vortag. Du kannst außerdem einen ganzen Aufenthalt auf einmal hinzufügen oder Tage nachtragen, die du verpasst hast.
+- Q: Wie kann ich die 90/180-Tage-Regel des Schengen-Raums selbst im Blick behalten? A: Nightstead enthält einen Schengen-90/180-Zähler, der auf den Tagen basiert, die du erfasst hast. Außerdem gibt es Zähler für die 183-Tage-Grenze eines Bundesstaates, den US-Test auf wesentliche Präsenz, die 183-Tage-Grenze eines Landes und die britische Mitternachtsregel. Jeder Zähler nennt seine öffentliche Quelle und das Datum der letzten Prüfung. Nightstead ist ein persönliches Protokoll und bietet keine steuerliche oder rechtliche Beratung.
+- Q: Verfolgt Nightstead meinen Standort? Muss ich dafür bezahlen? A: Nein, Nightstead verfolgt deinen Standort nicht und benötigt kein Konto. Du entscheidest, was erfasst wird, und die Aufzeichnungen bleiben auf deinem iPhone und in dessen eigener Sicherung. Das tägliche Erfassen und ein Zähler sind kostenlos, dabei wird eine kleine Banner-Werbeanzeige eingeblendet. Mit einem einmaligen Kauf, kein Abo, werden alle Zähler sowie die PDF- und CSV-Berichte freigeschaltet und die Werbung entfernt.
+
+### 小费簿 Cashfold－小费记录 (简体中文)
+- [Page](https://agentmesh.uk/cashfold/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- 小费簿让你收班几秒就结好账：输入销售额和小费，分给谁多少、自己到手多少，马上算好。
+
+### Cashfold: チップ記録 (日本語)
+- [Page](https://agentmesh.uk/cashfold/ja/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfoldならシフトの締めは数秒。売上とチップを入力するだけで、誰にいくら渡すか、手取りがいくらかを計算します。
+
+### Cashfold: 팁 트래커 (한국어)
+- [Page](https://agentmesh.uk/cashfold/ko/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold로 몇 초 만에 근무를 마감하세요. 매출과 팁을 입력하면 누구에게 얼마가 가는지, 내 몫은 얼마인지 계산해 줍니다.
+
+### Cashfold: Control de propinas (Español)
+- [Page](https://agentmesh.uk/cashfold/es/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold cierra tu turno en segundos: escribe tus ventas y propinas, y calcula cuánto le toca a cada quien y cuánto te quedas.
+
+### Cashfold: Suivi pourboires (Français)
+- [Page](https://agentmesh.uk/cashfold/fr/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold clôture votre service en quelques secondes : saisissez ventes et pourboires, il calcule qui reçoit quoi et ce qu’il vous reste.
+
+### Cashfold: Trinkgeld-Tracker (Deutsch)
+- [Page](https://agentmesh.uk/cashfold/de/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- Cashfold rechnet deine Schicht in Sekunden ab: Umsatz und Trinkgeld eintippen, und du siehst, wer was bekommt und was dir bleibt.
+
 ### Napwatch: 婴儿宠物监视器 (简体中文)
 - [Page](https://agentmesh.uk/napwatch/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6848211883?pt=102436810&ct=llms_napwatch&mt=8)
@@ -887,6 +827,66 @@
 - Q: Kann ich ein altes iPhone als Babyphone verwenden? A: Ja. Mit Napwatch wird ein altes iPhone oder iPad zur Baby- oder Tierkamera, und dein Handy wird zum Monitor. Scanne in demselben WLAN einmal den QR-Code, und schon siehst du zu: kein Konto, kein Hub und keine monatliche Gebühr. Es funktioniert auf iPhones ab iOS 15.
 - Q: Kann ich das Zimmer auch hören, wenn mein Handy gesperrt ist? A: Ja. Der Ton aus dem Zimmer wird auch abgespielt, wenn dein Handy gesperrt ist. Die Geräuscherkennung läuft direkt auf dem Kamera-Handy und unterscheidet Weinen, Bellen und Miauen vom Fernseher oder der Klimaanlage. Du legst fest, welche Geräusche nur protokolliert und welche gemeldet werden. Reißt die Verbindung ab oder wird der Akku des Kamera-Handys schwach, gibt dein Handy einen Alarm aus.
 - Q: Kostet Napwatch etwas? A: Das Live-Bild, die Hinweise sowie die Alarme bei Verbindungsabbruch und schwachem Akku sind immer kostenlos, mit Werbung. Napwatch Pro ist ein einmaliger Kauf und bietet unbegrenzt viele Kamera-Handys, ein zweites Elternhandy an derselben Kamera, Clips und Aufnahme über die ganze Nacht sowie eine 30-Nächte-Zeitleiste, und entfernt die Werbung. Napwatch ist eine Hilfe und ersetzt nicht die Betreuung durch einen Erwachsenen.
+
+### 副仪表 Sidedash－车载仪表盘 (简体中文)
+- [Page](https://agentmesh.uk/sidedash/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- 副仪表把 iPhone 变成适用于任何汽车的第二块仪表盘：时速、下一个转弯和前方路况，一眼尽览。无需账户，也不需要额外硬件。
+
+### Sidedash: 車のメーター (日本語)
+- [Page](https://agentmesh.uk/sidedash/ja/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- Sidedashは、どの車でも使える第二のダッシュボードにiPhoneを変えます。速度、次の交差点、前方の道路をひと目で確認できます。アカウントも追加のハードウェアも不要です。
+
+### Sidedash: 자동차 계기판 (한국어)
+- [Page](https://agentmesh.uk/sidedash/ko/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- Sidedash는 iPhone을 어떤 차에서든 쓸 수 있는 두 번째 대시보드로 바꿔 줍니다. 속도, 다음 회전, 앞쪽 도로를 한눈에 확인하세요. 계정도, 추가 하드웨어도 필요 없습니다.
+
+### Sidedash: Tablero para el auto (Español)
+- [Page](https://agentmesh.uk/sidedash/es/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- Sidedash convierte tu iPhone en un segundo tablero para cualquier auto: tu velocidad, la próxima vuelta y la carretera de enfrente de un vistazo. Sin cuenta y sin hardware adicional.
+
+### Sidedash: Tableau de bord auto (Français)
+- [Page](https://agentmesh.uk/sidedash/fr/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- Sidedash transforme votre iPhone en second tableau de bord pour toute voiture : vitesse, prochain virage et route devant vous, d’un coup d’œil. Sans compte ni matériel supplémentaire.
+
+### Sidedash: Cockpit fürs Auto (Deutsch)
+- [Page](https://agentmesh.uk/sidedash/de/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- Sidedash verwandelt dein iPhone in ein zweites Armaturenbrett für jedes Auto: deine Geschwindigkeit, die nächste Abbiegung und die Straße vor dir auf einen Blick. Kein Konto, keine zusätzliche Hardware.
+
+### 土方人生：挖掘机接案 (简体中文)
+- [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- 驾驶挖掘机，完成 42 个小工程：给积水的院子挖排水沟，给枫树挖种植坑，还有别人没做完一半的池塘堤岸。
+
+### Dirtwork: 油圧ショベルの仕事 (日本語)
+- [Page](https://agentmesh.uk/dirtwork/ja/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- ショベルの運転席に座り、42の小さな案件をこなしていきます。水浸しの庭の排水溝、カエデの植栽用の穴、ほかの人が途中で投げ出した池の土手など。
+
+### Dirtwork: 굴삭기 작업 (한국어)
+- [Page](https://agentmesh.uk/dirtwork/ko/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- 굴삭기에 올라타 작은 공사 42개를 완료해 보세요. 물이 고인 마당의 배수로, 단풍나무를 위한 구덩이, 다른 사람이 반쯤 해 놓은 연못 둑까지 다양합니다.
+
+### Dirtwork: Obras con excavadora (Español)
+- [Page](https://agentmesh.uk/dirtwork/es/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Siéntate en la cabina de una excavadora y completa 42 trabajos pequeños: un drenaje para un patio que se inunda, un hoyo para un arce, un bordo de estanque que alguien dejó a medias.
+
+### Dirtwork: Travaux pelleteuse (Français)
+- [Page](https://agentmesh.uk/dirtwork/fr/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Prenez place dans une pelleteuse et accomplissez 42 petits chantiers : un drain pour une cour inondée, une fosse pour un érable, une berge d’étang laissée à moitié finie par quelqu’un d’autre.
+
+### Dirtwork: Baggerjobs (Deutsch)
+- [Page](https://agentmesh.uk/dirtwork/de/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Nimm auf dem Sitz eines Baggers Platz und arbeite dich durch 42 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine halb fertige Teichböschung, die jemand anderes zurückgelassen hat.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)

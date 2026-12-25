@@ -4,8 +4,28 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-24T23:14:34Z</updated>
+  <updated>2026-12-25T22:01:22Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Drag Bike Garage: Moto Tuner 1.1.0</title><id>https://agentmesh.uk/drag-bike-garage/#1.1.0</id><link href="https://agentmesh.uk/drag-bike-garage/"/><updated>2026-12-25T22:01:22Z</updated><summary>• 3 new bikes: a supermoto, an electric superbike and a turbo dragster, each with its own cup
+• 20 new kinds of parts, from turbochargers to winglets
+• New helmets, jackets, a checked shirt, trousers, boots and gloves
+• 46 new looks: patterned paint, rim lights and light trails
+• Looks now ask before they take your diamonds
+• Fixed: diamonds redeemed with a code did not always arrive
+
+• 3 台新車：滑胎車、電動仿賽、渦輪直線加速車，各有自己的盃賽
+• 20 種新零件，從渦輪增壓到定風翼
+• 新安全帽、外套、格紋襯衫、褲子、靴子和手套
+• 46 款新外觀：花紋烤漆、輪圈燈、車尾光軌
+• 買外觀前會先確認，不會誤扣鑽石
+• 修正：用兌換碼領的鑽石有時沒有入帳</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.1.0</title><id>https://agentmesh.uk/lidlink/#1.1.0</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-25T21:59:55Z</updated><summary>• New: the Deck, with Lidlink for Mac 1.1.0. Keys on your phone open apps, arrange windows and mute the Mac&#x27;s microphone; pick a look and move keys right there.
+• The phone&#x27;s keyboard now types every language, Chinese, Japanese and Korean included. The assistant has its own chat window.
+• Tap, then slide, to drag. Scrolling glides on. Fixed: a click after a shortcut acting as a ⌘-click.
+
+• 新功能「控制台」：搭配 Mac 版 Lidlink 1.1.0，用手機上的按鍵打開 App、排列視窗、將 Mac 的麥克風靜音，外觀和按鍵位置都能直接在上面改。
+• 手機鍵盤現在能輸入各種語言，包括注音等中文輸入法。助理有了自己的聊天視窗。
+• 點一下再滑動就能拖曳，捲動也有慣性了。修正：用過快速鍵後，點擊會變成 ⌘ 點按。</summary></entry>
   <entry><title>Roomory: Floor Plans 2.16.0</title><id>https://agentmesh.uk/roomory/#2.16.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-24T23:14:34Z</updated><summary>Floor plan straight to 3D: Import a floor plan and its walls, doors, windows, columns and furniture are drawn in one go.
 Unsure spots are marked: What was hard to read gets a “?”; tap it to correct it.
 A clearer view while furnishing: The plan is larger while the furniture list is open, so you see where each piece lands.
@@ -26,7 +46,6 @@ Buy Roomory Pro once: Pay once for all furniture, materials and pro exports, wit
 • 用相機即時掃描時，畫面和框會跟著手機一起轉。
 • 「完整檢查房間」裡，照片找到的疑似鏡頭，現在會寫進報告的建議和給房東的訊息。
 • 照片讀不出來，或房間平面圖畫不出來時，會直接告訴你。</summary></entry>
-  <entry><title>Drag Bike Garage: Moto Tuner 1.0.0</title><id>https://agentmesh.uk/drag-bike-garage/#1.0.0</id><link href="https://agentmesh.uk/drag-bike-garage/"/><updated>2026-12-24T21:07:10Z</updated><summary></summary></entry>
   <entry><title>Dirtwork: Excavator Jobs 1.0.0</title><id>https://agentmesh.uk/dirtwork/#1.0.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-24T19:59:58Z</updated><summary></summary></entry>
   <entry><title>Siteward: AI Web Agent 1.4.1</title><id>https://agentmesh.uk/autotap/#1.4.1</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-24T18:38:22Z</updated><summary>Wait steps longer than 15 seconds now wait to the end instead of failing the run.
 Add condition adds a condition again.
@@ -78,11 +97,6 @@ Good to know: Max is now the meter&#x27;s fast reading, up to about 6 dB higher 
 • 備份還原開始後，不會再看起來像已取消，資料卻仍被換掉。
 • Daikon 開著時，提醒也會跳出來。
 • App 鎖定也會蓋住備份畫面。</summary></entry>
-  <entry><title>Lidlink - Remote Desktop 1.0.4</title><id>https://agentmesh.uk/lidlink/#1.0.4</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-24T14:48:04Z</updated><summary>• Smoother picture: steadier on home Wi-Fi with Lidlink for Mac 1.0.2, and fewer stutters on mobile networks.
-• Away from home it connects through more networks. Fixed: two-finger clicks and scrolling in touch mode, and pasting over Remote Desktop.
-
-• 畫面更順：搭配 Mac 版 Lidlink 1.0.2，在家用 Wi-Fi 更穩定；行動網路下也較少停頓。
-• 在外面能從更多種網路連回來；修正觸控模式的兩指點按與捲動，以及遠端桌面的貼上。</summary></entry>
   <entry><title>Napwatch: Baby Monitor 1.0.3</title><id>https://agentmesh.uk/napwatch/#1.0.3</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-24T11:21:27Z</updated><summary>• The lost-connection alarm now sounds in time when the camera phone drops out right after pairing or just after you start listening.
 • Deleting a recording no longer closes the app.
 • A new or reset camera phone can take the place of the old one without Pro: tap Add a camera phone, then Replace.

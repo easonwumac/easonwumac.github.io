@@ -127,96 +127,6 @@
    "url": "https://agentmesh.uk/roomory/en/"
   },
   {
-   "app": "Wallglass: Stud Finder",
-   "question": "Can an iPhone work as a stud finder?",
-   "answer": "Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.",
-   "url": "https://agentmesh.uk/wallglass/en/"
-  },
-  {
-   "app": "Wallglass: Stud Finder",
-   "question": "Can Wallglass find wires and pipes in the wall?",
-   "answer": "Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.",
-   "url": "https://agentmesh.uk/wallglass/en/"
-  },
-  {
-   "app": "Wallglass: Stud Finder",
-   "question": "Is Wallglass free?",
-   "answer": "You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro is a one-time US$9.99 purchase, no subscription: unlimited scans and no ads. No account needed.",
-   "url": "https://agentmesh.uk/wallglass/en/"
-  },
-  {
-   "app": "Kaiwell: Chinese Handwriting",
-   "question": "Is there an app for practising Chinese handwriting that grades stroke order?",
-   "answer": "Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.",
-   "url": "https://agentmesh.uk/kaiwell/en/"
-  },
-  {
-   "app": "Kaiwell: Chinese Handwriting",
-   "question": "Can I copy out the Heart Sutra or Tang poems on an iPad?",
-   "answer": "Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.",
-   "url": "https://agentmesh.uk/kaiwell/en/"
-  },
-  {
-   "app": "Kaiwell: Chinese Handwriting",
-   "question": "Is Kaiwell free?",
-   "answer": "It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.",
-   "url": "https://agentmesh.uk/kaiwell/en/"
-  },
-  {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Can my phone help me find where a jigsaw piece goes?",
-   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "How do I sort out the edge pieces quickly?",
-   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
-   "app": "PuzzSpot: Jigsaw Finder",
-   "question": "Does PuzzSpot upload my photos?",
-   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
-   "url": "https://agentmesh.uk/puzzspot/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
-   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Can Peekless guarantee it finds every hidden camera?",
-   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Peekless: Hidden Cam Detector",
-   "question": "Is Peekless free, and are my scans uploaded?",
-   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
-   "url": "https://agentmesh.uk/peekless/en/"
-  },
-  {
-   "app": "Stillreel: Film Still Camera",
-   "question": "How do I turn a photo into a film still with a subtitle?",
-   "answer": "Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.",
-   "url": "https://agentmesh.uk/stillreel/en/"
-  },
-  {
-   "app": "Stillreel: Film Still Camera",
-   "question": "Can I cut my phone photos into a movie trailer?",
-   "answer": "Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.",
-   "url": "https://agentmesh.uk/stillreel/en/"
-  },
-  {
-   "app": "Stillreel: Film Still Camera",
-   "question": "Is Stillreel free, and what does Pro add?",
-   "answer": "The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.",
-   "url": "https://agentmesh.uk/stillreel/en/"
-  },
-  {
    "app": "Tidypoint: Family Chore Chart",
    "question": "Is there an app that splits chores fairly and rotates turns?",
    "answer": "Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.",
@@ -233,6 +143,24 @@
    "question": "How does my family share Tidypoint?",
    "answer": "Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.",
    "url": "https://agentmesh.uk/tidypoint/en/"
+  },
+  {
+   "app": "Wallglass: Stud Finder",
+   "question": "Can an iPhone work as a stud finder?",
+   "answer": "Yes. With Wallglass you lay the phone flat with one end against the wall and slide it along: the magnetometer picks up iron and steel, the camera watches the floor to track position, and a map of the wall builds up. Screws, nails and steel studs glow, each stud with its distance from your start; wood studs show through the screws and nails in them.",
+   "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Wallglass: Stud Finder",
+   "question": "Can Wallglass find wires and pipes in the wall?",
+   "answer": "Live wires show in red while something on them draws power, and you can follow one from ceiling to floor. Wires without current, plastic pipes and the wood itself do not show, and concrete walls full of rebar read high everywhere. Always switch off the power before drilling.",
+   "url": "https://agentmesh.uk/wallglass/en/"
+  },
+  {
+   "app": "Wallglass: Stud Finder",
+   "question": "Is Wallglass free?",
+   "answer": "You get 3 free scans a day, plus one more for each short ad you choose to watch (up to 3 a day). Wallglass Pro is a one-time US$9.99 purchase, no subscription: unlimited scans and no ads. No account needed.",
+   "url": "https://agentmesh.uk/wallglass/en/"
   },
   {
    "app": "Unfoldling: Storybook Puzzles",
@@ -253,28 +181,22 @@
    "url": "https://agentmesh.uk/unfoldling/en/"
   },
   {
-   "app": "Lidlink - Remote Desktop",
-   "question": "How do I control my Mac or Windows PC from an iPhone?",
-   "answer": "Install Lidlink on the iPhone or iPad and the free Lidlink for Mac or Windows on the computer, then scan the code the computer shows. You work it by touch, trackpad, keyboard or Apple Pencil, with no account.",
-   "url": "https://agentmesh.uk/lidlink/"
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Can my phone help me find where a jigsaw piece goes?",
+   "answer": "Yes. In PuzzSpot, photograph the box lid lying flat and choose the piece count, then hold a piece under the camera: its most likely spot lights up on the box picture with that cell outlined. Found places are kept, so you can pick up where you left off.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
   },
   {
-   "app": "Lidlink - Remote Desktop",
-   "question": "Can I reach my home computer from outside without port forwarding?",
-   "answer": "Yes, with no ports to open. Lidlink connects the phone straight to the computer from another network or mobile data, through the router, IPv6 or Tailscale, with no relay server in between. A few office and hotel networks block direct connections.",
-   "url": "https://agentmesh.uk/lidlink/"
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "How do I sort out the edge pieces quickly?",
+   "answer": "Open Find edge pieces and point the camera straight down at loose pieces: edge pieces glow teal and corners gold, with no turning each one over.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
   },
   {
-   "app": "Lidlink - Remote Desktop",
-   "question": "Can an iPhone or iPad be an extra display for a Mac?",
-   "answer": "Yes. Extend in Lidlink turns an iPhone or iPad into an extra display for a Mac and is part of the free plan. Extend is not available on Windows.",
-   "url": "https://agentmesh.uk/lidlink/"
-  },
-  {
-   "app": "Lidlink - Remote Desktop",
-   "question": "Is Lidlink free?",
-   "answer": "The free plan covers one computer, with Extend and two screens, and shows ads. Lidlink Pro adds every computer and removes ads, bought once or as a subscription that also adds 10,000 assistant points a month. The Mac and Windows apps are free.",
-   "url": "https://agentmesh.uk/lidlink/"
+   "app": "PuzzSpot: Jigsaw Finder",
+   "question": "Does PuzzSpot upload my photos?",
+   "answer": "No. There is no account; box photos and progress stay on your device, and all recognition runs on your iPhone or iPad, so photos are never uploaded.",
+   "url": "https://agentmesh.uk/puzzspot/en/"
   },
   {
    "app": "Shatterbox: Smash Your Photos",
@@ -295,22 +217,22 @@
    "url": "https://agentmesh.uk/shatterbox/en/"
   },
   {
-   "app": "Nightstead: Residency Tracker",
-   "question": "What app tracks how many days a year I spend in each state or country?",
-   "answer": "Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.",
-   "url": "https://agentmesh.uk/nightstead/en/"
+   "app": "Stillreel: Film Still Camera",
+   "question": "How do I turn a photo into a film still with a subtitle?",
+   "answer": "Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.",
+   "url": "https://agentmesh.uk/stillreel/en/"
   },
   {
-   "app": "Nightstead: Residency Tracker",
-   "question": "How can I keep track of the Schengen 90/180 days myself?",
-   "answer": "Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.",
-   "url": "https://agentmesh.uk/nightstead/en/"
+   "app": "Stillreel: Film Still Camera",
+   "question": "Can I cut my phone photos into a movie trailer?",
+   "answer": "Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.",
+   "url": "https://agentmesh.uk/stillreel/en/"
   },
   {
-   "app": "Nightstead: Residency Tracker",
-   "question": "Does Nightstead track my location, and is it free?",
-   "answer": "It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.",
-   "url": "https://agentmesh.uk/nightstead/en/"
+   "app": "Stillreel: Film Still Camera",
+   "question": "Is Stillreel free, and what does Pro add?",
+   "answer": "The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.",
+   "url": "https://agentmesh.uk/stillreel/en/"
   },
   {
    "app": "Handsnap: Mahjong Scorer",
@@ -353,6 +275,84 @@
    "question": "Are my charts uploaded anywhere?",
    "answer": "No. Charts and progress stay on your device with no account; only feedback you choose to send from Settings leaves it.",
    "url": "https://agentmesh.uk/needlemark/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "How do I check a hotel room or rental for hidden cameras with my phone?",
+   "answer": "Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Can Peekless guarantee it finds every hidden camera?",
+   "answer": "No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Peekless: Hidden Cam Detector",
+   "question": "Is Peekless free, and are my scans uploaded?",
+   "answer": "The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.",
+   "url": "https://agentmesh.uk/peekless/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Is there an app for practising Chinese handwriting that grades stroke order?",
+   "answer": "Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Can I copy out the Heart Sutra or Tang poems on an iPad?",
+   "answer": "Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Kaiwell: Chinese Handwriting",
+   "question": "Is Kaiwell free?",
+   "answer": "It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.",
+   "url": "https://agentmesh.uk/kaiwell/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "What app tracks how many days a year I spend in each state or country?",
+   "answer": "Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "How can I keep track of the Schengen 90/180 days myself?",
+   "answer": "Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Nightstead: Residency Tracker",
+   "question": "Does Nightstead track my location, and is it free?",
+   "answer": "It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.",
+   "url": "https://agentmesh.uk/nightstead/en/"
+  },
+  {
+   "app": "Lidlink - Remote Desktop",
+   "question": "How do I control my Mac or Windows PC from an iPhone?",
+   "answer": "Install Lidlink on the iPhone or iPad and the free Lidlink for Mac or Windows on the computer, then scan the code the computer shows. You work it by touch, trackpad, keyboard or Apple Pencil, with no account.",
+   "url": "https://agentmesh.uk/lidlink/"
+  },
+  {
+   "app": "Lidlink - Remote Desktop",
+   "question": "Can I reach my home computer from outside without port forwarding?",
+   "answer": "Yes, with no ports to open. Lidlink connects the phone straight to the computer from another network or mobile data, through the router, IPv6 or Tailscale, with no relay server in between. A few office and hotel networks block direct connections.",
+   "url": "https://agentmesh.uk/lidlink/"
+  },
+  {
+   "app": "Lidlink - Remote Desktop",
+   "question": "Can an iPhone or iPad be an extra display for a Mac?",
+   "answer": "Yes. Extend in Lidlink turns an iPhone or iPad into an extra display for a Mac and is part of the free plan. Extend is not available on Windows.",
+   "url": "https://agentmesh.uk/lidlink/"
+  },
+  {
+   "app": "Lidlink - Remote Desktop",
+   "question": "Is Lidlink free?",
+   "answer": "The free plan covers one computer, with Extend and two screens, and shows ads. Lidlink Pro adds every computer and removes ads, bought once or as a subscription that also adds 10,000 assistant points a month. The Mac and Windows apps are free.",
+   "url": "https://agentmesh.uk/lidlink/"
   },
   {
    "app": "Napwatch: Baby Monitor",
