@@ -67,23 +67,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Roomory: Plans de maison](https://agentmesh.uk/roomory/fr/)
 - [Deutsch: Roomory: Räume planen](https://agentmesh.uk/roomory/de/)
 
-## Tidypoint: Family Chore Chart / 家事幣 Tidypoint－家事分工
-- [Page](https://agentmesh.uk/tidypoint/en/)
-- [中文頁面](https://agentmesh.uk/tidypoint/)
-- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
-- [Support and FAQ](https://agentmesh.uk/tidypoint/support.html)
-- Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.
-- 家事幣告訴你家裡現在該做什麼、輪到誰做。打開、點勾勾，就完成了。
-- Q: Is there an app that splits chores fairly and rotates turns? A: Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.
-- Q: How do Tidypoint's coins work? A: Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.
-- Q: How does my family share Tidypoint? A: Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.
-- [简体中文: 家事币 Tidypoint－家务分工](https://agentmesh.uk/tidypoint/zh-Hans/)
-- [日本語: Tidypoint: 家事チャート](https://agentmesh.uk/tidypoint/ja/)
-- [한국어: Tidypoint: 가족 집안일 차트](https://agentmesh.uk/tidypoint/ko/)
-- [Español: Tidypoint: Tareas del Hogar](https://agentmesh.uk/tidypoint/es/)
-- [Français: Tidypoint: Tâches familiales](https://agentmesh.uk/tidypoint/fr/)
-- [Deutsch: Tidypoint: Familien-Putzplan](https://agentmesh.uk/tidypoint/de/)
-
 ## Wallglass: Stud Finder / 透牆 Wallglass－牆內探測
 - [Page](https://agentmesh.uk/wallglass/en/)
 - [中文頁面](https://agentmesh.uk/wallglass/)
@@ -101,22 +84,39 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Wallglass: Scanner mural](https://agentmesh.uk/wallglass/fr/)
 - [Deutsch: Wallglass: Wandscanner](https://agentmesh.uk/wallglass/de/)
 
-## Unfoldling: Storybook Puzzles / 展頁 Unfoldling－立體書解謎
-- [Page](https://agentmesh.uk/unfoldling/en/)
-- [中文頁面](https://agentmesh.uk/unfoldling/)
-- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
-- [Support and FAQ](https://agentmesh.uk/unfoldling/support.html)
-- Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs.
-- 展頁是一款在古董立體書裡進行的解謎遊戲。每一頁都是一個紙做的小世界：戴紅帽的女孩、一把金鑰匙，還有由彩色紙拉片操縱的吊橋、梯子、高塔、木筏、升降台、轉盤、柵門和籠子。
-- Q: What kind of game is Unfoldling? A: A puzzle game inside an antique pop-up book. Pull a colored paper tab and every drawbridge, ladder or raft of that color swings; after each pull the girl in the red hood walks as far toward the golden key as she can. Work out the order of the pulls to get her to the key, across 100 pages in 10 chapters.
-- Q: What if I get stuck in Unfoldling? A: Step back one pull at a time, or tap the hint button to see the next tab to pull. You start with three hints, an optional video gives three more, and packs of 10 or 40 are for sale. Every piece wears its tab's color and shape, and faint previews show where it will swing and where the girl will end up.
-- Q: Is Unfoldling free? Are there ads? A: It is free to play. Ads appear only between pages and on the page list, never while you solve; a one-time purchase removes them. Only a failed try uses a heart, and hearts come back one an hour, up to 24.
-- [简体中文: 展页 Unfoldling－立体书解谜](https://agentmesh.uk/unfoldling/zh-Hans/)
-- [日本語: Unfoldling: 飛び出す絵本パズル](https://agentmesh.uk/unfoldling/ja/)
-- [한국어: Unfoldling: 동화책 퍼즐](https://agentmesh.uk/unfoldling/ko/)
-- [Español: Unfoldling: Libro de acertijos](https://agentmesh.uk/unfoldling/es/)
-- [Français: Unfoldling : Livre d'énigmes](https://agentmesh.uk/unfoldling/fr/)
-- [Deutsch: Unfoldling: Bilderbuch-Rätsel](https://agentmesh.uk/unfoldling/de/)
+## Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
+- [Page](https://agentmesh.uk/peekless/en/)
+- [中文頁面](https://agentmesh.uk/peekless/)
+- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
+- [Support and FAQ](https://agentmesh.uk/peekless/support.html)
+- Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
+- 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
+- Q: How do I check a hotel room or rental for hidden cameras with my phone? A: Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
+- Q: Can Peekless guarantee it finds every hidden camera? A: No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
+- Q: Is Peekless free, and are my scans uploaded? A: The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
+- [简体中文: 无窥 Peekless－防偷拍检测](https://agentmesh.uk/peekless/zh-Hans/)
+- [日本語: Peekless: 隠しカメラ検出](https://agentmesh.uk/peekless/ja/)
+- [한국어: Peekless: 몰래카메라 탐지](https://agentmesh.uk/peekless/ko/)
+- [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
+- [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
+- [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
+
+## Kaiwell: Chinese Handwriting / 一筆一畫：練字帖
+- [Page](https://agentmesh.uk/kaiwell/en/)
+- [中文頁面](https://agentmesh.uk/kaiwell/)
+- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
+- [Support and FAQ](https://agentmesh.uk/kaiwell/support.html)
+- Copy Tang and Song dynasty poems, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix.
+- 一字一字抄寫唐詩、宋詞、論語與心經，寫完整篇就是一張蓋上你印章的直書稿紙作品。每個字都依字形與台灣的標準筆順評分，寫完馬上知道哪一筆要改。
+- Q: Is there an app for practising Chinese handwriting that grades stroke order? A: Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.
+- Q: Can I copy out the Heart Sutra or Tang poems on an iPad? A: Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.
+- Q: Is Kaiwell free? A: It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.
+- [简体中文: 一笔一画：繁体字书写练习](https://agentmesh.uk/kaiwell/zh-Hans/)
+- [日本語: Kaiwell: 繁体字の手書き](https://agentmesh.uk/kaiwell/ja/)
+- [한국어: Kaiwell: 중국어 손글씨](https://agentmesh.uk/kaiwell/ko/)
+- [Español: Kaiwell: Escritura china](https://agentmesh.uk/kaiwell/es/)
+- [Français: Kaiwell: Écriture chinoise](https://agentmesh.uk/kaiwell/fr/)
+- [Deutsch: Kaiwell: Chinesisch schreiben](https://agentmesh.uk/kaiwell/de/)
 
 ## PuzzSpot: Jigsaw Finder / 拼哪裡 PuzzSpot－拼圖找位
 - [Page](https://agentmesh.uk/puzzspot/en/)
@@ -135,6 +135,83 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: PuzzSpot : trouver sa place](https://agentmesh.uk/puzzspot/fr/)
 - [Deutsch: PuzzSpot: Puzzleteile finden](https://agentmesh.uk/puzzspot/de/)
 
+## Stillreel: Film Still Camera / 劇照機 Stillreel－電影劇照
+- [Page](https://agentmesh.uk/stillreel/en/)
+- [中文頁面](https://agentmesh.uk/stillreel/)
+- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
+- [Support and FAQ](https://agentmesh.uk/stillreel/support.html)
+- Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.
+- 劇照機把相機變成片場。每張照片都會拍成一格電影劇照：套上電影色調、裁成電影畫面比例，下方再加一句字幕台詞。
+- Q: How do I turn a photo into a film still with a subtitle? A: Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.
+- Q: Can I cut my phone photos into a movie trailer? A: Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.
+- Q: Is Stillreel free, and what does Pro add? A: The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.
+- [简体中文: 剧照机 Stillreel－电影剧照](https://agentmesh.uk/stillreel/zh-Hans/)
+- [日本語: Stillreel: 映画風カメラ](https://agentmesh.uk/stillreel/ja/)
+- [한국어: Stillreel: 영화 스틸 카메라](https://agentmesh.uk/stillreel/ko/)
+- [Español: Stillreel: cámara de cine](https://agentmesh.uk/stillreel/es/)
+- [Français: Stillreel : caméra de cinéma](https://agentmesh.uk/stillreel/fr/)
+- [Deutsch: Stillreel: Filmstill-Kamera](https://agentmesh.uk/stillreel/de/)
+
+## Tidypoint: Family Chore Chart / 家事幣 Tidypoint－家事分工
+- [Page](https://agentmesh.uk/tidypoint/en/)
+- [中文頁面](https://agentmesh.uk/tidypoint/)
+- [App Store](https://apps.apple.com/app/id6843021160?pt=102436810&ct=llms_tidypoint&mt=8)
+- [Support and FAQ](https://agentmesh.uk/tidypoint/support.html)
+- Tidypoint shows what needs doing at home and who should do it. Open it, tap the check, done.
+- 家事幣告訴你家裡現在該做什麼、輪到誰做。打開、點勾勾，就完成了。
+- Q: Is there an app that splits chores fairly and rotates turns? A: Tidypoint lists the chores due now and whose turn each one is. Fair mode gives the next chore to whoever is furthest behind; you can also take turns, assign it, or let anyone grab it, and a turn left undone passes on to the next person.
+- Q: How do Tidypoint's coins work? A: Every chore pays coins from the family treasury. Spend them on rewards your family agrees on, like picking tonight's dinner, and spent coins go back to the treasury. Auction a chore nobody wants and whoever asks for the fewest coins takes it; the podium shows who earned the most.
+- Q: How does my family share Tidypoint? A: Invite family with a QR code or link over iCloud, and everyone sees the same home and coins; reminders only go to the person whose turn it is. Widgets offer one-tap check-off, with Siri and Shortcuts and NFC stickers, and in Taiwan you can see garbage trucks live in New Taipei, Taichung, Tainan and Kaohsiung.
+- [简体中文: 家事币 Tidypoint－家务分工](https://agentmesh.uk/tidypoint/zh-Hans/)
+- [日本語: Tidypoint: 家事チャート](https://agentmesh.uk/tidypoint/ja/)
+- [한국어: Tidypoint: 가족 집안일 차트](https://agentmesh.uk/tidypoint/ko/)
+- [Español: Tidypoint: Tareas del Hogar](https://agentmesh.uk/tidypoint/es/)
+- [Français: Tidypoint: Tâches familiales](https://agentmesh.uk/tidypoint/fr/)
+- [Deutsch: Tidypoint: Familien-Putzplan](https://agentmesh.uk/tidypoint/de/)
+
+## Unfoldling: Storybook Puzzles / 展頁 Unfoldling－立體書解謎
+- [Page](https://agentmesh.uk/unfoldling/en/)
+- [中文頁面](https://agentmesh.uk/unfoldling/)
+- [App Store](https://apps.apple.com/app/id6828176203?pt=102436810&ct=llms_unfoldling&mt=8)
+- [Support and FAQ](https://agentmesh.uk/unfoldling/support.html)
+- Unfoldling is a puzzle game set inside an antique pop-up book. Every page is a little paper world: a girl in a red hood, a golden key, and drawbridges, ladders, towers, rafts, lifts, turning wheels, gates and cages worked by colored paper pull tabs.
+- 展頁是一款在古董立體書裡進行的解謎遊戲。每一頁都是一個紙做的小世界：戴紅帽的女孩、一把金鑰匙，還有由彩色紙拉片操縱的吊橋、梯子、高塔、木筏、升降台、轉盤、柵門和籠子。
+- Q: What kind of game is Unfoldling? A: A puzzle game inside an antique pop-up book. Pull a colored paper tab and every drawbridge, ladder or raft of that color swings; after each pull the girl in the red hood walks as far toward the golden key as she can. Work out the order of the pulls to get her to the key, across 100 pages in 10 chapters.
+- Q: What if I get stuck in Unfoldling? A: Step back one pull at a time, or tap the hint button to see the next tab to pull. You start with three hints, an optional video gives three more, and packs of 10 or 40 are for sale. Every piece wears its tab's color and shape, and faint previews show where it will swing and where the girl will end up.
+- Q: Is Unfoldling free? Are there ads? A: It is free to play. Ads appear only between pages and on the page list, never while you solve; a one-time purchase removes them. Only a failed try uses a heart, and hearts come back one an hour, up to 24.
+- [简体中文: 展页 Unfoldling－立体书解谜](https://agentmesh.uk/unfoldling/zh-Hans/)
+- [日本語: Unfoldling: 飛び出す絵本パズル](https://agentmesh.uk/unfoldling/ja/)
+- [한국어: Unfoldling: 동화책 퍼즐](https://agentmesh.uk/unfoldling/ko/)
+- [Español: Unfoldling: Libro de acertijos](https://agentmesh.uk/unfoldling/es/)
+- [Français: Unfoldling : Livre d'énigmes](https://agentmesh.uk/unfoldling/fr/)
+- [Deutsch: Unfoldling: Bilderbuch-Rätsel](https://agentmesh.uk/unfoldling/de/)
+
+## Sidedash: Car Dashboard / 副儀表 Sidedash－導航時速表
+- [Page](https://agentmesh.uk/sidedash/en/)
+- [中文頁面](https://agentmesh.uk/sidedash/)
+- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
+- [Support and FAQ](https://agentmesh.uk/sidedash/support.html)
+- Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware.
+- 副儀表把 iPhone 變成任何車都能用的第二個儀表板：時速、下一個轉彎和前方的測速照相，一眼就看到。免帳號，不用額外硬體。
+- [简体中文: 副仪表 Sidedash－车载仪表盘](https://agentmesh.uk/sidedash/zh-Hans/)
+- [日本語: Sidedash: 車のメーター](https://agentmesh.uk/sidedash/ja/)
+- [한국어: Sidedash: 자동차 계기판](https://agentmesh.uk/sidedash/ko/)
+- [Español: Sidedash: Tablero para el auto](https://agentmesh.uk/sidedash/es/)
+- [Français: Sidedash: Tableau de bord auto](https://agentmesh.uk/sidedash/fr/)
+- [Deutsch: Sidedash: Cockpit fürs Auto](https://agentmesh.uk/sidedash/de/)
+
+## Lidlink - Remote Desktop / Lidlink - 遠端桌面
+- [Page](https://agentmesh.uk/lidlink/)
+- [中文頁面](https://agentmesh.uk/lidlink/zh/)
+- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
+- [Support and FAQ](https://agentmesh.uk/lidlink/support.html)
+- Use your Mac or Windows PC from your iPhone or iPad, wherever you are. Lidlink streams the computer's screen and sound efficiently, with low delay and little data, and you work it with touch, a trackpad, the keyboard or Apple Pencil.
+- 不論身在何處，都能用 iPhone 或 iPad 操作你的 Mac 或 Windows PC。Lidlink 以高效率串流電腦的螢幕與聲音，延遲低、流量省，可用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作。
+- Q: How do I control my Mac or Windows PC from an iPhone? A: Install Lidlink on the iPhone or iPad and the free Lidlink for Mac or Windows on the computer, then scan the code the computer shows. You work it by touch, trackpad, keyboard or Apple Pencil, with no account.
+- Q: Can I reach my home computer from outside without port forwarding? A: Yes, with no ports to open. Lidlink connects the phone straight to the computer from another network or mobile data, through the router, IPv6 or Tailscale, with no relay server in between. A few office and hotel networks block direct connections.
+- Q: Can an iPhone or iPad be an extra display for a Mac? A: Yes. Extend in Lidlink turns an iPhone or iPad into an extra display for a Mac and is part of the free plan. Extend is not available on Windows.
+- Q: Is Lidlink free? A: The free plan covers one computer, with Extend and two screens, and shows ads. Lidlink Pro adds every computer and removes ads, bought once or as a subscription that also adds 10,000 assistant points a month. The Mac and Windows apps are free.
+
 ## Shatterbox: Smash Your Photos / 碎碎平安 Shatterbox－紓壓砸東西
 - [Page](https://agentmesh.uk/shatterbox/en/)
 - [中文頁面](https://agentmesh.uk/shatterbox/)
@@ -152,22 +229,56 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Shatterbox: Brisez vos photos](https://agentmesh.uk/shatterbox/fr/)
 - [Deutsch: Shatterbox: Fotos zertrümmern](https://agentmesh.uk/shatterbox/de/)
 
-## Stillreel: Film Still Camera / 劇照機 Stillreel－電影劇照
-- [Page](https://agentmesh.uk/stillreel/en/)
-- [中文頁面](https://agentmesh.uk/stillreel/)
-- [App Store](https://apps.apple.com/app/id6840055328?pt=102436810&ct=llms_stillreel&mt=8)
-- [Support and FAQ](https://agentmesh.uk/stillreel/support.html)
-- Stillreel turns the camera into a film set. Every photo comes out as a still from a movie: graded in a film look, framed in a cinema aspect ratio, with a subtitle line at the bottom.
-- 劇照機把相機變成片場。每張照片都會拍成一格電影劇照：套上電影色調、裁成電影畫面比例，下方再加一句字幕台詞。
-- Q: How do I turn a photo into a film still with a subtitle? A: Open Stillreel, pick a look named after a film genre (summer drama, noir, road movie and more) and press the shutter: the photo is graded in that look and framed in a cinema ratio from 1.37 to 2.39. Pick a suggested line or write your own to sit at the bottom as a subtitle. Photos you already have can be brought in and developed too.
-- Q: Can I cut my phone photos into a movie trailer? A: Yes. Stillreel groups stills into films by day and cuts a trailer with title cards, music and pacing in one tap; This week's trailer gathers the last seven days into one cut, and posters come in many styles.
-- Q: Is Stillreel free, and what does Pro add? A: The camera, 12 looks, lines, trailers and posters are free, with no ads while you shoot. Stillreel Pro, monthly or yearly, adds every look, poster and trailer style, 3D depth trailers, no ads, and AI lines written from the frame by Anthropic's Claude, with your consent.
-- [简体中文: 剧照机 Stillreel－电影剧照](https://agentmesh.uk/stillreel/zh-Hans/)
-- [日本語: Stillreel: 映画風カメラ](https://agentmesh.uk/stillreel/ja/)
-- [한국어: Stillreel: 영화 스틸 카메라](https://agentmesh.uk/stillreel/ko/)
-- [Español: Stillreel: cámara de cine](https://agentmesh.uk/stillreel/es/)
-- [Français: Stillreel : caméra de cinéma](https://agentmesh.uk/stillreel/fr/)
-- [Deutsch: Stillreel: Filmstill-Kamera](https://agentmesh.uk/stillreel/de/)
+## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
+- [Page](https://agentmesh.uk/dirtwork/en/)
+- [中文頁面](https://agentmesh.uk/dirtwork/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
+- Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
+- 坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
+- Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
+- Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
+- Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
+- Q: Do I have to pay to finish Dirtwork? A: No. Every job can be finished with three stars without paying. The game is free to download, and purchases are optional: diamonds, machines, helpers, packs, Free Site, a monthly pass and removing ads.
+- Q: Which excavators are in Dirtwork? A: There are four, from 1.8 to 22 tons, to rent for a job or to own, with eight buckets from 22 to 120 cm, eleven upgrades and a hydraulic breaker for concrete.
+- Q: What is there to do in Dirtwork after the 42 jobs? A: Contracts never run out: size, weather and soil change every time, with a bonus for doing it the client's way. As the company grows you can hire operators for spare machines. Free Site has no goal and lets you pick any lot and machine.
+- [简体中文: 土方人生：挖掘机接案](https://agentmesh.uk/dirtwork/zh-Hans/)
+- [日本語: Dirtwork: 油圧ショベルの仕事](https://agentmesh.uk/dirtwork/ja/)
+- [한국어: Dirtwork: 굴삭기 작업](https://agentmesh.uk/dirtwork/ko/)
+- [Español: Dirtwork: Obras con excavadora](https://agentmesh.uk/dirtwork/es/)
+- [Français: Dirtwork: Travaux pelleteuse](https://agentmesh.uk/dirtwork/fr/)
+- [Deutsch: Dirtwork: Baggerjobs](https://agentmesh.uk/dirtwork/de/)
+
+## Cashfold: Tip Tracker / 小費簿 Cashfold－小費記錄
+- [Page](https://agentmesh.uk/cashfold/en/)
+- [中文頁面](https://agentmesh.uk/cashfold/)
+- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
+- [Support and FAQ](https://agentmesh.uk/cashfold/support.html)
+- Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep.
+- 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
+- [简体中文: 小费簿 Cashfold－小费记录](https://agentmesh.uk/cashfold/zh-Hans/)
+- [日本語: Cashfold: チップ記録](https://agentmesh.uk/cashfold/ja/)
+- [한국어: Cashfold: 팁 트래커](https://agentmesh.uk/cashfold/ko/)
+- [Español: Cashfold: Control de propinas](https://agentmesh.uk/cashfold/es/)
+- [Français: Cashfold: Suivi pourboires](https://agentmesh.uk/cashfold/fr/)
+- [Deutsch: Cashfold: Trinkgeld-Tracker](https://agentmesh.uk/cashfold/de/)
+
+## Nightstead: Residency Tracker / 居日：居住天數紀錄
+- [Page](https://agentmesh.uk/nightstead/en/)
+- [中文頁面](https://agentmesh.uk/nightstead/)
+- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
+- [Support and FAQ](https://agentmesh.uk/nightstead/support.html)
+- Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.
+- 一年住在兩個州、常常出國？居日逐日記下你人在哪裡，依你設定的上限，計算你在每個州與每個國家待了幾天。
+- Q: What app tracks how many days a year I spend in each state or country? A: Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.
+- Q: How can I keep track of the Schengen 90/180 days myself? A: Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.
+- Q: Does Nightstead track my location, and is it free? A: It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.
+- [简体中文: 居日：居住天数记录](https://agentmesh.uk/nightstead/zh-Hans/)
+- [日本語: Nightstead: 居住日数トラッカー](https://agentmesh.uk/nightstead/ja/)
+- [한국어: Nightstead: 거주 기간 추적기](https://agentmesh.uk/nightstead/ko/)
+- [Español: Nightstead: Residencia](https://agentmesh.uk/nightstead/es/)
+- [Français: Nightstead: Suivi de résidence](https://agentmesh.uk/nightstead/fr/)
+- [Deutsch: Nightstead: Aufenthaltstage](https://agentmesh.uk/nightstead/de/)
 
 ## Handsnap: Mahjong Scorer / 拍牌算分 Handsnap－麻將計分
 - [Page](https://agentmesh.uk/handsnap/en/)
@@ -204,83 +315,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Français: Needlemark : Point de croix](https://agentmesh.uk/needlemark/fr/)
 - [Deutsch: Needlemark: Kreuzstich](https://agentmesh.uk/needlemark/de/)
 
-## Peekless: Hidden Cam Detector / 無窺 Peekless－防偷拍偵測
-- [Page](https://agentmesh.uk/peekless/en/)
-- [中文頁面](https://agentmesh.uk/peekless/)
-- [App Store](https://apps.apple.com/app/id6840893950?pt=102436810&ct=llms_peekless&mt=8)
-- [Support and FAQ](https://agentmesh.uk/peekless/support.html)
-- Peekless uses your phone's camera to find hidden cameras in the room. Lights off, torch on, turn slowly: a pinhole lens sends the torch's light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections.
-- 無窺用手機相機幫你找出房間裡的針孔攝影機。關燈、開手電筒、慢慢轉一圈：針孔鏡頭會把手電筒的光反射回來，無窺會標出這些亮點，並自動關掉手電筒比對兩次，排除燈具和反光造成的誤報。
-- Q: How do I check a hotel room or rental for hidden cameras with my phone? A: Turn the lights off, switch the torch on and turn slowly with Peekless's lens finder: a pinhole lens sends the light straight back, and Peekless marks those points, switching the torch off twice to rule out lamps and reflections. A ring of twelve segments shows which directions you have covered. A full check takes about five minutes and adds Wi-Fi, Bluetooth and magnetic scans plus a checklist of the usual hiding places.
-- Q: Can Peekless guarantee it finds every hidden camera? A: No app can. Peekless finds the common ones and shows you where to look; a careful look at the room is still part of the check. When something shows up, it walks you through confirming it up close and taking photos as evidence before you call the front desk, host or police.
-- Q: Is Peekless free, and are my scans uploaded? A: The lens, infrared, Wi-Fi, Bluetooth and magnetic finders and the checklist are free, with an occasional interstitial after a finished check (at most three a day). Peekless Pro, a monthly or yearly subscription, adds AI hotspots, listing photo checks, AI device insight, a LiDAR room map and PDF reports, and removes ads. No account; scans, photos and reports stay on your device.
-- [简体中文: 无窥 Peekless－防偷拍检测](https://agentmesh.uk/peekless/zh-Hans/)
-- [日本語: Peekless: 隠しカメラ検出](https://agentmesh.uk/peekless/ja/)
-- [한국어: Peekless: 몰래카메라 탐지](https://agentmesh.uk/peekless/ko/)
-- [Español: Peekless: Detector de cámaras](https://agentmesh.uk/peekless/es/)
-- [Français: Peekless : Caméras cachées](https://agentmesh.uk/peekless/fr/)
-- [Deutsch: Peekless: Versteckte Kamera](https://agentmesh.uk/peekless/de/)
-
-## Kaiwell: Chinese Handwriting / 一筆一畫：練字帖
-- [Page](https://agentmesh.uk/kaiwell/en/)
-- [中文頁面](https://agentmesh.uk/kaiwell/)
-- [App Store](https://apps.apple.com/app/id6843013824?pt=102436810&ct=llms_kaiwell&mt=8)
-- [Support and FAQ](https://agentmesh.uk/kaiwell/support.html)
-- Copy Tang and Song dynasty poems, the Analects and the Heart Sutra by hand in Traditional Chinese, one character at a time, and finish with a vertical manuscript page stamped with your own seal. Every character is scored for shape and for the stroke order taught in Taiwan, so you know right away which stroke to fix.
-- 一字一字抄寫唐詩、宋詞、論語與心經，寫完整篇就是一張蓋上你印章的直書稿紙作品。每個字都依字形與台灣的標準筆順評分，寫完馬上知道哪一筆要改。
-- Q: Is there an app for practising Chinese handwriting that grades stroke order? A: Kaiwell lets you write over a faint model character in a practice grid. Every character is graded on its shape and on Taiwan’s standard stroke order, and the app points out what to fix first, such as a missing stroke or strokes that drifted. It has 700 common characters, each with Zhuyin and Pinyin.
-- Q: Can I copy out the Heart Sutra or Tang poems on an iPad? A: Yes. Kaiwell’s copybooks include Tang poems, Song lyrics, the Analects, the Thousand Character Classic, classical essays and Buddhist sutras such as the Heart Sutra. Copy a whole piece one character at a time and you get a vertical manuscript page with your own seal, which you can save as an image. With Apple Pencil, the line varies with pressure and tilt.
-- Q: Is Kaiwell free? A: It is free, with a small banner ad at the bottom of the screen that a one-time purchase removes. Some copybook pieces are free, and each of the other sets can be bought on its own.
-- [简体中文: 一笔一画：繁体字书写练习](https://agentmesh.uk/kaiwell/zh-Hans/)
-- [日本語: Kaiwell: 繁体字の手書き](https://agentmesh.uk/kaiwell/ja/)
-- [한국어: Kaiwell: 중국어 손글씨](https://agentmesh.uk/kaiwell/ko/)
-- [Español: Kaiwell: Escritura china](https://agentmesh.uk/kaiwell/es/)
-- [Français: Kaiwell: Écriture chinoise](https://agentmesh.uk/kaiwell/fr/)
-- [Deutsch: Kaiwell: Chinesisch schreiben](https://agentmesh.uk/kaiwell/de/)
-
-## Nightstead: Residency Tracker / 居日：居住天數紀錄
-- [Page](https://agentmesh.uk/nightstead/en/)
-- [中文頁面](https://agentmesh.uk/nightstead/)
-- [App Store](https://apps.apple.com/app/id6843869952?pt=102436810&ct=llms_nightstead&mt=8)
-- [Support and FAQ](https://agentmesh.uk/nightstead/support.html)
-- Splitting the year between two states? Nightstead keeps a day-by-day record of where you were and counts your days in every state and country against the limits you choose.
-- 一年住在兩個州、常常出國？居日逐日記下你人在哪裡，依你設定的上限，計算你在每個州與每個國家待了幾天。
-- Q: What app tracks how many days a year I spend in each state or country? A: Nightstead records where you are each day and counts your days in every state and country against the limits you set. A reminder each evening lets you log the day from the notification with one tap when you are in the same place as yesterday, and you can add a whole stay at once or fill in days you missed.
-- Q: How can I keep track of the Schengen 90/180 days myself? A: Nightstead has a Schengen 90/180 counter that works from the days you log, along with counters for a 183-day state limit, the US substantial presence test, a 183-day country limit and the UK midnight rule. Each one names its public source and the date it was last checked. Nightstead is a personal record and does not give tax or legal advice.
-- Q: Does Nightstead track my location, and is it free? A: It does not track your location and needs no account; you decide what is recorded, and the record stays on your iPhone and in its own backup. Daily logging and one counter are free, with a small banner ad. A one-time purchase, not a subscription, unlocks every counter and the PDF and CSV reports and removes ads.
-- [简体中文: 居日：居住天数记录](https://agentmesh.uk/nightstead/zh-Hans/)
-- [日本語: Nightstead: 居住日数トラッカー](https://agentmesh.uk/nightstead/ja/)
-- [한국어: Nightstead: 거주 기간 추적기](https://agentmesh.uk/nightstead/ko/)
-- [Español: Nightstead: Residencia](https://agentmesh.uk/nightstead/es/)
-- [Français: Nightstead: Suivi de résidence](https://agentmesh.uk/nightstead/fr/)
-- [Deutsch: Nightstead: Aufenthaltstage](https://agentmesh.uk/nightstead/de/)
-
-## Cashfold: Tip Tracker / 小費簿 Cashfold－小費記錄
-- [Page](https://agentmesh.uk/cashfold/en/)
-- [中文頁面](https://agentmesh.uk/cashfold/)
-- [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
-- [Support and FAQ](https://agentmesh.uk/cashfold/support.html)
-- Cashfold closes out your shift in seconds: type your sales and tips, and it works out who gets what and what you keep.
-- 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
-- [简体中文: 小费簿 Cashfold－小费记录](https://agentmesh.uk/cashfold/zh-Hans/)
-- [日本語: Cashfold: チップ記録](https://agentmesh.uk/cashfold/ja/)
-- [한국어: Cashfold: 팁 트래커](https://agentmesh.uk/cashfold/ko/)
-- [Español: Cashfold: Control de propinas](https://agentmesh.uk/cashfold/es/)
-- [Français: Cashfold: Suivi pourboires](https://agentmesh.uk/cashfold/fr/)
-- [Deutsch: Cashfold: Trinkgeld-Tracker](https://agentmesh.uk/cashfold/de/)
-
-## Lidlink - Remote Desktop / Lidlink - 遠端桌面
-- [Page](https://agentmesh.uk/lidlink/)
-- [中文頁面](https://agentmesh.uk/lidlink/zh/)
-- [App Store](https://apps.apple.com/app/id6849427905?pt=102436810&ct=llms_lidlink&mt=8)
-- [Support and FAQ](https://agentmesh.uk/lidlink/support.html)
-- Use your Mac or Windows PC from your iPhone or iPad, wherever you are. Lidlink streams the computer's screen and sound efficiently, with low delay and little data, and you work it with touch, a trackpad, the keyboard or Apple Pencil.
-- 不論身在何處，都能用 iPhone 或 iPad 操作你的 Mac 或 Windows PC。Lidlink 以高效率串流電腦的螢幕與聲音，延遲低、流量省，可用觸控、觸控式軌跡板、鍵盤或 Apple Pencil 操作。
-- Q: How do I control my Mac or Windows PC from an iPhone? A: Install Lidlink on the iPhone or iPad and the free Lidlink for Mac or Windows on the computer, then scan the code the computer shows. You work it by touch, trackpad, keyboard or Apple Pencil, with no account.
-- Q: Can I reach my home computer from outside without port forwarding? A: Yes, with no ports to open. Lidlink connects the phone straight to the computer from another network or mobile data, through the router, IPv6 or Tailscale, with no relay server in between. A few office and hotel networks block direct connections.
-- Q: Can an iPhone or iPad be an extra display for a Mac? A: Yes. Extend in Lidlink turns an iPhone or iPad into an extra display for a Mac and is part of the free plan. Extend is not available on Windows.
-- Q: Is Lidlink free? A: The free plan covers one computer, with Extend and two screens, and shows ads. Lidlink Pro adds every computer and removes ads, bought once or as a subscription that also adds 10,000 assistant points a month. The Mac and Windows apps are free.
-
 ## Napwatch: Baby Monitor / 看顧 Napwatch－寶寶寵物監視器
 - [Page](https://agentmesh.uk/napwatch/en/)
 - [中文頁面](https://agentmesh.uk/napwatch/)
@@ -297,34 +331,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Napwatch: Monitor de bebé](https://agentmesh.uk/napwatch/es/)
 - [Français: Napwatch: Babyphone vidéo](https://agentmesh.uk/napwatch/fr/)
 - [Deutsch: Napwatch: Babyphone](https://agentmesh.uk/napwatch/de/)
-
-## Sidedash: Car Dashboard / 副儀表 Sidedash－導航時速表
-- [Page](https://agentmesh.uk/sidedash/en/)
-- [中文頁面](https://agentmesh.uk/sidedash/)
-- [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
-- [Support and FAQ](https://agentmesh.uk/sidedash/support.html)
-- Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware.
-- 副儀表把 iPhone 變成任何車都能用的第二個儀表板：時速、下一個轉彎和前方的測速照相，一眼就看到。免帳號，不用額外硬體。
-- [简体中文: 副仪表 Sidedash－车载仪表盘](https://agentmesh.uk/sidedash/zh-Hans/)
-- [日本語: Sidedash: 車のメーター](https://agentmesh.uk/sidedash/ja/)
-- [한국어: Sidedash: 자동차 계기판](https://agentmesh.uk/sidedash/ko/)
-- [Español: Sidedash: Tablero para el auto](https://agentmesh.uk/sidedash/es/)
-- [Français: Sidedash: Tableau de bord auto](https://agentmesh.uk/sidedash/fr/)
-- [Deutsch: Sidedash: Cockpit fürs Auto](https://agentmesh.uk/sidedash/de/)
-
-## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
-- [Page](https://agentmesh.uk/dirtwork/en/)
-- [中文頁面](https://agentmesh.uk/dirtwork/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
-- Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
-- 坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
-- [简体中文: 土方人生：挖掘机接案](https://agentmesh.uk/dirtwork/zh-Hans/)
-- [日本語: Dirtwork: 油圧ショベルの仕事](https://agentmesh.uk/dirtwork/ja/)
-- [한국어: Dirtwork: 굴삭기 작업](https://agentmesh.uk/dirtwork/ko/)
-- [Español: Dirtwork: Obras con excavadora](https://agentmesh.uk/dirtwork/es/)
-- [Français: Dirtwork: Travaux pelleteuse](https://agentmesh.uk/dirtwork/fr/)
-- [Deutsch: Dirtwork: Baggerjobs](https://agentmesh.uk/dirtwork/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
@@ -765,3 +771,5 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to control your Mac from an iPhone, at home and away](https://agentmesh.uk/guides/control-mac-from-iphone/en/) / [怎麼用 iPhone 遠端控制 Mac？在家和在外的設定方法](https://agentmesh.uk/guides/control-mac-from-iphone/)
 - [Can Windows 11 Home use remote desktop? Connecting from iPhone or iPad](https://agentmesh.uk/guides/remote-desktop-windows-home-iphone/en/) / [Windows 11 家用版可以用遠端桌面嗎？用 iPhone、iPad 連線的方法](https://agentmesh.uk/guides/remote-desktop-windows-home-iphone/)
 - [Use an iPad or iPhone as a second monitor for your Mac: two ways and what they need](https://agentmesh.uk/guides/iphone-ipad-second-monitor-mac/en/) / [iPad、iPhone 可以當 Mac 的外接螢幕嗎？兩種做法與需求](https://agentmesh.uk/guides/iphone-ipad-second-monitor-mac/)
+- [Excavator controls explained: ISO vs SAE joystick patterns](https://agentmesh.uk/guides/excavator-controls-iso-sae/en/) / [挖土機怎麼操作？ISO 與 SAE 兩支搖桿的差別](https://agentmesh.uk/guides/excavator-controls-iso-sae/)
+- [Excavator game for iPhone: a beginner's guide to Dirtwork](https://agentmesh.uk/guides/excavator-game-beginners-guide/en/) / [挖土機遊戲怎麼玩？土方人生新手入門](https://agentmesh.uk/guides/excavator-game-beginners-guide/)
