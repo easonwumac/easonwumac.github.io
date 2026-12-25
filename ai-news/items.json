@@ -2402,5 +2402,51 @@
   "more_sources": [],
   "date": "2026-12-25",
   "id": "2026-12-25-2"
+ },
+ {
+  "title": "輝達宣布以開放模型為主要策略",
+  "what": "輝達執行長黃仁勳表示，公司將成為前沿 AI 模型公司，並以開放模型為主要策略。他在 No Priors 播客訪談中提到，公司已有五條開放模型產品線。",
+  "sections": [
+   {
+    "heading": "五條開放模型產線",
+    "text": "黃仁勳指出，輝達目前有五條開放模型產品線。分別是語言用的 Nemotron、物理 AI 用的 Cosmos、人形機器人用的 Groot、自駕用的 Alpamayo，以及生物用的 BioNeMo。"
+   },
+   {
+    "heading": "在各領域的定位",
+    "text": "黃仁勳稱，公司在物理 AI、機器人、自駕與生物等四個領域已處於前沿。在語言領域，輝達則是透過與合作夥伴共同微調來追趕前沿水準，而不是直接與通用聊天機器人競爭。"
+   },
+   {
+    "heading": "合作夥伴與後訓練",
+    "text": "合作夥伴包括 Perplexity、Mistral 和 Cognition。黃仁勳表示，輝達的目標是接近前沿，並透過後訓練讓特定領域模型超越通用模型。他稱 Nemotron-4 將使公司非常接近前沿。"
+   },
+   {
+    "heading": "產業組織與資安",
+    "text": "輝達與 SpaceXSI 於本週一加入前沿模型論壇。黃仁勳主張，多數企業的網路安全工作應採用開放與免費模型，並列出 CrowdStrike、Palo Alto Networks 與 Cisco 為合作夥伴。"
+   },
+   {
+    "heading": "晶片用途與管理措施",
+    "text": "輝達將設立直接向董事會報告的首席合規長，並首次聘用情報界背景的人員，協助與美國政府分享最終用途資訊。黃仁勳表示，若晶片用途有疑慮，公司將透過整個供應鏈保留技術所有權，並改以租賃而非銷售方式提供產品。"
+   }
+  ],
+  "impact": "對一般使用者而言，這則消息主要說明輝達的方向轉變，目前來源並未提供產品價格或上線時程等資訊。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "輝達的開放模型有哪些？",
+    "a": "輝達目前有五條開放模型產品線，分別是語言用的 Nemotron、物理 AI 用的 Cosmos、人形機器人用的 Groot、自駕用的 Alpamayo，以及生物用的 BioNeMo。"
+   },
+   {
+    "q": "輝達會直接與通用聊天機器人競爭嗎？",
+    "a": "不會。黃仁勳表示，在語言領域輝達是透過與合作夥伴共同微調來追趕前沿水準，而非直接競爭通用聊天機器人。"
+   }
+  ],
+  "company": "Google",
+  "scene": "A quiet row of glowing circuit boards arranged on a wooden table beside a window.",
+  "source": "vectorwire.ai",
+  "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "source_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "more_sources": [],
+  "date": "2026-12-25",
+  "id": "2026-12-25-3"
  }
 ]
