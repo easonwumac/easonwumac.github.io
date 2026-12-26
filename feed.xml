@@ -4,8 +4,17 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-25T22:01:22Z</updated>
+  <updated>2026-12-25T23:08:55Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Siteward: AI Web Agent 1.5.0</title><id>https://agentmesh.uk/autotap/#1.5.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-25T23:08:55Z</updated><summary>Siteward AI fills in a form in one go and stops early when a page no longer changes.
+Pages that stayed blank in scheduled and Shortcuts runs now load while the app is open.
+Ready-made examples that fit your region.
+A plan bought while the connection drops now turns on its AI steps by itself when you return to the app.
+
+巡站 AI 會一次填完表單，網頁不再變化時也會提早停下。
+排程和捷徑執行時一直空白的網頁，現在 App 開著時都能載入。
+提供適合你所在地區的現成範例。
+購買方案時若連線中斷，回到 App 後 AI 步數會自動開通。</summary></entry>
   <entry><title>Drag Bike Garage: Moto Tuner 1.1.0</title><id>https://agentmesh.uk/drag-bike-garage/#1.1.0</id><link href="https://agentmesh.uk/drag-bike-garage/"/><updated>2026-12-25T22:01:22Z</updated><summary>• 3 new bikes: a supermoto, an electric superbike and a turbo dragster, each with its own cup
 • 20 new kinds of parts, from turbochargers to winglets
 • New helmets, jackets, a checked shirt, trousers, boots and gloves
@@ -47,15 +56,6 @@ Buy Roomory Pro once: Pay once for all furniture, materials and pro exports, wit
 • 「完整檢查房間」裡，照片找到的疑似鏡頭，現在會寫進報告的建議和給房東的訊息。
 • 照片讀不出來，或房間平面圖畫不出來時，會直接告訴你。</summary></entry>
   <entry><title>Dirtwork: Excavator Jobs 1.0.0</title><id>https://agentmesh.uk/dirtwork/#1.0.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-24T19:59:58Z</updated><summary></summary></entry>
-  <entry><title>Siteward: AI Web Agent 1.4.1</title><id>https://agentmesh.uk/autotap/#1.4.1</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-24T18:38:22Z</updated><summary>Wait steps longer than 15 seconds now wait to the end instead of failing the run.
-Add condition adds a condition again.
-Picking something on a page no longer presses it, and the keyboard no longer covers the choices.
-A site that can’t be reached is reported instead of being read as a blank page.
-
-超過 15 秒的「等待」步驟現在會等完，不再讓流程執行失敗。
-「加入條件」恢復正常，可以再加條件。
-從網頁選取內容時不會再按到它，鍵盤也不會擋住選項。
-連不上的網站會告訴你，不再當成空白頁讀取。</summary></entry>
   <entry><title>Sidedash: Car Dashboard 1.0.0</title><id>https://agentmesh.uk/sidedash/#1.0.0</id><link href="https://agentmesh.uk/sidedash/"/><updated>2026-12-24T17:26:10Z</updated><summary></summary></entry>
   <entry><title>Hearscape: Sound Locator 1.6.0</title><id>https://agentmesh.uk/hearscape/#1.6.0</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-24T14:56:45Z</updated><summary>New:
 • Decibel camera. On Radar and Meter: photos and videos with the level, sound type and time printed on them
