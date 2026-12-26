@@ -4,6 +4,26 @@
 Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French and German: [llms-full.txt](https://agentmesh.uk/llms-full.txt)
 
 
+## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
+- [Page](https://agentmesh.uk/dirtwork/en/)
+- [中文頁面](https://agentmesh.uk/dirtwork/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
+- Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
+- 坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
+- Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
+- Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
+- Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
+- Q: Do I have to pay to finish Dirtwork? A: No. Every job can be finished with three stars without paying. The game is free to download, and purchases are optional: diamonds, machines, helpers, packs, Free Site, a monthly pass and removing ads.
+- Q: Which excavators are in Dirtwork? A: There are four, from 1.8 to 22 tons, to rent for a job or to own, with eight buckets from 22 to 120 cm, eleven upgrades and a hydraulic breaker for concrete.
+- Q: What is there to do in Dirtwork after the 42 jobs? A: Contracts never run out: size, weather and soil change every time, with a bonus for doing it the client's way. As the company grows you can hire operators for spare machines. Free Site has no goal and lets you pick any lot and machine.
+- [简体中文: 土方人生：挖掘机接案](https://agentmesh.uk/dirtwork/zh-Hans/)
+- [日本語: Dirtwork: 油圧ショベルの仕事](https://agentmesh.uk/dirtwork/ja/)
+- [한국어: Dirtwork: 굴삭기 작업](https://agentmesh.uk/dirtwork/ko/)
+- [Español: Dirtwork: Obras con excavadora](https://agentmesh.uk/dirtwork/es/)
+- [Français: Dirtwork: Travaux pelleteuse](https://agentmesh.uk/dirtwork/fr/)
+- [Deutsch: Dirtwork: Baggerjobs](https://agentmesh.uk/dirtwork/de/)
+
 ## Tuck: Warranty Tracker / 收好 Tuck－收據保固整理
 - [Page](https://agentmesh.uk/tuck/en/)
 - [中文頁面](https://agentmesh.uk/tuck/)
@@ -311,26 +331,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Sidedash: Tablero para el auto](https://agentmesh.uk/sidedash/es/)
 - [Français: Sidedash: Tableau de bord auto](https://agentmesh.uk/sidedash/fr/)
 - [Deutsch: Sidedash: Cockpit fürs Auto](https://agentmesh.uk/sidedash/de/)
-
-## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
-- [Page](https://agentmesh.uk/dirtwork/en/)
-- [中文頁面](https://agentmesh.uk/dirtwork/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
-- Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
-- 坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
-- Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
-- Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
-- Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
-- Q: Do I have to pay to finish Dirtwork? A: No. Every job can be finished with three stars without paying. The game is free to download, and purchases are optional: diamonds, machines, helpers, packs, Free Site, a monthly pass and removing ads.
-- Q: Which excavators are in Dirtwork? A: There are four, from 1.8 to 22 tons, to rent for a job or to own, with eight buckets from 22 to 120 cm, eleven upgrades and a hydraulic breaker for concrete.
-- Q: What is there to do in Dirtwork after the 42 jobs? A: Contracts never run out: size, weather and soil change every time, with a bonus for doing it the client's way. As the company grows you can hire operators for spare machines. Free Site has no goal and lets you pick any lot and machine.
-- [简体中文: 土方人生：挖掘机接案](https://agentmesh.uk/dirtwork/zh-Hans/)
-- [日本語: Dirtwork: 油圧ショベルの仕事](https://agentmesh.uk/dirtwork/ja/)
-- [한국어: Dirtwork: 굴삭기 작업](https://agentmesh.uk/dirtwork/ko/)
-- [Español: Dirtwork: Obras con excavadora](https://agentmesh.uk/dirtwork/es/)
-- [Français: Dirtwork: Travaux pelleteuse](https://agentmesh.uk/dirtwork/fr/)
-- [Deutsch: Dirtwork: Baggerjobs](https://agentmesh.uk/dirtwork/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)
@@ -773,3 +773,5 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Use an iPad or iPhone as a second monitor for your Mac: two ways and what they need](https://agentmesh.uk/guides/iphone-ipad-second-monitor-mac/en/) / [iPad、iPhone 可以當 Mac 的外接螢幕嗎？兩種做法與需求](https://agentmesh.uk/guides/iphone-ipad-second-monitor-mac/)
 - [Excavator controls explained: ISO vs SAE joystick patterns](https://agentmesh.uk/guides/excavator-controls-iso-sae/en/) / [挖土機怎麼操作？ISO 與 SAE 兩支搖桿的差別](https://agentmesh.uk/guides/excavator-controls-iso-sae/)
 - [Excavator game for iPhone: a beginner's guide to Dirtwork](https://agentmesh.uk/guides/excavator-game-beginners-guide/en/) / [挖土機遊戲怎麼玩？土方人生新手入門](https://agentmesh.uk/guides/excavator-game-beginners-guide/)
+- [Taiwan excavator operator certificate: 2027 registration, fees and refresher training](https://agentmesh.uk/guides/excavator-license-test-taiwan/en/) / [挖土機（怪手）證照怎麼考？2027 年報名時間、費用與回訓](https://agentmesh.uk/guides/excavator-license-test-taiwan/)
+- [Excavator size chart: mini, small, medium and large by weight and dig depth](https://agentmesh.uk/guides/excavator-size-chart/en/) / [挖土機（怪手）大小怎麼分？噸數、挖深與用途對照](https://agentmesh.uk/guides/excavator-size-chart/)

@@ -1,5 +1,67 @@
 # AgentMesh in other languages
 
+### 土方人生：挖掘机接案 (简体中文)
+- [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- 驾驶挖掘机，完成 42 个小工程：给积水的院子挖排水沟，给枫树挖种植坑，还有别人没做完一半的池塘堤岸。
+- Q: 有没有开挖掘机（挖土机）的手机游戏？ A: 有。《土方人生》是 iPhone 和 iPad 上的挖掘机游戏，包含 42 个小工程，包括水沟、梯田、树坑、储水槽和车道。土会装进铲斗、从斗边滑落、在卸土的地方堆高，坑壁太陡还会垮塌。
+- Q: 《土方人生》的操纵杆是 ISO 还是 SAE？ A: 两种都有。拟真操作用两根操纵杆分别控制大臂、小臂、铲斗和回转，可选 ISO 或 SAE；简易操作则直接移动铲斗。
+- Q: 没开过挖掘机，会不会很难上手？ A: 可以先用简易操作直接移动铲斗，画面会提示下一步，把土送到土堆也可以交给游戏自动完成。熟悉后再切换为拟真操作。
+- Q: 《土方人生》要花钱才能通关吗？ A: 不用。每个工程不花钱都能拿满三星。游戏免费下载，购买都是可选的，包括钻石、机器、辅助功能、礼包、自由工地、月通行证和移除广告。
+- Q: 土方人生有哪些挖掘机？ A: 共有四台，重量从 1.8 吨到 22 吨，可以按任务租用，也可以买下。另有八种 22 到 120 厘米的铲斗、十一项升级，以及用于敲碎混凝土的液压破碎锤。
+- Q: 42 个工程做完之后还能玩什么？ A: 可以继续接合约，大小、天气和土质每次不同，照屋主的要求做还有奖金。公司做大后，多出来的机器可以雇操作手帮你赚钱。自由工地则没有目标，工地和机器都可任选。
+
+### Dirtwork: 油圧ショベルの仕事 (日本語)
+- [Page](https://agentmesh.uk/dirtwork/ja/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- ショベルの運転席に座り、42の小さな案件をこなしていきます。水浸しの庭の排水溝、カエデの植栽用の穴、ほかの人が途中で投げ出した池の土手など。
+- Q: iPhoneでパワーショベル（油圧ショベル）を操作するゲームはありますか？ A: はい。『Dirtwork: 油圧ショベルの仕事』はiPhoneとiPad向けの油圧ショベルゲームで、排水溝、段々畑、樹木の植栽穴、タンク、車道など42の小さな案件があります。バケットに土が入り、縁からすべり落ち、捨てた場所に積み上がり、壁が急すぎると崩れます。
+- Q: 『Dirtwork』の操作レバーはISO方式ですか、SAE方式ですか？ A: 両方に対応しています。本格操作では2本のレバーでブーム、アーム、バケット、旋回を操作でき、ISOまたはSAE方式を選べます。簡単操作ではバケットを自動で動かしてくれます。
+- Q: 油圧ショベルを操作したことがなくても、『Dirtwork』は難しいですか？ A: まずは簡単操作から始められます。簡単操作ではバケットが自動で動き、画面に次の操作のヒントが表示されます。土を土堆まで運ぶ作業も自動で行えます。慣れてきたら本格操作に切り替えてください。
+- Q: 『Dirtwork』をクリアするのに課金は必要ですか？ A: いいえ。どの案件も課金なしで3つ星をクリアできます。ゲームは無料でダウンロードでき、ダイヤモンド、機械、ヘルパー、パック、フリー現場、月間パス、広告の削除などの購入はすべて任意です。
+- Q: 土方人生にはどんなショベルがありますか？ A: 4台あり、1.8トンから22トンまでです。仕事ごとにレンタルすることも、購入することもできます。さらに、22〜120 cmの8種類のバケットと、11種類のアップグレード、コンクリートを砕くための油圧ブレーカーもあります。
+- Q: Dirtworkで42の案件を終えたあと、何ができますか？ A: 契約案件は尽きることがありません。大きさ、天気、土質が毎回変わり、依頼主の望むやり方で仕上げるとボーナスがもらえます。会社が大きくなったら、余った機械のためにオペレーターを雇うことができます。フリー現場では目標がなく、どの土地でもどの機械でも選べます。
+
+### Dirtwork: 굴삭기 작업 (한국어)
+- [Page](https://agentmesh.uk/dirtwork/ko/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- 굴삭기에 올라타 작은 공사 42개를 완료해 보세요. 물이 고인 마당의 배수로, 단풍나무를 위한 구덩이, 다른 사람이 반쯤 해 놓은 연못 둑까지 다양합니다.
+- Q: 아이폰에서 굴삭기 게임을 할 수 있나요? A: 네. Dirtwork는 아이폰과 아이패드용 굴삭기 게임으로, 도랑, 계단식 밭, 나무 구덩이, 탱크, 진입로 등 42개의 작은 공사가 있습니다. 흙은 버킷에 담기고, 버킷 가장자리에서 미끄러지며, 버린 곳에 쌓이고, 벽이 너무 가파르면 무너집니다.
+- Q: Dirtwork는 ISO 방식인가요, SAE 방식인가요? A: 둘 다 지원합니다. 실제 조작에서는 두 개의 조이스틱으로 붐, 암, 버킷, 선회를 ISO 또는 SAE 방식으로 나눠 조작하고, 쉬움 조작에서는 버킷을 직접 움직여 줍니다.
+- Q: 굴삭기를 한 번도 다뤄 본 적이 없는데 어렵나요? A: 쉬움 조작으로 시작하세요. 버킷을 대신 움직여 주고, 화면에 다음 동작을 알려 주는 코치 안내가 나옵니다. 흙을 흙더미로 옮기는 작업은 게임이 자동으로 진행할 수도 있습니다. 익숙해지면 실제 조작으로 바꾸면 됩니다.
+- Q: Dirtwork를 클리어하려면 돈을 내야 하나요? A: 아니요. 모든 공사는 돈을 내지 않고도 별 세 개로 완료할 수 있습니다. 게임은 무료로 다운로드할 수 있으며, 다이아몬드, 기계, 도우미, 패키지, 자유 현장, 월간 패스, 광고 제거 등의 구매는 모두 선택 사항입니다.
+- Q: Dirtwork에서 42개 공사를 끝낸 뒤에는 무엇을 할 수 있나요? A: 계속해서 계약을 받을 수 있습니다. 공사 규모, 날씨, 흙 상태가 매번 달라지며, 고객이 원하는 방식대로 작업하면 보너스를 받습니다. 회사가 성장하면 남는 기계에 운전원을 고용해 수익을 올릴 수 있습니다. 자유 현장에는 목표가 없으며, 원하는 부지와 기계를 자유롭게 선택할 수 있습니다.
+
+### Dirtwork: Obras con excavadora (Español)
+- [Page](https://agentmesh.uk/dirtwork/es/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Siéntate en la cabina de una excavadora y completa 42 trabajos pequeños: un drenaje para un patio que se inunda, un hoyo para un arce, un bordo de estanque que alguien dejó a medias.
+- Q: ¿Hay algún juego de excavadora para iPhone? A: Sí. Dirtwork: Obras con excavadora es un juego de excavadora para iPhone y iPad con 42 trabajos pequeños, como zanjas, terrazas, hoyos para árboles, tanques y entradas de auto. La tierra llena el cucharón, se resbala por su borde, se apila donde la tiras y se derrumba cuando una pared está demasiado empinada.
+- Q: ¿Dirtwork: Obras con excavadora usa controles ISO o SAE? A: Ambos. Los controles reales usan dos palancas para controlar la pluma, el brazo, el cucharón y el giro, en ISO o SAE; los controles fáciles mueven el cucharón por ti.
+- Q: ¿Es difícil Dirtwork: Obras con excavadora si nunca he manejado una excavadora? A: Empieza con los controles fáciles, que mueven el cucharón por ti. Un mensaje de ayuda te indica el siguiente movimiento, y llevar la tierra al montón puede hacerse solo. Cambia a los controles reales cuando te sientas listo.
+- Q: ¿Tengo que pagar para terminar Dirtwork: Obras con excavadora? A: No. Cada trabajo se puede terminar con tres estrellas sin pagar. El juego es gratis para descargar y las compras son opcionales: diamantes, máquinas, ayudantes, paquetes, Obra libre, un pase mensual y quitar anuncios.
+- Q: ¿Qué se puede hacer en Dirtwork: Obras con excavadora después de los 42 trabajos? A: Los contratos nunca se acaban: el tamaño, el clima y la tierra cambian cada vez, y hay bono si lo haces como lo pide el cliente. Al crecer la empresa, puedes contratar operadores para las máquinas que te sobren. Obra libre no tiene meta y te deja elegir cualquier terreno y máquina.
+
+### Dirtwork: Travaux pelleteuse (Français)
+- [Page](https://agentmesh.uk/dirtwork/fr/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Prenez place dans une pelleteuse et accomplissez 42 petits chantiers : un drain pour une cour inondée, une fosse pour un érable, une berge d’étang laissée à moitié finie par quelqu’un d’autre.
+- Q: Y a-t-il un jeu de pelleteuse sur iPhone ? A: Oui. Dirtwork est un jeu de pelleteuse pour iPhone et iPad avec 42 petits chantiers, dont des tranchées, des terrasses, des fosses pour arbres, des cuves et des allées. La terre remplit le godet, glisse hors de celui-ci, s’amoncelle à l’endroit où vous la déversez et s’effondre lorsqu’un mur est trop raide.
+- Q: Dirtwork utilise-t-il les commandes ISO ou SAE ? A: Les deux. Les commandes réalistes utilisent deux manettes pour la flèche, le bras, le godet et la rotation, en ISO ou SAE ; les commandes simples déplacent le godet à votre place.
+- Q: Est-ce difficile de prendre en main Dirtwork si je n’ai jamais conduit une pelleteuse ? A: Commencez avec les commandes simples, qui déplacent le godet à votre place. Une ligne d’aide indique le prochain geste, et le transport de la terre vers le tas peut se faire tout seul. Passez aux commandes réalistes quand vous vous sentez prêt.
+- Q: Faut-il payer pour terminer Dirtwork ? A: Non. Chaque chantier peut être terminé avec trois étoiles sans rien payer. Le jeu est gratuit à télécharger, et les achats sont facultatifs : diamants, machines, aides, packs, Chantier libre, pass mensuel et suppression des publicités.
+- Q: Que peut-on faire dans Dirtwork après les 42 chantiers ? A: Les contrats ne s’épuisent jamais : la taille, la météo et le sol changent à chaque fois, avec une prime si vous travaillez à la manière du client. À mesure que l’entreprise grandit, vous pouvez embaucher des opérateurs pour vos pelleteuses en surplus. Chantier libre n’a aucun objectif et vous laisse choisir n’importe quel terrain et n’importe quelle machine.
+
+### Dirtwork: Baggerjobs (Deutsch)
+- [Page](https://agentmesh.uk/dirtwork/de/)
+- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
+- Nimm auf dem Sitz eines Baggers Platz und arbeite dich durch 42 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine halb fertige Teichböschung, die jemand anderes zurückgelassen hat.
+- Q: Gibt es ein Handyspiel mit einem Bagger? A: Ja. Dirtwork: Baggerjobs ist ein Baggerspiel für iPhone und iPad mit 42 kleinen Aufträgen, darunter Gräben, Terrassen, Baumgruben, Tanks und Einfahrten. Die Erde füllt die Schaufel, rutscht vom Rand ab, türmt sich dort auf, wo du sie abkippst, und rutscht nach, wenn eine Wand zu steil ist.
+- Q: Verwendet Dirtwork: Baggerjobs die ISO- oder die SAE-Steuerung? A: Beides. Die realistische Steuerung nutzt zwei Steuerhebel für Ausleger, Arm, Löffel und Drehung, wahlweise nach ISO oder SAE; die einfache Steuerung bewegt den Löffel für dich.
+- Q: Ist Dirtwork: Baggerjobs schwer zu lernen, wenn ich noch nie einen Bagger bedient habe? A: Beginne mit der einfachen Steuerung, die den Löffel für dich bewegt. Eine Coach-Leiste zeigt dir den nächsten Schritt, und der Transport der Erde zum Haufen kann von selbst laufen. Wechsle zur realistischen Steuerung, wenn du bereit bist.
+- Q: Muss ich bezahlen, um Dirtwork: Baggerjobs durchzuspielen? A: Nein. Jeder Auftrag lässt sich ohne Ausgaben mit drei Sternen abschließen. Das Spiel ist kostenlos herunterladbar, Käufe sind optional: Diamanten, Maschinen, Helfer, Pakete, Freies Gelände, ein Monatspass und das Entfernen von Werbung.
+- Q: Was kann ich in Dirtwork: Baggerjobs nach den 42 Aufträgen noch machen? A: Die Aufträge gehen nie aus: Größe, Wetter und Boden ändern sich jedes Mal, und wer nach Kundenwunsch arbeitet, bekommt einen Bonus. Wenn deine Firma wächst, kannst du Bediener für freie Maschinen einstellen. Freies Gelände hat kein Ziel und lässt dich jedes Grundstück und jede Maschine wählen.
+
 ### 收好 Tuck－发票收据整理 (简体中文)
 - [Page](https://agentmesh.uk/tuck/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6821961896?pt=102436810&ct=llms_tuck&mt=8)
@@ -857,68 +919,6 @@
 - [Page](https://agentmesh.uk/sidedash/de/)
 - [App Store](https://apps.apple.com/app/id6850559084?pt=102436810&ct=llms_sidedash&mt=8)
 - Sidedash verwandelt dein iPhone in ein zweites Armaturenbrett für jedes Auto: deine Geschwindigkeit, die nächste Abbiegung und die Straße vor dir auf einen Blick. Kein Konto, keine zusätzliche Hardware.
-
-### 土方人生：挖掘机接案 (简体中文)
-- [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 驾驶挖掘机，完成 42 个小工程：给积水的院子挖排水沟，给枫树挖种植坑，还有别人没做完一半的池塘堤岸。
-- Q: 有没有开挖掘机（挖土机）的手机游戏？ A: 有。《土方人生》是 iPhone 和 iPad 上的挖掘机游戏，包含 42 个小工程，包括水沟、梯田、树坑、储水槽和车道。土会装进铲斗、从斗边滑落、在卸土的地方堆高，坑壁太陡还会垮塌。
-- Q: 《土方人生》的操纵杆是 ISO 还是 SAE？ A: 两种都有。拟真操作用两根操纵杆分别控制大臂、小臂、铲斗和回转，可选 ISO 或 SAE；简易操作则直接移动铲斗。
-- Q: 没开过挖掘机，会不会很难上手？ A: 可以先用简易操作直接移动铲斗，画面会提示下一步，把土送到土堆也可以交给游戏自动完成。熟悉后再切换为拟真操作。
-- Q: 《土方人生》要花钱才能通关吗？ A: 不用。每个工程不花钱都能拿满三星。游戏免费下载，购买都是可选的，包括钻石、机器、辅助功能、礼包、自由工地、月通行证和移除广告。
-- Q: 土方人生有哪些挖掘机？ A: 共有四台，重量从 1.8 吨到 22 吨，可以按任务租用，也可以买下。另有八种 22 到 120 厘米的铲斗、十一项升级，以及用于敲碎混凝土的液压破碎锤。
-- Q: 42 个工程做完之后还能玩什么？ A: 可以继续接合约，大小、天气和土质每次不同，照屋主的要求做还有奖金。公司做大后，多出来的机器可以雇操作手帮你赚钱。自由工地则没有目标，工地和机器都可任选。
-
-### Dirtwork: 油圧ショベルの仕事 (日本語)
-- [Page](https://agentmesh.uk/dirtwork/ja/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- ショベルの運転席に座り、42の小さな案件をこなしていきます。水浸しの庭の排水溝、カエデの植栽用の穴、ほかの人が途中で投げ出した池の土手など。
-- Q: iPhoneでパワーショベル（油圧ショベル）を操作するゲームはありますか？ A: はい。『Dirtwork: 油圧ショベルの仕事』はiPhoneとiPad向けの油圧ショベルゲームで、排水溝、段々畑、樹木の植栽穴、タンク、車道など42の小さな案件があります。バケットに土が入り、縁からすべり落ち、捨てた場所に積み上がり、壁が急すぎると崩れます。
-- Q: 『Dirtwork』の操作レバーはISO方式ですか、SAE方式ですか？ A: 両方に対応しています。本格操作では2本のレバーでブーム、アーム、バケット、旋回を操作でき、ISOまたはSAE方式を選べます。簡単操作ではバケットを自動で動かしてくれます。
-- Q: 油圧ショベルを操作したことがなくても、『Dirtwork』は難しいですか？ A: まずは簡単操作から始められます。簡単操作ではバケットが自動で動き、画面に次の操作のヒントが表示されます。土を土堆まで運ぶ作業も自動で行えます。慣れてきたら本格操作に切り替えてください。
-- Q: 『Dirtwork』をクリアするのに課金は必要ですか？ A: いいえ。どの案件も課金なしで3つ星をクリアできます。ゲームは無料でダウンロードでき、ダイヤモンド、機械、ヘルパー、パック、フリー現場、月間パス、広告の削除などの購入はすべて任意です。
-- Q: 土方人生にはどんなショベルがありますか？ A: 4台あり、1.8トンから22トンまでです。仕事ごとにレンタルすることも、購入することもできます。さらに、22〜120 cmの8種類のバケットと、11種類のアップグレード、コンクリートを砕くための油圧ブレーカーもあります。
-- Q: Dirtworkで42の案件を終えたあと、何ができますか？ A: 契約案件は尽きることがありません。大きさ、天気、土質が毎回変わり、依頼主の望むやり方で仕上げるとボーナスがもらえます。会社が大きくなったら、余った機械のためにオペレーターを雇うことができます。フリー現場では目標がなく、どの土地でもどの機械でも選べます。
-
-### Dirtwork: 굴삭기 작업 (한국어)
-- [Page](https://agentmesh.uk/dirtwork/ko/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 굴삭기에 올라타 작은 공사 42개를 완료해 보세요. 물이 고인 마당의 배수로, 단풍나무를 위한 구덩이, 다른 사람이 반쯤 해 놓은 연못 둑까지 다양합니다.
-- Q: 아이폰에서 굴삭기 게임을 할 수 있나요? A: 네. Dirtwork는 아이폰과 아이패드용 굴삭기 게임으로, 도랑, 계단식 밭, 나무 구덩이, 탱크, 진입로 등 42개의 작은 공사가 있습니다. 흙은 버킷에 담기고, 버킷 가장자리에서 미끄러지며, 버린 곳에 쌓이고, 벽이 너무 가파르면 무너집니다.
-- Q: Dirtwork는 ISO 방식인가요, SAE 방식인가요? A: 둘 다 지원합니다. 실제 조작에서는 두 개의 조이스틱으로 붐, 암, 버킷, 선회를 ISO 또는 SAE 방식으로 나눠 조작하고, 쉬움 조작에서는 버킷을 직접 움직여 줍니다.
-- Q: 굴삭기를 한 번도 다뤄 본 적이 없는데 어렵나요? A: 쉬움 조작으로 시작하세요. 버킷을 대신 움직여 주고, 화면에 다음 동작을 알려 주는 코치 안내가 나옵니다. 흙을 흙더미로 옮기는 작업은 게임이 자동으로 진행할 수도 있습니다. 익숙해지면 실제 조작으로 바꾸면 됩니다.
-- Q: Dirtwork를 클리어하려면 돈을 내야 하나요? A: 아니요. 모든 공사는 돈을 내지 않고도 별 세 개로 완료할 수 있습니다. 게임은 무료로 다운로드할 수 있으며, 다이아몬드, 기계, 도우미, 패키지, 자유 현장, 월간 패스, 광고 제거 등의 구매는 모두 선택 사항입니다.
-- Q: Dirtwork에서 42개 공사를 끝낸 뒤에는 무엇을 할 수 있나요? A: 계속해서 계약을 받을 수 있습니다. 공사 규모, 날씨, 흙 상태가 매번 달라지며, 고객이 원하는 방식대로 작업하면 보너스를 받습니다. 회사가 성장하면 남는 기계에 운전원을 고용해 수익을 올릴 수 있습니다. 자유 현장에는 목표가 없으며, 원하는 부지와 기계를 자유롭게 선택할 수 있습니다.
-
-### Dirtwork: Obras con excavadora (Español)
-- [Page](https://agentmesh.uk/dirtwork/es/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Siéntate en la cabina de una excavadora y completa 42 trabajos pequeños: un drenaje para un patio que se inunda, un hoyo para un arce, un bordo de estanque que alguien dejó a medias.
-- Q: ¿Hay algún juego de excavadora para iPhone? A: Sí. Dirtwork: Obras con excavadora es un juego de excavadora para iPhone y iPad con 42 trabajos pequeños, como zanjas, terrazas, hoyos para árboles, tanques y entradas de auto. La tierra llena el cucharón, se resbala por su borde, se apila donde la tiras y se derrumba cuando una pared está demasiado empinada.
-- Q: ¿Dirtwork: Obras con excavadora usa controles ISO o SAE? A: Ambos. Los controles reales usan dos palancas para controlar la pluma, el brazo, el cucharón y el giro, en ISO o SAE; los controles fáciles mueven el cucharón por ti.
-- Q: ¿Es difícil Dirtwork: Obras con excavadora si nunca he manejado una excavadora? A: Empieza con los controles fáciles, que mueven el cucharón por ti. Un mensaje de ayuda te indica el siguiente movimiento, y llevar la tierra al montón puede hacerse solo. Cambia a los controles reales cuando te sientas listo.
-- Q: ¿Tengo que pagar para terminar Dirtwork: Obras con excavadora? A: No. Cada trabajo se puede terminar con tres estrellas sin pagar. El juego es gratis para descargar y las compras son opcionales: diamantes, máquinas, ayudantes, paquetes, Obra libre, un pase mensual y quitar anuncios.
-- Q: ¿Qué se puede hacer en Dirtwork: Obras con excavadora después de los 42 trabajos? A: Los contratos nunca se acaban: el tamaño, el clima y la tierra cambian cada vez, y hay bono si lo haces como lo pide el cliente. Al crecer la empresa, puedes contratar operadores para las máquinas que te sobren. Obra libre no tiene meta y te deja elegir cualquier terreno y máquina.
-
-### Dirtwork: Travaux pelleteuse (Français)
-- [Page](https://agentmesh.uk/dirtwork/fr/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Prenez place dans une pelleteuse et accomplissez 42 petits chantiers : un drain pour une cour inondée, une fosse pour un érable, une berge d’étang laissée à moitié finie par quelqu’un d’autre.
-- Q: Y a-t-il un jeu de pelleteuse sur iPhone ? A: Oui. Dirtwork est un jeu de pelleteuse pour iPhone et iPad avec 42 petits chantiers, dont des tranchées, des terrasses, des fosses pour arbres, des cuves et des allées. La terre remplit le godet, glisse hors de celui-ci, s’amoncelle à l’endroit où vous la déversez et s’effondre lorsqu’un mur est trop raide.
-- Q: Dirtwork utilise-t-il les commandes ISO ou SAE ? A: Les deux. Les commandes réalistes utilisent deux manettes pour la flèche, le bras, le godet et la rotation, en ISO ou SAE ; les commandes simples déplacent le godet à votre place.
-- Q: Est-ce difficile de prendre en main Dirtwork si je n’ai jamais conduit une pelleteuse ? A: Commencez avec les commandes simples, qui déplacent le godet à votre place. Une ligne d’aide indique le prochain geste, et le transport de la terre vers le tas peut se faire tout seul. Passez aux commandes réalistes quand vous vous sentez prêt.
-- Q: Faut-il payer pour terminer Dirtwork ? A: Non. Chaque chantier peut être terminé avec trois étoiles sans rien payer. Le jeu est gratuit à télécharger, et les achats sont facultatifs : diamants, machines, aides, packs, Chantier libre, pass mensuel et suppression des publicités.
-- Q: Que peut-on faire dans Dirtwork après les 42 chantiers ? A: Les contrats ne s’épuisent jamais : la taille, la météo et le sol changent à chaque fois, avec une prime si vous travaillez à la manière du client. À mesure que l’entreprise grandit, vous pouvez embaucher des opérateurs pour vos pelleteuses en surplus. Chantier libre n’a aucun objectif et vous laisse choisir n’importe quel terrain et n’importe quelle machine.
-
-### Dirtwork: Baggerjobs (Deutsch)
-- [Page](https://agentmesh.uk/dirtwork/de/)
-- [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Nimm auf dem Sitz eines Baggers Platz und arbeite dich durch 42 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine halb fertige Teichböschung, die jemand anderes zurückgelassen hat.
-- Q: Gibt es ein Handyspiel mit einem Bagger? A: Ja. Dirtwork: Baggerjobs ist ein Baggerspiel für iPhone und iPad mit 42 kleinen Aufträgen, darunter Gräben, Terrassen, Baumgruben, Tanks und Einfahrten. Die Erde füllt die Schaufel, rutscht vom Rand ab, türmt sich dort auf, wo du sie abkippst, und rutscht nach, wenn eine Wand zu steil ist.
-- Q: Verwendet Dirtwork: Baggerjobs die ISO- oder die SAE-Steuerung? A: Beides. Die realistische Steuerung nutzt zwei Steuerhebel für Ausleger, Arm, Löffel und Drehung, wahlweise nach ISO oder SAE; die einfache Steuerung bewegt den Löffel für dich.
-- Q: Ist Dirtwork: Baggerjobs schwer zu lernen, wenn ich noch nie einen Bagger bedient habe? A: Beginne mit der einfachen Steuerung, die den Löffel für dich bewegt. Eine Coach-Leiste zeigt dir den nächsten Schritt, und der Transport der Erde zum Haufen kann von selbst laufen. Wechsle zur realistischen Steuerung, wenn du bereit bist.
-- Q: Muss ich bezahlen, um Dirtwork: Baggerjobs durchzuspielen? A: Nein. Jeder Auftrag lässt sich ohne Ausgaben mit drei Sternen abschließen. Das Spiel ist kostenlos herunterladbar, Käufe sind optional: Diamanten, Maschinen, Helfer, Pakete, Freies Gelände, ein Monatspass und das Entfernen von Werbung.
-- Q: Was kann ich in Dirtwork: Baggerjobs nach den 42 Aufträgen noch machen? A: Die Aufträge gehen nie aus: Größe, Wetter und Boden ändern sich jedes Mal, und wer nach Kundenwunsch arbeitet, bekommt einen Bonus. Wenn deine Firma wächst, kannst du Bediener für freie Maschinen einstellen. Freies Gelände hat kein Ziel und lässt dich jedes Grundstück und jede Maschine wählen.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)
@@ -2770,7 +2770,14 @@
 - [Français: Contrôles de la pelleteuse expliqués : modèles de manettes ISO et SAE](https://agentmesh.uk/guides/excavator-controls-iso-sae/fr/)
 - [Deutsch: Wie werden Bagger bedient? ISO- und SAE-Joystick-Belegung im Vergleich](https://agentmesh.uk/guides/excavator-controls-iso-sae/de/)
 - [简体中文: 适用于 iPhone 的挖掘机游戏：《土方人生》新手指南](https://agentmesh.uk/guides/excavator-game-beginners-guide/zh-Hans/)
+- [日本語: ショベルのゲームの遊び方は？iPhone向け「Dirtwork：油圧ショベルの仕事」初心者ガイド](https://agentmesh.uk/guides/excavator-game-beginners-guide/ja/)
 - [한국어: 굴삭기 게임 for iPhone: Dirtwork 초보자 가이드](https://agentmesh.uk/guides/excavator-game-beginners-guide/ko/)
 - [Español: Juego de excavadora para iPhone: guía para principiantes de Dirtwork](https://agentmesh.uk/guides/excavator-game-beginners-guide/es/)
 - [Français: Jeu de pelleteuse sur iPhone : guide du débutant pour Dirtwork](https://agentmesh.uk/guides/excavator-game-beginners-guide/fr/)
 - [Deutsch: Bagger-Spiel für das iPhone: ein Einsteigerleitfaden zu Dirtwork: Baggerjobs](https://agentmesh.uk/guides/excavator-game-beginners-guide/de/)
+- [简体中文: 挖掘机尺寸对照表：按重量和挖掘深度分为迷你、小型、中型和大型](https://agentmesh.uk/guides/excavator-size-chart/zh-Hans/)
+- [日本語: ショベルのサイズ表：重量と掘削深さによる、ミニ、小型、中型、大型](https://agentmesh.uk/guides/excavator-size-chart/ja/)
+- [한국어: 굴삭기 크기 구분 방법은? 중량, 굴착 깊이, 용도 대조표](https://agentmesh.uk/guides/excavator-size-chart/ko/)
+- [Español: Tamaños de excavadoras: mini, pequeña, mediana y grande según peso y profundidad de excavación](https://agentmesh.uk/guides/excavator-size-chart/es/)
+- [Français: Tableau des tailles de pelleteuses : mini, petite, moyenne et grande selon le poids et la profondeur de creusage](https://agentmesh.uk/guides/excavator-size-chart/fr/)
+- [Deutsch: Baggergrößen im Überblick: Mini, Klein, Mittel und Groß nach Gewicht und Grabtiefe](https://agentmesh.uk/guides/excavator-size-chart/de/)

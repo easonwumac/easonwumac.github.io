@@ -44,7 +44,7 @@ body {
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
   -webkit-font-smoothing: antialiased; letter-spacing: -.01em;
 }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
 h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", "Noto Sans TC", system-ui, sans-serif; font-weight: 700; }
@@ -286,3 +286,8 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .article .byline { color: var(--muted, #6b6b6b); font-size: .9rem; margin: -4px 0 18px; }
 .article .byline a { color: inherit; }
 .article picture { display: block; }
+.game-peek { margin: 1.6rem 0 2rem; }
+.game-peek .gallery { gap: 12px; padding: 4px 0 16px; scroll-padding-left: 0; }
+.game-peek .gallery img { width: 168px; height: auto; border-radius: 20px; box-shadow: none; }
+.game-peek .gallery img.wide { width: min(420px, 80vw); border-radius: 16px; }
+.game-peek p { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0; }

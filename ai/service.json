@@ -2,6 +2,7 @@
  "name": "AgentMesh",
  "type": "iOS apps",
  "capabilities": [
+  "Dirtwork: Excavator Jobs: Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.",
   "Tuck: Warranty Tracker: Know when your warranties end and returns are due. Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.",
   "Inside: Phone Check: Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.",
   "Roomory: Floor Plans: From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D.",
@@ -20,7 +21,6 @@
   "Lidlink - Remote Desktop: Use your Mac or Windows PC from your iPhone or iPad, wherever you are. Lidlink streams the computer's screen and sound efficiently, with low delay and little data, and you work it with touch, a trackpad, the keyboard or Apple Pencil.",
   "Napwatch: Baby Monitor: Napwatch turns an old iPhone or iPad into a baby or pet camera, and your phone into the monitor. Scan one code on the same Wi-Fi and you're watching: no account, no hub, no monthly fee.",
   "Sidedash: Car Dashboard: Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware.",
-  "Dirtwork: Excavator Jobs: Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: ISS Star Tracker: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -37,6 +37,12 @@
   "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords."
  ],
  "services": [
+  {
+   "name": "Dirtwork: Excavator Jobs",
+   "category": "Games",
+   "url": "https://agentmesh.uk/dirtwork/",
+   "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
+  },
   {
    "name": "Tuck: Warranty Tracker",
    "category": "Productivity",
@@ -144,12 +150,6 @@
    "category": "Navigation",
    "url": "https://agentmesh.uk/sidedash/",
    "description": "Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware."
-  },
-  {
-   "name": "Dirtwork: Excavator Jobs",
-   "category": "Games",
-   "url": "https://agentmesh.uk/dirtwork/",
-   "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
   },
   {
    "name": "Daikon: Period Tracker",

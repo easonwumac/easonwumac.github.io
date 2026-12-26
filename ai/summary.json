@@ -5,6 +5,14 @@
  "llms": "https://agentmesh.uk/llms.txt",
  "apps": [
   {
+   "name": "Dirtwork: Excavator Jobs",
+   "alternateName": "土方人生：挖土機接案",
+   "url": "https://agentmesh.uk/dirtwork/",
+   "appStore": "https://apps.apple.com/app/id6850873273",
+   "category": "Games",
+   "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
+  },
+  {
    "name": "Tuck: Warranty Tracker",
    "alternateName": "收好 Tuck－收據保固整理",
    "url": "https://agentmesh.uk/tuck/",
@@ -147,14 +155,6 @@
    "appStore": "https://apps.apple.com/app/id6850559084",
    "category": "Navigation",
    "description": "Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware."
-  },
-  {
-   "name": "Dirtwork: Excavator Jobs",
-   "alternateName": "土方人生：挖土機接案",
-   "url": "https://agentmesh.uk/dirtwork/",
-   "appStore": "https://apps.apple.com/app/id6850873273",
-   "category": "Games",
-   "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
   },
   {
    "name": "Daikon: Period Tracker",
