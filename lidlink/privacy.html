@@ -33,7 +33,7 @@
       <h2>摘要</h2>
       <p>本政策適用於 Lidlink iPhone／iPad App、Lidlink for Mac、Lidlink for Windows 與本網站。Lidlink 不需要帳號。你電腦的畫面、聲音、按鍵、剪貼簿與檔案只在你自己的裝置之間加密傳送，不經過我們的伺服器。如果電腦沒有安裝 Lidlink、改用 Mac 內建的「螢幕共享」連線，它的標準模式不會加密畫面。只有下列情況才有資料離開你的裝置：使用助理、送出意見、購買、廣告，以及可在設定關閉的匿名使用統計。</p>
       <h2>你的裝置之間</h2>
-      <p>手機與電腦以一次性的配對建立專屬金鑰，存在各自的裝置上（iPhone、iPad 與 Mac 存在「鑰匙圈」）。在家時兩者透過區域網路連線。離家時，兩者透過我們在 Cloudflare 上的信箱服務交換目前位址：內容以該配對的金鑰密封，我們無法讀取，信箱也不傳送畫面、聲音、按鍵或檔案；使用 Mac 時，也會同時透過你自己 iCloud 帳號的私人資料庫交換，只有你的 Apple 帳號能讀取。為了得知自己的公開位址，裝置會詢問 Google 與 Cloudflare 的公開 STUN 伺服器。這些伺服器會看到裝置的 IP 位址。在 Windows 版可從通知區域的圖示關閉「在外也能連線」。使用 Mac 內建「螢幕共享」時，你輸入的帳號與密碼只存在這支手機的鑰匙圈，只傳給那台 Mac。</p>
+      <p>手機與電腦以一次性的配對建立專屬金鑰，存在各自的裝置上（iPhone、iPad 與 Mac 存在「鑰匙圈」）。在家時兩者透過區域網路連線。離家時，兩者透過我們在 Cloudflare 上的信箱服務交換目前位址：內容以該配對的金鑰密封，我們無法讀取，信箱也不傳送畫面、聲音、按鍵或檔案；使用 Mac 時，也會同時透過你自己 iCloud 帳號的私人資料庫交換，只有你的 Apple 帳號能讀取。Mac 也會把自己的配對碼放在這個私人資料庫，讓登入同一個 Apple 帳號的 iPhone 與 iPad 不必掃描就能加入這台 Mac。為了得知自己的公開位址，裝置會詢問 Google 與 Cloudflare 的公開 STUN 伺服器。這些伺服器會看到裝置的 IP 位址。在 Windows 版可從通知區域的圖示關閉「在外也能連線」。使用 Mac 內建「螢幕共享」時，你輸入的帳號與密碼只存在這支手機的鑰匙圈，只傳給那台 Mac。連線成功後，iOS 會詢問是否把這組密碼也存進你的密碼 App，由你決定。</p>
       <p>把手機當成 Mac 的相機或麥克風時，畫面與聲音也只直接傳到你的 Mac。語音輸入使用 Apple 的語音辨識，在支援的裝置上於裝置上完成。</p>
       <h2>助理</h2>
       <p>只有你交給助理一件工作時，App 才會把你的要求與電腦的螢幕截圖，經由我們在 Cloudflare 的伺服器送到 Anthropic 的 Claude 決定每一步。螢幕上的任何內容（例如信件或密碼）都可能出現在截圖中。伺服器不保存截圖或你的要求；它以 Apple App Attest 產生的匿名裝置金鑰記錄點數餘額，並在裝置驗證期間暫存你的 IP 位址約五分鐘。Anthropic 依其商業條款處理這些資料，不會拿來訓練模型。</p>
@@ -50,13 +50,13 @@
       <p>自加入此功能的更新版本起，在 iOS 判定法律要求的地區（目前為美國加州與德州），App 會透過 Apple 的「宣告年齡範圍」詢問年齡範圍，是否分享由你或家長決定，不分享也能使用。App 只收到年齡範圍，不會收到出生日期；結果只存在裝置上，不會傳到開發者的伺服器。範圍為未成年時，App 不要求追蹤權限，廣告請求會向 Google 標示為兒童或青少年處理；未滿 13 歲時也不傳送匿名使用統計。</p>
       <h2>聯絡我們</h2>
       <p>隱私相關問題請寄信至 <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>。政策變更將在本頁更新生效日期。</p>
-      <p class="meta">生效日期：<time datetime="2026-12-26">2026-12-26</time></p>
+      <p class="meta">生效日期：<time datetime="2026-12-27">2026-12-27</time></p>
     </section>
     <section id="en" lang="en" aria-label="English">
       <h2>Summary</h2>
       <p>This policy covers the Lidlink iPhone and iPad app, Lidlink for Mac, Lidlink for Windows and this website. Lidlink has no accounts. Your computer’s picture, sound, keystrokes, clipboard and files travel encrypted only between your own devices, never through our servers. If you connect to a Mac through Apple’s own Screen Sharing instead of Lidlink for Mac, its standard mode does not encrypt the picture. Data leaves your devices only as described below: when you use the assistant, send feedback or buy something, through ads, and as anonymous usage counts you can turn off.</p>
       <h2>Between your devices</h2>
-      <p>The phone and the computer pair once, which gives them a key of their own, kept on each device (in the Keychain on iPhone, iPad and Mac). At home they connect over your local network. Away from home they exchange their current address through our mailbox service on Cloudflare: it is sealed with that pairing’s key, so we cannot read it, and the mailbox never carries the picture, sound, keystrokes or files. With a Mac they also use your own private iCloud database, which only your Apple Account can read. To learn their public address, the devices ask public STUN servers of Google and Cloudflare. These servers see the device’s IP address. In Lidlink for Windows you can turn off Connect from away from the tray icon. With the Mac’s built-in Screen Sharing, the account name and password you enter stay in this phone’s Keychain and go only to that Mac.</p>
+      <p>The phone and the computer pair once, which gives them a key of their own, kept on each device (in the Keychain on iPhone, iPad and Mac). At home they connect over your local network. Away from home they exchange their current address through our mailbox service on Cloudflare: it is sealed with that pairing’s key, so we cannot read it, and the mailbox never carries the picture, sound, keystrokes or files. With a Mac they also use your own private iCloud database, which only your Apple Account can read. The Mac also keeps its pairing code there, so that an iPhone or iPad on the same Apple Account can add it without scanning. To learn their public address, the devices ask public STUN servers of Google and Cloudflare. These servers see the device’s IP address. In Lidlink for Windows you can turn off Connect from away from the tray icon. With the Mac’s built-in Screen Sharing, the account name and password you enter stay in this phone’s Keychain and go only to that Mac. Once it has connected, iOS asks whether to save the password in your password app too; that is up to you.</p>
       <p>When the phone serves as the Mac’s camera or microphone, the picture and sound also go only to your Mac. Voice input uses Apple’s speech recognition, on the device where supported.</p>
       <h2>The assistant</h2>
       <p>Only when you give the assistant a task does the app send your request and screenshots of the computer through our server on Cloudflare to Anthropic’s Claude, which decides each step. Anything on the screen, like mail or passwords, can appear in those screenshots. Our server does not store the screenshots or your requests; it keeps your point balance against an anonymous device key from Apple’s App Attest and holds your IP address for about five minutes while a device proves itself. Anthropic handles the data under its commercial terms and does not train on it.</p>
@@ -73,7 +73,7 @@
       <p>From the update that adds this feature, where iOS says the law requires it (currently California and Texas), the app asks for an age range through Apple’s Declared Age Range. You or a parent decide whether to share it, and the app works without it. The app receives only a range, never a date of birth; the answer stays on the device and is not sent to the developer’s server. With a minor’s range, tracking permission is left out and ad requests to Google are marked for child or teen treatment; under 13, it sends no anonymous usage counts either.</p>
       <h2>Contact</h2>
       <p>For privacy questions, email <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>. Changes to this policy are published here with a new effective date.</p>
-      <p class="meta">Effective date: <time datetime="2026-12-26">2026-12-26</time></p>
+      <p class="meta">Effective date: <time datetime="2026-12-27">2026-12-27</time></p>
     </section>
     <footer>
       <p>© 2026 AgentMesh · <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a></p>
