@@ -4,7 +4,7 @@
 
 小費簿讓你收工幾秒就結好帳：輸入銷售額和小費，分給誰多少、自己實拿多少，馬上算好。
 
-- iOS 18.0+ · v2.0.0 · 2026-12-22 · 8.3 MB
+- iOS 18.0+ · v2.0.1 · 2026-12-26 · 8.5 MB
 - [App Store](https://apps.apple.com/app/id6843907019?pt=102436810&ct=llms_cashfold&mt=8)
 - [Support](https://agentmesh.uk/cashfold/support.html)
 

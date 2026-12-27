@@ -26,13 +26,13 @@
   "Nightvane: ISS Star Tracker: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
   "Lockwater: Canal Puzzle: Lockwater is a canal puzzle made of soft clay: a row of stone chambers, a few wooden gates, and boats that must reach the flag of their color.",
   "Prawnlight: Prawn Hall Tycoon: Prawnlight is a management game set in a Taiwanese shrimp-fishing hall: an indoor pond where people pay by the hour to fish for prawns, late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.",
-  "Precision Parking 3D: A whole city of car parks, one space at a time.",
+  "Precision Parking 3D: A whole city of parking lots, one space at a time.",
   "Hearscape: Sound Locator: Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning.",
   "Folkline: PTT Forum Reader: Folkline is a PTT reader for iPhone and iPad: AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.",
   "AutoCombo: AutoCombo plans your orb-matching moves. Take a screenshot in your game, come back and tap once: AutoCombo finds the board, reads every orb and draws a route you can follow with your finger.",
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
   "Splash Car: Rocket Garage: Your water-rocket car always launches at full power. Whether it finishes the track is down to your build.",
-  "Siteward: AI Web Agent: Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about.",
+  "Siteward: AI Web Agent: Opening the same page every day to check a price, wait for a slot, check in or fill in a form? Let Siteward do it.",
   "Drag Bike Garage: Moto Tuner: Start with a small scooter in your own garage. Fit a pipe, hear how it sounds, put it on the dyno, then find out at the lights whether you got it right.",
   "Eaveglow: Christmas Lights: Plan your holiday lights on a photo of your own house, then get a shopping list with just what you need: strands, clips and extension cords."
  ],
@@ -185,7 +185,7 @@
    "name": "Precision Parking 3D",
    "category": "Games",
    "url": "https://agentmesh.uk/precision-parking-3d/",
-   "description": "A whole city of car parks, one space at a time."
+   "description": "A whole city of parking lots, one space at a time."
   },
   {
    "name": "Hearscape: Sound Locator",
@@ -221,7 +221,7 @@
    "name": "Siteward: AI Web Agent",
    "category": "Productivity",
    "url": "https://agentmesh.uk/autotap/",
-   "description": "Siteward is an AI web agent that works in a browser running on your iPhone. Give it a goal and it taps, types and reads pages for you, signed in as you, because your sessions and cookies never leave the device. Siteward AI can also write the steps once as an ordinary flow that your iPhone repeats on its own, watching for the price, stock or slot you care about."
+   "description": "Opening the same page every day to check a price, wait for a slot, check in or fill in a form? Let Siteward do it."
   },
   {
    "name": "Drag Bike Garage: Moto Tuner",
