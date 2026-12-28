@@ -34,6 +34,9 @@
       <p>App 用你的位置顯示時速、導航、提醒前方測速照相與尋找停車場。導航期間鎖定畫面時仍會繼續使用位置，可在「設定 → 導航」關閉「背景持續定位」。路線、地點搜尋、街景與天氣由 Apple 的地圖與天氣服務提供，App 會把查詢所需的位置或路線送給 Apple，依 <a href="https://www.apple.com/legal/privacy/">Apple 的隱私權政策</a>處理。</p>
       <p>台灣的附近停車場由我們在 Cloudflare 的伺服器提供：App 只送出你所在縣市的名稱，不送出座標。伺服器以 Apple App Attest 產生的匿名裝置金鑰確認要求來自這個 App，並在驗證期間暫存 IP 位址約五分鐘；不記錄你查了哪些縣市。</p>
       <p>測速照相、警廣路況、國道車速與中油牌價由 App 直接從政府與中油的公開網站下載，不附帶你的位置。這些網站會看到你的 IP 位址，如同一般網路連線。</p>
+      <h2>最近的地點與音樂控制</h2>
+      <p>自 1.0.3 版起，最近使用的地圖搜尋結果會在裝置上保存 Apple 地點識別碼，開啟搜尋時向 Apple 查詢最新名稱與位置。沒有識別碼的搜尋結果只在當次使用期間保留。你主動儲存的住家和公司地點會保留在裝置上，直到你移除。</p>
+      <p>地圖上的音樂控制為選用功能。你同意取用媒體資料庫後，副儀表只在裝置上讀取目前播放狀態與曲目資訊，用來顯示和操作播放。副儀表不會上傳你的音樂資料庫或播放紀錄。拒絕授權不影響導航。</p>
       <h2>相機、麥克風與動作</h2>
       <p>行車記錄器預設關閉。影像只在裝置上分析與儲存，不會上傳；你選擇「儲存到照片」或分享時才會離開 App。行車記錄器不錄聲音，麥克風只在你打開語音控制時使用。語音辨識使用 Apple 的服務，支援的裝置會在裝置上完成，其他情況由 Apple 處理。動作感測用來判斷開車、停車與急煞，只在裝置上使用。</p>
       <h2>車輛連線</h2>
@@ -51,7 +54,7 @@
       <p>自加入此功能的更新版本起，在 iOS 判定法律要求的地區（目前為美國加州與德州），App 會透過 Apple 的「宣告年齡範圍」詢問年齡範圍，是否分享由你或家長決定，不分享也能使用。App 只收到年齡範圍，不會收到出生日期；結果只存在裝置上，不會傳到開發者的伺服器。範圍為未成年時，App 不要求追蹤權限，廣告請求會向 Google 標示為兒童或青少年處理；未滿 13 歲時也不傳送匿名使用統計。</p>
       <h2>聯絡我們</h2>
       <p>隱私相關問題請寄信至 <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>。政策變更將在本頁更新生效日期。</p>
-      <p class="meta">生效日期：<time datetime="2026-12-25">2026-12-25</time></p>
+      <p class="meta">生效日期：<time datetime="2026-12-28">2026-12-28</time></p>
     </section>
     <section id="en" lang="en" aria-label="English">
       <h2>Summary</h2>
@@ -60,6 +63,9 @@
       <p>The app uses your location to show your speed, navigate, warn about speed cameras ahead and find parking. It keeps using it with the screen locked during a drive; you can turn background GPS off in Settings. Routes, place search, Look Around and weather come from Apple’s map and weather services, so the app sends Apple the position or route a request needs, handled under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
       <p>Parking lots in Taiwan come from our server on Cloudflare: the app sends only the name of the city or county you are in, never your coordinates. The server checks that a request comes from this app with an anonymous device key from Apple’s App Attest, and holds the IP address for about five minutes while a device proves itself. It does not record which places you asked for.</p>
       <p>Speed cameras, police road reports, freeway speeds and CPC fuel prices are downloaded straight from the public websites of Taiwan’s government and CPC, without your location. Those sites see your IP address, as with any web request.</p>
+      <h2>Recent places and music controls</h2>
+      <p>Starting with version 1.0.3, the app saves Apple place identifiers on your device for recent map search results. When you open search, the app requests current names and locations from Apple. Results without an identifier stay in the current session only. Home and Work locations you explicitly save stay on your device until you remove them.</p>
+      <p>Music controls on the map are optional. With your media library permission, Sidedash reads playback status and current track information on your device to display and control playback. Sidedash does not upload your music library or listening history. Navigation works without this permission.</p>
       <h2>Camera, microphone and motion</h2>
       <p>The dash cam is off by default. Video is analysed and stored only on the device and is never uploaded; a clip leaves the app only when you save it to Photos or share it. The dash cam records no sound; the microphone is used only while voice control is open. Speech recognition is Apple’s: on the device where supported, otherwise processed by Apple. Motion sensing tells driving, parking and hard braking apart, on the device only.</p>
       <h2>Car connections</h2>
@@ -77,7 +83,7 @@
       <p>From the update that adds this feature, where iOS says the law requires it (currently California and Texas), the app asks for an age range through Apple’s Declared Age Range. You or a parent decide whether to share it, and the app works without it. The app receives only a range, never a date of birth; the answer stays on the device and is not sent to the developer’s server. With a minor’s range, tracking permission is left out and ad requests to Google are marked for child or teen treatment; under 13, it sends no anonymous usage counts either.</p>
       <h2>Contact</h2>
       <p>For privacy questions, email <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a>. Changes to this policy are published here with a new effective date.</p>
-      <p class="meta">Effective date: <time datetime="2026-12-25">2026-12-25</time></p>
+      <p class="meta">Effective date: <time datetime="2026-12-28">2026-12-28</time></p>
     </section>
     <footer>
       <p>© 2026 AgentMesh · <a href="mailto:easonwumac@gmail.com">easonwumac@gmail.com</a></p>
