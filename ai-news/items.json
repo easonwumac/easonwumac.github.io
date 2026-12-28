@@ -2485,5 +2485,51 @@
   "more_sources": [],
   "date": "2026-12-26",
   "id": "2026-12-26-1"
+ },
+ {
+  "title": "AI 加速漏洞發現 iOS 與 Android 差距縮小",
+  "what": "隨著 AI 加速安全漏洞的發現，iOS 與 Android 的公開漏洞數量差距明顯縮小。根據 Stingrai 彙整的美國 NVD 資料，截至 12 月 4 日，Android 公開漏洞為 755 個，iOS 及 iPadOS 為 682 個，兩者差距僅剩 73 個。另一資安平台統計，今年 iOS 公開安全漏洞達 801 個，去年為 356 個，增加逾 125%。",
+  "sections": [
+   {
+    "heading": "漏洞數量的變化",
+    "text": "2024 年 Android 公開漏洞為 735 個，iOS 及 iPadOS 合計為 317 個，兩者差距相當明顯。到了今年，Android 為 557 個，iOS 及 iPadOS 為 344 個。截至 12 月 4 日，Android 累計為 755 個，iOS 及 iPadOS 為 682 個，差距明顯縮小。"
+   },
+   {
+    "heading": "漏洞增加代表什麼",
+    "text": "漏洞數量增加不一定代表安全性下降，也可能反映偵測工具與研究能力的提升。換句話說，更多漏洞被找到，未必表示系統比以前更不安全。"
+   },
+   {
+    "heading": "蘋果的修補策略調整",
+    "text": "蘋果今年 6 月調整策略，將部分安全修補獨立於作業系統版本更新之外，目的是縮短修補時間。今年含安全修補的 iOS 更新共 27 次，去年為 20 次。"
+   },
+   {
+    "heading": "Google 的因應做法",
+    "text": "Google 自今年 9 月起將 Chrome 瀏覽器的發布週期由四週縮短為兩週。Android 生態系涉及手機品牌、晶片商與電信業者，安全修補的快速部署仍是挑戰。"
+   },
+   {
+    "heading": "未來的衡量方向",
+    "text": "未來衡量行動系統安全性，將更重視修補速度、更新覆蓋範圍與部署至裝置所需時間，而不只看漏洞數量本身。這代表評估標準正在轉向實際保護使用者的速度與範圍。"
+   }
+  ],
+  "impact": "對一般使用者來說，漏洞數量的差距縮小，不能單純用數字判斷哪個平台較安全。之後更值得關注的是修補速度與更新覆蓋範圍。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "iOS 和 Android 的公開漏洞數量差多少？",
+    "a": "截至 12 月 4 日，Android 公開漏洞為 755 個，iOS 及 iPadOS 為 682 個，兩者差距僅剩 73 個。"
+   },
+   {
+    "q": "iOS 公開漏洞為什麼增加這麼多？",
+    "a": "另一資安平台統計，今年 iOS 公開安全漏洞達 801 個，去年為 356 個。漏洞增加不一定代表安全性下降，也可能反映偵測工具與研究能力提升。"
+   }
+  ],
+  "company": "其他",
+  "scene": "A row of smooth glass tablets and phones on a quiet wooden table beside a small green plant, soft morning light.",
+  "source": "TechNews 科技新報",
+  "source_url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+  "source_title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
+  "more_sources": [],
+  "date": "2026-12-28",
+  "id": "2026-12-28-1"
  }
 ]
