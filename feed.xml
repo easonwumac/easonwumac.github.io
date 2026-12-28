@@ -4,19 +4,69 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-26T21:59:13Z</updated>
+  <updated>2026-12-27T19:49:04Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Dirtwork: Excavator Jobs 1.1.0</title><id>https://agentmesh.uk/dirtwork/#1.1.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-27T19:49:04Z</updated><summary>• 30 new special jobs: break up and haul away boulders, pull out roots, fill low spots, dig ponds and channel water into them, bury water pipes and drill holes for posts
+• Old things lie buried in the soil: can you find all 12? Every bucket you fill yourself earns a bonus. Jobs vary from the start, and the later ones test your skill
+• New attachments: rent the auger, compactor plate and grapple for a day or buy them outright
+• Out of fuel? Watch an ad to fill the tank and keep working. After a job, you can watch an ad to double your pay
+• More with the Monthly Pass: all assists unlocked, Free Site, an extra high-paying contract and a paint job every month
+
+• 新的「特殊工程」：30 件。敲開巨石搬走、拔起樹根、填平凹地、挖池塘引水、埋水管、鑽孔立柱
+• 挖土時可能挖出老東西，一共 12 種，看你能不能集滿；親手挖滿一斗還有獎金。案子一開始就換著花樣來，越後面越考驗技術
+• 新屬具：螺旋鑽、夯實板、夾具，可以租一天，也可以買下
+• 沒油時可以看一段廣告，把油加滿再繼續；完工後也能看廣告讓工錢加倍
+• 月通行證內容更多：輔助功能全開、自由工地、多一張高價合約，每月送一款塗裝</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.19.0</title><id>https://agentmesh.uk/roomory/#2.19.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-27T16:01:07Z</updated><summary>• One floor plan picture becomes a 3D home: import a screenshot, share it from Photos, or try the built-in sample. The app now shows which pictures work.
+• Cleaner walls: the edges of kitchen counters and bathtubs are no longer taken for walls, and countertops are filled with cabinets.
+• Balconies and slanted furniture are recognized, and the floor follows the shape of the walls.
+• New half walls and floor-to-ceiling windows.
+• Place furniture at an angle: tap the handle to turn 45°, or drag it to any angle.
+• The 3D view stays level and shows the whole home.
+• 48 new pieces in Roomory Pro: gym equipment, kitchen appliances, heating and cooling, accessibility aids, and more. 473 in all.
+
+• 一張格局圖變成 3D 的家：匯入截圖、從「照片」分享過來，或先用內建範例試試。App 裡也會說明哪些圖可以用。
+• 牆面更準：廚房檯面和浴缸邊緣不再被當成牆，檯面會自動補上廚櫃。
+• 認得陽台和斜放的家具，地板也會照著牆的形狀。
+• 新增半高牆與落地窗。
+• 家具可以斜著擺：點一下圓鈕轉 45°，拖曳可轉到任何角度。
+• 3D 畫面保持水平，整個家都看得到。
+• 居圖 Pro 新增 48 件：健身器材、廚房家電、冷暖氣與無障礙設備等，總共 473 件。</summary></entry>
+  <entry><title>Inside: Phone Check 2.1.5</title><id>https://agentmesh.uk/inside/#2.1.5</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-27T15:59:08Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
+
+• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
+  <entry><title>Siteward: AI Web Agent 1.5.2</title><id>https://agentmesh.uk/autotap/#1.5.2</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-27T15:56:05Z</updated><summary>Fixed a rare problem that could close the app by itself.
+Restore purchases now says when AI steps you paid for are still on their way.
+
+修正 App 偶爾會自己關閉的問題。
+付費的 AI 步數還沒送達時，「還原購買」會告訴你步數還在路上。</summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.10.5</title><id>https://agentmesh.uk/tuck/#3.10.5</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-27T15:50:57Z</updated><summary>• Fixed a rare problem that could close the app by itself.
+• Restore purchases now says when AI points you paid for are still on their way.
+• Files synced with iCloud stay there until you delete their item.
+
+• 修正 App 偶爾會自己關閉的問題。
+• 付費的 AI 點數還沒送達時，「回復購買」會告訴你點數還在路上。
+• 同步到 iCloud 的檔案會一直保留，直到你刪除那個項目。</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.2.0</title><id>https://agentmesh.uk/lidlink/#1.2.0</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-27T15:48:36Z</updated><summary>• Connecting is easier: a Mac on the same iCloud appears by itself, a computer&#x27;s QR code opens with the iPhone camera, and after a wrong password you see why and can try again at once.
+• Four or five fingers open Mission Control, the app&#x27;s windows, Spaces, Apps and the desktop on a Mac. Update Lidlink on the computer for this.
+• The controls fold into one round button that you can drag anywhere. Dragging starts only when you hold, and the picture is sharper on your own Wi-Fi.
+
+• 連線更容易：同一個 iCloud 的 Mac 會自動出現，用手機相機就能打開電腦上的 QR 碼；密碼打錯時會說明原因，可以馬上重試。
+• 用四指或五指就能打開 Mac 的指揮中心、App 視窗、空間、App 和桌面。電腦請更新到最新版 Lidlink。
+• 控制列收成一顆圓球，可以拖到任何地方。按住才會開始拖曳，在自己的 Wi-Fi 上畫面也更清楚。</summary></entry>
+  <entry><title>Splash Car: Rocket Garage 1.0.4</title><id>https://agentmesh.uk/autopgo/#1.0.4</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-27T10:57:19Z</updated><summary>• Hint steps you have opened stay open, and a hint costs nothing when your car already has it
+• Save the picture and video of a run to Photos from the share sheet
+• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
+
+• 已打開的提示步驟會保留；車上已經裝對時，不會再消耗提示
+• 分享時可以把跑車的圖片和影片存到照片
+• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.2.1</title><id>https://agentmesh.uk/prawnlight/#1.2.1</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-26T21:59:13Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>AutoCombo 2.2.1</title><id>https://agentmesh.uk/autocombo/#2.2.1</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-26T21:54:27Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.17.1</title><id>https://agentmesh.uk/roomory/#2.17.1</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-26T21:54:17Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-• Before you buy Pro for life, the app reminds subscribers to cancel their subscription, so you are not charged twice.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。
-• 已訂閱的人買斷前，App 會提醒先取消訂閱，避免重複扣款。</summary></entry>
   <entry><title>Precision Parking 3D 2.1.2</title><id>https://agentmesh.uk/precision-parking-3d/#2.1.2</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-26T21:52:15Z</updated><summary>• Clearer wording in the game and on the city map in several languages
 • Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
@@ -62,13 +112,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 
 • 通知被關閉時，打開提醒開關會立刻告訴你，並可直接前往「設定」。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Lidlink - Remote Desktop 1.1.1</title><id>https://agentmesh.uk/lidlink/#1.1.1</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-26T21:46:14Z</updated><summary>• On a half-folded iPhone Duo, the computer&#x27;s picture has the whole upper half. The controls sit below the fold, and the keys are bigger.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-• Text copied on a Remote Desktop computer now reaches your phone, and pictures on the phone paste to a computer with Lidlink. The sleep, restart and shut down buttons are gone.
-
-• iPhone Duo 半折時，上半部整個留給電腦畫面，操作按鈕都移到摺痕下方，鍵盤的按鍵也變大了。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。
-• 在遠端桌面的電腦上拷貝的文字現在會傳到手機，手機上的圖片也能貼到裝有 Lidlink 的電腦。睡眠、重新啟動和關機按鈕已移除。</summary></entry>
   <entry><title>Napwatch: Baby Monitor 1.0.5</title><id>https://agentmesh.uk/napwatch/#1.0.5</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-26T21:45:48Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
@@ -121,27 +164,10 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
   <entry><title>Shatterbox: Smash Your Photos 1.2.2</title><id>https://agentmesh.uk/shatterbox/#1.2.2</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-26T16:05:10Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Tuck: Warranty Tracker 3.10.4</title><id>https://agentmesh.uk/tuck/#3.10.4</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-26T16:02:07Z</updated><summary>• Items no longer disappear when two devices restored from the same backup sync.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 兩台從同一份備份還原的裝置同步時，項目不會再消失。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Inside: Phone Check 2.1.4</title><id>https://agentmesh.uk/inside/#2.1.4</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-26T16:01:46Z</updated><summary>• Photo cleanup: if the photo being kept was deleted elsewhere, its last copy is no longer left selected.
-• Contacts: a card you filled in after the scan is no longer deleted as empty.
-• Tapping a photo opens the one you tapped.
-• On iPad and with the phone sideways, pages scroll wherever you touch them.
-
-• 照片整理：要保留的那張在別處刪除後，最後一份不再維持勾選。
-• 聯絡人：掃描後才補上資料的名片，不會再被當成空白刪除。
-• 點照片時，開啟的就是你點的那一張。
-• 在 iPad 上或手機橫放時，頁面任何位置都能捲動。</summary></entry>
   <entry><title>Peekless: Hidden Cam Detector 1.0.8</title><id>https://agentmesh.uk/peekless/#1.0.8</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-26T15:58:40Z</updated><summary>• On iPad, swiping sideways across the Wi-Fi or Bluetooth list changes the scan and no longer opens a device.
 • Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在 iPad 的 Wi-Fi 或藍牙清單上左右滑動會切換掃描，不再誤開裝置。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Dirtwork: Excavator Jobs 1.0.1</title><id>https://agentmesh.uk/dirtwork/#1.0.1</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-26T15:58:05Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Drag Bike Garage: Moto Tuner 1.1.1</title><id>https://agentmesh.uk/drag-bike-garage/#1.1.1</id><link href="https://agentmesh.uk/drag-bike-garage/"/><updated>2026-12-26T15:56:14Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
@@ -151,15 +177,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 
 • 超過一百萬的金額現在會完整計算。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Siteward: AI Web Agent 1.5.0</title><id>https://agentmesh.uk/autotap/#1.5.0</id><link href="https://agentmesh.uk/autotap/"/><updated>2026-12-25T23:08:55Z</updated><summary>Siteward AI fills in a form in one go and stops early when a page no longer changes.
-Pages that stayed blank in scheduled and Shortcuts runs now load while the app is open.
-Ready-made examples that fit your region.
-A plan bought while the connection drops now turns on its AI steps by itself when you return to the app.
-
-巡站 AI 會一次填完表單，網頁不再變化時也會提早停下。
-排程和捷徑執行時一直空白的網頁，現在 App 開著時都能載入。
-提供適合你所在地區的現成範例。
-購買方案時若連線中斷，回到 App 後 AI 步數會自動開通。</summary></entry>
   <entry><title>Folkline: PTT Forum Reader 1.3.9</title><id>https://agentmesh.uk/folkline/#1.3.9</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-24T11:19:48Z</updated><summary>A post or letter you are still writing is saved to Drafts when you switch to another app. When PTT doesn’t answer, Folkline says the post may already have gone through, so you can check before sending it again, and a double tap sends once. If a long push is cut off halfway, the unsent part stays in the field. Follow menus show who you already follow. Deleting a kept letter asks first, and restoring a backup keeps your board wall.
 
 寫到一半的文章和信件，切到別的 App 也會先存進草稿。送出後 PTT 沒有回應時，會告訴你可能已經送出，請先確認再重送；連按兩下也只會送一次。長推文送到一半斷線，沒送出的部分會留在輸入框。關注選單會標示已關注的作者，不會再誤按取消。刪除保存的信之前會先問，還原備份也會保留看板牆。</summary></entry>
@@ -178,9 +195,6 @@ A plan bought while the connection drops now turns on its AI steps by itself whe
 • 從小工具或捷徑開啟時，會直接到正確的畫面。
 • 分享的影片會包含所有劇照；停止分享後，你自己拍的劇照會留在你的片庫。
 • iCloud 空間已滿時，設定裡會告訴你。</summary></entry>
-  <entry><title>Splash Car: Rocket Garage 1.0.3</title><id>https://agentmesh.uk/autopgo/#1.0.3</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-19T20:31:38Z</updated><summary>Smoother sharing and problem reports, plus small fixes.
-
-分享與問題回報更順暢，並修正了一些小問題。</summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
 Water from Control Center: log today&#x27;s watering without opening the app.
 Your garden&#x27;s year: from December, Today sums up your care days, longest streak, photos and plants in a card to share.
