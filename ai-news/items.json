@@ -2531,5 +2531,57 @@
   "more_sources": [],
   "date": "2026-12-28",
   "id": "2026-12-28-1"
+ },
+ {
+  "title": "OpenAI Codex 新增 iPhone App 即時預覽",
+  "what": "OpenAI 為 Codex Cloud 新增 iPhone 與 iPad 應用程式的即時預覽功能。使用者可以直接在 ChatGPT 中描述想做的 App，不需要先設定 Xcode，就能邊看預覽邊調整內容。",
+  "sections": [
+   {
+    "heading": "新功能內容",
+    "text": "這項功能讓使用者用文字描述想做的 App，Codex 會生成可以實際操作的預覽。預覽會與聊天視窗並排顯示，方便一邊看畫面、一邊提出修改要求。OpenAI 的示範案例是在滑雪遊戲 Powderline 中加入後空翻按鈕。使用者可以要求 Codex 移動按鈕位置，再測試跳躍效果。"
+   },
+   {
+    "heading": "運作方式",
+    "text": "預覽在瀏覽器中執行，並支援 SwiftUI 的部分功能。預覽連結不會直接把 App 安裝到 iPhone 上。正式安裝與簽署仍然需要裝有 Xcode 的 Mac。這表示預覽適合快速試做與確認想法，但不能取代完整的開發與發布流程。"
+   },
+   {
+    "heading": "適用對象與方式",
+    "text": "適用對象是具有 Codex Cloud 存取權的 ChatGPT Plus、Pro 及 Business 使用者。操作時，先在 iPhone 開啟 ChatGPT 中的 Codex，選擇雲端環境，接著描述想製作的 App，並要求 Codex 顯示預覽。"
+   },
+   {
+    "heading": "與 Xcode 的關係",
+    "text": "Apple 已在今年二月將 Codex 整合進 Xcode。這次 OpenAI 的新功能則把類似的開發體驗延伸到手機上，讓沒有 Mac 或不熟悉 Xcode 的使用者也能先試做。"
+   }
+  ],
+  "impact": "一般使用者不需要設定 Xcode 就能用文字試做 iPhone App 的預覽，但要正式安裝到手機上仍需要一台裝有 Xcode 的 Mac。具備 Codex Cloud 存取權的 ChatGPT Plus、Pro 或 Business 使用者可以使用。",
+  "steps": [
+   "在 iPhone 開啟 ChatGPT",
+   "進入 Codex 並選擇雲端環境",
+   "描述想製作的 App 內容",
+   "要求 Codex 顯示預覽",
+   "邊看預覽邊要求調整按鈕或功能"
+  ],
+  "faq": [
+   {
+    "q": "Codex 的 iPhone 預覽需要 Xcode 嗎？",
+    "a": "預覽不需要設定 Xcode。但若要正式安裝與簽署 App，仍需要裝有 Xcode 的 Mac。"
+   },
+   {
+    "q": "哪些使用者可以使用這項功能？",
+    "a": "具有 Codex Cloud 存取權的 ChatGPT Plus、Pro 及 Business 使用者可以使用。"
+   },
+   {
+    "q": "預覽能直接把 App 裝到 iPhone 上嗎？",
+    "a": "不能。預覽連結不會直接把 App 安裝到 iPhone 上。"
+   }
+  ],
+  "company": "OpenAI",
+  "scene": "A smartphone resting on a wooden desk beside a stack of colorful rounded blocks and a small potted plant",
+  "source": "9to5mac.com",
+  "source_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+  "source_title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+  "more_sources": [],
+  "date": "2026-12-29",
+  "id": "2026-12-29-1"
  }
 ]
