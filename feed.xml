@@ -4,19 +4,62 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-27T19:49:04Z</updated>
+  <updated>2026-12-29T21:11:39Z</updated>
   <author><name>Eason Wu</name></author>
-  <entry><title>Dirtwork: Excavator Jobs 1.1.0</title><id>https://agentmesh.uk/dirtwork/#1.1.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-27T19:49:04Z</updated><summary>• 30 new special jobs: break up and haul away boulders, pull out roots, fill low spots, dig ponds and channel water into them, bury water pipes and drill holes for posts
-• Old things lie buried in the soil: can you find all 12? Every bucket you fill yourself earns a bonus. Jobs vary from the start, and the later ones test your skill
-• New attachments: rent the auger, compactor plate and grapple for a day or buy them outright
-• Out of fuel? Watch an ad to fill the tank and keep working. After a job, you can watch an ad to double your pay
-• More with the Monthly Pass: all assists unlocked, Free Site, an extra high-paying contract and a paint job every month
+  <entry><title>Kaiwell: Chinese Handwriting 1.3.0</title><id>https://agentmesh.uk/kaiwell/#1.3.0</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-29T21:11:39Z</updated><summary>• Make a copybook from a photo or typed text. Choose a cover and color.
+• Tap a character to hear it and see example words.
+• Replay your writing and turn a finished page into a greeting card.
 
-• 新的「特殊工程」：30 件。敲開巨石搬走、拔起樹根、填平凹地、挖池塘引水、埋水管、鑽孔立柱
-• 挖土時可能挖出老東西，一共 12 種，看你能不能集滿；親手挖滿一斗還有獎金。案子一開始就換著花樣來，越後面越考驗技術
-• 新屬具：螺旋鑽、夯實板、夾具，可以租一天，也可以買下
-• 沒油時可以看一段廣告，把油加滿再繼續；完工後也能看廣告讓工錢加倍
-• 月通行證內容更多：輔助功能全開、自由工地、多一張高價合約，每月送一款塗裝</summary></entry>
+• 拍照或輸入文字製作字帖，自己挑書皮、配顏色。
+• 點一下字即可聽發音、看常用詞。
+• 回放書寫過程，把完成的作品做成祝福卡。</summary></entry>
+  <entry><title>Folkline: PTT Forum Reader 1.5.0</title><id>https://agentmesh.uk/folkline/#1.5.0</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-29T18:11:06Z</updated><summary>Posts now open with the mood of the thread: votes up, votes down and plain comments in one bar, with the AI analysis a tap away. On iPhone, saving, following, sharing and the jump to the newest comment sit under the post, one tap each; Thread, BBS and Snapshot moved to the ⋯ menu. Hot goes straight to the posts, hot boards are now a tab in Boards, and a magnifier at the top searches boards. The tab bar hides while you read, so more of the post shows.
+
+When a thread has no votes, Apple Intelligence on supported devices reads the comments and shows who agrees, disagrees or jokes.
+
+Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
+
+打開文章先看到推文風向：推、噓、→ 各多少一條看懂，點一下就是 AI 分析。iPhone 上，收藏、追蹤、分享和跳到最新推文都在文章底部，一步完成；串文、排版、快照移到「⋯」選單。熱門頁直接就是文章，熱門看板搬到「看板」分頁，右上角可以搜尋看板。看文章時底部分頁列會收起來，內文看得更多。
+
+遇到沒有推噓的討論串，支援 Apple Intelligence 的裝置會從留言內容看出支持、反對和玩梗各佔多少。
+
+在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.2.3</title><id>https://agentmesh.uk/lidlink/#1.2.3</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-29T18:08:22Z</updated><summary>Hold the round button over the picture to bring up the keyboard. When you come back to Lidlink on an open iPhone Duo, the computer&#x27;s whole screen shows again. The QR code scanner keeps its picture upright however you hold the device.
+
+按住畫面上的圓球就能叫出鍵盤。在展開的 iPhone Duo 上切回 Lidlink 時，會重新顯示完整的電腦畫面。掃描 QR 碼時，不論怎麼拿，相機畫面都保持正向。</summary></entry>
+  <entry><title>Dirtwork: Excavator Jobs 1.2.0</title><id>https://agentmesh.uk/dirtwork/#1.2.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-29T05:48:46Z</updated><summary>• Pull down houses: tear down a shed, a site hut and an old bungalow, then clear the rubble away
+• My Yard: build your own yard with about 40 things, from a fuel station to a great hall, by day and by night
+• The large mine: load the truck, haul the ore and sell it whenever you like, with new machines up to 90 tons
+• 200 rare fossils, dinosaur bones, minerals and gemstones to dig up, with achievements that pay diamonds
+• Three daily jobs with higher pay, and different buckets for every machine
+
+• 新任務「拆房子」：拆掉工具間、工寮和老平房，再把殘骸清乾淨
+• 我的機廠：用約 40 樣東西蓋出自己的機廠，從加油站到大廠房，白天和晚上各有樣子
+• 大礦場：裝滿卡車、載去賣礦，隨時可以進去玩，還有最大 90 噸的新機器
+• 200 種稀有收藏：化石、恐龍骨頭、礦物和寶石，達成成就還能拿鑽石
+• 每天三場工錢更高的今日工程，每台機器都能換鏟斗</summary></entry>
+  <entry><title>Prawnlight: Prawn Hall Tycoon 1.2.2</title><id>https://agentmesh.uk/prawnlight/#1.2.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-28T23:31:42Z</updated><summary>• Lunar New Year at the prawn hall: from February 4 to 10, each day&#x27;s check-in brings a red envelope with 10 diamonds
+• The lion dance decoration goes on sale for the festival
+
+• 釣蝦場過春節：2/4 到 2/10，每天簽到多一個紅包，內有 10 鑽石
+• 春節期間開賣舞獅擺設</summary></entry>
+  <entry><title>Sidedash: Car Dashboard 1.0.3</title><id>https://agentmesh.uk/sidedash/#1.0.3</id><link href="https://agentmesh.uk/sidedash/"/><updated>2026-12-28T23:26:53Z</updated><summary>Fine-tune the speed warning threshold and choose a single reminder when approaching a speed camera.
+
+Choose where controls appear on the map and add optional music controls. With road monitoring on, the gauges can show bends, oncoming vehicles, likely parked vehicles, traffic cones and striped barriers. Detection depends on visibility and camera position.
+
+The windshield display has been removed. Tapping the speed no longer opens anything.
+
+可逐公里調整超速提醒門檻，也能選擇接近測速點時只提醒一次。
+
+地圖按鈕可調整位置，也可加入音樂控制。開啟道路監測後，儀表頁可顯示彎道、對向來車、疑似路邊停車、交通錐和斜紋護欄。辨識結果會受視線與鏡頭角度影響。
+
+移除抬頭顯示，點一下時速不會再跳出畫面。</summary></entry>
+  <entry><title>Nightstead: Residency Tracker 1.1.5</title><id>https://agentmesh.uk/nightstead/#1.1.5</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-28T23:24:48Z</updated><summary>• From January to April, Today shows how many days you logged last year, one tap from that year&#x27;s report.
+
+• 1 到 4 月，「今天」頁會顯示去年記了幾天，點一下就能看去年的報告。</summary></entry>
+  <entry><title>Stillreel: Film Still Camera 1.3.3</title><id>https://agentmesh.uk/stillreel/#1.3.3</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-28T02:17:36Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
+
+• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Roomory: Floor Plans 2.19.0</title><id>https://agentmesh.uk/roomory/#2.19.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-27T16:01:07Z</updated><summary>• One floor plan picture becomes a 3D home: import a screenshot, share it from Photos, or try the built-in sample. The app now shows which pictures work.
 • Cleaner walls: the edges of kitchen counters and bathtubs are no longer taken for walls, and countertops are filled with cabinets.
 • Balconies and slanted furniture are recognized, and the floor follows the shape of the walls.
@@ -47,22 +90,12 @@ Restore purchases now says when AI steps you paid for are still on their way.
 • 修正 App 偶爾會自己關閉的問題。
 • 付費的 AI 點數還沒送達時，「回復購買」會告訴你點數還在路上。
 • 同步到 iCloud 的檔案會一直保留，直到你刪除那個項目。</summary></entry>
-  <entry><title>Lidlink - Remote Desktop 1.2.0</title><id>https://agentmesh.uk/lidlink/#1.2.0</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-27T15:48:36Z</updated><summary>• Connecting is easier: a Mac on the same iCloud appears by itself, a computer&#x27;s QR code opens with the iPhone camera, and after a wrong password you see why and can try again at once.
-• Four or five fingers open Mission Control, the app&#x27;s windows, Spaces, Apps and the desktop on a Mac. Update Lidlink on the computer for this.
-• The controls fold into one round button that you can drag anywhere. Dragging starts only when you hold, and the picture is sharper on your own Wi-Fi.
-
-• 連線更容易：同一個 iCloud 的 Mac 會自動出現，用手機相機就能打開電腦上的 QR 碼；密碼打錯時會說明原因，可以馬上重試。
-• 用四指或五指就能打開 Mac 的指揮中心、App 視窗、空間、App 和桌面。電腦請更新到最新版 Lidlink。
-• 控制列收成一顆圓球，可以拖到任何地方。按住才會開始拖曳，在自己的 Wi-Fi 上畫面也更清楚。</summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.4</title><id>https://agentmesh.uk/autopgo/#1.0.4</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-27T10:57:19Z</updated><summary>• Hint steps you have opened stay open, and a hint costs nothing when your car already has it
 • Save the picture and video of a run to Photos from the share sheet
 • Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 已打開的提示步驟會保留；車上已經裝對時，不會再消耗提示
 • 分享時可以把跑車的圖片和影片存到照片
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Prawnlight: Prawn Hall Tycoon 1.2.1</title><id>https://agentmesh.uk/prawnlight/#1.2.1</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-26T21:59:13Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>AutoCombo 2.2.1</title><id>https://agentmesh.uk/autocombo/#2.2.1</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-26T21:54:27Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
@@ -81,32 +114,6 @@ Restore purchases now says when AI steps you paid for are still on their way.
   <entry><title>Unfoldling: Storybook Puzzles 1.0.6</title><id>https://agentmesh.uk/unfoldling/#1.0.6</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-26T21:49:32Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Kaiwell: Chinese Handwriting 1.2.4</title><id>https://agentmesh.uk/kaiwell/#1.2.4</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-26T21:48:14Z</updated><summary>• The rising last stroke of the water radical, as in 江, 海 and 洗, is no longer marked wrong
-• Dots and short slanting strokes written in the wrong order, as in 心, 黑 and 行, are now noticed
-• If two neighboring strokes of different kinds are swapped, like the horizontal and the vertical of 十, the app now tells you which two.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 「江、海、洗」等水部的字，第三筆往右上提，照著寫不再被判錯
-• 「心、黑、行」這類相鄰的點或撇寫反順序，現在會指出來
-• 相鄰的兩筆是不同筆畫（例如「十」的橫和豎）而順序寫反時，現在會告訴你是哪兩筆。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Sidedash: Car Dashboard 1.0.2</title><id>https://agentmesh.uk/sidedash/#1.0.2</id><link href="https://agentmesh.uk/sidedash/"/><updated>2026-12-26T21:47:47Z</updated><summary>No more full-screen ads. A small banner sits under a few pages instead, never on the driving screen.
-A stop that no road leads to says so right where you tapped it.
-The dash cam says why it is not recording, and the windshield display shows how to leave it.
-Parking reminders tell you whether they were really set.
-Phone held sideways: the lists under the maps scroll.
-The G-meter now shows a right turn on the correct side.
-Off-road dials: going uphill reads as plus degrees, and the picture leans the way the car does.
-Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-不再有全螢幕廣告。改在幾個頁面下方放一條小橫幅，行車畫面絕不出現。
-沒有道路可到的站點，會在你點選的地方直接說明。
-行車記錄器沒在錄影時會說明原因，抬頭顯示也會標示如何離開。
-停車提醒會告訴你是否真的設定成功。
-手機橫放時，地圖下方的清單可以捲動了。
-「G 力計」右轉時，指示點現在會落在正確的一側。
-「越野」儀表：上坡顯示為正角度，圖示的傾斜方向也和車身一致。
-在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Daikon: Period Tracker 1.10.4</title><id>https://agentmesh.uk/daikon/#1.10.4</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-26T21:47:38Z</updated><summary>• If notifications are off, a reminder switch says so at once and can take you to Settings.
 • Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
@@ -132,13 +139,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 
 • 在小尺寸 iPhone 上，結果圖的長圖層名稱不再被截斷。
 • 鑽孔標記很多時，PDF 報告的標題和安全提醒不再被截掉。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Nightstead: Residency Tracker 1.1.4</title><id>https://agentmesh.uk/nightstead/#1.1.4</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-26T19:22:34Z</updated><summary>• The introduction scrolls in larger text sizes, and its buttons stay in view.
-• Today’s date is shortened instead of cut off at the largest text sizes.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 放大文字時，開頭的說明頁可以捲動，按鈕也一直看得到。
-• 文字放到最大時，今天的日期會改用簡寫，不再被截斷。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>PuzzSpot: Jigsaw Finder 1.1.2</title><id>https://agentmesh.uk/puzzspot/#1.1.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-26T19:21:29Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
@@ -177,24 +177,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 
 • 超過一百萬的金額現在會完整計算。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Folkline: PTT Forum Reader 1.3.9</title><id>https://agentmesh.uk/folkline/#1.3.9</id><link href="https://agentmesh.uk/folkline/"/><updated>2026-12-24T11:19:48Z</updated><summary>A post or letter you are still writing is saved to Drafts when you switch to another app. When PTT doesn’t answer, Folkline says the post may already have gone through, so you can check before sending it again, and a double tap sends once. If a long push is cut off halfway, the unsent part stays in the field. Follow menus show who you already follow. Deleting a kept letter asks first, and restoring a backup keeps your board wall.
-
-寫到一半的文章和信件，切到別的 App 也會先存進草稿。送出後 PTT 沒有回應時，會告訴你可能已經送出，請先確認再重送；連按兩下也只會送一次。長推文送到一半斷線，沒送出的部分會留在輸入框。關注選單會標示已關注的作者，不會再誤按取消。刪除保存的信之前會先問，還原備份也會保留看板牆。</summary></entry>
-  <entry><title>Stillreel: Film Still Camera 1.3.2</title><id>https://agentmesh.uk/stillreel/#1.3.2</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-23T19:59:49Z</updated><summary>Fixes:
-• Pressing Stop in the Dynamic Island while a trailer is being cut no longer crashes Stillreel, and the screen stays on until the cut is done.
-• A slow press on the shutter now takes a still, and a moving shot stays even if you edit it right away.
-• A sideways drag in the darkroom no longer leaves it.
-• Widgets and shortcuts open the right place when Stillreel starts.
-• A shared film includes every still in it, and when sharing ends, the stills you took stay in your reel.
-• Settings tells you when iCloud is full.
-
-修正：
-• 剪預告片時從動態島按停止，App 不會再閃退；剪輯完成前螢幕也不會自動鎖定。
-• 按快門稍微久一點才放開，現在也會拍下一張劇照；剛拍完就修改，動態鏡頭也會留著。
-• 在暗房左右拖曳不會再跳出暗房。
-• 從小工具或捷徑開啟時，會直接到正確的畫面。
-• 分享的影片會包含所有劇照；停止分享後，你自己拍的劇照會留在你的片庫。
-• iCloud 空間已滿時，設定裡會告訴你。</summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
 Water from Control Center: log today&#x27;s watering without opening the app.
 Your garden&#x27;s year: from December, Today sums up your care days, longest streak, photos and plants in a card to share.

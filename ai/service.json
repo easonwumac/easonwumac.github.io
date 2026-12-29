@@ -2,7 +2,7 @@
  "name": "AgentMesh",
  "type": "iOS apps",
  "capabilities": [
-  "Dirtwork: Excavator Jobs: Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.",
+  "Dirtwork: Excavator Jobs: Take the seat of an excavator and work through 60 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.",
   "Tuck: Warranty Tracker: Know when your warranties end and returns are due. Tuck's AI reads every screenshot and file you save: bookings, receipts and warranties, and the restaurants, recipes and things to buy you screenshot. It files each one and finds it again from a few words. Reading happens on your device, with Apple Intelligence where available; Advanced reading by Claude is optional.",
   "Inside: Phone Check: Check for dead pixels and burn-in, test touch and speakers, and see how fast your charger is.",
   "Roomory: Floor Plans: From moving a sofa to planning a renovation, Roomory helps you turn the space you have into the layout you want. Scan a room or start by hand, then edit your floor plans and preview your ideas in 3D.",
@@ -28,7 +28,7 @@
   "Prawnlight: Prawn Hall Tycoon: Prawnlight is a management game set in a Taiwanese shrimp-fishing hall: an indoor pond where people pay by the hour to fish for prawns, late into the night. You are the boss, not the angler: order stock, release prawns, lay out the floor, hire staff and keep the guests fishing until closing time.",
   "Precision Parking 3D: A whole city of parking lots, one space at a time.",
   "Hearscape: Sound Locator: Hearscape finds which way a sound comes from: the smoke alarm chirping for a new battery, footsteps from upstairs, a hum in the night. It logs loud nights and gives you a PDF in the morning.",
-  "Folkline: PTT Forum Reader: Folkline is a PTT reader for iPhone and iPad: AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.",
+  "Folkline: PTT Forum Reader: Folkline is a PTT reader for iPhone and iPad, and reading needs no account. AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.",
   "AutoCombo: AutoCombo plans your orb-matching moves. Take a screenshot in your game, come back and tap once: AutoCombo finds the board, reads every orb and draws a route you can follow with your finger.",
   "Pow3: Dig down, one level at a time. Matches beside the rock break it.",
   "Splash Car: Rocket Garage: Your water-rocket car always launches at full power. Whether it finishes the track is down to your build.",
@@ -41,7 +41,7 @@
    "name": "Dirtwork: Excavator Jobs",
    "category": "Games",
    "url": "https://agentmesh.uk/dirtwork/",
-   "description": "Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
+   "description": "Take the seat of an excavator and work through 60 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
   },
   {
    "name": "Tuck: Warranty Tracker",
@@ -197,7 +197,7 @@
    "name": "Folkline: PTT Forum Reader",
    "category": "Social Networking",
    "url": "https://agentmesh.uk/folkline/",
-   "description": "Folkline is a PTT reader for iPhone and iPad: AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads."
+   "description": "Folkline is a PTT reader for iPhone and iPad, and reading needs no account. AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads."
   },
   {
    "name": "AutoCombo",

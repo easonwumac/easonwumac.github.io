@@ -9,8 +9,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/dirtwork/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
 - [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
-- Take the seat of an excavator and work through 42 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
-- 坐上挖土機，接 42 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
+- Take the seat of an excavator and work through 60 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
+- 坐上挖土機，接 60 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
 - Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
 - Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
 - Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
@@ -479,8 +479,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/folkline/)
 - [App Store](https://apps.apple.com/app/id6837787414?pt=102436810&ct=llms_folkline&mt=8)
 - [Support and FAQ](https://agentmesh.uk/folkline/support.html)
-- Folkline is a PTT reader for iPhone and iPad: AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.
-- 鄉民是 iPhone 和 iPad 上的 PTT 閱讀器：AI 幫你看懂一整串推文的風向，各方立場、在吵什麼、風向怎麼變；推文像聊天室一樣順著讀，文章、推文與發文畫面永遠零廣告。
+- Folkline is a PTT reader for iPhone and iPad, and reading needs no account. AI reads the mood of a whole thread for you (each side’s stance, what the argument is about, how the mood shifted), pushes read like a chat, and posts, pushes and the editor never show ads.
+- 鄉民是 iPhone 和 iPad 上的 PTT 閱讀器，免登入就能看文。AI 幫你看懂一整串推文的風向，各方立場、在吵什麼、風向怎麼變；推文像聊天室一樣順著讀，文章、推文與發文畫面永遠零廣告。
 - Q: Is there a good PTT reader app? A: Folkline is a forum reader with PTT support: hot posts and boards grouped by topic, pushes that read like a chat and ASCII art kept in its layout; posts, pushes and the editor never show ads, and with a PTT account you can push, post and read mail.
 - Q: What does Folkline's AI analysis do? A: It sums up the sides, main arguments and shifts in mood of a thread. Devices with Apple Intelligence get free on-device key points; cloud analysis uses AI points, 100 a month free or 2,000 with Folkline Pro, and runs only after you allow it.
 - Q: Is Folkline the official PTT app? A: No. Folkline is a forum reader with PTT support; it is not an official PTT app and is not affiliated with PTT.
