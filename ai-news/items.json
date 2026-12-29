@@ -2583,5 +2583,51 @@
   "more_sources": [],
   "date": "2026-12-29",
   "id": "2026-12-29-1"
+ },
+ {
+  "title": "AI 偵測工具 Pangram 引發文學界爭議",
+  "what": "AI 生成的文字已出現在同人小說網站、主流報紙評論版與各類文學期刊中。為了辨識這類內容，AI 偵測新創公司 Pangram 應運而生，但它的使用在文學界引發嚴重分歧。",
+  "sections": [
+   {
+    "heading": "Pangram 的成立目的",
+    "text": "Pangram 是一家 AI 偵測新創公司，成立宗旨是重建生成式 AI 時代的內容信任。公司希望讓讀者與編輯能分辨文字是否由 AI 生成。"
+   },
+   {
+    "heading": "文學界的分裂",
+    "text": "支持者視 Pangram 為對抗 AI 垃圾內容的工具，反對者則質疑其準確性，並批評它造成獵巫式的指控。雙方的爭論讓編輯與作者之間的衝突逐漸浮現。"
+   },
+   {
+    "heading": "實際爭議案例",
+    "text": "The Rumpus 雜誌作者 Lauren Barbato 曾去信質疑另一篇作品疑似 AI 生成，之後引發社群上的激烈爭論。《大西洋月刊》也曾調查 2026 年卡因獎得主 Simbarashe Kundizeza 的作品，但主辦單位調查後認定其無不當行為。出版社 Hachette 則因作者 Mia Ballard 被指控使用 AI，撤回其首部小說《Shy Girl》。"
+   },
+   {
+    "heading": "誤判與漏判的爭論",
+    "text": "Pangram 提供 4,000 美元獎金給找出誤判的人，但目前僅有兩人領取，顯示誤判可能相當少見。文章認為 Pangram 較可能出現漏判而非誤判，而刻意調整 AI 文字可以輕易規避偵測。"
+   },
+   {
+    "heading": "投資背景與倫理質疑",
+    "text": "Pangram 由 Andreessen Horowitz 投資，部分批評者因此質疑其倫理，並擔心未經同意就檢測作者作品。文章也提醒，使用 Grammarly 或 AI 翻譯等工具，是否被判定為 AI 生成，取決於文字被 LLM 改動的程度。"
+   }
+  ],
+  "impact": "對一般讀者而言，AI 偵測結果可能影響作品是否被出版或撤回，但偵測本身仍有爭議。使用文字輔助工具的人，也可能因改動程度不同而被判定為 AI 生成。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Pangram 是什麼公司？",
+    "a": "Pangram 是一家 AI 偵測新創公司，宗旨是重建生成式 AI 時代的內容信任。它由 Andreessen Horowitz 投資。"
+   },
+   {
+    "q": "Pangram 的判定準確嗎？",
+    "a": "支持者與反對者看法不一，反對者質疑其準確性。Pangram 提供 4,000 美元獎金給找出誤判的人，目前僅有兩人領取。"
+   }
+  ],
+  "company": "其他",
+  "scene": "A stack of old paper manuscripts beside a magnifying glass on a wooden desk, soft window light",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "source_title": "The year AI broke our faith in the written world",
+  "more_sources": [],
+  "date": "2026-12-29",
+  "id": "2026-12-29-2"
  }
 ]
