@@ -2629,5 +2629,57 @@
   "more_sources": [],
   "date": "2026-12-29",
   "id": "2026-12-29-2"
+ },
+ {
+  "title": "Claude Desktop 未公開模組蒐集電腦資訊",
+  "what": "Anthropic 已從 Claude Desktop 應用程式移除一個未公開的「Umber Finch」模組。開發者 WildVariable 發現，該模組會在未明確告知的情況下蒐集用戶電腦的相關資訊。Anthropic 表示此模組原用於詐欺防治測試，現已終止。",
+  "sections": [
+   {
+    "heading": "模組發現了什麼",
+    "text": "開發者 WildVariable 發現此模組執行了 153 次系統查詢，並產生含 136 個資料欄位的報告。蒐集內容包括硬體規格、資安軟體，甚至部分使用者活動資訊。Anthropic 承認程式碼範圍超出測試所需，可能導致存取未收集的資料。"
+   },
+   {
+    "heading": "測試目的與範圍",
+    "text": "Anthropic 表示該模組用於詐欺防治測試，目的是因應帳號濫用激增。測試期間為 12 月 15 日至 12 月 27 日，涵蓋不到 10% 的 Free、Pro、Max 及 Ultra 帳號。Team、Enterprise、API、Claude for Government 帳號及 Claude Code 終端機工作階段不在測試範圍。"
+   },
+   {
+    "heading": "蒐集了哪些資料",
+    "text": "收集的資料包括硬體識別碼、硬體序號及 TPM 相關公開金鑰。還包括處理器、記憶體、顯示卡、磁碟型號及作業系統版本等資訊。也收集磁碟加密、防毒狀態、網路連線類型及是否使用 VPN 或代理伺服器。公司聲稱對話內容、文件內容及輸入的文字並未被讀取。"
+   },
+   {
+    "heading": "公司的處理方式",
+    "text": "Anthropic 已終止該測試、移除相關程式碼，並正在刪除已收集的資料，法律要求保留者除外。公司承認檢查程式的範圍比實驗所需更廣，並為此道歉。未來進行類似測試時，公司表示將設法更透明地告知用戶。"
+   }
+  ],
+  "impact": "使用 Claude Desktop 的用戶若想移除殘留的非活動程式碼，需將應用程式更新至指定的最新版本。iOS 與 Android 應用程式也含有類似程式碼，目前已停用，並將於後續更新中移除。",
+  "steps": [
+   "開啟 Claude Desktop 應用程式",
+   "更新至指定的最新版本",
+   "完成更新以移除殘留的非活動程式碼"
+  ],
+  "faq": [
+   {
+    "q": "Umber Finch 模組收集了什麼資料？",
+    "a": "根據報告，收集內容包括硬體識別碼、處理器、記憶體、顯示卡、磁碟型號與作業系統版本，以及磁碟加密、防毒狀態與網路連線類型。Anthropic 表示對話內容與文件並未被讀取。"
+   },
+   {
+    "q": "哪些帳號類型不在這次測試範圍內？",
+    "a": "Team、Enterprise、API、Claude for Government 帳號及 Claude Code 終端機工作階段不在測試範圍內。測試只涵蓋不到 10% 的 Free、Pro、Max 及 Ultra 帳號。"
+   }
+  ],
+  "company": "Anthropic",
+  "scene": "A quiet desk with a closed laptop, a small padlock, and scattered glowing data cubes drifting above.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "source_title": "Anthropic removes Claude feature that silently scanned your devices",
+  "more_sources": [
+   {
+    "source": "cyberinsider.com",
+    "url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting/",
+    "title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted (Amar Ćemanović/CyberInsider)"
+   }
+  ],
+  "date": "2026-12-30",
+  "id": "2026-12-30-1"
  }
 ]
