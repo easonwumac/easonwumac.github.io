@@ -10,7 +10,7 @@
    "url": "https://agentmesh.uk/dirtwork/",
    "appStore": "https://apps.apple.com/app/id6850873273",
    "category": "Games",
-   "description": "Take the seat of an excavator and work through 60 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
+   "description": "Take the seat of an excavator and work through 78 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done."
   },
   {
    "name": "Tuck: Warranty Tracker",
@@ -155,6 +155,14 @@
    "appStore": "https://apps.apple.com/app/id6850559084",
    "category": "Navigation",
    "description": "Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware."
+  },
+  {
+   "name": "Metro King: Train Simulator",
+   "alternateName": "捷運王 Metro King－捷運模擬器",
+   "url": "https://agentmesh.uk/railfar/",
+   "appStore": "https://apps.apple.com/app/id6852923407",
+   "category": "Games",
+   "description": "Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform."
   },
   {
    "name": "Daikon: Period Tracker",

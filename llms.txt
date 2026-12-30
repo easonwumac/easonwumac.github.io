@@ -9,8 +9,8 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [中文頁面](https://agentmesh.uk/dirtwork/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
 - [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
-- Take the seat of an excavator and work through 60 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
-- 坐上挖土機，接 60 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
+- Take the seat of an excavator and work through 78 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
+- 坐上挖土機，接 78 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
 - Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
 - Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
 - Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
@@ -331,6 +331,20 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Español: Sidedash: Tablero para el auto](https://agentmesh.uk/sidedash/es/)
 - [Français: Sidedash: Tableau de bord auto](https://agentmesh.uk/sidedash/fr/)
 - [Deutsch: Sidedash: Cockpit fürs Auto](https://agentmesh.uk/sidedash/de/)
+
+## Metro King: Train Simulator / 捷運王 Metro King－捷運模擬器
+- [Page](https://agentmesh.uk/railfar/en/)
+- [中文頁面](https://agentmesh.uk/railfar/)
+- [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
+- [Support and FAQ](https://agentmesh.uk/railfar/support.html)
+- Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform.
+- 坐進捷運的駕駛室，把一整列車開進下一站。看號誌、守速限、準時到站，最後把車停在月台的停車標前。
+- [简体中文: Metro King：列车模拟器](https://agentmesh.uk/railfar/zh-Hans/)
+- [日本語: Metro King: 列車シミュレーター](https://agentmesh.uk/railfar/ja/)
+- [한국어: Metro King: 열차 시뮬레이터](https://agentmesh.uk/railfar/ko/)
+- [Español: Metro King: Simulador de tren](https://agentmesh.uk/railfar/es/)
+- [Français: Metro King: Simulateur train](https://agentmesh.uk/railfar/fr/)
+- [Deutsch: Metro King: Zugsimulator](https://agentmesh.uk/railfar/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)

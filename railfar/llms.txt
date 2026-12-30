@@ -1,0 +1,11 @@
+# Metro King: Train Simulator / 捷運王 Metro King－捷運模擬器
+
+> Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform.
+
+坐進捷運的駕駛室，把一整列車開進下一站。看號誌、守速限、準時到站，最後把車停在月台的停車標前。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-30 · 500.4 MB
+- [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
+- [Support](https://agentmesh.uk/railfar/support.html)
+
+## FAQ

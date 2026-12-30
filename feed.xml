@@ -4,8 +4,168 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-29T21:11:39Z</updated>
+  <updated>2026-12-30T20:02:24Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Precision Parking 3D 2.1.3</title><id>https://agentmesh.uk/precision-parking-3d/#2.1.3</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-30T20:02:24Z</updated><summary>• In the garage, the item you pick shows its whole name and description
+• With One stick steering, the hints name the stick, and Settings lets you choose which side it sits on
+• Distances and decimals on the parking hint and score card follow the game&#x27;s language
+
+• 車庫裡點選的項目會顯示完整的名稱和說明
+• 使用「單一搖桿」時，提示會直接說搖桿怎麼推，設定裡可以選搖桿放在左側或右側
+• 停車提示和成績卡上的距離單位與小數點，會跟著遊戲語言顯示</summary></entry>
+  <entry><title>PuzzSpot: Jigsaw Finder 1.1.3</title><id>https://agentmesh.uk/puzzspot/#1.1.3</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-30T19:45:14Z</updated><summary>• With several pieces in view, Undo takes back only the latest find still on screen. The other pieces stay counted.
+• A piece near the edge of its grid cell is no longer counted twice while several pieces are in view.
+• When you choose a photo, a camera search still running no longer changes the answer or your progress.
+
+• 鏡頭裡有好幾片時，「復原」只會收回畫面上最近一次找到的，其他片的進度都會保留。
+• 同時看好幾片時，靠近格線的拼片不會再被重複計算。
+• 改選照片後，還沒跑完的相機辨識不會再改動照片的結果或你的進度。</summary></entry>
+  <entry><title>Nightvane: ISS Star Tracker 1.5.3</title><id>https://agentmesh.uk/starplace/#1.5.3</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-12-30T19:40:25Z</updated><summary>• Tap a coming meteor shower, full moon or planet at opposition, and the sky opens on that night at a dark hour with the object up, if it can be seen that night from where you are. Before, it could open in daylight or with the object below the horizon.
+• Open the app after sunrise and Tonight already lists the coming night, not the one that just ended.
+• An open object card or details page keeps its position up to date, so you see when something has risen.
+• In places such as India and Nepal, the tall marks on the time ruler now fall on the local hour.
+
+• 點一下即將到來的流星雨、滿月或衝日行星，星空會開在那一晚天黑後、目標在地平線上的時刻（前提是當晚在你的位置看得到）；之前可能開在白天，或目標還在地平線下。
+• 日出後打開 App，「今晚」就會列出即將到來的這一晚，不再是剛過去的那一晚。
+• 天體卡片與詳細資訊開著時，位置會持續更新，升起了就看得到。
+• 在印度、尼泊爾等地，時間尺的長刻度現在會對齊當地整點。</summary></entry>
+  <entry><title>Metro King: Train Simulator 1.0.0</title><id>https://agentmesh.uk/railfar/#1.0.0</id><link href="https://agentmesh.uk/railfar/"/><updated>2026-12-30T19:38:35Z</updated><summary></summary></entry>
+  <entry><title>Handsnap: Mahjong Scorer 1.2.3</title><id>https://agentmesh.uk/handsnap/#1.2.3</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-30T19:38:18Z</updated><summary>• Adding a hand to a game now asks who won, instead of assuming the first player.
+• Riichi: the Riichi switch in Quick score and the dora count no longer hide under a menu. A quick score starts as a non-dealer, and dealer points are labeled.
+• Riichi: when one discard has several winners, taking back a riichi marked by mistake for a player who didn’t win returns that player’s 1,000 points.
+• Chinese Official: flower tiles no longer count toward the 8-point minimum.
+• Correcting one tile no longer changes which other tile you won on, and a correction you got wrong and then fixed is no longer remembered.
+• No more failure message when you press the shutter just as the hand is read by itself.
+
+• 在牌局裡加入新的一手時，會先問是誰胡牌，不再直接記到排最前面的玩家身上。
+• 日本立直：快速算台的「立直」開關和寶牌數不用再展開選單就看得到；快速算台從子家開始算，莊家點數會標明「莊」。
+• 日本立直：一炮多響時，取消沒胡牌玩家被誤記的立直，那 1,000 點會退回。
+• 國標：花牌不再計入 8 番起和。
+• 改正一張牌時，不會再動到胡的那張；改錯後又改對的牌，也不會再被記成錯的。
+• 手牌剛自動讀出時按下快門，不會再跳出讀不到照片的訊息。</summary></entry>
+  <entry><title>Roomory: Floor Plans 2.21.0</title><id>https://agentmesh.uk/roomory/#2.21.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-30T19:36:20Z</updated><summary>• 16 new Pro pieces — Explore four styles, from a cream end-of-bed chest to a low Japanese table.
+• Free furniture filters — Filter by style, type, room or maximum dimensions, or show only free items.
+• Preview in 3D before you buy — Tap a Pro item, then tap 3D to rotate the model and check its width, depth and height.
+• New projects now stay in the folder where you create them.
+
+• 16 件全新 Pro 家具與擺件：從奶油風床尾收納箱到日式和室桌，四種風格任你搭配。
+• 免費篩選家具：依風格、類型、房間和尺寸上限找家具，也能只看免費款。
+• 購買前先看 3D：點選 Pro 家具，再點「3D」，旋轉模型並查看寬度、深度和高度。
+• 在資料夾內新增專案時，新專案會留在該資料夾。</summary></entry>
+  <entry><title>Tuck: Warranty Tracker 3.10.6</title><id>https://agentmesh.uk/tuck/#3.10.6</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-30T19:32:49Z</updated><summary>• Reminders for monthly charges no longer come late in shorter months.
+• Warranties end on the date Tuck read, and that date comes back once a return deadline is over.
+• You can edit a document’s expiry date.
+• Amounts you edit are saved correctly with a decimal point or a comma.
+• Saving an edit while an item is still being read keeps the date and amount Tuck finds, unless you changed them.
+• An item now tells you when its reminder won’t sound on this device, such as one set on another device.
+• Sharing several items tells you if something was left out, such as a file still in iCloud.
+
+• 每月扣款的提醒，遇到天數較少的月份不會再太晚響。
+• 保固以讀到的到期日為準；退貨期限過了之後，保固到期日會自動回來。
+• 文件的到期日可以自己修改。
+• 編輯金額時，小數點打成「.」或「,」都會正確儲存。
+• 項目還在讀取時就儲存編輯，讀到的日期和金額會保留，你改過的則以你的為準。
+• 提醒在這台裝置不會響時（例如在別台裝置設定的），項目頁會告訴你。
+• 一次分享多個項目時，若有內容沒帶到（例如檔案還在 iCloud），會提示你。</summary></entry>
+  <entry><title>Stillreel: Film Still Camera 1.3.4</title><id>https://agentmesh.uk/stillreel/#1.3.4</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-30T17:24:19Z</updated><summary>• When storage is full, the camera says a shot wasn’t saved and lets you save it again with a tap.
+• “Save each still to Photos” asks for access as soon as you turn it on, and tells you when access is off.
+• Deleting a still from its long-press menu on the film page asks first.
+• Swiping down no longer closes a trailer while it is being cut.
+
+• 儲存空間已滿時，相機會告訴你照片沒有存成功，清出空間後點一下就能再存一次。
+• 開啟「將每張劇照儲存至『照片』」時會立即詢問權限；沒有權限時也會提醒你。
+• 在作品頁長按刪除劇照，會先詢問再刪除。
+• 預告片剪輯途中向下滑動，不會再把它關掉。</summary></entry>
+  <entry><title>Shatterbox: Smash Your Photos 1.2.3</title><id>https://agentmesh.uk/shatterbox/#1.2.3</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-30T14:17:27Z</updated><summary>• Asked “What is it made of?” and picked “Plastic”? The object now takes its proper shape, so a ball is round instead of a flat disc
+• The first tip now waits until the object is on screen
+• Smoke and dust no longer hang in the air after a slow-motion replay
+• Hidden bits no longer pile up while you keep smashing or sawing the pieces
+
+• 被問「它是什麼做的？」時選「塑膠」，物件現在會變成該有的形狀，球是圓的，不再是扁扁一片
+• 第一次玩的提示會等東西出現後才顯示
+• 慢動作重播結束後，煙和灰塵不再停在半空中
+• 一直敲或鋸碎片時，看不見的碎屑不再越積越多</summary></entry>
+  <entry><title>Unfoldling: Storybook Puzzles 1.0.7</title><id>https://agentmesh.uk/unfoldling/#1.0.7</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-30T14:16:19Z</updated><summary>• Tapping restart on a solved page plays that page again, so you can go for three stars. It used to turn to the next page.
+• If you leave the app after solving a page, it opens on the next page when you come back.
+• The page list shows how many hints you have, and counts of 100 or more are no longer cut off on a page.
+• If you open the page list while a try is failing, the try-again card waits on the page instead of covering the list.
+
+• 在已過關的頁面點重新開始，會重玩同一頁，方便你挑戰三顆星；以前會直接翻到下一頁。
+• 過關後離開 App，下次打開會從下一頁開始。
+• 關卡列表會顯示你還有幾次提示；頁面上 100 以上的數字也不會再被切掉。
+• 失敗過程中打開關卡列表時，重試卡片會等你回到頁面才出現，不再蓋住列表。</summary></entry>
+  <entry><title>Eaveglow: Christmas Lights 1.2.2</title><id>https://agentmesh.uk/eaveglow/#1.2.2</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-30T14:14:55Z</updated><summary>With a yard decoration selected, tap the yard to place another just like it, in the same size and color.
+Tap the selected decoration again to deselect it and see the night view without its frame.
+Plans with only net lights, projectors or yard decorations now show their cost or power on Home once the scale is set.
+A stray tap no longer counts as a line of lights in the shopping list.
+On an upright iPad, the Prices window no longer closes by itself while you type, so you can save what you entered.
+
+選取一件庭院裝飾後，點一下空地就能再放一件相同的，大小和顏色都一樣。
+再點一次選取中的裝飾即可取消選取，外框會收起，夜景看得更清楚。
+只有網狀燈、投射燈或庭院裝飾的規劃，設定比例尺後，主畫面會顯示費用或用電量。
+不小心點到一下，購物清單不會再把它當成一條燈線。
+iPad 直立時，輸入價格不會再讓「價格」視窗自己關閉，填好的價格可以正常儲存。</summary></entry>
+  <entry><title>Splash Car: Rocket Garage 1.0.5</title><id>https://agentmesh.uk/autopgo/#1.0.5</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-30T10:16:49Z</updated><summary>• A tap that slides a little still opens the level, and a mounted part no longer comes off by accident
+• The first explanation after flying off a bend wraps to fit the screen
+• If a flight contest stays open past Monday, GO first brings up the new week’s track; tap it again to fly, and the flight counts for the new week
+
+• 點按時手指稍微滑動，關卡照樣會打開，裝好的零件也不會被誤拆
+• 剛開始玩時，衝出彎道後的說明會自動換行，不再超出螢幕
+• 飛行大賽開著跨過週一時，點 GO 會先換到新一週的賽道，再點一次就出發，成績記在新的一週</summary></entry>
+  <entry><title>ZaiRi: Plant Watering Reminder 1.4.2</title><id>https://agentmesh.uk/zairi/#1.4.2</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-30T06:49:40Z</updated><summary>The cover photo you take when adding a plant now stays in its album after your first photo journal entry.
+More reliable backups: an export restores fully even if a photo has gone missing.
+iPhone Duo held wide: Today uses two pages, More two columns, and the side status bar adds plants and tasks.
+Fixes: tapping a care reminder no longer closes the app; adding a plant no longer turns reminders back on after you switched them off in Settings; a quick double tap on a care button no longer logs it twice; singular wording such as &quot;1 month&quot;.
+
+新增植物時拍的封面照片，在首次寫照片日誌後會保留在相簿，不再被取代掉。
+備份更可靠：即使有照片遺失，匯出的備份也能完整還原。
+iPhone Duo 展開橫拿時，今日頁改為雙頁、更多頁改為兩欄，側邊狀態列可直接新增植物與任務。
+修正：點照護提醒不會再閃退；在設定關閉提醒後新增植物，不會再重新開啟提醒；連按照護按鈕不會重複記錄。</summary></entry>
+  <entry><title>Cashfold: Tip Tracker 2.0.2</title><id>https://agentmesh.uk/cashfold/#2.0.2</id><link href="https://agentmesh.uk/cashfold/"/><updated>2026-12-30T06:35:55Z</updated><summary>• Yearly record PDF: long notes and job names wrap, and large amounts are no longer cut off.
+• If a job’s pay period ends on the 28th, 29th or 30th, opening the job’s page no longer moves it to the last day of the month.
+• In Arabic and Hebrew, amounts show while you type them.
+
+• 年度紀錄（PDF）：較長的備註和工作名稱會換行顯示，大額金額不再被截斷。
+• 薪資週期結算到 28、29 或 30 日的工作，打開工作頁面後不會再被改成每月最後一天。
+• 使用阿拉伯文和希伯來文時，輸入金額會即時顯示。</summary></entry>
+  <entry><title>AutoCombo 2.2.2</title><id>https://agentmesh.uk/autocombo/#2.2.2</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-30T06:35:42Z</updated><summary>• If you allow only selected photos, “Use the latest screenshot” opens the album, so you can pick the one you just took.
+• If the system closes the app while you play, your conditions are back when you return within half an hour, except those tied to cells on the board.
+• A screenshot you have already opened is no longer offered again.
+• Changing the size of the current board no longer drops a new image that is still loading.
+
+• 如果只允許取用部分照片，點「讀取最新截圖」會打開相簿，讓你選剛截的圖。
+• 玩遊戲時 App 若被系統關閉，半小時內回來，設好的條件都還在（指定盤面格子的條件除外）。
+• 已經打開過的截圖不會再次提示。
+• 新圖片還在載入時更改目前盤面的大小，新圖片不會再遺失。</summary></entry>
+  <entry><title>Tidypoint: Family Chore Chart 1.1.3</title><id>https://agentmesh.uk/tidypoint/#1.1.3</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-30T01:29:28Z</updated><summary>• Hand a chore to someone and that turn is theirs, even if the chore is set to Always or Anyone, or was won at auction.
+• When the treasury runs out of coins, chores you check off still count in Fair mode and the weekly report, and whoever handed one over still pays for it.
+• A chore changed to One time stays on Home until it&#x27;s done.
+• After a few days away, an overdue chore in Fair or Take turns mode goes to one person right away instead of changing names every minute.
+
+• 把家事交給別人，這次就真的換成對方做；設成「固定」、「誰都可以」或競標得標的家事也一樣。
+• 金庫沒有幣時，打勾完成的家事仍會算進公平模式和每週週報；把家事交出去的人也照樣付幣。
+• 家事改成「一次性」後，會留在「家」分頁直到完成。
+• 幾天沒開 App，「公平」和「輪流」模式的逾期家事會一次決定輪到誰，名字不再每分鐘換一次。</summary></entry>
+  <entry><title>Dirtwork: Excavator Jobs 1.3.0</title><id>https://agentmesh.uk/dirtwork/#1.3.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-29T23:36:47Z</updated><summary>• Dozer and roller: level heaps, clear snow, build a road and watch a loaded truck drive over it
+• Magnet and shear: sort scrap, press old cars into cubes, drop a water tower, a chimney and a garage
+• Truck loading: fill one, it drives off and the next one backs in
+• Next-day inspection: see the site with its trees in and its pond full, and collect the balance
+• A time-lapse of every job to share, and a gift a day in your first week
+
+• 推土機和壓路機：推平土堆、鏟雪、鋪一條路，再看滿載的卡車開過去
+• 電磁鐵和拆除剪：分揀廢鐵、把報廢車壓成鐵塊，放倒水塔、煙囪和車庫
+• 砂石車裝車：裝滿一台開走，下一台馬上倒進來
+• 隔天驗收：回去看看樹長好、水放滿的工地，再領一筆尾款
+• 每一案都有縮時影片可以分享，還有第一週的每日禮物</summary></entry>
+  <entry><title>Needlemark: Cross Stitch 1.1.3</title><id>https://agentmesh.uk/needlemark/#1.1.3</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-29T23:35:35Z</updated><summary>• Pick one design from a PDF that holds several and it now opens. Before, the choice closed and nothing was imported.
+• In charts you import from now on, a cell where the app finds a small symbol, or two different ones, gets an orange corner, so you know where to check the PDF.
+• Large charts take far less memory when shown whole.
+• If your marks can’t be read, the chart stays closed and the marks are kept, instead of being replaced by an empty chart.
+
+• 一份 PDF 有多個圖案時，選好的那一個現在會直接打開；以前選完選單就關掉，什麼都沒匯入。
+• 之後匯入的繡圖，App 在哪一格讀到較小的符號或兩個不同的符號，就會在那格標上橘色角標，提醒你對照 PDF。
+• 大張繡圖縮小看全圖時，記憶體用量大幅減少。
+• 讀不到標記時，繡圖會先不開啟並保留原本的標記，不再被空白進度蓋掉。</summary></entry>
   <entry><title>Kaiwell: Chinese Handwriting 1.3.0</title><id>https://agentmesh.uk/kaiwell/#1.3.0</id><link href="https://agentmesh.uk/kaiwell/"/><updated>2026-12-29T21:11:39Z</updated><summary>• Make a copybook from a photo or typed text. Choose a cover and color.
 • Tap a character to hear it and see example words.
 • Replay your writing and turn a finished page into a greeting card.
@@ -27,17 +187,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
   <entry><title>Lidlink - Remote Desktop 1.2.3</title><id>https://agentmesh.uk/lidlink/#1.2.3</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-29T18:08:22Z</updated><summary>Hold the round button over the picture to bring up the keyboard. When you come back to Lidlink on an open iPhone Duo, the computer&#x27;s whole screen shows again. The QR code scanner keeps its picture upright however you hold the device.
 
 按住畫面上的圓球就能叫出鍵盤。在展開的 iPhone Duo 上切回 Lidlink 時，會重新顯示完整的電腦畫面。掃描 QR 碼時，不論怎麼拿，相機畫面都保持正向。</summary></entry>
-  <entry><title>Dirtwork: Excavator Jobs 1.2.0</title><id>https://agentmesh.uk/dirtwork/#1.2.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-29T05:48:46Z</updated><summary>• Pull down houses: tear down a shed, a site hut and an old bungalow, then clear the rubble away
-• My Yard: build your own yard with about 40 things, from a fuel station to a great hall, by day and by night
-• The large mine: load the truck, haul the ore and sell it whenever you like, with new machines up to 90 tons
-• 200 rare fossils, dinosaur bones, minerals and gemstones to dig up, with achievements that pay diamonds
-• Three daily jobs with higher pay, and different buckets for every machine
-
-• 新任務「拆房子」：拆掉工具間、工寮和老平房，再把殘骸清乾淨
-• 我的機廠：用約 40 樣東西蓋出自己的機廠，從加油站到大廠房，白天和晚上各有樣子
-• 大礦場：裝滿卡車、載去賣礦，隨時可以進去玩，還有最大 90 噸的新機器
-• 200 種稀有收藏：化石、恐龍骨頭、礦物和寶石，達成成就還能拿鑽石
-• 每天三場工錢更高的今日工程，每台機器都能換鏟斗</summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.2.2</title><id>https://agentmesh.uk/prawnlight/#1.2.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-28T23:31:42Z</updated><summary>• Lunar New Year at the prawn hall: from February 4 to 10, each day&#x27;s check-in brings a red envelope with 10 diamonds
 • The lion dance decoration goes on sale for the festival
 
@@ -57,24 +206,6 @@ The windshield display has been removed. Tapping the speed no longer opens anyth
   <entry><title>Nightstead: Residency Tracker 1.1.5</title><id>https://agentmesh.uk/nightstead/#1.1.5</id><link href="https://agentmesh.uk/nightstead/"/><updated>2026-12-28T23:24:48Z</updated><summary>• From January to April, Today shows how many days you logged last year, one tap from that year&#x27;s report.
 
 • 1 到 4 月，「今天」頁會顯示去年記了幾天，點一下就能看去年的報告。</summary></entry>
-  <entry><title>Stillreel: Film Still Camera 1.3.3</title><id>https://agentmesh.uk/stillreel/#1.3.3</id><link href="https://agentmesh.uk/stillreel/"/><updated>2026-12-28T02:17:36Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Roomory: Floor Plans 2.19.0</title><id>https://agentmesh.uk/roomory/#2.19.0</id><link href="https://agentmesh.uk/roomory/"/><updated>2026-12-27T16:01:07Z</updated><summary>• One floor plan picture becomes a 3D home: import a screenshot, share it from Photos, or try the built-in sample. The app now shows which pictures work.
-• Cleaner walls: the edges of kitchen counters and bathtubs are no longer taken for walls, and countertops are filled with cabinets.
-• Balconies and slanted furniture are recognized, and the floor follows the shape of the walls.
-• New half walls and floor-to-ceiling windows.
-• Place furniture at an angle: tap the handle to turn 45°, or drag it to any angle.
-• The 3D view stays level and shows the whole home.
-• 48 new pieces in Roomory Pro: gym equipment, kitchen appliances, heating and cooling, accessibility aids, and more. 473 in all.
-
-• 一張格局圖變成 3D 的家：匯入截圖、從「照片」分享過來，或先用內建範例試試。App 裡也會說明哪些圖可以用。
-• 牆面更準：廚房檯面和浴缸邊緣不再被當成牆，檯面會自動補上廚櫃。
-• 認得陽台和斜放的家具，地板也會照著牆的形狀。
-• 新增半高牆與落地窗。
-• 家具可以斜著擺：點一下圓鈕轉 45°，拖曳可轉到任何角度。
-• 3D 畫面保持水平，整個家都看得到。
-• 居圖 Pro 新增 48 件：健身器材、廚房家電、冷暖氣與無障礙設備等，總共 473 件。</summary></entry>
   <entry><title>Inside: Phone Check 2.1.5</title><id>https://agentmesh.uk/inside/#2.1.5</id><link href="https://agentmesh.uk/inside/"/><updated>2026-12-27T15:59:08Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
@@ -83,35 +214,7 @@ Restore purchases now says when AI steps you paid for are still on their way.
 
 修正 App 偶爾會自己關閉的問題。
 付費的 AI 步數還沒送達時，「還原購買」會告訴你步數還在路上。</summary></entry>
-  <entry><title>Tuck: Warranty Tracker 3.10.5</title><id>https://agentmesh.uk/tuck/#3.10.5</id><link href="https://agentmesh.uk/tuck/"/><updated>2026-12-27T15:50:57Z</updated><summary>• Fixed a rare problem that could close the app by itself.
-• Restore purchases now says when AI points you paid for are still on their way.
-• Files synced with iCloud stay there until you delete their item.
-
-• 修正 App 偶爾會自己關閉的問題。
-• 付費的 AI 點數還沒送達時，「回復購買」會告訴你點數還在路上。
-• 同步到 iCloud 的檔案會一直保留，直到你刪除那個項目。</summary></entry>
-  <entry><title>Splash Car: Rocket Garage 1.0.4</title><id>https://agentmesh.uk/autopgo/#1.0.4</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-27T10:57:19Z</updated><summary>• Hint steps you have opened stay open, and a hint costs nothing when your car already has it
-• Save the picture and video of a run to Photos from the share sheet
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 已打開的提示步驟會保留；車上已經裝對時，不會再消耗提示
-• 分享時可以把跑車的圖片和影片存到照片
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>AutoCombo 2.2.1</title><id>https://agentmesh.uk/autocombo/#2.2.1</id><link href="https://agentmesh.uk/autocombo/"/><updated>2026-12-26T21:54:27Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Precision Parking 3D 2.1.2</title><id>https://agentmesh.uk/precision-parking-3d/#2.1.2</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-26T21:52:15Z</updated><summary>• Clearer wording in the game and on the city map in several languages
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 遊戲內和城市地圖的用詞更清楚（多種語言）
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Lockwater: Canal Puzzle 1.4.4</title><id>https://agentmesh.uk/lockwater/#1.4.4</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-12-26T21:51:49Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Needlemark: Cross Stitch 1.1.2</title><id>https://agentmesh.uk/needlemark/#1.1.2</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-26T21:51:40Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Unfoldling: Storybook Puzzles 1.0.6</title><id>https://agentmesh.uk/unfoldling/#1.0.6</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-26T21:49:32Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Daikon: Period Tracker 1.10.4</title><id>https://agentmesh.uk/daikon/#1.10.4</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-26T21:47:38Z</updated><summary>• If notifications are off, a reminder switch says so at once and can take you to Settings.
@@ -122,17 +225,6 @@ Restore purchases now says when AI steps you paid for are still on their way.
   <entry><title>Napwatch: Baby Monitor 1.0.5</title><id>https://agentmesh.uk/napwatch/#1.0.5</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-26T21:45:48Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Eaveglow: Christmas Lights 1.2.1</title><id>https://agentmesh.uk/eaveglow/#1.2.1</id><link href="https://agentmesh.uk/eaveglow/"/><updated>2026-12-26T19:25:47Z</updated><summary>Quick edits to a plan no longer get lost, and deleting a plan asks first.
-The shopping list counts nets and trunk wraps more accurately, and a ticked item opens again when you add more lights.
-Save pictures and videos straight to Photos from the share sheet. Pro exports are sharper.
-Reminders and undo are more reliable.
-Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-修正快速連續修改時可能遺失最新內容的問題，刪除規劃前會先詢問。
-購物清單的燈網與樹幹燈串數量更準確；加了燈之後，已勾選的項目會重新打開。
-可從分享選單把照片和影片直接存到「照片」，Pro 輸出更清晰。
-提醒與復原更可靠。
-在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Wallglass: Stud Finder 1.4.3</title><id>https://agentmesh.uk/wallglass/#1.4.3</id><link href="https://agentmesh.uk/wallglass/"/><updated>2026-12-26T19:23:56Z</updated><summary>• On a small iPhone, long layer names on the result map are no longer cut.
 • A PDF report with many drill marks no longer cuts off its title or safety note.
 • Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
@@ -140,28 +232,7 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 • 在小尺寸 iPhone 上，結果圖的長圖層名稱不再被截斷。
 • 鑽孔標記很多時，PDF 報告的標題和安全提醒不再被截掉。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>PuzzSpot: Jigsaw Finder 1.1.2</title><id>https://agentmesh.uk/puzzspot/#1.1.2</id><link href="https://agentmesh.uk/puzzspot/"/><updated>2026-12-26T19:21:29Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Hearscape: Sound Locator 1.6.1</title><id>https://agentmesh.uk/hearscape/#1.6.1</id><link href="https://agentmesh.uk/hearscape/"/><updated>2026-12-26T16:31:56Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Nightvane: ISS Star Tracker 1.5.2</title><id>https://agentmesh.uk/starplace/#1.5.2</id><link href="https://agentmesh.uk/starplace/"/><updated>2026-12-26T16:09:18Z</updated><summary>• Moonrise and moonset are now those of tonight&#x27;s Moon; they could be hours off.
-• Eclipses: how much of the Sun is covered is calculated more exactly.
-• A bell in the sky calendar tapped while notifications are off now says so and leads to Settings.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 月出和月落現在是今晚月亮的時間；之前可能差好幾個小時。
-• 日食：太陽被遮住的比例計算得更準確。
-• 通知關閉時點天象日曆的鈴鐺，現在會說明原因並帶你前往設定。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Handsnap: Mahjong Scorer 1.2.2</title><id>https://agentmesh.uk/handsnap/#1.2.2</id><link href="https://agentmesh.uk/handsnap/"/><updated>2026-12-26T16:06:37Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Tidypoint: Family Chore Chart 1.1.2</title><id>https://agentmesh.uk/tidypoint/#1.1.2</id><link href="https://agentmesh.uk/tidypoint/"/><updated>2026-12-26T16:05:36Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Shatterbox: Smash Your Photos 1.2.2</title><id>https://agentmesh.uk/shatterbox/#1.2.2</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-26T16:05:10Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Peekless: Hidden Cam Detector 1.0.8</title><id>https://agentmesh.uk/peekless/#1.0.8</id><link href="https://agentmesh.uk/peekless/"/><updated>2026-12-26T15:58:40Z</updated><summary>• On iPad, swiping sideways across the Wi-Fi or Bluetooth list changes the scan and no longer opens a device.
@@ -172,18 +243,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
   <entry><title>Drag Bike Garage: Moto Tuner 1.1.1</title><id>https://agentmesh.uk/drag-bike-garage/#1.1.1</id><link href="https://agentmesh.uk/drag-bike-garage/"/><updated>2026-12-26T15:56:14Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Cashfold: Tip Tracker 2.0.1</title><id>https://agentmesh.uk/cashfold/#2.0.1</id><link href="https://agentmesh.uk/cashfold/"/><updated>2026-12-26T15:54:31Z</updated><summary>• Amounts over a million now count in full.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 超過一百萬的金額現在會完整計算。
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>ZaiRi: Plant Watering Reminder 1.4.0</title><id>https://agentmesh.uk/zairi/#1.4.0</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-15T01:18:53Z</updated><summary>Going away: pick the days you leave and come back to see which plant needs water on which day, share the list with whoever helps, and move tasks to the day you return.
-Water from Control Center: log today&#x27;s watering without opening the app.
-Your garden&#x27;s year: from December, Today sums up your care days, longest streak, photos and plants in a card to share.
-
-出遠門模式：選好出發和回家的日子，列出哪盆在哪天要澆水，可以直接分享給幫忙的人，也能把旅途中的任務延到回家那天。
-控制中心新增「澆水」：不開 App 就能把今天該澆的植物一次記好。
-花園年度回顧：12 月起，今日頁會整理你這一年的照護天數、最長連續、照片與植物，做成一張可分享的卡片。</summary></entry>
   <entry><title>Pow3 2.0.1</title><id>https://agentmesh.uk/pow3/#2.0.1</id><link href="https://agentmesh.uk/pow3/"/><updated>2026-12-08T12:55:27Z</updated><summary>Write a review from Settings, straight to the App Store. When there is no ad to show, the banner introduces one of our other apps.
 
 設定裡新增「寫評價」，可直接到 App Store 留下評價。沒有廣告可顯示時，橫幅改為介紹我們的其他 App。</summary></entry>
