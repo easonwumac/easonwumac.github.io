@@ -2733,5 +2733,47 @@
   ],
   "date": "2026-12-30",
   "id": "2026-12-30-2"
+ },
+ {
+  "title": "Claude 辦公套件試用心得：AI 與原創的界線",
+  "what": "一位作者試用 Claude 的辦公套件一週，內含文件、試算表與簡報等熟悉工具。作者在試用後提出疑慮，認為這類設計會模糊 AI 與人類創作之間的界線。文章以個人經驗描述此類工具在日常辦公中的影響。",
+  "sections": [
+   {
+    "heading": "套件包含哪些功能",
+    "text": "Claude 的辦公套件提供文件、試算表與簡報等常見工具。使用者可以從空白文件自行輸入，也可以讓 Claude 依指示代為填寫內容。Claude 的對話內容可以直接轉為文件，文件也能透過提示轉成投影片。所有常見格式工具都內建於 Claude 的辦公應用程式中，使用者也可以完全不使用 AI。"
+   },
+   {
+    "heading": "作者的主要疑慮",
+    "text": "作者認為此設計會模糊 AI 與人類創作之間的界線，特別是在辦公工作中。作者以一份會議準備文件為例，經過多輪與 Claude 來回修改後，已難以辨別哪些想法是自己的。文件常被視為記錄誰提出什麼概念的依據，AI 參與後這項記錄也變得模糊。"
+   },
+   {
+    "heading": "簡報與原創性",
+    "text": "作者認為，若要求同事花時間審閱簡報，內容應反映使用者本人的原創想法。作者誤觸選單後，Claude 替其聖誕購物追蹤文件生成了五頁簡報，內容多為無意義的數據。"
+   },
+   {
+    "heading": "對學習與思考的影響",
+    "text": "作者指出，製作簡報本身是一種建立自信的過程，AI 可能讓人略過思考真正要表達什麼的步驟。文章認為初級員工可能因依賴 AI 的回饋，而減少向有經驗的人學習的機會。"
+   }
+  ],
+  "impact": "一般使用者可以選擇完全不用 AI 功能，直接使用內建的文件、試算表與簡報工具。若依賴 AI 代寫內容，可能使文件的原創性與個人思考過程變得難以分辨。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Claude 辦公套件有哪些工具？",
+    "a": "套件包含文件、試算表與簡報等熟悉的工具。使用者可以從空白文件開始，也可以讓 Claude 代為填寫內容。"
+   },
+   {
+    "q": "可以不用 AI 功能嗎？",
+    "a": "可以。所有常見格式工具都內建於應用程式中，使用者可以完全不使用 AI。"
+   }
+  ],
+  "company": "Anthropic",
+  "scene": "A quiet desk with a blank notebook, a pencil, and a stack of unmarked paper beside a glowing lamp.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "source_title": "Claude’s office suite is a logical step toward workplace slopification",
+  "more_sources": [],
+  "date": "2026-12-30",
+  "id": "2026-12-30-3"
  }
 ]
