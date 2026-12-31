@@ -20,7 +20,7 @@
   <url><loc>https://agentmesh.uk/prawnlight/support.html</loc></url>
   <url><loc>https://agentmesh.uk/prawnlight/privacy.html</loc></url>
   <url><loc>https://agentmesh.uk/inside/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://agentmesh.uk/tuck/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/zairi/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/roomory/</loc><lastmod>2026-12-30</lastmod></url>
@@ -34,12 +34,12 @@
   <url><loc>https://agentmesh.uk/inside/es/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://agentmesh.uk/inside/fr/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://agentmesh.uk/inside/de/</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/zh-Hans/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/ja/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/ko/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/es/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/fr/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/de/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/zh-Hans/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/ja/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/ko/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/es/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/fr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/de/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://agentmesh.uk/tuck/zh-Hans/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/tuck/ja/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/tuck/ko/</loc><lastmod>2026-12-30</lastmod></url>
@@ -320,7 +320,7 @@
   <url><loc>https://agentmesh.uk/tuck/en/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/inside/en/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://agentmesh.uk/roomory/en/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/daikon/en/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://agentmesh.uk/daikon/en/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://agentmesh.uk/zairi/en/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/starplace/en/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/lockwater/en/</loc><lastmod>2026-12-26</lastmod></url>
@@ -766,14 +766,14 @@
   <url><loc>https://agentmesh.uk/stillreel/es/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/stillreel/fr/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://agentmesh.uk/stillreel/de/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/en/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/zh-Hans/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/ja/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/ko/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/es/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/fr/</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://agentmesh.uk/shatterbox/de/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/en/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/zh-Hans/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/ja/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/ko/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/es/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/fr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/shatterbox/de/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/check-real-iphone-serial-coverage/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/check-real-iphone-serial-coverage/en/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/check-real-iphone-serial-coverage/zh-Hans/</loc><lastmod>2026-12-17</lastmod></url>
@@ -1748,14 +1748,14 @@
   <url><loc>https://agentmesh.uk/sidedash/es/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://agentmesh.uk/sidedash/fr/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://agentmesh.uk/sidedash/de/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/en/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/zh-Hans/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/ja/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/ko/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/es/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/fr/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://agentmesh.uk/dirtwork/de/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/en/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/zh-Hans/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/ja/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/ko/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/es/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/fr/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://agentmesh.uk/dirtwork/de/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/control-mac-from-iphone/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/control-mac-from-iphone/en/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://agentmesh.uk/guides/remote-desktop-windows-home-iphone/</loc><lastmod>2026-12-25</lastmod></url>

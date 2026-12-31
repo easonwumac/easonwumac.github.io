@@ -4,8 +4,35 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-31T12:44:01Z</updated>
+  <updated>2026-12-31T15:28:12Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Shatterbox: Smash Your Photos 1.2.4</title><id>https://agentmesh.uk/shatterbox/#1.2.4</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-31T15:28:12Z</updated><summary>• Changed the material while the object was still loading? It now takes the shape of the material you picked and breaks like it
+• A blow right after you pick a material is no longer lost
+• An object frozen with liquid nitrogen stays frozen when you change its material
+• Tall and flat objects in the Collection sit in the middle of their tile instead of against its edge
+
+• 東西還在載入時就改選材質，現在會照你選的材質成形和碎裂
+• 選完材質馬上敲，那一下不會再不見
+• 用液態氮冷凍過的東西，改選材質後不會再解凍
+• 收藏架上細長或扁平的東西會擺在格子正中間，不再貼到邊上</summary></entry>
+  <entry><title>Dirtwork: Excavator Jobs 1.4.0</title><id>https://agentmesh.uk/dirtwork/#1.4.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-31T15:23:39Z</updated><summary>• Ten operator licenses, from digging to demolition: earn three stars to raise them and collect diamonds
+• Clients sometimes ask for one more thing, for extra pay
+• Replay a job and beat your own time
+• Finished drains and ponds fill with water
+• A page that shows what each purchase gives before you pay, and clearer stick hints
+• Livelier sites, plus fixes for inspections, road works and truck loading
+
+• 十張操作證照：挖掘、破碎、鑽孔、拆除…三星累積升級，拿鑽石
+• 業主有時會請你順手多做一件事，加錢
+• 重玩能挑戰自己上次的時間
+• 水溝和池塘完工後會放水驗收，看水流進去
+• 付款前先看清楚每樣商品有什麼；搖桿提示更清楚
+• 工地更有生氣，並修正驗收、鋪路和裝車的問題</summary></entry>
+  <entry><title>Daikon: Period Tracker 1.10.5</title><id>https://agentmesh.uk/daikon/#1.10.5</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-31T15:21:43Z</updated><summary>• The diary PDF now includes your flow on period days and the length of each voice memo.
+• “Delete all logs” also clears the names of tags you made.
+
+• 匯出的日記 PDF 現在會列出經期日的經血量，以及每段語音的長度。
+• 「刪除所有記錄」也會清除你自己建立的標籤名稱。</summary></entry>
   <entry><title>Soundpeel: Voice Isolation 1.0.0</title><id>https://agentmesh.uk/soundpeel/#1.0.0</id><link href="https://agentmesh.uk/soundpeel/"/><updated>2026-12-31T12:44:01Z</updated><summary></summary></entry>
   <entry><title>Splash Car: Rocket Garage 1.0.6</title><id>https://agentmesh.uk/autopgo/#1.0.6</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-31T08:38:49Z</updated><summary>• Opening the leaderboard now also sends this week’s best flight if it had not been uploaded yet
 • If a new week starts while the flight contest is open, the best distance at the top left stays with the track on screen instead of showing 0 m; once GO loads the new week’s track, the list of parts not flown yet starts over
@@ -86,15 +113,6 @@
 • 開啟「將每張劇照儲存至『照片』」時會立即詢問權限；沒有權限時也會提醒你。
 • 在作品頁長按刪除劇照，會先詢問再刪除。
 • 預告片剪輯途中向下滑動，不會再把它關掉。</summary></entry>
-  <entry><title>Shatterbox: Smash Your Photos 1.2.3</title><id>https://agentmesh.uk/shatterbox/#1.2.3</id><link href="https://agentmesh.uk/shatterbox/"/><updated>2026-12-30T14:17:27Z</updated><summary>• Asked “What is it made of?” and picked “Plastic”? The object now takes its proper shape, so a ball is round instead of a flat disc
-• The first tip now waits until the object is on screen
-• Smoke and dust no longer hang in the air after a slow-motion replay
-• Hidden bits no longer pile up while you keep smashing or sawing the pieces
-
-• 被問「它是什麼做的？」時選「塑膠」，物件現在會變成該有的形狀，球是圓的，不再是扁扁一片
-• 第一次玩的提示會等東西出現後才顯示
-• 慢動作重播結束後，煙和灰塵不再停在半空中
-• 一直敲或鋸碎片時，看不見的碎屑不再越積越多</summary></entry>
   <entry><title>Unfoldling: Storybook Puzzles 1.0.7</title><id>https://agentmesh.uk/unfoldling/#1.0.7</id><link href="https://agentmesh.uk/unfoldling/"/><updated>2026-12-30T14:16:19Z</updated><summary>• Tapping restart on a solved page plays that page again, so you can go for three stars. It used to turn to the next page.
 • If you leave the app after solving a page, it opens on the next page when you come back.
 • The page list shows how many hints you have, and counts of 100 or more are no longer cut off on a page.
@@ -149,17 +167,6 @@ iPhone Duo 展開橫拿時，今日頁改為雙頁、更多頁改為兩欄，側
 • 金庫沒有幣時，打勾完成的家事仍會算進公平模式和每週週報；把家事交出去的人也照樣付幣。
 • 家事改成「一次性」後，會留在「家」分頁直到完成。
 • 幾天沒開 App，「公平」和「輪流」模式的逾期家事會一次決定輪到誰，名字不再每分鐘換一次。</summary></entry>
-  <entry><title>Dirtwork: Excavator Jobs 1.3.0</title><id>https://agentmesh.uk/dirtwork/#1.3.0</id><link href="https://agentmesh.uk/dirtwork/"/><updated>2026-12-29T23:36:47Z</updated><summary>• Dozer and roller: level heaps, clear snow, build a road and watch a loaded truck drive over it
-• Magnet and shear: sort scrap, press old cars into cubes, drop a water tower, a chimney and a garage
-• Truck loading: fill one, it drives off and the next one backs in
-• Next-day inspection: see the site with its trees in and its pond full, and collect the balance
-• A time-lapse of every job to share, and a gift a day in your first week
-
-• 推土機和壓路機：推平土堆、鏟雪、鋪一條路，再看滿載的卡車開過去
-• 電磁鐵和拆除剪：分揀廢鐵、把報廢車壓成鐵塊，放倒水塔、煙囪和車庫
-• 砂石車裝車：裝滿一台開走，下一台馬上倒進來
-• 隔天驗收：回去看看樹長好、水放滿的工地，再領一筆尾款
-• 每一案都有縮時影片可以分享，還有第一週的每日禮物</summary></entry>
   <entry><title>Needlemark: Cross Stitch 1.1.3</title><id>https://agentmesh.uk/needlemark/#1.1.3</id><link href="https://agentmesh.uk/needlemark/"/><updated>2026-12-29T23:35:35Z</updated><summary>• Pick one design from a PDF that holds several and it now opens. Before, the choice closed and nothing was imported.
 • In charts you import from now on, a cell where the app finds a small symbol, or two different ones, gets an orange corner, so you know where to check the PDF.
 • Large charts take far less memory when shown whole.
@@ -216,11 +223,6 @@ Restore purchases now says when AI steps you paid for are still on their way.
 付費的 AI 步數還沒送達時，「還原購買」會告訴你步數還在路上。</summary></entry>
   <entry><title>Lockwater: Canal Puzzle 1.4.4</title><id>https://agentmesh.uk/lockwater/#1.4.4</id><link href="https://agentmesh.uk/lockwater/"/><updated>2026-12-26T21:51:49Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
-• 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Daikon: Period Tracker 1.10.4</title><id>https://agentmesh.uk/daikon/#1.10.4</id><link href="https://agentmesh.uk/daikon/"/><updated>2026-12-26T21:47:38Z</updated><summary>• If notifications are off, a reminder switch says so at once and can take you to Settings.
-• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
-
-• 通知被關閉時，打開提醒開關會立刻告訴你，並可直接前往「設定」。
 • 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
   <entry><title>Napwatch: Baby Monitor 1.0.5</title><id>https://agentmesh.uk/napwatch/#1.0.5</id><link href="https://agentmesh.uk/napwatch/"/><updated>2026-12-26T21:45:48Z</updated><summary>• Where the law requires it, the app asks for your age range through Apple. Sharing it is up to you, and everything works without it.
 
