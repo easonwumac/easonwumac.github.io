@@ -1,0 +1,35 @@
+# Soundpeel: Voice Isolation / 聲層－影片人聲分離
+
+> Soundpeel splits the sound of a video into layers you can see and set: the voice, the music, the steady noise and the other sounds it recognises. Turn the traffic down, take the music out, keep the voice clear, then save the video back to Photos with the picture untouched.
+
+聲層把影片的聲音拆成看得見、調得動的幾層：人聲、音樂、持續的雜訊，以及它認得出的其他聲音。把車聲調小、把背景音樂拿掉、讓人聲清楚，再把影片存回「照片」，畫面原封不動。
+
+- iOS 18.0+ · v1.0.0 · 2026-12-31 · 28.8 MB
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- [Support](https://agentmesh.uk/soundpeel/support.html)
+
+## FAQ
+
+### How do I remove background music or noise from a video and keep the voice?
+Open the video in Soundpeel. It splits the sound into the voice, the music, the steady noise and the other sounds it recognises. Turn down or mute each layer, then save the video back to Photos with the picture untouched.
+
+### 怎麼把影片裡的背景音樂或雜音拿掉，只留人聲？
+用聲層 Soundpeel 從「照片」選一支影片，它會把聲音拆成人聲、音樂、持續的雜訊，以及它認得出的其他聲音。每一層都能單獨調小或靜音，再把影片存回「照片」，畫面不變。
+
+### Does Soundpeel upload my videos?
+No. Separation, captions and translation run on your iPhone, and your videos and their sound never leave it. Only AI fix, a Pro feature, sends the caption text to our server to be corrected.
+
+### 影片會上傳到伺服器嗎？
+不會。聲層的聲音分離、字幕與翻譯都在 iPhone 上完成，影片和聲音不會離開手機。只有 Pro 的 AI 修正會把字幕文字送到我們的伺服器修正。
+
+### Can I add captions to a video automatically on iPhone?
+Yes. Soundpeel makes captions in many languages and can translate them into another one. Every tool works in the free preview; exporting the video with captions burned in needs Soundpeel Pro.
+
+### iPhone 影片可以自動上字幕嗎？
+可以。聲層能產生多種語言的字幕，也能翻譯成其他語言。所有工具都能免費預覽；把字幕燒進影片匯出需要聲層 Pro。
+
+### Is Soundpeel free?
+The free version previews every tool and exports up to 30 seconds with a small Soundpeel mark, and it shows ads. Soundpeel Pro, monthly, yearly or once for life, exports any length with captions, bleeps and cuts, with no mark and no ads.
+
+### 聲層要付費嗎？
+免費版可以預覽所有工具，匯出最長 30 秒，右下角帶小小的聲層標記，並有廣告。聲層 Pro 可選月訂、年訂或一次買斷，能匯出任何長度，含字幕、消音與剪接，沒有標記也沒有廣告。

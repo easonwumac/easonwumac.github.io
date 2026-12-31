@@ -22,6 +22,7 @@
   "Napwatch: Baby Monitor: Napwatch turns an old iPhone or iPad into a baby or pet camera, and your phone into the monitor. Scan one code on the same Wi-Fi and you're watching: no account, no hub, no monthly fee.",
   "Sidedash: Car Dashboard: Sidedash turns your iPhone into a second dashboard for any car: your speed, the next turn and the road ahead at a glance. No account, no extra hardware.",
   "Metro King: Train Simulator: Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform.",
+  "Soundpeel: Voice Isolation: Soundpeel splits the sound of a video into layers you can see and set: the voice, the music, the steady noise and the other sounds it recognises. Turn the traffic down, take the music out, keep the voice clear, then save the video back to Photos with the picture untouched.",
   "Daikon: Period Tracker: A little care, every day.",
   "ZaiRi: Plant Watering Reminder: Give every plant day a place to grow.",
   "Nightvane: ISS Star Tracker: Hold your iPhone or iPad up to the night and Nightvane shows what you are looking at: stars, planets, constellations, the Moon and the Milky Way, right where they are.",
@@ -157,6 +158,12 @@
    "category": "Games",
    "url": "https://agentmesh.uk/railfar/",
    "description": "Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform."
+  },
+  {
+   "name": "Soundpeel: Voice Isolation",
+   "category": "Photo & Video",
+   "url": "https://agentmesh.uk/soundpeel/",
+   "description": "Soundpeel splits the sound of a video into layers you can see and set: the voice, the music, the steady noise and the other sounds it recognises. Turn the traffic down, take the music out, keep the voice clear, then save the video back to Photos with the picture untouched."
   },
   {
    "name": "Daikon: Period Tracker",

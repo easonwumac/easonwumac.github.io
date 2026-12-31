@@ -339,12 +339,34 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/railfar/support.html)
 - Take the cab of a metro train and bring it into the next station. Follow the signals, keep to the limits, arrive on time and stop at the marker on the platform.
 - 坐進捷運的駕駛室，把一整列車開進下一站。看號誌、守速限、準時到站，最後把車停在月台的停車標前。
+- Q: Is there a metro train driving game for iPhone? A: Metro King puts you in the cab of a metro train: follow the signals, keep to the limits, arrive on time and stop at the marker. The course and gradients of its nine lines are based on Taipei's open government data. It is an independent game, not connected with any metro operator or public authority.
+- Q: Is Metro King hard to play? A: Two buttons are enough: Go to speed up, hold Brake to stop. For more realism, switch to the lever, work the doors and signals yourself and handle temporary limits and calls on the radio.
+- Q: Which lines are free in Metro King? A: The whole red line and its Xinbeitou branch are free, and so is the first leg of every other line. Diamonds unlock the rest of a line for good. The first three stars on a leg give diamonds, and after a trip you can choose to watch an ad for more.
+- Q: Can I play Metro King offline? A: Yes, Metro King plays offline. If you leave halfway through a line, you go on from the last station next time.
 - [简体中文: Metro King：列车模拟器](https://agentmesh.uk/railfar/zh-Hans/)
 - [日本語: Metro King: 列車シミュレーター](https://agentmesh.uk/railfar/ja/)
 - [한국어: Metro King: 열차 시뮬레이터](https://agentmesh.uk/railfar/ko/)
 - [Español: Metro King: Simulador de tren](https://agentmesh.uk/railfar/es/)
 - [Français: Metro King: Simulateur train](https://agentmesh.uk/railfar/fr/)
 - [Deutsch: Metro King: Zugsimulator](https://agentmesh.uk/railfar/de/)
+
+## Soundpeel: Voice Isolation / 聲層－影片人聲分離
+- [Page](https://agentmesh.uk/soundpeel/en/)
+- [中文頁面](https://agentmesh.uk/soundpeel/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- [Support and FAQ](https://agentmesh.uk/soundpeel/support.html)
+- Soundpeel splits the sound of a video into layers you can see and set: the voice, the music, the steady noise and the other sounds it recognises. Turn the traffic down, take the music out, keep the voice clear, then save the video back to Photos with the picture untouched.
+- 聲層把影片的聲音拆成看得見、調得動的幾層：人聲、音樂、持續的雜訊，以及它認得出的其他聲音。把車聲調小、把背景音樂拿掉、讓人聲清楚，再把影片存回「照片」，畫面原封不動。
+- Q: How do I remove background music or noise from a video and keep the voice? A: Open the video in Soundpeel. It splits the sound into the voice, the music, the steady noise and the other sounds it recognises. Turn down or mute each layer, then save the video back to Photos with the picture untouched.
+- Q: Does Soundpeel upload my videos? A: No. Separation, captions and translation run on your iPhone, and your videos and their sound never leave it. Only AI fix, a Pro feature, sends the caption text to our server to be corrected.
+- Q: Can I add captions to a video automatically on iPhone? A: Yes. Soundpeel makes captions in many languages and can translate them into another one. Every tool works in the free preview; exporting the video with captions burned in needs Soundpeel Pro.
+- Q: Is Soundpeel free? A: The free version previews every tool and exports up to 30 seconds with a small Soundpeel mark, and it shows ads. Soundpeel Pro, monthly, yearly or once for life, exports any length with captions, bleeps and cuts, with no mark and no ads.
+- [简体中文: 声层－视频人声分离](https://agentmesh.uk/soundpeel/zh-Hans/)
+- [日本語: Soundpeel: 音声分離](https://agentmesh.uk/soundpeel/ja/)
+- [한국어: Soundpeel: 음성 분리](https://agentmesh.uk/soundpeel/ko/)
+- [Español: Soundpeel: Aislar voz](https://agentmesh.uk/soundpeel/es/)
+- [Français: Soundpeel: Isolation vocale](https://agentmesh.uk/soundpeel/fr/)
+- [Deutsch: Soundpeel: Stimmisolierung](https://agentmesh.uk/soundpeel/de/)
 
 ## Daikon: Period Tracker / 蘿蔔日記 Daikon－經期紀錄
 - [Page](https://agentmesh.uk/daikon/en/)

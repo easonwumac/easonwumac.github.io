@@ -50,6 +50,7 @@
 - Q: Dirtwork utilise-t-il les commandes ISO ou SAE ? A: Les deux. Les commandes réalistes utilisent deux manettes pour la flèche, le bras, le godet et la rotation, en ISO ou SAE ; les commandes simples déplacent le godet à votre place.
 - Q: Est-ce difficile de prendre en main Dirtwork si je n’ai jamais conduit une pelleteuse ? A: Commencez avec les commandes simples, qui déplacent le godet à votre place. Une ligne d’aide indique le prochain geste, et le transport de la terre vers le tas peut se faire tout seul. Passez aux commandes réalistes quand vous vous sentez prêt.
 - Q: Faut-il payer pour terminer Dirtwork ? A: Non. Chaque chantier peut être terminé avec trois étoiles sans rien payer. Le jeu est gratuit à télécharger, et les achats sont facultatifs : diamants, machines, aides, packs, Chantier libre, pass mensuel et suppression des publicités.
+- Q: Quelles pelleteuses sont disponibles dans Dirtwork? A: Il y en a quatre, de 1,8 à 22 tonnes, à louer pour un chantier ou à acheter, avec huit godets de 22 à 120 cm, onze améliorations et un marteau hydraulique pour le béton.
 - Q: Que peut-on faire dans Dirtwork après les 42 chantiers ? A: Les contrats ne s’épuisent jamais : la taille, la météo et le sol changent à chaque fois, avec une prime si vous travaillez à la manière du client. À mesure que l’entreprise grandit, vous pouvez embaucher des opérateurs pour vos pelleteuses en surplus. Chantier libre n’a aucun objectif et vous laisse choisir n’importe quel terrain et n’importe quelle machine.
 
 ### Dirtwork: Baggerjobs (Deutsch)
@@ -924,31 +925,106 @@
 - [Page](https://agentmesh.uk/railfar/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - 坐进地铁列车的驾驶室，把整列车开进下一站。看信号、守限速、准点到站，最后把车停在站台上的停车标处。
+- Q: 有没有开地铁的手机游戏？ A: 捷运王 Metro King 是 iPhone 上的地铁驾驶游戏。你坐在驾驶室里看信号、守限速、准点到站，把车停在站台的停车标前。九条线路的走向和高低起伏依据台北的政府开放数据制作。本游戏为独立制作，与任何地铁公司或政府单位无关。
+- Q: 捷运王难操作吗？ A: 两个按钮就能开：按“前进”加速，按住“刹车”停车。想要更拟真的体验，可以切换到操纵杆，自己开关车门、确认信号，处理临时限速和无线电指示。
+- Q: 捷运王哪些路线可以免费玩？ A: 淡水信义线和新北投支线全线免费，其他路线的第一段也免费。其余路线用钻石解锁，一次解锁整条线路，永久有效；每段首次拿到三星即可获得钻石，行程结束后也可以选择观看广告领取钻石。
+- Q: 没有网络也能玩吗？ A: 可以，捷运王支持离线游玩。中途离开的话，下次会从停靠的车站继续。
 
 ### Metro King: 列車シミュレーター (日本語)
 - [Page](https://agentmesh.uk/railfar/ja/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - 列車の運転席に座り、次の駅まで車両を運転しましょう。信号に従い、速度制限を守り、時間どおりに到着して、ホームの停止目標にぴたりと止めます。
+- Q: iPhoneで電車を運転するゲームはありますか？ A: 捷運王 Metro King は、iPhoneで遊べる捷運（MRT）の運転ゲームです。運転室に座って信号を確認し、速度制限を守り、時間どおりに到着して、ホームの停止目標の手前にぴたりと止めます。9路線の線路配置と勾配は、台北の政府オープンデータをもとに作られています。本作は独立系のゲームで、いかなる鉄道事業者や公的機関とも関係ありません。
+- Q: 捷運王は操作が難しいですか？ A: 2つのボタンだけで操作できます。「前進」で加速し、「ブレーキ」を長押しして停止します。よりリアルに楽しみたい場合はレバー操作に切り替えると、ドアや信号を自分で操作し、臨時の速度制限や無線での指示にも対応できます。
+- Q: 捷運王で無料で遊べる路線はどれですか？ A: 淡水信義線と新北投支線は全線無料で、ほかの路線もそれぞれ最初の1区間が無料です。残りの区間はダイヤモンドで解除でき、一度解除した路線は永久に遊べます。区間で初めて3つ星を獲得するとダイヤモンドがもらえ、走行後に広告を視聴してダイヤモンドを追加で獲得することもできます。
+- Q: 捷運王はオフラインでも遊べますか？ A: はい、捷運王はオフラインで遊べます。路線の途中で離れても、次回は最後に停車した駅から再開できます。
 
 ### Metro King: 열차 시뮬레이터 (한국어)
 - [Page](https://agentmesh.uk/railfar/ko/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - 열차의 운전실에 앉아 다음 역까지 열차를 몰아 보세요. 신호를 따르고, 속도 제한을 지키고, 제시간에 도착해 플랫폼의 정차 표지 앞에 멈추세요.
+- Q: 아이폰에서 지하철 운전 게임이 있나요? A: Metro King(메트로 킹)은 지하철 운전실에 앉아 열차를 모는 아이폰 게임입니다. 신호를 확인하고 속도 제한을 지키며 정시에 도착해 플랫폼의 정차 표지 앞에 열차를 세우세요. 아홉 개 노선의 경로와 경사는 타이베이의 공개 정부 데이터를 바탕으로 제작되었습니다. 이 게임은 독립 제작 게임으로, 어떤 지하철 운영사나 정부 기관과도 관련이 없습니다.
+- Q: Metro King은 조작이 어려운가요? A: 버튼 두 개면 충분합니다. '출발'을 누르면 가속하고, '제동'을 길게 누르면 정지합니다. 더 사실적으로 즐기고 싶다면 레버로 전환해 문 개폐와 신호 확인을 직접 하고, 임시 속도 제한과 무전 지시에도 대응해 보세요.
+- Q: 捷運王에서 무료로 어떤 노선을 플레이할 수 있나요? A: 빨간색 노선 전 구간과 Xinbeitou 지선은 전부 무료이며, 다른 노선도 구간별 첫 번째 구간은 무료입니다. 나머지 노선은 다이아몬드로 잠금을 해제하면 한 번에 노선 전체를 영구적으로 이용할 수 있습니다. 구간에서 처음으로 별 세 개를 얻으면 다이아몬드를 받고, 운행을 마친 뒤 광고를 보고 다이아몬드를 더 받을 수도 있습니다.
+- Q: Metro King을 오프라인에서도 플레이할 수 있나요? A: 네, Metro King은 오프라인에서 플레이할 수 있습니다. 노선 도중에 그만두더라도 다음에 실행하면 마지막으로 정차한 역에서 이어서 달릴 수 있습니다.
 
 ### Metro King: Simulador de tren (Español)
 - [Page](https://agentmesh.uk/railfar/es/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - Sube a la cabina de un tren de metro y llévalo hasta la siguiente estación. Sigue las señales, respeta los límites de velocidad, llega a tiempo y detente en la marca del andén.
+- Q: ¿Hay algún juego de conducir trenes de metro para iPhone? A: Metro King te sube a la cabina de un tren de metro: sigue las señales, respeta los límites de velocidad, llega a tiempo y detente en la marca. El trazado y las pendientes de sus nueve líneas se basan en los datos abiertos del gobierno de Taipéi. Es un juego independiente, no vinculado a ninguna empresa operadora de metro ni a ninguna autoridad pública.
+- Q: ¿Es difícil jugar a Metro King? A: Con dos botones basta: pulsa Avanzar para acelerar y mantén pulsado Frenar para detenerte. Si quieres más realismo, cambia a la palanca, maneja tú mismo las puertas y las señales, y atiende los límites temporales y las llamadas por radio.
+- Q: ¿Qué líneas puedo jugar gratis en Metro King? A: La línea roja completa y su ramal Xinbeitou son gratis, y también el primer tramo de las demás líneas. Para abrir el resto de una línea, desbloquéala completa con diamantes, una sola vez y para siempre. Las primeras tres estrellas de un tramo dan diamantes, y después de un viaje puedes elegir ver un anuncio para obtener más.
+- Q: ¿Puedo jugar a Metro King sin conexión a internet? A: Sí, Metro King funciona sin conexión. Si sales a la mitad de una línea, la próxima vez continúas desde la última estación.
 
 ### Metro King: Simulateur train (Français)
 - [Page](https://agentmesh.uk/railfar/fr/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - Prenez la cabine d’une rame de métro et amenez-la jusqu’à la station suivante. Suivez les signaux, respectez les limitations de vitesse, arrivez à l’heure et arrêtez-vous au repère sur le quai.
+- Q: Y a-t-il un jeu mobile de conduite de métro ? A: Métro King : Simulateur train est un jeu de conduite de métro pour iPhone. Vous êtes dans la cabine de conduite : vous suivez les signaux, respectez les limitations de vitesse, arrivez à l’heure et arrêtez la rame au repère sur le quai. Le tracé et les pentes des neuf lignes s’appuient sur les données ouvertes du gouvernement de Taipei. Il s’agit d’un jeu indépendant, sans lien avec un opérateur de métro ni avec une autorité publique.
+- Q: Métro King : Simulateur train est-il difficile à jouer ? A: Deux boutons suffisent : appuyez sur Avancer pour accélérer, maintenez Frein pour vous arrêter. Pour plus de réalisme, passez au levier : vous manœuvrez vous-même les portes et les signaux, et gérez les limitations temporaires et les appels radio.
+- Q: Peut-on jouer à Métro King sans connexion Internet ? A: Oui, Métro King est jouable hors ligne. Si vous quittez en cours de route, vous reprenez à la dernière station la prochaine fois.
 
 ### Metro King: Zugsimulator (Deutsch)
 - [Page](https://agentmesh.uk/railfar/de/)
 - [App Store](https://apps.apple.com/app/id6852923407?pt=102436810&ct=llms_railfar&mt=8)
 - Nimm im Führerstand eines Metrozugs Platz und fahre ihn zum nächsten Bahnhof. Folge den Signalen, halte die Geschwindigkeitsgrenzen ein, komme pünktlich an und halte an der Markierung auf dem Bahnsteig.
+- Q: Gibt es ein Metro-Fahrspiel für das iPhone? A: Metro King versetzt dich in den Führerstand eines Metrozugs: Folge den Signalen, halte die Geschwindigkeitsgrenzen ein, komme pünktlich an und halte an der Markierung auf dem Bahnsteig. Verlauf und Steigungen der neun Linien basieren auf den offenen Regierungsdaten Taipehs. Es handelt sich um ein unabhängiges Spiel, das in keiner Verbindung zu einem Verkehrsunternehmen oder einer Behörde steht.
+- Q: Ist Metro King schwer zu spielen? A: Zwei Tasten reichen aus: „Los“ zum Beschleunigen, „Bremse“ gedrückt halten zum Anhalten. Für mehr Realismus kannst du auf den Hebel umstellen, Türen und Signale selbst bedienen und temporäre Geschwindigkeitsbeschränkungen sowie Funkanrufe bewältigen.
+- Q: Kann ich Metro King auch ohne Internetverbindung spielen? A: Ja, Metro King funktioniert offline. Wenn du eine Linie auf halber Strecke verlässt, setzt du das nächste Mal ab dem zuletzt erreichten Bahnhof fort.
+
+### 声层－视频人声分离 (简体中文)
+- [Page](https://agentmesh.uk/soundpeel/zh-Hans/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeel 把视频的声音拆分成可以看见、可以调整的几层：人声、音乐、持续的噪音，以及它能识别的其他声音。把车声调小、去掉背景音乐、让人声更清楚，再把视频连同原画面保存回“照片”。
+- Q: 怎么把视频里的背景音乐或杂音去掉，只留下人声？ A: 在声层 Soundpeel 中从“照片”选一段视频，它会把声音拆分为人声、音乐、持续的噪音，以及它能识别出的其他声音。每一层都可以单独调小或静音，然后把视频存回“照片”，画面保持不变。
+- Q: 视频会上传到服务器吗？ A: 不会。声层的声音分离、字幕和翻译都在 iPhone 上完成，视频和声音不会离开手机。只有 Pro 的 AI 修正会把字幕文字发送到我们的服务器进行修正。
+- Q: iPhone 上的视频可以自动加字幕吗？ A: 可以。声层能生成多种语言的字幕，也能翻译成其他语言。所有工具都可以免费预览；把字幕烧录进视频导出需要声层 Pro。
+- Q: 声层要付费吗？ A: 免费版可以预览所有工具，导出最长 30 秒的视频，右下角带有一个小小的声层标记，并且会显示广告。声层 Pro 可选择月付、年付或一次性买断，能导出任意时长的视频，包含字幕、消音和剪辑功能，没有标记，也没有广告。
+
+### Soundpeel: 音声分離 (日本語)
+- [Page](https://agentmesh.uk/soundpeel/ja/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeelは動画の音声を、見て調整できる層に分けます。声、音楽、持続的なノイズ、そして認識したほかの音です。車の音を小さくし、音楽を取り除き、声をはっきりさせてから、映像はそのままに動画を“写真”に保存できます。
+- Q: Soundpeelは動画をサーバーにアップロードしますか？ A: いいえ。音声の分離、字幕、翻訳はiPhone上で行われ、動画とその音声が端末の外に出ることはありません。Proの機能であるAI修正だけが、修正のために字幕テキストをサーバーに送信します。
+- Q: iPhoneで動画に字幕を自動で付けられますか？ A: はい。Soundpeelは多くの言語の字幕を作成でき、別の言語に翻訳することもできます。すべてのツールは無料プレビューで使えます。字幕を焼き込んだ動画を書き出すには、Soundpeel Proが必要です。
+- Q: Soundpeelは無料ですか？ A: 無料版では、すべてのツールをプレビューでき、右下に小さなSoundpeelマークが付いた最長30秒の書き出しができます。広告も表示されます。Soundpeel Proは月額、年額、または買い切りから選べ、長さの制限なく、字幕、ビープ音化、カットを含めて書き出せます。マークも広告もありません。
+
+### Soundpeel: 음성 분리 (한국어)
+- [Page](https://agentmesh.uk/soundpeel/ko/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeel은 영상의 소리를 보고 조절할 수 있는 여러 층으로 나눕니다: 음성, 음악, 지속적인 소음, 그리고 인식한 다른 소리. 차 소리를 줄이고, 음악을 빼고, 음성은 또렷하게 유지한 다음, 화면은 그대로 둔 채 영상을 사진 앱에 다시 저장하세요.
+- Q: 동영상에서 배경 음악이나 잡음을 빼고 목소리만 남기려면 어떻게 하나요? A: Soundpeel 앱에서 사진 앱의 동영상을 선택하면 소리를 목소리, 음악, 지속적인 소음, 그리고 앱이 인식한 기타 소리로 나눠 줍니다. 각 층을 개별적으로 낮추거나 음소거할 수 있고, 그다음 화면은 그대로 둔 채 동영상을 사진 앱에 다시 저장하면 됩니다.
+- Q: 동영상이 서버에 업로드되나요? A: 아니요. 소리 분리, 자막, 번역은 모두 iPhone에서 처리되므로 동영상과 소리는 기기를 벗어나지 않습니다. Pro 기능인 AI 수정만 자막 텍스트를 서버로 보내 수정합니다.
+- Q: iPhone에서 동영상에 자막을 자동으로 넣을 수 있나요? A: 네. Soundpeel은 여러 언어의 자막을 만들고 다른 언어로 번역할 수 있습니다. 모든 도구는 무료 미리보기에서 사용할 수 있으며, 자막을 입힌 상태로 동영상을 내보내려면 Soundpeel Pro가 필요합니다.
+- Q: Soundpeel은 유료인가요? A: 무료 버전에서는 모든 도구를 미리 볼 수 있고, 최대 30초까지 내보낼 수 있습니다. 이때 오른쪽 하단에 작은 Soundpeel 표시가 붙고 광고가 나옵니다. Soundpeel Pro는 월간, 연간 또는 평생 이용권으로 제공되며, 자막, 삐 소리, 자르기를 포함해 길이 제한 없이 내보낼 수 있고 표시와 광고가 없습니다.
+
+### Soundpeel: Aislar voz (Español)
+- [Page](https://agentmesh.uk/soundpeel/es/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeel separa el sonido de un video en capas que puedes ver y ajustar: la voz, la música, el ruido constante y otros sonidos que reconoce. Baja el volumen del tráfico, quita la música, deja clara la voz y guarda el video en Fotos con la imagen intacta.
+- Q: ¿Cómo quito la música o el ruido de fondo de un video y dejo solo la voz? A: Abre el video en Soundpeel. La app separa el sonido en la voz, la música, el ruido constante y los demás sonidos que reconoce. Baja el volumen o silencia cada capa y luego guarda el video de nuevo en Fotos con la imagen intacta.
+- Q: ¿Soundpeel sube mis videos a un servidor? A: No. La separación del sonido, los subtítulos y la traducción se hacen en tu iPhone, así que tus videos y su sonido nunca salen del teléfono. Solo la función Corrección con IA de Pro envía el texto de los subtítulos a nuestro servidor para corregirlo.
+- Q: ¿Puedo agregar subtítulos a un video automáticamente en el iPhone? A: Sí. Soundpeel genera subtítulos en varios idiomas y también puede traducirlos a otro idioma. Todas las herramientas se pueden usar en la vista previa gratuita; exportar el video con los subtítulos integrados requiere Soundpeel Pro.
+- Q: ¿Soundpeel es gratis? A: La versión gratuita permite usar la vista previa de todas las herramientas y exportar hasta 30 segundos con una pequeña marca de Soundpeel; además muestra anuncios. Soundpeel Pro, con plan mensual, anual o pago único de por vida, permite exportar cualquier duración con subtítulos, silenciado y cortes, sin marca y sin anuncios.
+
+### Soundpeel: Isolation vocale (Français)
+- [Page](https://agentmesh.uk/soundpeel/fr/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeel sépare le son d’une vidéo en couches que vous pouvez voir et régler : la voix, la musique, le bruit constant et les autres sons qu’il reconnaît. Baissez la circulation, retirez la musique, gardez la voix claire, puis enregistrez la vidéo dans Photos avec l’image intacte.
+- Q: Comment puis-je supprimer la musique de fond ou le bruit d'une vidéo tout en gardant la voix ? A: Ouvrez la vidéo dans Soundpeel. L'application sépare le son en voix, musique, bruit constant et autres sons qu'elle reconnaît. Baissez ou coupez chaque couche, puis enregistrez la vidéo dans Photos avec l'image intacte.
+- Q: Soundpeel téléverse-t-il mes vidéos sur un serveur ? A: Non. La séparation audio, les sous-titres et la traduction s'effectuent sur votre iPhone ; vos vidéos et leur son ne quittent jamais l'appareil. Seule la correction par IA, une fonctionnalité Pro, envoie le texte des sous-titres à notre serveur pour correction.
+- Q: Puis-je ajouter automatiquement des sous-titres à une vidéo sur iPhone ? A: Oui. Soundpeel génère des sous-titres dans plusieurs langues et peut les traduire dans une autre. Tous les outils fonctionnent dans l'aperçu gratuit ; l'exportation de la vidéo avec les sous-titres intégrés nécessite Soundpeel Pro.
+- Q: Est-ce que Soundpeel est gratuit ? A: La version gratuite permet de prévisualiser tous les outils et d’exporter jusqu’à 30 secondes avec un petit logo Soundpeel, et elle affiche des publicités. Soundpeel Pro, en formule mensuelle, annuelle ou à achat unique à vie, permet d’exporter une vidéo de n’importe quelle durée avec sous-titres, censures et coupes, sans logo ni publicité.
+
+### Soundpeel: Stimmisolierung (Deutsch)
+- [Page](https://agentmesh.uk/soundpeel/de/)
+- [App Store](https://apps.apple.com/app/id6847083584?pt=102436810&ct=llms_soundpeel&mt=8)
+- Soundpeel zerlegt den Ton eines Videos in Ebenen, die du sehen und einstellen kannst: die Stimme, die Musik, das gleichbleibende Rauschen und die anderen Geräusche, die es erkennt. Leise den Verkehr, nimm die Musik heraus, halte die Stimme klar und sichere das Video dann in „Fotos“, mit unverändertem Bild.
+- Q: Wie entferne ich Hintergrundmusik oder Rauschen aus einem Video und behalte nur die Stimme? A: Öffne das Video in Soundpeel. Es zerlegt den Ton in die Stimme, die Musik, das gleichbleibende Rauschen und die anderen Geräusche, die es erkennt. Verringere oder stumm schalte jede Ebene und speichere das Video dann mit unverändertem Bild zurück in „Fotos“.
+- Q: Lädt Soundpeel meine Videos hoch? A: Nein. Die Trennung, die Untertitel und die Übersetzung laufen auf deinem iPhone, und deine Videos und ihr Ton verlassen es nie. Nur die KI-Korrektur, eine Pro-Funktion, sendet den Untertitel-Text zur Korrektur an unseren Server.
+- Q: Kann ich auf dem iPhone Untertitel für ein Video automatisch erstellen? A: Ja. Soundpeel erstellt Untertitel in vielen Sprachen und kann sie außerdem in eine andere Sprache übersetzen. Alle Werkzeuge funktionieren in der kostenlosen Vorschau; das Video mit eingebrannten Untertiteln zu exportieren, erfordert Soundpeel Pro.
+- Q: Kostet Soundpeel etwas? A: Die kostenlose Version zeigt alle Werkzeuge in der Vorschau und exportiert bis zu 30 Sekunden mit einem kleinen Soundpeel-Zeichen; außerdem werden Werbeanzeigen eingeblendet. Soundpeel Pro, monatlich, jährlich oder einmalig auf Lebenszeit, exportiert beliebig lange Videos mit Untertiteln, Piepsern und Schnitten, ohne Zeichen und ohne Werbung.
 
 ### 萝卜日记 Daikon－经期记录 (简体中文)
 - [Page](https://agentmesh.uk/daikon/zh-Hans/)

@@ -4,8 +4,18 @@
   <id>https://agentmesh.uk/</id>
   <link href="https://agentmesh.uk/"/>
   <link rel="self" href="https://agentmesh.uk/feed.xml"/>
-  <updated>2026-12-30T20:02:24Z</updated>
+  <updated>2026-12-31T12:44:01Z</updated>
   <author><name>Eason Wu</name></author>
+  <entry><title>Soundpeel: Voice Isolation 1.0.0</title><id>https://agentmesh.uk/soundpeel/#1.0.0</id><link href="https://agentmesh.uk/soundpeel/"/><updated>2026-12-31T12:44:01Z</updated><summary></summary></entry>
+  <entry><title>Splash Car: Rocket Garage 1.0.6</title><id>https://agentmesh.uk/autopgo/#1.0.6</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-31T08:38:49Z</updated><summary>• Opening the leaderboard now also sends this week’s best flight if it had not been uploaded yet
+• If a new week starts while the flight contest is open, the best distance at the top left stays with the track on screen instead of showing 0 m; once GO loads the new week’s track, the list of parts not flown yet starts over
+• The game’s text now uses American spelling, such as “tires” and “center”
+
+• 打開排行榜時，會一併送出本週還沒上傳的最佳飛行成績
+• 飛行大賽開著跨到新的一週時，左上角的最佳成績會維持畫面上這條賽道的紀錄，不再變成 0 m；點 GO 換到新一週的賽道後，「還沒試過」的零件清單會重新列出</summary></entry>
+  <entry><title>Lidlink - Remote Desktop 1.2.4</title><id>https://agentmesh.uk/lidlink/#1.2.4</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-31T05:17:27Z</updated><summary>Add your favorite shortcuts to the toolbar in More &gt; Customize. Drag the toolbar to either side in landscape. On iPhone Duo, use the outer screen or open it flat. The toolbar fades when you pause. Tap fn above the keyboard for extra keys.
+
+在「更多」裡點「自訂」，就能把常用功能加到工具列。橫向時可拖到左側或右側，直向時固定在底部。閒置時工具列會自動淡化。使用 iPhone Duo 時，請用外螢幕或完全展開。需要功能鍵時，點鍵盤上方的 fn 即可展開。</summary></entry>
   <entry><title>Precision Parking 3D 2.1.3</title><id>https://agentmesh.uk/precision-parking-3d/#2.1.3</id><link href="https://agentmesh.uk/precision-parking-3d/"/><updated>2026-12-30T20:02:24Z</updated><summary>• In the garage, the item you pick shows its whole name and description
 • With One stick steering, the hints name the stick, and Settings lets you choose which side it sits on
 • Distances and decimals on the parking hint and score card follow the game&#x27;s language
@@ -105,13 +115,6 @@ On an upright iPad, the Prices window no longer closes by itself while you type,
 只有網狀燈、投射燈或庭院裝飾的規劃，設定比例尺後，主畫面會顯示費用或用電量。
 不小心點到一下，購物清單不會再把它當成一條燈線。
 iPad 直立時，輸入價格不會再讓「價格」視窗自己關閉，填好的價格可以正常儲存。</summary></entry>
-  <entry><title>Splash Car: Rocket Garage 1.0.5</title><id>https://agentmesh.uk/autopgo/#1.0.5</id><link href="https://agentmesh.uk/autopgo/"/><updated>2026-12-30T10:16:49Z</updated><summary>• A tap that slides a little still opens the level, and a mounted part no longer comes off by accident
-• The first explanation after flying off a bend wraps to fit the screen
-• If a flight contest stays open past Monday, GO first brings up the new week’s track; tap it again to fly, and the flight counts for the new week
-
-• 點按時手指稍微滑動，關卡照樣會打開，裝好的零件也不會被誤拆
-• 剛開始玩時，衝出彎道後的說明會自動換行，不再超出螢幕
-• 飛行大賽開著跨過週一時，點 GO 會先換到新一週的賽道，再點一次就出發，成績記在新的一週</summary></entry>
   <entry><title>ZaiRi: Plant Watering Reminder 1.4.2</title><id>https://agentmesh.uk/zairi/#1.4.2</id><link href="https://agentmesh.uk/zairi/"/><updated>2026-12-30T06:49:40Z</updated><summary>The cover photo you take when adding a plant now stays in its album after your first photo journal entry.
 More reliable backups: an export restores fully even if a photo has gone missing.
 iPhone Duo held wide: Today uses two pages, More two columns, and the side status bar adds plants and tasks.
@@ -184,9 +187,6 @@ Where the law requires it, the app asks for your age range through Apple. Sharin
 遇到沒有推噓的討論串，支援 Apple Intelligence 的裝置會從留言內容看出支持、反對和玩梗各佔多少。
 
 在法律要求的地區，App 會透過 Apple 詢問你的年齡範圍；要不要分享由你決定，不分享也能使用所有功能。</summary></entry>
-  <entry><title>Lidlink - Remote Desktop 1.2.3</title><id>https://agentmesh.uk/lidlink/#1.2.3</id><link href="https://agentmesh.uk/lidlink/"/><updated>2026-12-29T18:08:22Z</updated><summary>Hold the round button over the picture to bring up the keyboard. When you come back to Lidlink on an open iPhone Duo, the computer&#x27;s whole screen shows again. The QR code scanner keeps its picture upright however you hold the device.
-
-按住畫面上的圓球就能叫出鍵盤。在展開的 iPhone Duo 上切回 Lidlink 時，會重新顯示完整的電腦畫面。掃描 QR 碼時，不論怎麼拿，相機畫面都保持正向。</summary></entry>
   <entry><title>Prawnlight: Prawn Hall Tycoon 1.2.2</title><id>https://agentmesh.uk/prawnlight/#1.2.2</id><link href="https://agentmesh.uk/prawnlight/"/><updated>2026-12-28T23:31:42Z</updated><summary>• Lunar New Year at the prawn hall: from February 4 to 10, each day&#x27;s check-in brings a red envelope with 10 diamonds
 • The lion dance decoration goes on sale for the festival
 

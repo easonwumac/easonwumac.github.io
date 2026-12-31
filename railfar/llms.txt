@@ -9,3 +9,27 @@
 - [Support](https://agentmesh.uk/railfar/support.html)
 
 ## FAQ
+
+### Is there a metro train driving game for iPhone?
+Metro King puts you in the cab of a metro train: follow the signals, keep to the limits, arrive on time and stop at the marker. The course and gradients of its nine lines are based on Taipei's open government data. It is an independent game, not connected with any metro operator or public authority.
+
+### 有沒有開捷運的手機遊戲？
+捷運王 Metro King 是 iPhone 上的捷運駕駛遊戲。你坐在駕駛室裡看號誌、守速限、準時到站，把車停在月台的停車標前。九條路線的走向和高低起伏依台北的政府開放資料製作。遊戲為獨立製作，與任何捷運公司或政府單位無關。
+
+### Is Metro King hard to play?
+Two buttons are enough: Go to speed up, hold Brake to stop. For more realism, switch to the lever, work the doors and signals yourself and handle temporary limits and calls on the radio.
+
+### 捷運王會很難操作嗎？
+兩顆按鈕就能開：按「前進」加速，按住「煞車」停車。想更擬真可以換成操縱桿，自己開關車門、確認號誌，處理臨時限速和無線電指示。
+
+### Which lines are free in Metro King?
+The whole red line and its Xinbeitou branch are free, and so is the first leg of every other line. Diamonds unlock the rest of a line for good. The first three stars on a leg give diamonds, and after a trip you can choose to watch an ad for more.
+
+### 捷運王免費可以玩哪些路線？
+淡水信義線和新北投支線全線免費，其他路線的第一段也免費。其餘路線用鑽石解鎖，一次解鎖整條線，永久可開；每段第一次拿三星會送鑽石，開完一趟也可以選擇看廣告領鑽石。
+
+### Can I play Metro King offline?
+Yes, Metro King plays offline. If you leave halfway through a line, you go on from the last station next time.
+
+### 沒有網路也能玩嗎？
+可以，捷運王可以離線遊玩。開到一半離開，下次會從停靠的車站繼續。
