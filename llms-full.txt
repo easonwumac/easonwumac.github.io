@@ -2893,6 +2893,7 @@
 - [Español: ¿El video de iPhone tiene ruido? Cómo quitar el sonido de fondo y conservar la voz](https://agentmesh.uk/guides/remove-noise-from-video-iphone/es/)
 - [Français: Comment supprimer le bruit de fond d’une vidéo iPhone et conserver la voix](https://agentmesh.uk/guides/remove-noise-from-video-iphone/fr/)
 - [Deutsch: iPhone-Video hat Rauschen – wie entferne ich Hintergrundgeräusche und behalte die Stimme?](https://agentmesh.uk/guides/remove-noise-from-video-iphone/de/)
+- [简体中文: 如何用 iPhone 录音转文字？语音备忘录逐字稿的用法](https://agentmesh.uk/guides/iphone-recording-to-text/zh-Hans/)
 - [日本語: iPhoneの録音をテキストにするには？ボイスメモの文字起こしの使い方](https://agentmesh.uk/guides/iphone-recording-to-text/ja/)
 - [한국어: iPhone 녹음을 텍스트로 변환하는 방법: 음성 메모 기록 사용법](https://agentmesh.uk/guides/iphone-recording-to-text/ko/)
 - [Español: ¿Cómo convertir una grabación del iPhone en texto con Notas de voz?](https://agentmesh.uk/guides/iphone-recording-to-text/es/)
