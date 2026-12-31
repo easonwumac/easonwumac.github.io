@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide mahjong-flower-tiles-taiwan
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden table holds a scatter of ivory mahjong tiles with painted flower motifs, a folded paper scoring sheet, a small brass abacus, and a steaming cup. Soft textured shading, warm palette with jade green accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.

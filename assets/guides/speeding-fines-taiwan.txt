@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide speeding-fines-taiwan
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden desk with a folded paper map, a steaming teacup, a small brass key, and a traffic-sign-shaped sticky note beside a pair of reading glasses. Soft textured shading, warm palette with terracotta accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.
