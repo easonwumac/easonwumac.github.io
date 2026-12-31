@@ -1,0 +1,7 @@
+tool: Codex image_gen
+date: guide remove-noise-from-video-iphone
+
+Use your image generation tool to draw one wide 16:9 image: a warm, refined editorial illustration for a
+practical how-to article. Scene: A warm wooden desk at dusk, an iPhone lying on a folded cloth beside a small potted fern, a loose cable coiled nearby, and a cup of tea. Soft textured shading, warm palette with violet and coral accents, gentle light, simple bold
+shapes, magazine-cover quality. No text, letters, numbers, logos, brand marks, UI screenshots or recognizable people; not in
+any named artist's style. Save it as cover.png in the current directory. Reply only with the file name.

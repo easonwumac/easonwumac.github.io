@@ -291,3 +291,12 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .game-peek .gallery img { width: 168px; height: auto; border-radius: 20px; box-shadow: none; }
 .game-peek .gallery img.wide { width: min(420px, 80vw); border-radius: 16px; }
 .game-peek p { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 0; }
+
+/* The app in one row under a guide's first answer (landing.py app_top) */
+.app-top { display: flex; align-items: center; gap: 16px; margin: 1.4rem 0 2rem; padding: 14px 18px; border-radius: var(--radius); background: var(--surface); }
+.article .app-top a:not(.btn) { display: flex; align-items: center; gap: 14px; flex: 1; min-width: 0; color: var(--ink); text-decoration: none; }
+.app-top img { width: 52px; height: 52px; border-radius: 12px; flex: none; }
+.app-top span { display: grid; gap: 2px; min-width: 0; }
+.app-top small { color: var(--muted, inherit); font-size: .88rem; line-height: 1.45; }
+.app-top .btn { flex: none; }
+@media (max-width: 600px) { .app-top { flex-wrap: wrap; } .app-top .btn { width: 100%; justify-content: center; } }
