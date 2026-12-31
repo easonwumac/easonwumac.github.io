@@ -2817,5 +2817,53 @@
   "more_sources": [],
   "date": "2026-12-31",
   "id": "2026-12-31-1"
+ },
+ {
+  "title": "Google Gemini 程式碼遭駭客竊取事件",
+  "what": "Google 表示，其 Gemini AI 模型的部分程式碼在 12 月 24 日至 25 日遭駭客入侵並取得副本。據報導，美國聯邦調查局正在調查此事，外界目前尚不清楚遭竊取的確切範圍，Google 也未回應相關詢問。",
+  "sections": [
+   {
+    "heading": "遭竊取的是什麼",
+    "text": "駭客取得了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 兩款模型的部分程式碼副本。Gemini 4 Hydrogen 定位為用於搜尋與日常任務的主力模型，Gemini 4 Carbon 則是 Google 目前宣稱最強的網路安全能力模型。Google 拒絕說明被竊取的內容是否包含模型權重，也就是經過訓練後的參數數值。"
+   },
+   {
+    "heading": "攻擊如何發生",
+    "text": "攻擊目標是一個獨立的雲端測試環境，而非正式的產品系統。Google 表示，駭客利用某名員工的帳號憑證，透過一個漏洞進入該環境。Google 已阻斷駭客的存取，並正與執法機關合作，試圖查出攻擊者身分。"
+   },
+   {
+    "heading": "Google 的說明與揭露",
+    "text": "Google 表示，未發現模型遭竄改，也未發現客戶或訓練資料外洩，並稱沒有發現駭客存取其他模型，包括尚未發布的新一代產品。Google 在向美國證券交易委員會提交的文件中，將此事件描述為「重大網路安全事件」。Alphabet 的文件未說明此事對其業務或財務的影響。"
+   },
+   {
+    "heading": "為何受到關注",
+    "text": "依照美國證券交易委員會 2023 年的規定，重大網路安全事件通常須在四個工作天內申報。專家認為，此次申報可能反映出對遭竊智慧財產價值、企業聲譽受損，以及長期 AI 競爭風險的擔憂。安全研究人員指出，事件的嚴重程度很大程度取決於權重是否被竊取，或只是周邊程式碼。報導指出，Google 公開揭露頂尖 AI 公司的程式碼遭竊事件較為罕見，但文件並未說明揭露的原因。"
+   }
+  ],
+  "impact": "對一般使用者而言，文件指出產品運作正常，客戶資料看起來未受影響，目前沒有證據顯示模型遭到竄改。但被竊取內容的確切範圍尚未釐清，後續影響仍有待觀察。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Google Gemini 程式碼被竊取，客戶資料有受影響嗎？",
+    "a": "Google 表示，客戶資料看起來未受影響，也未發現客戶或訓練資料外洩。"
+   },
+   {
+    "q": "這次駭客入侵是如何進行的？",
+    "a": "Google 表示，駭客利用某名員工的帳號憑證，透過漏洞進入一個獨立的雲端測試環境。"
+   }
+  ],
+  "company": "Google",
+  "scene": "A quiet server room with rows of dark cabinets, a single lock glowing red, and soft blue light.",
+  "source": "The Verge",
+  "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "source_title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "more_sources": [
+   {
+    "source": "TechNews 科技新報",
+    "url": "https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/",
+    "title": "營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎"
+   }
+  ],
+  "date": "2026-12-31",
+  "id": "2026-12-31-2"
  }
 ]
