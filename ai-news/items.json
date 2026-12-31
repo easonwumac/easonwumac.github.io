@@ -2907,5 +2907,51 @@
   "more_sources": [],
   "date": "2026-12-31",
   "id": "2026-12-31-3"
+ },
+ {
+  "title": "Grok 5 智能指數與成本重點整理",
+  "what": "xAI 推出的 Grok 5 在 Artificial Analysis 智能指數中獲得 60 分的高強度與最高推理模式成績，智能指數較 Grok 4.7 提升 25 分。在代理式知識工作基準 AA-Briefcase 中，Grok 5 得分 1822 Elo，排名第一。目前可於 SpaceX 平台依申請取得。",
+  "sections": [
+   {
+    "heading": "智能指數表現",
+    "text": "Grok 5 的智能指數較前一代 Grok 4.7 提升 25 分。在高與最高推理強度下，智能指數皆為 60 分。在低、高與最高推理強度下，Grok 5 的智能指數都比 Grok 4.7 高出 20 至 26 分。這些數字代表模型在多項綜合測試中的整體表現有明顯進步。"
+   },
+   {
+    "heading": "代理式工作與專業測試",
+    "text": "在 AA-Briefcase 代理式知識工作基準中，Grok 5 得分 1822 Elo，排名第一。在 Terminal-Bench-Science 測試中得分 79%，在 Terminal-Bench 4.1 得分 68%，都大幅超越 Grok 4.7。報導也指出，Grok 5 在程式與科學推理等方面表現強勁。"
+   },
+   {
+    "heading": "成本與推理強度",
+    "text": "Grok 5 提供低、中、高、最高四種推理強度選項。在低、高與最高等模式下，單次任務成本比前代降低 52% 至 89%。其中高強度模式的單次任務成本比 Grok 4.7 低 57%。使用者可依任務需求在效果與成本之間做選擇。"
+   },
+   {
+    "heading": "可靠度與資訊量",
+    "text": "在透明度與資訊量評估中，Grok 5 表現優異，幻覺率為 6%，屬最低之列。幻覺率指模型產生不實資訊的比例，數字越低代表回答越可靠。"
+   },
+   {
+    "heading": "定價與上下文窗口",
+    "text": "Grok 5 的上下文窗口為 50 萬 tokens。標準與長上下文（25.6 萬 tokens 以上）採不同定價。快取折扣由 75% 提高至 90%，重複使用相同內容時費用會更低。"
+   }
+  ],
+  "impact": "一般使用者若透過 SpaceX 平台申請取得 Grok 5，可在不同推理強度間選擇，較高強度的任務成本也比前代低。快取折扣提高，對需要重複處理相同內容的使用者有利。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Grok 5 目前如何取得？",
+    "a": "Grok 5 目前可於 SpaceX 平台依申請取得。"
+   },
+   {
+    "q": "Grok 5 的推理強度有哪些選項？",
+    "a": "Grok 5 提供低、中、高、最高四種推理強度選項，不同強度的智能指數與單次任務成本有所不同。"
+   }
+  ],
+  "company": "其他",
+  "scene": "A quiet desk with a glowing stack of abstract glass cubes and a single rising light beam",
+  "source": "artificialanalysis.ai",
+  "source_url": "https://artificialanalysis.ai/articles/grok-5",
+  "source_title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+  "more_sources": [],
+  "date": "2027-01-01",
+  "id": "2027-01-01-1"
  }
 ]
