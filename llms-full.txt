@@ -2887,3 +2887,8 @@
 - [Español: Tamaños de excavadoras: mini, pequeña, mediana y grande según peso y profundidad de excavación](https://agentmesh.uk/guides/excavator-size-chart/es/)
 - [Français: Tableau des tailles de pelleteuses : mini, petite, moyenne et grande selon le poids et la profondeur de creusage](https://agentmesh.uk/guides/excavator-size-chart/fr/)
 - [Deutsch: Baggergrößen im Überblick: Mini, Klein, Mittel und Groß nach Gewicht und Grabtiefe](https://agentmesh.uk/guides/excavator-size-chart/de/)
+- [简体中文: iPhone视频有杂音怎么办？去除背景音、保留人声的方法](https://agentmesh.uk/guides/remove-noise-from-video-iphone/zh-Hans/)
+- [日本語: iPhoneの動画のノイズをどうする？背景音を除去して声を残す方法](https://agentmesh.uk/guides/remove-noise-from-video-iphone/ja/)
+- [한국어: iPhone 동영상에 잡음이 있다면? 배경 소리는 줄이고 음성은 유지하는 방법](https://agentmesh.uk/guides/remove-noise-from-video-iphone/ko/)
+- [Español: ¿El video de iPhone tiene ruido? Cómo quitar el sonido de fondo y conservar la voz](https://agentmesh.uk/guides/remove-noise-from-video-iphone/es/)
+- [Deutsch: iPhone-Video hat Rauschen – wie entferne ich Hintergrundgeräusche und behalte die Stimme?](https://agentmesh.uk/guides/remove-noise-from-video-iphone/de/)
