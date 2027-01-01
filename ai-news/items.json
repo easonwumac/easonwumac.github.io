@@ -2999,5 +2999,47 @@
   "more_sources": [],
   "date": "2027-01-01",
   "id": "2027-01-01-2"
+ },
+ {
+  "title": "Arcee 發布第二代開放權重模型 Neo-Flash 與 Neo-Lite",
+  "what": "Arcee 於 2027 年 1 月 1 日發布第二代預訓練開放權重基礎模型的首兩款成員，分別為 Neo-Flash-Base 與 Neo-Lite-Base。Neo-Flash-Base 採用循環式 Transformer 架構，總參數 4,260 億，每次前向傳遞啟用 70.4 億參數。Neo-Lite-Base 總參數 2,060 億，每個 token 啟用 40.7 億參數，訓練量達 65 兆個 token。",
+  "sections": [
+   {
+    "heading": "新模型有哪些變化",
+    "text": "此次發布的是第二代模型的首兩款成員。Neo-Flash-Base 為循環式 Transformer，總參數 4,260 億，但每次前向傳遞只啟用 70.4 億參數。Neo-Lite-Base 總參數 2,060 億，每個 token 啟用 40.7 億參數。Arcee 表示，Neo-Lite-Base 是據其所知公開報告中訓練 token 量最大的開放權重語言模型，訓練量為 65 兆個 token。"
+   },
+   {
+    "heading": "層循環如何運作",
+    "text": "Neo-Flash 的模型深度因層循環而加倍，其中間 24 層會重複三次處理。層循環於訓練約最後 30% 階段啟用，在五種模型規模上都提升了表現。這代表模型在不增加每次運算參數的前提下，透過重複處理中間層來提升效果。"
+   },
+   {
+    "heading": "訓練過程與資料",
+    "text": "Neo-Flash-Base 約 19 天完成訓練，使用 18 兆個 token。Neo-Flash 以 64K 上下文長度完整預訓練，之後以 512K 進行 3 兆 token 的中期訓練。其預訓練 token 中約 40% 為程式碼，用於強化代理式編碼能力。"
+   },
+   {
+    "heading": "與前代 Trinity Large 相比",
+    "text": "相較前代 Trinity Large，新配方在程式碼損失上以約 156 倍少的訓練算力達到相同水準。在程式碼子集的評估中，Neo-Flash-Base 比 Trinity Large 高出 5.16 分，且訓練算力約少 24%。這顯示新配方在程式碼能力與訓練效率上都有進展。"
+   }
+  ],
+  "impact": "對一般使用者而言，這些模型是以開放權重形式發布，代表外部開發者可以取得並使用其權重。程式碼能力的提升，對需要自動化編寫程式的應用可能較有幫助。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Neo-Flash-Base 的總參數是多少？",
+    "a": "Neo-Flash-Base 為循環式 Transformer，總參數為 4,260 億，每次前向傳遞啟用 70.4 億參數。"
+   },
+   {
+    "q": "Neo-Lite-Base 訓練了多少 token？",
+    "a": "Neo-Lite-Base 訓練了 65 兆個 token，Arcee 稱其為據其所知公開報告中訓練 token 量最大的開放權重語言模型。"
+   }
+  ],
+  "company": "其他",
+  "scene": "Stacked glass cubes arranged in a spiral, soft light, one cube glowing faintly, minimal empty table surface",
+  "source": "arcee.ai",
+  "source_url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+  "source_title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+  "more_sources": [],
+  "date": "2027-01-02",
+  "id": "2027-01-02-1"
  }
 ]
