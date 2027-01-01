@@ -2953,5 +2953,51 @@
   "more_sources": [],
   "date": "2027-01-01",
   "id": "2027-01-01-1"
+ },
+ {
+  "title": "River-1-Base 開放權重 AI 模型發布",
+  "what": "一個 4 人團隊開發的開放權重基礎模型 River-1-Base 已經發布，總參數量為 2.66 兆，每個 token 啟用 528 億參數。模型原生支援 100 萬 token 的上下文長度，完整權重已在 Hugging Face 釋出。作者表示其開發約花費 60 天完成。",
+  "sections": [
+   {
+    "heading": "模型規模與架構",
+    "text": "River-1-Base 採用稀疏混合專家架構，共有 1,536 個細粒度專家，每個 token 啟用其中 16 個。這種設計讓模型總參數量達到 2.66 兆，但每次推論只啟用 528 億參數。模型原生支援 100 萬 token 的上下文長度。"
+   },
+   {
+    "heading": "開發過程與算力",
+    "text": "模型由 4 人團隊在約 60 天內完成開發，訓練使用 NVIDIA GB300 GPU。訓練總計約 15.42 兆 token，整體耗用約 138 萬 GB300 GPU 小時。訓練時的模型算力利用率（MFU）達 57%。"
+   },
+   {
+    "heading": "自製訓練工具",
+    "text": "團隊使用自行以 Rust 與 CUDA 撰寫的訓練引擎與集體通訊函式庫進行訓練，而非完全依賴既有的現成工具。"
+   },
+   {
+    "heading": "授權與開放程度",
+    "text": "完整權重已於 Hugging Face 釋出，採寬鬆授權。授權僅要求衍生模型名稱中保留「River」，其他使用條件相對寬鬆。"
+   },
+   {
+    "heading": "開發目標與效能宣稱",
+    "text": "模型在美國開發，目標是打造在美國本土開發、可與頂尖閉源模型競爭的開放權重模型。作者宣稱其表現優於算力投入為其 2 至 10 倍的基礎模型與後訓練模型。文章並表示，團隊希望組織能完全擁有並改進自己使用的模型。"
+   }
+  ],
+  "impact": "對一般使用者而言，完整權重已公開在 Hugging Face，可直接取得並使用，授權也相對寬鬆。作者的效能宣稱尚待獨立驗證。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "River-1-Base 是什麼模型？",
+    "a": "River-1-Base 是一個開放權重的基礎模型，總參數量為 2.66 兆，每個 token 啟用 528 億參數，原生支援 100 萬 token 的上下文長度。"
+   },
+   {
+    "q": "River-1-Base 在哪裡可以取得？",
+    "a": "完整權重已於 Hugging Face 釋出，採寬鬆授權，僅要求衍生模型名稱中保留「River」。"
+   }
+  ],
+  "company": "其他",
+  "scene": "A stack of glowing server racks in a quiet room with cooling fans and blue light",
+  "source": "river.ai",
+  "source_url": "https://river.ai/river-1-base",
+  "source_title": "River-1-Base: 2.66T-parameter open-weight model",
+  "more_sources": [],
+  "date": "2027-01-01",
+  "id": "2027-01-01-2"
  }
 ]
