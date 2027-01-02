@@ -1,0 +1,19 @@
+{
+  "dependencies": {},
+  "assets": [
+    {"path":"assets/guides/*.jpg","license":"ai-generated","source":"AgentMesh 教學插圖，透過 Codex image_gen 製作，含同名的縮圖。"},
+    {"path":"assets/guides/*.webp","license":"ai-generated","source":"由 AgentMesh 的 Codex image_gen 教學插圖轉檔。s 為 640 像素的教學卡片，w 為文章首圖。"},
+    {"path":"ai-news/img/*.jpg","license":"ai-generated","source":"AgentMesh 新聞插圖，透過 Codex image_gen 製作，含同名的縮圖。"},
+    {"path":"ai-news/img/w/*.webp","license":"ai-generated","source":"由同名的 AgentMesh 新聞首圖轉檔，原圖透過 Codex image_gen 製作。"},
+    {"path":"assets/app-icons/*.jpg","license":["own","ai-generated"],"source":"AgentMesh 自家 App 的 App Store 圖示及縮圖，檔名對應各產品頁。"},
+    {"path":"promo/*.mp4","license":["own","ai-generated"],"source":"AgentMesh 以自家 App 的商店圖示、產品畫面及文案製作的宣傳短片。"},
+    {"path":"roomory/review-plan.png","license":"own","source":"AgentMesh 為居圖 Roomory 繪製的 8 × 6 公尺示範平面圖。"},
+    {"path":"needlemark/needlemark-review-chart.pdf","license":["own","ai-generated"],"source":"針記的 Winter Birds 示範圖。原畫為 Codex image_gen 生成，由自製的 ChartKit 轉為十字繡圖表。"},
+    {"path":"ai-news/items.json","license":["own","ai-generated"],"source":"AgentMesh 撰寫和編排的新聞摘要，各篇列出參考資料和來源網址。"},
+    {"path":"ai-news/feed.xml","license":["own","ai-generated"],"source":"由 AgentMesh 新聞文章產生的訂閱摘要。"},
+    {"path":"ai/*.json","license":["own","ai-generated"],"source":"AgentMesh 的產品目錄、網站資料和多語問答。"},
+    {"path":"*llms*.txt","license":["own","ai-generated"],"source":"AgentMesh 的網站索引、各產品公開介紹與多語問答。"},
+    {"path":"feed.xml","license":"own","source":"依 AgentMesh 自家 App 的更新說明產生。"},
+    {"path":"sitemap.xml","license":"own","source":"AgentMesh 的公開頁面網址與更新日期。"}
+  ]
+}
