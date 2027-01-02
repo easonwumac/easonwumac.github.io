@@ -307,3 +307,10 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .area-tool label { min-width: 0; font-size: .9rem; }
 .area-tool input, .area-tool select { display: block; width: 100%; height: 48px; margin-top: 6px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); font: inherit; font-size: 1.1rem; }
 .area-tool output { display: block; font-size: 1.2rem; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.article .compare { width: 100%; table-layout: fixed; margin: 1.25rem 0; border-spacing: 0; border-radius: 16px; overflow: hidden; background: var(--surface); line-height: 1.4; font-variant-numeric: tabular-nums; }
+.compare th, .compare td { text-align: start; padding: 12px clamp(7px, 2vw, 16px); overflow-wrap: anywhere; hyphens: auto; }
+.compare thead { background: var(--sunk); }
+.compare tbody tr + tr > * { border-top: 1px solid var(--line); }
+.compare th:first-child { width: 27%; }
+@media (max-width: 480px) { .article .compare { font-size: .9rem; } }
