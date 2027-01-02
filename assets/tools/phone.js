@@ -39,7 +39,7 @@ root.innerHTML = `<output aria-live="polite"></output><small id="help"></small>
   <div id="checklist">${items.map((title,i)=>`<div role="group" aria-label="${title}"><button class="how" aria-expanded="false" aria-controls="method-${i}">${title}</button>
     <button data-i="${i}" data-mark="1">${states[1]}</button><button data-i="${i}" data-mark="2">${states[2]}</button><small id="method-${i}" hidden>${methods[i]}</small></div>`).join('')}</div>
   <div class="row"><button id="reset">${t('重設清單','Reset checklist')}</button></div>`;
-const copy = copyResult(()=>[t('二手 iPhone 驗機紀錄（自行檢查）','Used iPhone check (self-reported)'),...items.map((name,i)=>states[marks[i]]+' · '+name)].join('\n'),t('複製清單與連結','Copy checklist and link'));
+const copy = copyResult(()=>[t('二手 iPhone 驗機紀錄（自行檢查）','Used iPhone check (self-reported)'),...items.map((name,i)=>states[marks[i]]+' · '+name)].join('\n'),t('複製清單與連結','Copy checklist and link'),'iphone-checklist.txt');
 $('.row').prepend(copy);
 function draw() {
   const n = marks.filter(Boolean).length;

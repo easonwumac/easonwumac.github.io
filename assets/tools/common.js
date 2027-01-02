@@ -17,9 +17,10 @@ export function valid() {
   for (const el of root.querySelectorAll('input, textarea')) el.setAttribute('aria-invalid', !el.validity.valid);
   if (invalid.length) {
     const el = invalid[0];
-    const range = el.min && el.max ? ` (${el.min}–${el.max})` : '';
-    $('output').textContent = el.step === '1' ? t('請輸入範圍內的整數', 'Enter a whole number in range') + range
-      : t('請檢查標示欄位', 'Check the highlighted fields') + range;
+    const label = el.labels?.[0]?.firstChild?.textContent.trim();
+    const range = el.min && el.max ? ` (${el.min}–${el.max}${el.dataset.unit ? ' ' + el.dataset.unit : ''})` : '';
+    const error = el.step === '1' ? t('請輸入範圍內的整數', 'Enter a whole number in range') : t('請檢查輸入值', 'Check the value');
+    $('output').textContent = (label ? label + ' · ' : '') + error + range;
   }
   return !invalid.length;
 }
@@ -34,8 +35,18 @@ share.append(heading);
 copyButton(share, () => toolURL, t('只複製工具網址','Copy link only'), copied, root.parentElement,
   t('連結只會開啟工具，不含你的資料。','The link opens the tool without your data.'));
 
-export function copyResult(getText, label = t('複製結果與連結','Copy result and link')) {
-  return resultActions(root, () => getText() + '\n' + toolURL, label, copied, root.parentElement);
+export function copyResult(getText, label = t('複製結果與連結','Copy result and link'), filename) {
+  const report = () => getText() + '\n' + toolURL;
+  const group = resultActions(root, report, label, copied, root.parentElement);
+  if (filename) {
+    const save = document.createElement('button');
+    save.type = 'button';
+    save.className = 'save-text';
+    save.textContent = t('下載文字檔','Save as text');
+    save.onclick = () => download(report(), 'text/plain;charset=utf-8', filename);
+    group.querySelector('legend').after(save);
+  }
+  return group;
 }
 
 export function rememberFields(key, ids, update) {

@@ -5,6 +5,7 @@ const choices = quiz.querySelector('div');
 const result = quiz.querySelector('output');
 const next = quiz.querySelector('button');
 const chart = document.querySelector('.compare');
+const game = document.querySelector('.game-peek');
 const rows = Array.from(chart.tBodies[0].rows);
 const moves = rows.slice(0,4);
 const both = 'ISO + SAE';
@@ -15,10 +16,20 @@ const all = moves.flatMap(row => [1, 2].map(mode => ({
 })));
 const review = quiz.querySelector('aside');
 const retry = review?.querySelector('button');
+const retryLabel = document.createElement('small');
+retryLabel.hidden = true;
+retryLabel.className = 'practice';
+retryLabel.textContent = review?.dataset.practice || retry?.textContent || '';
+promptLine.before(retryLabel);
 const record = quiz.querySelector('[data-best]');
 const diagram = quiz.querySelector('details');
 const directions = diagram?.querySelector('summary');
 const vertical = directions?.textContent;
+const [boom,stick] = Array.from(diagram.querySelectorAll('svg text'), t => t.textContent);
+const hands = document.createElement('small');
+hands.className = 'hands';
+diagram.append(hands);
+const play = game?.querySelector('p a:not(.btn)');
 const mode = document.createElement('select');
 mode.setAttribute('aria-label', 'ISO / SAE');
 const sets = {'': all, ISO: all.filter(q => q.mode === 'ISO'), SAE: all.filter(q => q.mode === 'SAE')};
@@ -30,8 +41,27 @@ for (const [key, questions] of Object.entries(sets)) {
   mode.add(new Option(text + ' · ' + questions.length, key));
 }
 quiz.querySelector('strong').after(mode);
+const [invite, copyLink, hint, rival, me, tie, won, lost] = ({
+  'zh-Hant': ['邀朋友挑戰', '複製挑戰連結', '同一組題目。連結含分數和題序，沒有答案。', '朋友', '本局', '平手', '你贏了', '朋友勝出'],
+  'zh-Hans': ['邀朋友挑战', '复制挑战链接', '同一组题目。链接含分数和题序，不含答案。', '朋友', '本局', '平局', '你赢了', '朋友胜出'],
+  en: ['Challenge a friend', 'Copy challenge link', 'Same questions. The link includes your score and question order, without answers.', 'Friend', 'You', 'Tie', 'You win', 'Friend wins'],
+  ja: ['友達に挑戦', '挑戦リンクをコピー', '同じ問題で勝負。リンクには得点と出題順だけが含まれます。', '友達', '今回', '引き分け', 'あなたの勝ち', '友達の勝ち'],
+  ko: ['친구에게 도전하기', '도전 링크 복사', '같은 문제로 겨뤄 보세요. 링크에는 점수와 문제 순서만 포함됩니다.', '친구', '내 점수', '무승부', '내가 이겼어요', '친구가 이겼어요'],
+  es: ['Retar a un amigo', 'Copiar enlace del reto', 'Mismas preguntas. El enlace incluye tu puntuación y el orden, sin las respuestas.', 'Tu amigo', 'Tú', 'Empate', 'Ganaste', 'Ganó tu amigo'],
+  de: ['Freunde herausfordern', 'Duell-Link kopieren', 'Gleiche Fragen. Der Link enthält Punktzahl und Reihenfolge, keine Antworten.', 'Gegenüber', 'Du', 'Unentschieden', 'Du gewinnst', 'Dein Gegenüber gewinnt'],
+  fr: ['Défier un ami', 'Copier le lien du défi', 'Mêmes questions. Le lien contient votre score et l’ordre des questions, sans les réponses.', 'Votre ami', 'Vous', 'Égalité', 'Vous gagnez', 'Votre ami gagne']
+})[document.documentElement.lang] || [];
+const opponent = document.createElement('small');
+opponent.className = 'opponent';
+opponent.hidden = true;
+mode.after(opponent);
+const comparison = document.createElement('b');
+comparison.className = 'comparison';
+comparison.setAttribute('role', 'status');
+result.after(comparison);
 const progress = new Map();
-let round, report;
+const targets = {'':'#stick-quiz-mixed', ISO:'#stick-quiz-iso', SAE:'#stick-quiz-sae', side:'#stick-quiz-side'};
+let round, report, invitation, challenge;
 function showRecord(attempt) {
   if (!record) return;
   const total = sets[mode.value].length;
@@ -41,12 +71,22 @@ function showRecord(attempt) {
     const best = Math.max(previous === null ? -1 : Number(previous),attempt ?? -1);
     if (attempt !== undefined) sessionStorage.setItem(key,String(best));
     record.hidden = !Number.isInteger(best) || best < 0 || best > total;
-    record.textContent = record.dataset.best+' · '+best+' / '+total;
+    record.textContent = (mode.value === 'side' ? '↔' : mode.value || both)+' · '+record.dataset.best+' · '+best+' / '+total;
   } catch {record.hidden=true;}
 }
 if (review) {
-  import('./tools/copy.js').then(({resultActions}) => {
-    resultActions(review, () => report, review.dataset.share, review.dataset.copied, quiz);
+  import('./tools/copy.js?v=2').then(({resultActions}) => {
+    challenge = resultActions(review, () => invitation, copyLink, review.dataset.copied, quiz, {kind:'challenge', send:invite, hint});
+    challenge.hidden = !!round?.practice;
+    const reportHint = ({
+      'zh-Hant':'傳送完整成績單，含錯題和正解。', 'zh-Hans':'发送完整成绩单，含错题和正确答案。',
+      en:'Send the full scorecard with corrections for missed questions.',
+      ja:'成績と間違えた問題の正解をまとめて送ります。', ko:'점수와 틀린 문제의 정답을 함께 보냅니다.',
+      es:'Envía la puntuación y las correcciones de las preguntas falladas.',
+      de:'Ergebnis mit den Lösungen zu deinen Fehlern senden.',
+      fr:'Envoyez votre score et les réponses aux questions manquées.'
+    })[document.documentElement.lang];
+    resultActions(review, () => report, review.dataset.share, review.dataset.copied, quiz, {hint:reportHint});
   }).catch(() => {});
 }
 
@@ -54,7 +94,8 @@ function finish() {
   progress.delete(mode.value);
   if (!review) return;
   const {questions,missed,score} = round;
-  if (questions.length === sets[mode.value].length) showRecord(score);
+  const full = sets[mode.value];
+  if (!round.practice) showRecord(score);
   const list = review.querySelector('ul');
   list.replaceChildren();
   for (const q of missed) {
@@ -63,10 +104,21 @@ function finish() {
     list.append(li);
   }
   list.hidden = retry.hidden = !missed.length;
-  report = [quiz.querySelector('strong').textContent + ' · ' + (mode.value === 'side' ? both + ' ↔' : mode.value || both) + ' · ' + score + ' / ' + questions.length,
-    ...Array.from(list.children, li => li.textContent),
-    document.querySelector('link[rel=canonical]').href + '#stick-quiz'].join('\n');
+  const heading = quiz.querySelector('strong').textContent + ' · ' + (mode.value === 'side' ? both + ' ↔' : mode.value || both)
+      + (round.practice ? ' · ' + retryLabel.textContent : '') + ' · ' + score + ' / ' + questions.length;
+  const link = document.querySelector('link[rel=canonical]').href + targets[mode.value];
+  report = [heading, ...Array.from(list.children, li => li.textContent), link].join('\n');
+  if (challenge) challenge.hidden = round.practice;
+  invitation = round.practice ? '' : heading + '\n' + link + '-vs-' + questions.map(q => full.indexOf(q)).join('') + '-' + score;
+  if (round.duel) {
+    const other = Number(round.duel.score);
+    const outcome = score === other ? tie : score > other ? won : lost;
+    comparison.textContent = `${outcome} · ${me} ${score}/${full.length} · ${rival} ${other}/${full.length}`;
+    opponent.hidden = true;
+  }
   review.hidden = false;
+  if (play) next.after(play);
+  if (game) quiz.after(game);
 }
 
 function feedback() {
@@ -93,8 +145,21 @@ function feedback() {
 
 function ask() {
   if (review) review.hidden = true;
+  if (play && play.parentElement === quiz) game.querySelector('p').prepend(play);
+  if (game && quiz.nextElementSibling === game) chart.after(game);
+  retryLabel.hidden = !round.practice;
+  comparison.textContent = '';
+  opponent.hidden = !round.duel;
+  if (round.duel) opponent.textContent = rival + ' · ' + round.duel.score + ' / ' + round.questions.length;
+  for (const link of document.querySelectorAll('a[hreflang]')) {
+    if (link.pathname.includes('/excavator-controls-iso-sae/')) link.hash = round.duel?.hash || (location.hash.startsWith('#stick-quiz') ? targets[mode.value] : '');
+  }
   const {questions,index} = round;
   const q = questions[index];
+  hands.hidden = mode.value === 'side' || mode.value === '';
+  const left = moves[0].cells[0].textContent.replace('↑','↕');
+  const right = moves[2].cells[0].textContent.replace('↑','↕');
+  hands.textContent = mode.value === 'SAE' ? `${left} ${boom}　·　${right} ${stick}` : `${left} ${stick}　·　${right} ${boom}`;
   promptLine.textContent = (index + 1) + ' / ' + questions.length + ' · ' + q.mode + ' · ' + q.action;
   result.value = '';
   next.hidden = true;
@@ -115,23 +180,25 @@ function ask() {
   }
   if (round.pick) feedback();
 }
-function start(items = sets[mode.value]) {
-  const questions = items.slice();
-  for (let i = questions.length - 1; i > 0; i--) {
+function start(items = sets[mode.value], duel) {
+  const questions = duel ? Array.from(duel.order, index => items[index]) : items.slice();
+  for (let i = questions.length - 1; !duel && i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [questions[i], questions[j]] = [questions[j], questions[i]];
   }
-  round = {questions, index:0, missed:[], score:0, pick:null};
+  round = {questions, duel, index:0, missed:[], score:0, pick:null, practice: items !== sets[mode.value]};
   progress.set(mode.value, round);
   ask();
 }
-mode.onchange = () => {
+function changeMode(duel) {
   if (directions) directions.textContent = mode.value === 'side' ? '← ' + diagram.dataset.side + ' →' : vertical;
   showRecord();
   round = progress.get(mode.value);
-  if (round) ask();
+  if (duel) start(sets[mode.value], duel);
+  else if (round) ask();
   else start();
-};
+}
+mode.onchange = () => changeMode();
 next.onclick = () => {
   if (++round.index === round.questions.length) start();
   else { round.pick = null; ask(); }
@@ -141,5 +208,19 @@ if (retry) retry.onclick = () => {
   start(round.missed);
   choices.firstChild.focus({preventScroll: true});
 };
-mode.onchange();
+function followChallenge() {
+  const hash = location.hash === '#stick-quiz' ? targets.ISO : location.hash.replace(/^#stick-quiz-vs-/, targets['']+'-vs-');
+  const key = Object.keys(sets).find(name => targets[name] === hash || hash.startsWith(targets[name] + '-vs-'));
+  if (key === undefined) return false;
+  mode.value = key;
+  const [,order,score] = /^-vs-(\d{4}|\d{8})-(\d)$/.exec(hash.slice(targets[key].length)) || [];
+  const full = sets[key];
+  const valid = order && [...order].sort().join('') === full.map((_,i) => i).join('') && Number(score) <= full.length;
+  changeMode(valid ? {order,score,hash} : null);
+  quiz.scrollIntoView({block:'start', behavior:'instant'});
+  return true;
+}
 quiz.hidden = false;
+mode.value = 'ISO';
+if (!followChallenge()) changeMode();
+window.addEventListener('hashchange', followChallenge);

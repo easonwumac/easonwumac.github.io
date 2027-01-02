@@ -6,7 +6,7 @@
   --stroke: color-mix(in srgb, var(--ink) 36%, var(--surface));
   margin: 24px 0 16px; padding: clamp(16px, 4vw, 28px); border-radius: var(--radius);
   background: var(--surface); font-size: 1rem; font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere; scroll-margin-top: 68px; line-height: 1.45;
+  overflow-wrap: anywhere; line-height: 1.45;
 }
 .workbench.mahjong, .workbench.chores { --tone: #026653; }
 .workbench.sky, .workbench.puzzle { --tone: #5245ad; }
@@ -61,6 +61,8 @@
 @media print { .workbench button { display: none; } }
 
 .room .plan { position: relative; width: min(100%, 395px); margin: 3px auto; }
+.room #floor[inert] { opacity: .5; }
+.room label small { font-size: .82rem; }
 .room #floor { position: relative; outline: 2px solid var(--quiet); background: linear-gradient(to right,var(--line) 1px,transparent 1px),linear-gradient(to bottom,var(--line) 1px,transparent 1px),var(--paper); background-size: 10% 10%; }
 .room #floor button {
   display: grid; place-content: center; touch-action: none; user-select: none; cursor: grab;
@@ -92,7 +94,8 @@
 
 .sort .pick { position: relative; background: var(--tone); color: var(--surface); padding: 14px; font-weight: 600; border-radius: 14px; text-align: center; }
 .sort .pick:focus-within { outline: 3px solid var(--tone); outline-offset: 3px; }
-.sort input[type=file] { position: absolute; inset: 0; opacity: 0; height: 100%; margin: 0; cursor: pointer; }
+.sort .pick input { position: absolute; inset: 0; opacity: 0; height: 100%; margin: 0; cursor: pointer; }
+.sort #list { padding: 8px; width: 100%; }
 .sort #stage { display: grid; place-items: center; height: min(44vh,380px); background: var(--paper); border-radius: 12px; overflow: hidden; }
 .sort #stage img { width: 100%; height: min(44vh,380px); object-fit: contain; }
 .sort #filename { font-size: .87rem; margin: 8px 0; }

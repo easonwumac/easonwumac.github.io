@@ -68,6 +68,8 @@ for (const b of root.querySelectorAll('[data-i]')) b.onclick=()=>{
   zone.selectedIndex=1;
   hour.selectedIndex=2;
   changed();
+  const night = field('night');
+  if (night.getBoundingClientRect().top < 64) night.scrollIntoView({block:'start',behavior:'instant'});
 };
 field('prev').onclick=()=>{day.stepDown();changed();};
 field('next').onclick=()=>{day.stepUp();changed();};

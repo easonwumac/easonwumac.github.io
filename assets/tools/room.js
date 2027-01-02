@@ -11,7 +11,8 @@ root.innerHTML = `<div class="row">${select('style', t('配置','Layout'), sets.
   <div class="pair">${size('width',t('房間寬','Room width'),350)}${size('depth',t('房間深','Room depth'),300)}</div>
   <div class="plan"><div id="floor"><button id="a"></button><button id="b"></button></div></div>
   <output aria-live="polite"></output>
-  <small>${t('拖曳家具，或選取後用方向鍵移動。下方可改尺寸與位置。','Drag a piece or move it with arrow keys. Edit measurements below.')}</small>
+  <button id="separate" hidden></button>
+  <small>${t('拖曳家具來移動。點一下選取，再按「旋轉 90°」。鍵盤可用方向鍵微調。','Drag to move. Tap a piece, then choose Turn 90°. Use arrow keys for fine adjustments.')}</small>
   <div class="row"><button id="chooseA"></button><button id="chooseB"></button><button id="turn">${t('旋轉 90°','Turn 90°')}</button></div>
   <div class="pair">${size('w', t('家具寬','Piece width'),210)}${size('h',t('家具深','Piece depth'),95)}</div>
   <details><summary>${t('調整離牆距離','Set wall offsets')}</summary><div class="pair">
@@ -39,13 +40,50 @@ function fill() {
 function bounds() {
   return [Math.max(width,...pieces.map(p => p.x+p.w)), Math.max(depth,...pieces.map(p => p.y+p.h))];
 }
+const separate = field('separate');
+function suggestMove() {
+  if (pieces.some(p => p.w > width || p.h > depth)) return;
+  const inside = pieces.map(p => ({...p,x:Math.min(p.x,width-p.w),y:Math.min(p.y,depth-p.h)}));
+  const distance = (p,i) => Math.abs(p.x-pieces[i].x) + Math.abs(p.y-pieces[i].y);
+  let best, cost = Infinity;
+  for (const [k,s,limit] of [['x','w',width],['y','h',depth]]) {
+    if (inside[0][s]+inside[1][s] > limit) continue;
+    for (const first of [active,1-active]) {
+      const plan = inside.map(p => ({...p}));
+      const a = plan[first], b = plan[1-first];
+      if (first === active) {
+        b[k] = Math.max(b[k],a[s]);
+        a[k] = Math.min(a[k],b[k]-a[s]);
+      } else {
+        a[k] = Math.min(a[k],limit-a[s]-b[s]);
+        b[k] = Math.max(b[k],a[k]+a[s]);
+      }
+      const movement = distance(plan[0],0)+distance(plan[1],1);
+      if (movement < cost) { best=plan; cost=movement; }
+    }
+  }
+  if (!best) return;
+  const moved = best.map(distance);
+  const i = moved[0] && moved[1] ? active : moved[0] ? 0 : 1;
+  const p = best[i], dx = p.x-pieces[i].x, dy = p.y-pieces[i].y;
+  const steps = [dx && (dx>0?'→ ':'← ')+length(Math.abs(dx)), dy && (dy>0?'↓ ':'↑ ')+length(Math.abs(dy))];
+  separate.textContent = moved[0] && moved[1] ? t('把兩件家具排回室內','Fit both pieces inside')
+    : t('移動','Move ') + p.name + ' ' + steps.filter(Boolean).join(' · ');
+  separate.onclick = () => {
+    pieces = best;
+    selectPiece(i);
+    choices[i].focus({preventScroll:true});
+  };
+  separate.hidden = false;
+}
 function draw() {
   copy.disabled = exportPlan.disabled = true;
-  if (!valid()) {
-    board.style.visibility = 'hidden';
+  separate.hidden = true;
+  board.inert = !valid();
+  if (board.inert) {
+    $('output').textContent += t('。圖中保留上次有效配置。', '. Showing the last valid layout.');
     return;
   }
-  board.style.visibility = '';
   const [extentX,extentY] = bounds();
   const scale = Math.min(1/extentX, 0.78/extentY);
   board.style.width = 100*width*scale + '%';
@@ -68,12 +106,22 @@ function draw() {
   const dx = Math.max(a.x-b.x-b.w,b.x-a.x-a.w);
   const dy = Math.max(a.y-b.y-b.h,b.y-a.y-a.h);
   const gap = Math.hypot(Math.max(0,dx),Math.max(0,dy));
-  if (dx < -1e-6 && dy < -1e-6) warnings.push(t('兩件家具重疊','The pieces overlap'));
+  const overlap = dx < -1e-6 && dy < -1e-6;
+  if (overlap) warnings.push(t('兩件家具重疊','The pieces overlap'));
+  if (warnings.length) suggestMove();
   const p = pieces[active];
   const status = warnings.length ? warnings.join(' · ') : t('家具間最短距離 ', 'Closest gap · ') + length(gap);
   const space = n => n < -1e-6 ? t('超出 ', 'over by ') + length(-n) : t('剩 ', '') + length(Math.max(n,0));
   const walls = t('右側', 'Right ') + space(width-p.x-p.w) + t('，下方', ' · bottom ') + space(depth-p.y-p.h);
   $('output').innerHTML = `<strong class="${warnings.length ? 'warning' : ''}">${status}</strong><small>${p.name} · ${walls}</small>`;
+  if (warnings.length && separate.hidden) {
+    const hint = document.createElement('small');
+    const horizontal = length(a.w+b.w)+' × '+length(Math.max(a.h,b.h));
+    const vertical = length(Math.max(a.w,b.w))+' × '+length(a.h+b.h);
+    hint.textContent = t(`目前方向放不下。並排至少需 ${horizontal}，前後排需 ${vertical}。可試轉向。`,
+      `Try rotating a piece. At this angle you need ${horizontal} side by side or ${vertical} front to back.`);
+    $('output').append(hint);
+  }
   summary = [t('房間 ', 'Room ') + length(width) + ' × ' + length(depth),
     ...pieces.map(p => p.name+' '+length(p.w)+' × '+length(p.h)+t('，距左、上牆 ', ' · left/top ')+length(p.x)+' / '+length(p.y)),status].join('\n');
   copy.disabled = exportPlan.disabled = false;
@@ -134,6 +182,11 @@ function roomSize() {
     const el = field(id);
     el.min = (['x','y'].includes(id) ? 0 : display(1));
     el.max = display(2000);
+    el.dataset.unit = field('unit').value;
+    const label = el.labels[0];
+    let hint = label.querySelector('small');
+    if (!hint) label.insertBefore(hint = document.createElement('small'), el);
+    hint.textContent = `${el.min}–${el.max} ${el.dataset.unit}`;
   }
   field('width').value = display(width);
   field('depth').value = display(depth);

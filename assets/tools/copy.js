@@ -72,20 +72,21 @@ const shareLabels = {
   fr: ['Partager le résultat', 'Envoyez le texte complet. Le lien seul ne contient pas le résultat.', 'Partage indisponible. Utilisez Copier.']
 };
 
-export function resultActions(parent, getText, label, copied, scope) {
-  const [send,hint,failed] = shareLabels[document.documentElement.lang] || shareLabels.en;
+export function resultActions(parent, getText, label, copied, scope, options = {}) {
+  const [defaultSend,defaultHint,failed] = shareLabels[document.documentElement.lang] || shareLabels.en;
+  const {kind = 'result', send = defaultSend, hint = defaultHint} = options;
   const group = document.createElement('fieldset');
   group.className = 'result-actions';
   const note = document.createElement('legend');
   note.textContent = hint;
   group.append(note);
   const copy = copyButton(group, getText, label, copied, scope);
-  copy.className = 'copy-result';
+  copy.className = 'copy-' + kind;
   if (navigator.share) {
     const share = document.createElement('button');
     share.type = 'button';
     share.textContent = send;
-    share.className = 'share-result';
+    share.className = 'share-' + kind;
     copy.before(share);
     share.onclick = async () => {
       const text = getText();

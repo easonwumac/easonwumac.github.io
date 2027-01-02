@@ -1,8 +1,14 @@
 import {root, t, field, $, download} from './common.js';
 
-const labels = t(['收好','暫留','可刪除'],['Keep','Decide later','Discard']);
+const zh = ['收好','暫留','可刪除','未分類'];
+const en = ['Keep','Decide later','Discard','Unsorted'];
+const labels = t(zh,en).slice(0,3);
 root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清單。只在這個分頁預覽，不上傳、不改動相簿，也不會刪除原圖。','Choose up to 50 screenshots, sort them and save the list. Previews stay in this tab. Nothing is uploaded, edited or deleted from your library.')}</small>
   <small id="lifetime">${t('重整或關閉分頁會清除分類。對照表會包含你的截圖，分享前請先確認內容。','Reloading or closing clears the list. The thumbnail sheet contains your images. Review it before sharing.')}</small>
+  <details id="restore"><summary>${t('接續上次下載的清單','Resume from a saved list')}</summary>
+    <label>${t('先選文字清單，再選同一批原圖。依檔名配對，請確認縮圖。','Choose your saved text list, then the original images. Matches use filenames. Check the thumbnails.')}<input id="list" type="file" accept=".txt,text/plain"></label>
+    <button id="forget" hidden>${t('不用這份清單','Remove list')}</button>
+  </details>
   <label class="pick">${t('選擇截圖','Choose screenshots')}<input id="files" type="file" accept="image/png,image/jpeg,image/webp,image/heic,image/heif" multiple></label>
   <div id="status" role="status"></div>
   <div id="review" hidden>
@@ -11,7 +17,6 @@ root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清�
     <div class="row">${labels.map((label,i)=>`<button data-group="${i}">${label}</button>`).join('')}</div>
   </div>
   <output hidden></output>
-  <details id="review-list" hidden><summary>${t('核對縮圖與修改分類','Review thumbnails and edit decisions')}</summary><div id="thumbs"></div></details>
   <div class="row" hidden id="actions">
     <button id="undo">${t('上一步','Undo')}</button>
     <button id="save" class="primary">${t('下載清單','Save list')}</button>
@@ -22,12 +27,35 @@ root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清�
     <b>${t('清除選取的截圖和分類紀錄？','Clear selected screenshots and decisions?')}</b>
     <small>${t('只移除本頁資料，不會刪除原圖。','This clears this tab only. Your originals are untouched.')}</small>
     <div class="row"><button id="cancel">${t('取消','Cancel')}</button><button id="erase">${t('確定清除','Clear now')}</button></div>
-  </div>`;
+  </div>
+  <details id="review-list" hidden><summary>${t('核對縮圖與修改分類','Review thumbnails and edit decisions')}</summary><div id="thumbs"></div></details>`;
 
 const input = field('files');
 const img = field('preview');
 const status = field('status');
 let files = [], done = [], thumbs = [], url;
+let resume = [];
+const listInput = field('list');
+const filename = f => f.name.replace(/[\r\n]/g,' ');
+listInput.onchange = () => { field('forget').hidden = !listInput.files.length; status.textContent = ''; };
+field('forget').onclick = () => { listInput.value = ''; listInput.onchange(); };
+async function readDecisions(list, picked) {
+  if (list.size > 65536) return;
+  const entries = (await list.text()).replace(/\r?\n$/,'').split(/\r?\n/);
+  const byName = new Map(picked.map(f=>[filename(f),f]));
+  if (entries.length !== picked.length || byName.size !== picked.length) return;
+  const ordered = [], decisions = [];
+  for (const [i,line] of entries.entries()) {
+    const match = /^(\d+)\. \[([^\]]+)\] (.+)$/.exec(line);
+    if (!match || +match[1] !== i+1 || !byName.has(match[3])) return;
+    const group = Math.max(zh.indexOf(match[2]),en.indexOf(match[2]));
+    if (group < 0 || (group < 3 && decisions.length !== i)) return;
+    if (group < 3) decisions.push(group);
+    ordered.push(byName.get(match[3]));
+    byName.delete(match[3]);
+  }
+  return {ordered, decisions};
+}
 function thumbnail(ok) {
   const canvas = document.createElement('canvas');
   canvas.width = 160;
@@ -51,7 +79,10 @@ function totals() {
 }
 function review() {
   field('thumbs').replaceChildren();
-  for (const [i,f] of files.entries()) {
+  field('review-list').open = done.includes(1);
+  const pendingFirst = [...files.keys()].sort((a,b) => Number(done[b] === 1) - Number(done[a] === 1));
+  for (const i of pendingFirst) {
+    const f = files[i];
     const label = document.createElement('label');
     const select = document.createElement('select');
     for (const text of labels) select.add(new Option(text));
@@ -94,6 +125,7 @@ function draw() {
   const n = done.length;
   const f = files[n];
   $('.pick').hidden = files.length > 0;
+  field('restore').hidden = files.length > 0;
   field('review').hidden = !f;
   field('actions').hidden = !files.length;
   field('sheet').hidden = field('review-list').hidden = !n || !!f;
@@ -101,10 +133,9 @@ function draw() {
     field('review-list').open = false;
     field('thumbs').replaceChildren();
   } else review();
-  field('undo').disabled = !n;
-  field('save').disabled = !n;
+  field('undo').disabled = field('save').disabled = !n || !!resume.length;
   $('output').hidden = !files.length;
-  status.textContent = !files.length ? '' : f ? (n+1)+' / '+files.length : t(`已完成 ${n} 張`,`Sorted all ${n} screenshots`);
+  status.textContent = !files.length ? '' : f ? (n+1)+' / '+files.length : t(`已完成 ${n} 張`,n === 1 ? 'Sorted 1 screenshot' : `Sorted all ${n} screenshots`);
   field('filename').textContent = f ? f.name : '';
   if (f) {
     img.hidden = true;
@@ -114,6 +145,11 @@ function draw() {
     const ready = ok => {
       if (url !== next) return;
       thumbs[n] = thumbnail(ok);
+      if (resume.length) {
+        done.push(resume.shift());
+        draw();
+        return;
+      }
       img.hidden = !ok;
       $('#stage span').hidden = ok;
       for (const b of root.querySelectorAll('[data-group]')) b.disabled = false;
@@ -124,7 +160,7 @@ function draw() {
   }
   totals();
 }
-input.onchange = () => {
+input.onchange = async () => {
   const picked = [...input.files];
   input.value = '';
   if (!picked.length) return;
@@ -132,7 +168,22 @@ input.onchange = () => {
     status.textContent = t('請選 1 至 50 張 PNG、JPEG、WebP 或 HEIC／HEIF 圖片。','Select 1–50 PNG, JPEG, WebP or HEIC/HEIF images.');
     return;
   }
-  files = picked;
+  const list = listInput.files[0];
+  if (list && field('restore').open) {
+    input.disabled = true;
+    const saved = await readDecisions(list,picked).catch(()=>null);
+    input.disabled = false;
+    if (listInput.files[0] !== list) return;
+    if (!saved) {
+      status.textContent = t('清單或原圖不符。請用下載的文字檔，確認張數和檔名一致、檔名不重複。',
+        'List mismatch. Use the saved text file with the same image count and unique, matching filenames.');
+      return;
+    }
+    files = saved.ordered;
+    resume = saved.decisions;
+  } else files = picked;
+  field('forget').click();
+  field('restore').open = false;
   done = [];
   draw();
 };
@@ -154,11 +205,11 @@ field('cancel').onclick = () => {
 };
 field('erase').onclick = () => {
   field('confirm').hidden = true;
-  files = []; done = []; thumbs = []; draw();
+  files = []; done = []; thumbs = []; resume = []; draw();
   input.focus();
 };
 field('save').onclick = () => {
-  const list = files.map((f,i) => `${i+1}. [${labels[done[i]] ?? t('未分類','Unsorted')}] ${f.name.replace(/[\r\n]/g,' ')}`);
+  const list = files.map((f,i) => `${i+1}. [${labels[done[i]] ?? t('未分類','Unsorted')}] ${filename(f)}`);
   download(list.join('\n'),'text/plain;charset=utf-8','screenshots.txt');
 };
 window.addEventListener('pagehide',release);

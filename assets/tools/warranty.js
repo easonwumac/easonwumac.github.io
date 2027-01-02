@@ -29,7 +29,7 @@ function fold(value) {
 }
 const cal = field('calendar');
 let end, check;
-const copy = copyResult(() => `${title()}\n${field('start').value} + ${num('months')} ${t('個月','months')}\n${$('output').innerText}`);
+const copy = copyResult(() => `${title()}\n${field('start').value} + ${num('months')} ${t('個月',num('months') === 1 ? 'month' : 'months')}\n${$('output').innerText}`);
 $('.row').append(copy);
 function calculate() {
   today = localDay();
@@ -42,8 +42,9 @@ function calculate() {
   end = new Date(Date.UTC(year,month,Math.min(last,start.getUTCDate())));
   check = new Date(end.getTime()-num('advance')*day);
   const remaining = Math.round((end-new Date(today))/day);
-  const countdown = remaining < 0 ? t(`已過 ${-remaining} 天`,`${-remaining} days past`)
-    : remaining === 0 ? t('今天','Today') : t(`還有 ${remaining} 天`,`${remaining} days left`);
+  const days = Math.abs(remaining) === 1 ? 'day' : 'days';
+  const countdown = remaining < 0 ? t(`已過 ${-remaining} 天`,`${-remaining} ${days} past`)
+    : remaining === 0 ? t('今天','Today') : t(`還有 ${remaining} 天`,`${remaining} ${days} left`);
   const error = check < start ? t('提前天數超過保固期間，請調小天數。','Reduce the lead time to fit within the warranty.')
     : iso(check)<today ? t('檢查日已過。','The check date has passed.') : '';
   $('output').innerHTML = `<strong>${t('預估到期 ','Estimated end · ')}${iso(end)}</strong><small>${countdown}</small>

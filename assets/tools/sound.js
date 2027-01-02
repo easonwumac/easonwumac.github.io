@@ -4,13 +4,15 @@ root.innerHTML = `<small>${t('在家中同一位置，先量背景，再量聲�
   'Stay in one spot at home. Sample the background, then the sound. Each sample lasts 5 seconds. The microphone starts only on request. No audio is saved or uploaded.')}</small>
   <div class="meter"><span></span></div>
   <div class="levels"><b>— dBFS</b><span></span></div>
+  <small>${t('只比較同一裝置的麥克風訊號，不能當作環境分貝。',
+    'Compare microphone levels on the same device only. This does not measure environmental sound pressure.')}</small>
   <div class="pair"><button class="primary" id="before">${t('量背景','Background')}</button>
     <button id="after">${t('量聲音','Sound')}</button></div>
   <button id="stop" hidden>${t('停止並捨棄本次讀值','Stop and discard sample')}</button>
   <div id="status" role="status"></div>
   <output></output>
-  <small>${t('dBFS 表示麥克風數位訊號強度，越接近 0 越強。手機可能自動調整增益，僅供同一裝置比較，不能換算成環境分貝或作為超標判定。',
-    'dBFS measures the digital input. Closer to zero means a stronger signal. Automatic gain may affect comparisons. Use the same device. This is not a sound pressure or compliance reading.')}</small>
+  <small>${t('dBFS 越接近 0，訊號越強。自動增益會影響比較，不能用來判定是否超標。',
+    'Closer to 0 dBFS means a stronger signal. Automatic gain may affect comparisons. Do not use this to check noise limits.')}</small>
   <label>${t('事件筆記（可不開麥克風）','Event notes (no microphone needed)')}<textarea id="note" rows="2" maxlength="600" placeholder="${t('例如，客廳窗邊，冷氣啟動時出現嗡嗡聲','Example — hum near the window when the AC starts')}"></textarea></label>`;
 const startButtons = [field('before'),field('after')];
 const status = field('status');
@@ -18,7 +20,7 @@ const stop = field('stop');
 const results = [];
 let current;
 const canMeasure = !!(navigator.mediaDevices?.getUserMedia && (window.AudioContext || window.webkitAudioContext));
-const copy = copyResult(() => [new Date().toLocaleString(lang), $('output').innerText, field('note').value.trim()].filter(Boolean).join('\n'), t('複製紀錄與連結','Copy notes and link'));
+const copy = copyResult(() => [new Date().toLocaleString(lang), $('output').innerText, field('note').value.trim()].filter(Boolean).join('\n'), t('複製紀錄與連結','Copy notes and link'),'sound-notes.txt');
 root.insertAdjacentHTML('beforeend',`<small>${t('重整會清除讀值與筆記。','Readings and notes clear on reload.')}</small>`);
 const reading = db => fmt(db,1) + ' dBFS';
 const idle = t('麥克風已關閉。', 'Microphone off.');

@@ -5,13 +5,15 @@ root.innerHTML = `<label>${t('成員暱稱，以逗號分開（2 至 8 人）','
   <input id="people" maxlength="180" value="${t('小安、小雨','Alex, Sam')}" autocomplete="off"></label>
   <small>${t('每列是一週的總分鐘數，記得把採買、安排等隱形家事算進去。','Enter total minutes per week, including planning and errands.')}</small>
   <small id="draft-status"></small><div id="jobs"></div><button id="add">${t('＋ 增加家事','+ Add a chore')}</button>
+  <label>${t('全員分擔一項家事','Share one chore across the group')}<select id="shared-job"><option>${t('每項由一人負責','One person per chore')}</option></select></label>
   <div class="row"><button id="previous">${t('上一週','Previous week')}</button><b id="week"></b>
     <button id="next">${t('下一週','Next week')}</button></div>
   <output aria-live="polite"></output>
-  <small>${t('從最耗時的家事開始，交給累計分鐘最少的人。每週輪換整組分工，不拆單項家事。','Longest chores go first to whoever has the fewest minutes. Whole assignments rotate each week. Tasks stay intact.')}</small><button id="reset">${t("還原範例","Restore example")}</button>`;
+  <small>${t('共同家事按分鐘均分。其餘先排最耗時的，交給目前總分鐘最少的人。每週輪換整組分工。','Shared minutes are split as evenly as possible. Other chores go longest first to whoever has the fewest minutes. Assignments rotate weekly.')}</small><button id="reset">${t("還原範例","Restore example")}</button>`;
 let week=1,id=0,report;
-const copy=copyResult(()=>report, t('複製分工表與連結','Copy schedule and link'));
+const copy=copyResult(()=>report, t('複製分工表與連結','Copy schedule and link'),'chore-schedule.txt');
 const rows = field('jobs');
+const shared = field('shared-job');
 function add(name='',mins=15) {
   const box = document.createElement('div');
   const index = ++id;
@@ -19,14 +21,20 @@ function add(name='',mins=15) {
     ${number('minutes'+index,t('分鐘','Minutes'),mins,1,10080)}<button aria-label="${t('移除這列','Remove chore')}">×</button>`;
   const input = box.querySelector('input');
   input.value = name;
-  box.querySelector('button').onclick = () => { box.remove(); draw(); };
+  box.querySelector('button').onclick = () => {
+    const i = [...rows.children].indexOf(box)+1;
+    if (shared.selectedIndex === i) shared.selectedIndex=0;
+    shared.options[i]?.remove();
+    box.remove();
+    draw();
+  };
   rows.append(box);
 
 }
 const storageKey='household-plan-v1-'+document.documentElement.lang;
 let previous;
 function snapshot() {
-  return {names:field('people').value,week,tasks:[...rows.children].map(row=>[...row.querySelectorAll('input')].map(el=>el.value))};
+  return {names:field('people').value,week,shared:shared.selectedIndex,tasks:[...rows.children].map(row=>[...row.querySelectorAll('input')].map(el=>el.value))};
 }
 function load(draft) {
   rows.replaceChildren();
@@ -36,6 +44,8 @@ function load(draft) {
     add(name,15);
     rows.lastElementChild.querySelector('[type=number]').value=mins;
   });
+  shared.length = draft.tasks.length+1;
+  shared.selectedIndex = Number.isInteger(draft.shared) && draft.shared>0 && draft.shared<=draft.tasks.length ? draft.shared : 0;
 }
 function save() {
   try {
@@ -47,6 +57,13 @@ function save() {
 }
 function draw() {
   field('reset').textContent=previous?t('復原分工表','Undo reset'):t('還原範例','Restore example');
+  shared.length = rows.childElementCount+1;
+  const tasks = [...rows.children].map((row,i)=>{
+    const [name,time]=row.querySelectorAll('input');
+    name.setCustomValidity(name.value.trim() ? '' : t('請填家事','Enter a chore'));
+    shared.options[i+1].textContent = (i+1)+'. '+name.value.trim()+' · '+time.value+t(' 分鐘',' min');
+    return {name:name.value.trim(),mins:time.valueAsNumber};
+  });
   save();
   const names=field('people').value.split(/[,、，\n]/).map(x=>x.trim()).filter(Boolean);
   const output=$('output');
@@ -58,17 +75,19 @@ function draw() {
     output.textContent=t('請輸入 2 至 8 個不同的暱稱。','Enter 2–8 distinct names.');
     return;
   }
-  const tasks = [...rows.children].map(row=>{
-    const [name,time]=row.querySelectorAll('input');
-    name.setCustomValidity(name.value.trim() ? '' : t('請填家事','Enter a chore'));
-    return {name:name.value.trim(),mins:time.valueAsNumber};
-  });
   if(!tasks.length) {
     output.textContent=t('請至少新增一項家事。','Add at least one chore.');
     return;
   }
   if(!valid()) return;
   const people=names.map(()=>({total:0,jobs:[]}));
+  if (shared.selectedIndex>0) {
+    const [job]=tasks.splice(shared.selectedIndex-1,1);
+    people.forEach((p,i)=>{
+      p.total=Math.floor(job.mins/people.length)+(i<job.mins%people.length?1:0);
+      if (p.total) p.jobs.push(job.name+' ('+p.total+'/'+job.mins+')');
+    });
+  }
   for(const task of tasks.sort((a,b)=>b.mins-a.mins)) {
     const p=people.reduce((best,x)=>x.total<best.total ? x : best);
     p.total+=task.mins;

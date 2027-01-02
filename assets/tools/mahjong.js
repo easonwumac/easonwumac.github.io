@@ -1,7 +1,7 @@
 import {root, t, $, field, num, number, select, valid, line, fmt, copyResult, rememberFields} from './common.js';
 
 const tai = t('台', ' tai');
-const unit = t('分', ' points');
+const points = n => fmt(n) + t('分', n === 1 ? ' point' : ' points');
 const types = t(['放槍', '自摸'], ['Discard', 'Self-draw']);
 const roles = t(['閒家胡、閒家放槍', '莊家胡牌', '莊家放槍'], ['Neither is dealer', 'Dealer wins', 'Dealer discards']);
 const hand = t(['有吃碰或明槓', '門清'], ['Open hand', 'Concealed hand']);
@@ -52,10 +52,10 @@ function calculate() {
     ? [[t('莊家', 'Dealer'), handTai + bonus, 1], [t('另兩家各付', 'Each of two others'), handTai, 2]]
     : [[self ? t('三家各付', 'Each of three') : role === 2 ? t('莊家放槍', 'Dealer pays') : t('閒家放槍', 'Non-dealer pays'), handTai + bonus, self ? 3 : 1]];
   const total = payments.reduce((sum,[,count,n]) => sum + n*pay(count),0);
-  const title = t('合計收 ', 'Total received · ') + fmt(total) + unit;
+  const title = t('合計收 ', 'Total received · ') + points(total);
   const equation = t('底 ', 'Base ') + fmt(num('base')) + t('，每台 ', ' + per tai ') + fmt(num('rate'));
   const detail = t('牌型 ', 'Hand ') + handTai + tai + (bonus ? t('，莊家另加 ', ' · dealer bonus +') + bonus + tai : '');
-  const rows = payments.map(([name,count]) => [name + ' · ' + count + tai, fmt(pay(count)) + unit]);
+  const rows = payments.map(([name,count]) => [name + ' · ' + count + tai, points(pay(count))]);
   $('output').innerHTML = `<strong>${title}</strong><small>${detail}</small>${rows.map(r => line(...r)).join('')}`;
   summary = [equation, detail, ...rows.map(r => r.join('  ')), title].join('\n');
   copy.disabled = false;
