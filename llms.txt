@@ -843,3 +843,4 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Dirtwork mining guide: load trucks, sell ore and build your yard](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/en/) / [土方人生怎麼挖礦賣錢？礦場裝車、機廠與稀有收藏](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/)
 - [Dirtwork demolition guide: breaker, shear or magnet?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/en/) / [土方人生拆除攻略：破碎錘、拆除剪和電磁鐵怎麼選？](https://agentmesh.uk/guides/dirtwork-demolition-attachments/)
 - [How to earn cash in Dirtwork: stars, bonuses and inspections](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/en/) / [土方人生怎麼賺錢？三星、精準獎金、合約和驗收尾款](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/)
+- [Taiwan excavator test 07002: where to find questions and calculate your score](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/en/) / [挖掘機學科題庫去哪找？07002 怪手證照及格分數試算](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/)

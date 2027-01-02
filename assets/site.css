@@ -314,3 +314,16 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .compare tbody tr + tr > * { border-top: 1px solid var(--line); }
 .compare th:first-child { width: 27%; }
 @media (max-width: 480px) { .article .compare { font-size: .9rem; } }
+
+.article .exam-links { padding-left: 1.35em; }
+.article .exam-links a { text-decoration: underline; text-underline-offset: .2em; }
+#exam-score output { margin-top: 12px; }
+.stick-quiz { background: var(--surface); margin: 1.5rem 0; padding: clamp(16px, 4vw, 28px); border-radius: var(--radius); }
+.stick-quiz strong { font-size: 1.2rem; }
+.article .stick-quiz p { font-weight: 600; margin: .6rem 0; }
+.stick-quiz div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stick-quiz button { min-height: 48px; padding: 8px; font: inherit; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
+.stick-quiz button:disabled { cursor: default; }
+.stick-quiz button.right { border: 2px solid var(--accent); }
+.stick-quiz output:not(:empty) { display: block; margin: 14px 0; }
+.stick-quiz > button { background: #0071e3; color: var(--accent-ink); border: 0; width: 100%; }
