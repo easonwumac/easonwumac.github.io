@@ -3083,5 +3083,47 @@
   "more_sources": [],
   "date": "2027-01-02",
   "id": "2027-01-02-2"
+ },
+ {
+  "title": "Blue Origin 募資超過 100 億美元",
+  "what": "Blue Origin 完成一筆超過 100 億美元的融資，是這家公司 2000 年成立以來首次引進外部資金。Bezos 與 Coatue 共同領投，Nvidia、OpenAI 與 Amazon 也參與投資。這筆融資讓 Blue Origin 估值超過 1,400 億美元。",
+  "sections": [
+   {
+    "heading": "這筆融資的內容",
+    "text": "Blue Origin 是一家太空公司，過去主要依靠自有資金運作，這次是它首次引進外部投資人。Bezos 與 Coatue 共同領投，Nvidia、OpenAI 與 Amazon 也參與其中。融資完成後，公司估值超過 1,400 億美元。"
+   },
+   {
+    "heading": "資金將用來做什麼",
+    "text": "Blue Origin 表示，將用這筆資金增加 New Glenn 火箭的發射頻率，並建置兩個衛星網路。火箭發射更頻繁，代表公司能更常把載具送上太空。衛星網路則是另一個重點投入方向。"
+   },
+   {
+    "heading": "上市的可能性",
+    "text": "Blue Origin 執行長 Dave Limp 表示，公司未來有機會考慮上市。目前的消息僅止於此，沒有說明時程。"
+   },
+   {
+    "heading": "整體募資趨勢",
+    "text": "PitchBook 資料顯示，2026 年美國太空公司募資達 249 億美元，高於 2025 年的 68 億美元。同一時期，美國新創募資總額創下 6,185 億美元紀錄，接近 2025 年全年的兩倍。AI 公司占美國新創募資的約 80%。"
+   }
+  ],
+  "impact": "一般使用者目前不會因為這筆融資而直接感受到改變，消息中沒有提到價格或服務的變動。這筆資金的用途是增加火箭發射與建置衛星網路，實際影響要等相關計畫推進後才會清楚。",
+  "steps": [],
+  "faq": [
+   {
+    "q": "Blue Origin 融資多少錢？",
+    "a": "Blue Origin 完成一筆超過 100 億美元的融資，是其 2000 年成立以來首次引進外部資金。融資後估值超過 1,400 億美元。"
+   },
+   {
+    "q": "誰投資了 Blue Origin?",
+    "a": "Bezos 與 Coatue 共同領投，Nvidia、OpenAI 與 Amazon 也參與投資。"
+   }
+  ],
+  "company": "其他",
+  "scene": "A rocket on a launch pad beside stacked glowing coins under a dusk sky, with small satellite shapes orbiting above.",
+  "source": "geekwire.com",
+  "source_url": "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/",
+  "source_title": "PitchBook: US startups raised a record 618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+  "more_sources": [],
+  "date": "2027-01-02",
+  "id": "2027-01-02-3"
  }
 ]
