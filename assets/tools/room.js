@@ -11,7 +11,9 @@ root.innerHTML = `<div class="row">${select('style', t('配置','Layout'), sets.
   <div class="pair">${size('width',t('房間寬','Room width'),350)}${size('depth',t('房間深','Room depth'),300)}</div>
   <div class="plan"><div id="floor"><button id="a"></button><button id="b"></button></div></div>
   <output aria-live="polite"></output>
-  <button id="separate" hidden></button>
+  <button id="separate" class="primary" hidden></button>
+  <details id="delivery"><summary>${t('搬得進去嗎？量門寬和樓梯轉角','Will it fit through doors and stairs?')}</summary>
+    <small>${t('上圖只檢查平面位置。先量含包裝的長、寬、高，再量門框、電梯和扶手間最窄處。轉角還要量平台長寬與上方淨高。','The plan only checks floor space. Measure the packed length, width and height, then the narrowest gap at doors, lifts and handrails. Check landing length, width and headroom at each turn.')}</small></details>
   <small>${t('拖曳家具來移動。點一下選取，再按「旋轉 90°」。鍵盤可用方向鍵微調。','Drag to move. Tap a piece, then choose Turn 90°. Use arrow keys for fine adjustments.')}</small>
   <div class="row"><button id="chooseA"></button><button id="chooseB"></button><button id="turn">${t('旋轉 90°','Turn 90°')}</button></div>
   <div class="pair">${size('w', t('家具寬','Piece width'),210)}${size('h',t('家具深','Piece depth'),95)}</div>
@@ -67,8 +69,9 @@ function suggestMove() {
   const i = moved[0] && moved[1] ? active : moved[0] ? 0 : 1;
   const p = best[i], dx = p.x-pieces[i].x, dy = p.y-pieces[i].y;
   const steps = [dx && (dx>0?'→ ':'← ')+length(Math.abs(dx)), dy && (dy>0?'↓ ':'↑ ')+length(Math.abs(dy))];
+  const action = blocks[i].classList.contains('outside') ? t('移回室內','Move inside') : t('移開','Move apart');
   separate.textContent = moved[0] && moved[1] ? t('把兩件家具排回室內','Fit both pieces inside')
-    : t('移動','Move ') + p.name + ' ' + steps.filter(Boolean).join(' · ');
+    : action + ' · ' + p.name + ' ' + steps.filter(Boolean).join(' · ');
   separate.onclick = () => {
     pieces = best;
     selectPiece(i);

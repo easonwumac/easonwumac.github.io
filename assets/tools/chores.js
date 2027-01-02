@@ -1,15 +1,16 @@
 import {root, t, field, $, number, valid, copyResult} from './common.js';
 
 const jobs = t(['洗碗','倒垃圾','洗衣晾衣','吸地','清浴室','採買和列清單'],['Dishes','Trash','Laundry','Vacuuming','Bathroom','Groceries']);
-root.innerHTML = `<label>${t('成員暱稱，以逗號分開（2 至 8 人）','Names, separated by commas (2–8 people)')}
+root.innerHTML = `<label>${t('成員暱稱，以逗號分開（1 至 8 人）','Names, separated by commas (1–8 people)')}
   <input id="people" maxlength="180" value="${t('小安、小雨','Alex, Sam')}" autocomplete="off"></label>
   <small>${t('每列是一週的總分鐘數，記得把採買、安排等隱形家事算進去。','Enter total minutes per week, including planning and errands.')}</small>
   <small id="draft-status"></small><div id="jobs"></div><button id="add">${t('＋ 增加家事','+ Add a chore')}</button>
   <label>${t('全員分擔一項家事','Share one chore across the group')}<select id="shared-job"><option>${t('每項由一人負責','One person per chore')}</option></select></label>
+  <small id="split" hidden></small>
   <div class="row"><button id="previous">${t('上一週','Previous week')}</button><b id="week"></b>
     <button id="next">${t('下一週','Next week')}</button></div>
   <output aria-live="polite"></output>
-  <small>${t('共同家事按分鐘均分。其餘先排最耗時的，交給目前總分鐘最少的人。每週輪換整組分工。','Shared minutes are split as evenly as possible. Other chores go longest first to whoever has the fewest minutes. Assignments rotate weekly.')}</small><button id="reset">${t("還原範例","Restore example")}</button>`;
+  <small id="rotation">${t('共同家事按分鐘均分。其餘先排最耗時的，交給目前總分鐘最少的人。每週輪換整組分工。','Shared minutes are split as evenly as possible. Other chores go longest first to whoever has the fewest minutes. Assignments rotate weekly.')}</small><button id="reset">${t("還原範例","Restore example")}</button>`;
 let week=1,id=0,report;
 const copy=copyResult(()=>report, t('複製分工表與連結','Copy schedule and link'),'chore-schedule.txt');
 const rows = field('jobs');
@@ -67,12 +68,16 @@ function draw() {
   save();
   const names=field('people').value.split(/[,、，\n]/).map(x=>x.trim()).filter(Boolean);
   const output=$('output');
+  const split=field('split');
+  split.hidden=true;
   field('week').textContent=t(`第 ${week} 週`, `Week ${week}`);
   field('previous').disabled=week===1;
   field('add').disabled=rows.childElementCount>=30;
   copy.disabled=true;
-  if(names.length<2 || names.length>8 || new Set(names).size!==names.length) {
-    output.textContent=t('請輸入 2 至 8 個不同的暱稱。','Enter 2–8 distinct names.');
+  const solo=names.length===1;
+  shared.parentElement.hidden=field('week').parentElement.hidden=field('rotation').hidden=solo;
+  if(!names.length || names.length>8 || new Set(names).size!==names.length) {
+    output.textContent=t('請輸入 1 至 8 個不同的暱稱。','Enter 1–8 distinct names.');
     return;
   }
   if(!tasks.length) {
@@ -81,10 +86,16 @@ function draw() {
   }
   if(!valid()) return;
   const people=names.map(()=>({total:0,jobs:[]}));
-  if (shared.selectedIndex>0) {
+  if (!solo && shared.selectedIndex>0) {
     const [job]=tasks.splice(shared.selectedIndex-1,1);
+    const per = Math.floor(job.mins/people.length);
+    const remainder = job.mins%people.length;
+    const shares = remainder ? per+'–'+(per+1) : per;
+    split.textContent = t(`${job.mins} 分鐘 ÷ ${people.length} 人，每人 ${shares} 分鐘`,
+      `${job.mins} min ÷ ${people.length} people · ${shares} min each`);
+    split.hidden=false;
     people.forEach((p,i)=>{
-      p.total=Math.floor(job.mins/people.length)+(i<job.mins%people.length?1:0);
+      p.total=per+(i<remainder?1:0);
       if (p.total) p.jobs.push(job.name+' ('+p.total+'/'+job.mins+')');
     });
   }
@@ -95,15 +106,17 @@ function draw() {
   }
   const totals=people.map(p=>p.total);
   const diff=Math.max(...totals)-Math.min(...totals);
-  const summary=t(`相差 ${diff} 分鐘`,`Workload gap · ${diff} min`);
+  const daily=Math.round(totals[0]*10/7)/10;
+  const summary=solo ? t(`每週 ${totals[0]} 分鐘 · 平均每天約 ${daily} 分鐘`,`${totals[0]} min/week · ~${daily} min/day`)
+                     : t(`相差 ${diff} 分鐘`,`Workload gap · ${diff} min`);
   const header=document.createElement('strong');
   header.textContent=summary;
   output.replaceChildren(header);
-  const lines=[field('week').textContent+' · '+summary];
+  const lines=[solo ? summary : field('week').textContent+' · '+summary];
   names.forEach((name,i)=>{
     const p=people[(i+week-1)%names.length];
     const heading=document.createElement('b');
-    heading.textContent=name+' · '+p.total+t(' 分鐘',' min');
+    heading.textContent=solo ? name : name+' · '+p.total+t(' 分鐘',' min');
     const list=document.createElement('small');
     list.textContent=p.jobs.join(t('、',', '))||t('本週輪休','Off this week');
     output.append(heading,list);

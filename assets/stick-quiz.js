@@ -36,9 +36,32 @@ const sets = {'': all, ISO: all.filter(q => q.mode === 'ISO'), SAE: all.filter(q
 if (rows.length === 8) sets.side = rows.slice(4).map(row => ({
   mode: both, action: row.cells[1].textContent, answer: row.cells[0].textContent
 }));
-for (const [key, questions] of Object.entries(sets)) {
-  const text = key === 'side' ? both + ' ' + diagram.dataset.side : (key || both) + ' ' + (diagram?.dataset.axis || '↕');
-  mode.add(new Option(text + ' · ' + questions.length, key));
+const [beginner, example, completed, corrections, swap] = ({
+  'zh-Hant':['入門','示範','本局完成','查看錯題','左右手互換'],
+  'zh-Hans':['入门','示范','本局完成','查看错题','左右手互换'],
+  en:['Start here','Example','Round complete','Review missed moves','Swap hands'],
+  ja:['入門','操作例','終了','間違えた問題を見る','左右を入替'],
+  ko:['입문','예시','완료','틀린 문제 보기','양손 전환'],
+  es:['Inicio','Ejemplo','Ronda completada','Revisar errores','Cambio de mano'],
+  de:['Einstieg','Beispiel','Runde beendet','Fehler ansehen','Handwechsel'],
+  fr:['Début','Exemple','Manche terminée','Revoir les erreurs','Mains inversées']
+})[document.documentElement.lang];
+for (const key of ['ISO','SAE','side','']) {
+  const questions = sets[key];
+  if (!questions) continue;
+  const text = key === 'side' ? both + ' ' + diagram.dataset.side : (key || both) + ' ↕';
+  const hint = key === 'ISO' ? beginner+' · ' : key === 'SAE' ? swap+' · ' : '';
+  mode.add(new Option(hint + text + ' · ' + questions.length, key));
+}
+const sample = document.createElement('small');
+sample.className = 'example';
+diagram.append(sample);
+const details = document.createElement('details');
+const errorsTitle = document.createElement('summary');
+if (review) {
+  const list = review.querySelector('ul');
+  list.replaceWith(details);
+  details.append(errorsTitle,list);
 }
 quiz.querySelector('strong').after(mode);
 const [invite, copyLink, hint, rival, me, tie, won, lost] = ({
@@ -103,7 +126,9 @@ function finish() {
     li.textContent = q.mode + ' · ' + q.action + ' → ' + q.answer;
     list.append(li);
   }
-  list.hidden = retry.hidden = !missed.length;
+  details.hidden = retry.hidden = !missed.length;
+  details.open = round.practice && missed.length <= 2;
+  errorsTitle.textContent = corrections+' · '+missed.length;
   const heading = quiz.querySelector('strong').textContent + ' · ' + (mode.value === 'side' ? both + ' ↔' : mode.value || both)
       + (round.practice ? ' · ' + retryLabel.textContent : '') + ' · ' + score + ' / ' + questions.length;
   const link = document.querySelector('link[rel=canonical]').href + targets[mode.value];
@@ -115,7 +140,7 @@ function finish() {
     const outcome = score === other ? tie : score > other ? won : lost;
     comparison.textContent = `${outcome} · ${me} ${score}/${full.length} · ${rival} ${other}/${full.length}`;
     opponent.hidden = true;
-  }
+  } else comparison.textContent = (round.practice ? retryLabel.textContent : completed) + ' · ' + score + '/' + questions.length;
   review.hidden = false;
   if (play) next.after(play);
   if (game) quiz.after(game);
@@ -125,6 +150,10 @@ function feedback() {
   const {index,questions,score,pick} = round;
   const q = questions[index];
   const right = pick === q.answer;
+  const move = rows.findIndex(row => row.cells[1].textContent === q.action);
+  diagram.dataset.move = ['extend','retract','lower','raise','left','right','curl','dump'][move];
+  sample.hidden = right;
+  if (!right) sample.textContent = q.mode + ' · ' + q.action + ' → ' + q.answer;
   for (const item of choices.children) {
     item.disabled = true;
     if (item.textContent === q.answer) {
@@ -139,11 +168,17 @@ function feedback() {
   result.value = (right ? '✓ '+labels.yes+' · ' : '✗ '+labels.answer+' ') + q.answer + ' · ' + score + ' / ' + (index + 1);
   const last = index + 1 === questions.length;
   next.textContent = last ? labels.again : labels.next;
-  if (last) finish();
   next.hidden = false;
+  if (last) {
+    choices.hidden = true;
+    finish();
+    if (!round.practice) challenge?.scrollIntoView({block:'nearest',behavior:'instant'});
+  }
 }
 
 function ask() {
+  choices.hidden = false;
+  delete diagram.dataset.move;
   if (review) review.hidden = true;
   if (play && play.parentElement === quiz) game.querySelector('p').prepend(play);
   if (game && quiz.nextElementSibling === game) chart.after(game);
@@ -157,6 +192,11 @@ function ask() {
   const {questions,index} = round;
   const q = questions[index];
   hands.hidden = mode.value === 'side' || mode.value === '';
+  sample.hidden = index !== 0 || mode.value !== 'ISO' || round.practice || !!round.duel;
+  if (!sample.hidden) {
+    const demo = sets.ISO.find(item => item !== q);
+    sample.textContent = example + ' · ' + demo.action + ' → ' + demo.answer;
+  }
   const left = moves[0].cells[0].textContent.replace('↑','↕');
   const right = moves[2].cells[0].textContent.replace('↑','↕');
   hands.textContent = mode.value === 'SAE' ? `${left} ${boom}　·　${right} ${stick}` : `${left} ${stick}　·　${right} ${boom}`;
@@ -198,14 +238,24 @@ function changeMode(duel) {
   else if (round) ask();
   else start();
 }
-mode.onchange = () => changeMode();
+function updateLink() {
+  const target = round.duel?.hash || targets[mode.value];
+  if (location.hash !== target) history.replaceState(history.state, '', target);
+}
+mode.onchange = () => { changeMode(); updateLink(); };
 next.onclick = () => {
-  if (++round.index === round.questions.length) start();
+  if (++round.index === round.questions.length) {
+    start();
+    updateLink();
+    quiz.scrollIntoView({block:'start',behavior:'instant'});
+  }
   else { round.pick = null; ask(); }
   choices.firstChild.focus({preventScroll: true});
 };
 if (retry) retry.onclick = () => {
   start(round.missed);
+  updateLink();
+  quiz.scrollIntoView({block:'start',behavior:'instant'});
   choices.firstChild.focus({preventScroll: true});
 };
 function followChallenge() {

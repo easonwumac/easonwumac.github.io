@@ -6,7 +6,7 @@ const labels = t(zh,en).slice(0,3);
 root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清單。只在這個分頁預覽，不上傳、不改動相簿，也不會刪除原圖。','Choose up to 50 screenshots, sort them and save the list. Previews stay in this tab. Nothing is uploaded, edited or deleted from your library.')}</small>
   <small id="lifetime">${t('重整或關閉分頁會清除分類。對照表會包含你的截圖，分享前請先確認內容。','Reloading or closing clears the list. The thumbnail sheet contains your images. Review it before sharing.')}</small>
   <details id="restore"><summary>${t('接續上次下載的清單','Resume from a saved list')}</summary>
-    <label>${t('先選文字清單，再選同一批原圖。依檔名配對，請確認縮圖。','Choose your saved text list, then the original images. Matches use filenames. Check the thumbnails.')}<input id="list" type="file" accept=".txt,text/plain"></label>
+    <label>${t('選擇文字清單和同一批原圖。依檔名配對，請確認縮圖。','Choose the saved text list and the original images. Matches use filenames. Check the thumbnails.')}<input id="list" type="file" accept=".txt,text/plain"></label>
     <button id="forget" hidden>${t('不用這份清單','Remove list')}</button>
   </details>
   <label class="pick">${t('選擇截圖','Choose screenshots')}<input id="files" type="file" accept="image/png,image/jpeg,image/webp,image/heic,image/heif" multiple></label>
@@ -18,6 +18,7 @@ root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清�
   </div>
   <output hidden></output>
   <div class="row" hidden id="actions">
+    <small>${t('清單只保存檔名和分類，接續時請重選原圖。','The list saves filenames and decisions. Select the original images again to resume.')}</small>
     <button id="undo">${t('上一步','Undo')}</button>
     <button id="save" class="primary">${t('下載清單','Save list')}</button>
     <button id="sheet" hidden>${t('下載含縮圖的對照表（PNG）','Save thumbnail sheet (PNG)')}</button>
@@ -37,7 +38,14 @@ let files = [], done = [], thumbs = [], url;
 let resume = [];
 const listInput = field('list');
 const filename = f => f.name.replace(/[\r\n]/g,' ');
-listInput.onchange = () => { field('forget').hidden = !listInput.files.length; status.textContent = ''; };
+const restoreTitle = $('#restore summary');
+const defaultTitle = restoreTitle.textContent;
+listInput.onchange = () => {
+  field('forget').hidden = !listInput.files.length;
+  restoreTitle.textContent = listInput.files.length ? t('已選清單，請選取原圖','List selected. Choose the original images.') : defaultTitle;
+  status.textContent = '';
+  if (listInput.files.length && files.length && !done.length) useImages(files);
+};
 field('forget').onclick = () => { listInput.value = ''; listInput.onchange(); };
 async function readDecisions(list, picked) {
   if (list.size > 65536) return;
@@ -125,7 +133,7 @@ function draw() {
   const n = done.length;
   const f = files[n];
   $('.pick').hidden = files.length > 0;
-  field('restore').hidden = files.length > 0;
+  field('restore').hidden = !!n || !!resume.length;
   field('review').hidden = !f;
   field('actions').hidden = !files.length;
   field('sheet').hidden = field('review-list').hidden = !n || !!f;
@@ -160,7 +168,7 @@ function draw() {
   }
   totals();
 }
-input.onchange = async () => {
+input.onchange = () => {
   const picked = [...input.files];
   input.value = '';
   if (!picked.length) return;
@@ -168,13 +176,19 @@ input.onchange = async () => {
     status.textContent = t('請選 1 至 50 張 PNG、JPEG、WebP 或 HEIC／HEIF 圖片。','Select 1–50 PNG, JPEG, WebP or HEIC/HEIF images.');
     return;
   }
+  useImages(picked);
+};
+async function useImages(picked) {
   const list = listInput.files[0];
-  if (list && field('restore').open) {
+  if (list) {
+    const current = files;
     input.disabled = true;
+    status.textContent = t('核對清單中…','Checking the list…');
     const saved = await readDecisions(list,picked).catch(()=>null);
     input.disabled = false;
-    if (listInput.files[0] !== list) return;
+    if (listInput.files[0] !== list || files !== current || done.length) return;
     if (!saved) {
+      field('restore').open = true;
       status.textContent = t('清單或原圖不符。請用下載的文字檔，確認張數和檔名一致、檔名不重複。',
         'List mismatch. Use the saved text file with the same image count and unique, matching filenames.');
       return;
@@ -186,7 +200,7 @@ input.onchange = async () => {
   field('restore').open = false;
   done = [];
   draw();
-};
+}
 for (const b of root.querySelectorAll('[data-group]')) b.onclick = () => {
   if (done.length >= files.length) return;
   done.push(+b.dataset.group);
@@ -205,6 +219,7 @@ field('cancel').onclick = () => {
 };
 field('erase').onclick = () => {
   field('confirm').hidden = true;
+  field('forget').click();
   files = []; done = []; thumbs = []; resume = []; draw();
   input.focus();
 };
