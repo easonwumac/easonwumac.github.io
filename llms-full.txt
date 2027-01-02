@@ -1369,10 +1369,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 一整座城市的停车场，等你一格一格停进去。
-- Q: 有没有练习停车的手机游戏？ A: 极限停车场：都市挑战有 9 堂驾校课程和 18 座停车场，可练习转向、倒车入库、坡道与升降机，并可离线游玩。
+- Q: 有没有练习停车的手机游戏？ A: 极限停车场：都市挑战有 9 堂驾校课程和 19 座停车场，可练习转向、倒车入库、坡道与升降机，并可离线游玩。
 - Q: 极限停车场可以离线玩吗？ A: 所有关卡都可以离线游玩，进度保存在设备上；广告与隐私服务需要网络。
 - Q: 有没有可以用方向盘操作的停车游戏？ A: 极限停车场默认用方向摇杆和一根挡杆驾驶；设置里可以改用左右按钮或方向盘，并能在追车、俯视与驾驶座视角之间切换。
-- Q: 极限停车场有几关？ A: 驾校有 9 堂课，城市里有 18 座停车场。每座有轻松、普通、高峰三种难度，各分进场和出场，共 108 个挑战，全部共 351 颗星；考到驾照后另有三座地狱级停车场。
+- Q: 极限停车场有几关？ A: 驾校有 9 堂课，城市里有 19 座停车场。每座有轻松、普通、高峰三种难度，各分进场和出场，共 114 个挑战，全部共 369 颗星；考到驾照后另有三座地狱级停车场。
 - Q: 极限停车场每关的三颗星怎么拿？ A: 每个挑战有三颗星：完成停车、零碰撞，以及该关的额外挑战。撞到车，这次挑战就结束。
 - Q: 极限停车场支持哪些语言？ A: 支持繁体中文、简体中文、英文、日文、韩文、西班牙文、法文和德文。
 
@@ -1380,10 +1380,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/ja/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 街じゅうの駐車場を、1台ずつ攻略しよう。
-- Q: 駐車の練習ができるスマホゲームはありますか？ A: Precision Parking 3Dには教習所の9つのレッスンと、ハンドル操作、バック駐車、スロープ、カーリフトを練習できる18の都市の駐車場があり、オフラインでも遊べます。
+- Q: 駐車の練習ができるスマホゲームはありますか？ A: Precision Parking 3Dには教習所の9つのレッスンと、ハンドル操作、バック駐車、スロープ、カーリフトを練習できる19の都市の駐車場があり、オフラインでも遊べます。
 - Q: Precision Parking 3Dはオフラインでプレイできますか？ A: すべてのステージはオフラインで遊べ、進行状況はデバイスに保存されます。広告とプライバシー関連のサービスにはネット接続が必要です。
 - Q: ハンドル操作に対応した駐車ゲームはありますか？ A: Precision Parking 3Dは初期設定では方向スティックと1本のシフトレバーで操作します。設定で左右ボタンやハンドル操作に切り替えられ、追従、俯瞰、運転席の視点を切り替えられます。
-- Q: Precision Parking 3Dのステージ数はいくつですか？ A: 教習所に9つのレッスン、街に18の駐車場があります。各駐車場には3つの難易度があり、入庫と出庫それぞれで挑戦するため、合計108のチャレンジと351個のスターがあります。免許を取ると、さらに3つの地獄級駐車場も開放されます。
+- Q: Precision Parking 3Dのステージ数はいくつですか？ A: 教習所に9つのレッスン、街に19の駐車場があります。各駐車場には3つの難易度があり、入庫と出庫それぞれで挑戦するため、合計114のチャレンジと369個のスターがあります。免許を取ると、さらに3つの地獄級駐車場も開放されます。
 - Q: Precision Parking 3Dの3つのスターはどうやって獲得しますか？ A: 各チャレンジには3つのスターがあります。駐車を成功させること、衝突なしで駐車すること、そしてステージごとの追加チャレンジです。車にぶつかるとそのチャレンジは終了します。
 - Q: 極限駐車3Dはどの言語に対応していますか？ A: 繁体字中国語、簡体字中国語、英語、日本語、韓国語、スペイン語、フランス語、ドイツ語に対応しています。
 
@@ -1391,10 +1391,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/ko/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - 도시 곳곳의 주차장을 한 칸씩 정복하세요.
-- Q: 주차 연습을 할 수 있는 휴대폰 게임이 있나요? A: Precision Parking 3D에는 운전학원 수업 9개와 도시의 주차장 18곳이 있어, 조향, 후진 주차, 경사로, 차량 리프트를 연습할 수 있으며 오프라인으로도 플레이할 수 있습니다.
+- Q: 주차 연습을 할 수 있는 휴대폰 게임이 있나요? A: Precision Parking 3D에는 운전학원 수업 9개와 도시의 주차장 19곳이 있어, 조향, 후진 주차, 경사로, 차량 리프트를 연습할 수 있으며 오프라인으로도 플레이할 수 있습니다.
 - Q: Precision Parking 3D를 오프라인으로 플레이할 수 있나요? A: 모든 단계는 오프라인으로 플레이할 수 있으며 진행 상황은 기기에 저장됩니다. 광고와 개인정보 보호 서비스에는 네트워크 연결이 필요합니다.
 - Q: 스티어링 휠로 조작하는 주차 게임이 있나요? A: Precision Parking 3D는 기본적으로 조향 스틱과 기어 레버 하나로 운전합니다. 설정에서 좌우 버튼이나 운전대로 바꿀 수 있고, 추적, 탑뷰, 운전석 시점을 전환할 수 있습니다.
-- Q: Precision Parking 3D에는 몇 개의 단계가 있나요? A: 운전학원에는 수업이 9개, 도시에는 주차장이 18곳 있습니다. 각 주차장에는 세 가지 난이도가 있고 입차와 출차로 나뉘어 총 108개의 도전이 있으며, 별은 모두 351개입니다. 면허를 따면 지옥급 주차장 3곳도 열립니다.
+- Q: Precision Parking 3D에는 몇 개의 단계가 있나요? A: 운전학원에는 수업이 9개, 도시에는 주차장이 19곳 있습니다. 각 주차장에는 세 가지 난이도가 있고 입차와 출차로 나뉘어 총 114개의 도전이 있으며, 별은 모두 369개입니다. 면허를 따면 지옥급 주차장 3곳도 열립니다.
 - Q: Precision Parking 3D에서 별 3개는 어떻게 얻나요? A: 각 도전에는 별 3개가 있습니다: 주차 성공, 무충돌, 그리고 해당 단계의 추가 도전입니다. 차에 부딪히면 그 도전은 끝납니다.
 - Q: Precision Parking 3D는 어떤 언어를 지원하나요? A: 번체 중국어, 간체 중국어, 영어, 일본어, 한국어, 스페인어, 프랑스어, 독일어를 지원합니다.
 
@@ -1402,10 +1402,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/es/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Toda una ciudad de estacionamientos, cajón por cajón.
-- Q: ¿Hay algún juego de celular para practicar estacionarse? A: Precision Parking 3D tiene nueve lecciones de escuela de manejo y 18 estacionamientos de la ciudad para practicar el volante, estacionarse en reversa, rampas y elevadores de autos, y se puede jugar sin conexión.
+- Q: ¿Hay algún juego de celular para practicar estacionarse? A: Precision Parking 3D tiene nueve lecciones de escuela de manejo y 19 estacionamientos de la ciudad para practicar el volante, estacionarse en reversa, rampas y elevadores de autos, y se puede jugar sin conexión.
 - Q: ¿Se puede jugar Precision Parking 3D sin conexión? A: Todos los niveles funcionan sin conexión y el progreso se guarda en tu dispositivo; los anuncios y los servicios de privacidad sí necesitan conexión.
 - Q: ¿Hay algún juego de estacionarse que se pueda manejar con volante? A: Precision Parking 3D se maneja con un joystick de dirección y una palanca de cambios por defecto; en Configuración puedes cambiar a botones izquierda/derecha o a un volante, y alternar entre las vistas de persecución, cenital y del conductor.
-- Q: ¿Cuántos niveles tiene Precision Parking 3D? A: La escuela de manejo tiene nueve lecciones y la ciudad tiene 18 estacionamientos. Cada uno tiene tres dificultades, que se juegan al entrar y al salir, para un total de 108 retos y 351 estrellas; al obtener la licencia también se abren tres estacionamientos de nivel infernal.
+- Q: ¿Cuántos niveles tiene Precision Parking 3D? A: La escuela de manejo tiene nueve lecciones y la ciudad tiene 19 estacionamientos. Cada uno tiene tres dificultades, que se juegan al entrar y al salir, para un total de 114 retos y 369 estrellas; al obtener la licencia también se abren tres estacionamientos de nivel infernal.
 - Q: ¿Cómo funcionan las tres estrellas de cada nivel en Precision Parking 3D? A: Cada reto tiene tres estrellas: estacionarte, estacionarte sin chocar y el reto extra del nivel. Si tocas un auto, el intento termina.
 - Q: ¿Qué idiomas admite Precision Parking 3D? A: Chino tradicional, chino simplificado, inglés, japonés, coreano, español, francés y alemán.
 
@@ -1413,10 +1413,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/fr/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Toute une ville de parkings, une place à la fois.
-- Q: Existe-t-il un jeu mobile pour s’entraîner au stationnement? A: Precision Parking 3D propose neuf leçons d’auto-école et 18 stationnements urbains pour s’entraîner à tourner le volant, reculer dans une place, gérer les rampes et les élévateurs à voitures, et il fonctionne hors ligne.
+- Q: Existe-t-il un jeu mobile pour s’entraîner au stationnement? A: Precision Parking 3D propose neuf leçons d’auto-école et 19 stationnements urbains pour s’entraîner à tourner le volant, reculer dans une place, gérer les rampes et les élévateurs à voitures, et il fonctionne hors ligne.
 - Q: Peut-on jouer à Precision Parking 3D hors ligne? A: Tous les niveaux fonctionnent hors ligne, et votre progression est enregistrée sur votre appareil; la publicité et les services de confidentialité nécessitent une connexion.
 - Q: Existe-t-il un jeu de stationnement avec commande par volant ? A: Precision Parking 3D se conduit par défaut avec un joystick de direction et un seul levier de vitesse ; dans les réglages, vous pouvez passer aux boutons gauche/droite ou à un volant, et basculer entre les vues poursuite, vue de dessus et siège du conducteur.
-- Q: Combien de niveaux compte Precision Parking 3D? A: L’auto-école compte neuf leçons et la ville 18 stationnements. Chacun propose trois difficultés, jouées en entrée et en sortie, soit 108 défis et 351 étoiles au total; le permis ouvre aussi trois stationnements de niveau infernal.
+- Q: Combien de niveaux compte Precision Parking 3D? A: L’auto-école compte neuf leçons et la ville 19 stationnements. Chacun propose trois difficultés, jouées en entrée et en sortie, soit 114 défis et 369 étoiles au total; le permis ouvre aussi trois stationnements de niveau infernal.
 - Q: Comment fonctionnent les trois étoiles de chaque niveau dans Precision Parking 3D? A: Chaque défi rapporte trois étoiles : se garer, se garer sans collision, et réussir le défi bonus du niveau. Si vous percutez une voiture, la tentative se termine.
 - Q: Quelles langues Precision Parking 3D prend-il en charge? A: Chinois traditionnel et simplifié, anglais, japonais, coréen, espagnol, français et allemand.
 
@@ -1424,10 +1424,10 @@
 - [Page](https://agentmesh.uk/precision-parking-3d/de/)
 - [App Store](https://apps.apple.com/app/id6816430472?pt=102436810&ct=llms_precisionparking3d&mt=8)
 - Eine ganze Stadt voller Parkhäuser – Lücke für Lücke.
-- Q: Gibt es ein Handyspiel zum Einparken üben? A: Precision Parking 3D bietet neun Fahrschulstunden und 18 Parkplätze in der Stadt, um Lenken, Rückwärtseinparken in eine Lücke, Rampen und Autolifte zu üben; das Spiel funktioniert offline.
+- Q: Gibt es ein Handyspiel zum Einparken üben? A: Precision Parking 3D bietet neun Fahrschulstunden und 19 Parkplätze in der Stadt, um Lenken, Rückwärtseinparken in eine Lücke, Rampen und Autolifte zu üben; das Spiel funktioniert offline.
 - Q: Kann Precision Parking 3D offline gespielt werden? A: Alle Level funktionieren offline, der Fortschritt wird auf deinem Gerät gespeichert; Werbung und Datenschutzdienste benötigen eine Verbindung.
 - Q: Gibt es ein Parkspiel mit Lenkradsteuerung? A: Precision Parking 3D fährt standardmäßig mit einem Lenkstick und einem Schalthebel; in den Einstellungen kannst du auf Links-/Rechts-Tasten oder ein Lenkrad umstellen und zwischen Verfolger-, Vogel- und Fahrersicht wechseln.
-- Q: Wie viele Level hat Precision Parking 3D? A: Die Fahrschule hat neun Lektionen und die Stadt 18 Parkplätze. Jeder hat drei Schwierigkeitsstufen, jeweils mit Ein- und Ausfahrt, also 108 Herausforderungen mit insgesamt 351 Sternen; mit dem Führerschein werden zusätzlich drei Parkhäuser der Höllenstufe freigeschaltet.
+- Q: Wie viele Level hat Precision Parking 3D? A: Die Fahrschule hat neun Lektionen und die Stadt 19 Parkplätze. Jeder hat drei Schwierigkeitsstufen, jeweils mit Ein- und Ausfahrt, also 114 Herausforderungen mit insgesamt 369 Sternen; mit dem Führerschein werden zusätzlich drei Parkhäuser der Höllenstufe freigeschaltet.
 - Q: Wie funktionieren die drei Sterne in Precision Parking 3D? A: Jede Herausforderung hat drei Sterne: einparken, ohne Kollision einparken und die Zusatzaufgabe des Levels. Rammst du ein Auto, ist der Versuch vorbei.
 - Q: Welche Sprachen unterstützt Precision Parking 3D? A: Traditionelles und vereinfachtes Chinesisch, Englisch, Japanisch, Koreanisch, Spanisch, Französisch und Deutsch.
 

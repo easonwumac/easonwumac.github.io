@@ -1,8 +1,160 @@
 {
  "name": "AgentMesh",
- "description": "AI news, iPhone guides and iOS apps: utilities and games on the App Store.",
+ "description": "AI news, free online tools, iPhone guides and iOS apps.",
  "url": "https://agentmesh.uk/",
  "llms": "https://agentmesh.uk/llms.txt",
+ "tools": [
+  {
+   "name": "Excavator controls quiz",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/excavator-controls-iso-sae/en/#stick-quiz"
+  },
+  {
+   "name": "Excavator exam score",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/en/#exam-score"
+  },
+  {
+   "name": "Taiwanese mahjong calculator",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/en/#tool"
+  },
+  {
+   "name": "Furniture layout planner",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/furniture-layout-plan/en/#tool"
+  },
+  {
+   "name": "Microphone level comparison",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/measure-noise-with-iphone/en/#tool"
+  },
+  {
+   "name": "Used iPhone checklist",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/used-iphone-checklist/en/#tool"
+  },
+  {
+   "name": "Warranty date calculator",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/warranty-receipts-reminder/en/#tool"
+  },
+  {
+   "name": "Screenshot sorter",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/en/#tool"
+  },
+  {
+   "name": "Moon phase and meteor calendar",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/en/#tool"
+  },
+  {
+   "name": "Puzzle edge calculator",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/jigsaw-puzzle-edge-pieces-tips/en/#tool"
+  },
+  {
+   "name": "Chore planner",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/household-chores-fair-split/en/#tool"
+  },
+  {
+   "name": "Shift tip-out calculator",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/tip-out-calculator-for-servers/en/#tool"
+  },
+  {
+   "name": "Taiwan driving test quiz",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/car-road-test-items-taiwan/en/#tool"
+  },
+  {
+   "name": "Area converter",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/en/#area-tool"
+  },
+  {
+   "name": "Room area calculator",
+   "inLanguage": "en",
+   "url": "https://agentmesh.uk/guides/room-area-calculation-measure-iphone/en/#area-tool"
+  },
+  {
+   "name": "挖掘機操作測驗",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/excavator-controls-iso-sae/#stick-quiz"
+  },
+  {
+   "name": "挖掘機學科試算",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/#exam-score"
+  },
+  {
+   "name": "台灣麻將台數計算機",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/#tool"
+  },
+  {
+   "name": "家具擺放模擬器",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/furniture-layout-plan/#tool"
+  },
+  {
+   "name": "線上音量比較器",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/measure-noise-with-iphone/#tool"
+  },
+  {
+   "name": "二手 iPhone 驗機清單",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/used-iphone-checklist/#tool"
+  },
+  {
+   "name": "保固到期日試算",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/warranty-receipts-reminder/#tool"
+  },
+  {
+   "name": "截圖快速分類",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/#tool"
+  },
+  {
+   "name": "今晚月相與流星雨日曆",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/#tool"
+  },
+  {
+   "name": "拼圖邊框片數計算機",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/jigsaw-puzzle-edge-pieces-tips/#tool"
+  },
+  {
+   "name": "家事分配產生器",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/household-chores-fair-split/#tool"
+  },
+  {
+   "name": "班次小費分配試算",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/tip-out-calculator-for-servers/#tool"
+  },
+  {
+   "name": "小型車路考小測驗",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/car-road-test-items-taiwan/#tool"
+  },
+  {
+   "name": "坪數換算",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/#area-tool"
+  },
+  {
+   "name": "房間坪數計算",
+   "inLanguage": "zh-Hant",
+   "url": "https://agentmesh.uk/guides/room-area-calculation-measure-iphone/#area-tool"
+  }
+ ],
  "apps": [
   {
    "name": "Dirtwork: Excavator Jobs",

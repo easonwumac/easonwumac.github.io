@@ -11,10 +11,10 @@
 ## FAQ
 
 ### Is there a phone game for practising parking?
-Precision Parking 3D has nine driving-school lessons and 18 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
+Precision Parking 3D has nine driving-school lessons and 19 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
 
 ### 有沒有練習停車的手機遊戲？
-極限停車場：都市挑戰有 9 堂駕訓班課程和 18 座停車場，練習轉向、倒車入庫、坡道與升降機，可離線遊玩。
+極限停車場：都市挑戰有 9 堂駕訓班課程和 19 座停車場，練習轉向、倒車入庫、坡道與升降機，可離線遊玩。
 
 ### Can Precision Parking 3D be played offline?
 All levels work offline, and progress stays on your device; advertising and privacy services need a connection.
@@ -29,10 +29,10 @@ Precision Parking 3D drives with a thumb stick and one gear lever by default; in
 極限停車場預設用方向搖桿和一根排檔推桿駕駛，設定裡可以改用左右按鈕或方向盤，並能在追車、俯視與駕駛座視角間切換。
 
 ### How many levels does Precision Parking 3D have?
-The driving school has nine lessons and the city has 18 car parks. Each has three difficulties, played entering and leaving, for 108 challenges, with 351 stars in all; the licence also opens three hell-tier car parks.
+The driving school has nine lessons and the city has 19 car parks. Each has three difficulties, played entering and leaving, for 114 challenges, with 369 stars in all; the licence also opens three hell-tier car parks.
 
 ### 極限停車場有幾關？
-駕訓班有 9 堂課，城市裡有 18 座停車場。每座有輕鬆、普通、尖峰三種難度，各分進場和出場，共 108 個挑戰，全部共 351 顆星；考到駕照後另有三座地獄級停車場。
+駕訓班有 9 堂課，城市裡有 19 座停車場。每座有輕鬆、普通、尖峰三種難度，各分進場和出場，共 114 個挑戰，全部共 369 顆星；考到駕照後另有三座地獄級停車場。
 
 ### How do the three stars work in Precision Parking 3D?
 Each challenge has three stars: park, park without a collision, and the level’s extra challenge. Hit a car and the attempt is over.

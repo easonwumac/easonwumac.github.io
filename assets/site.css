@@ -233,6 +233,10 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
   .gallery img { width: 220px; }
   .stats { gap: 24px; }
 }
+@media (max-width: 375px) {
+  .bar .wrap { gap: 12px; padding-inline: 14px; }
+  .bar nav { gap: 14px; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 
 /* Media front page and illustrated guides (user 2026-11-27: 「整個網站都好醜」, chose 內容媒體感) */
@@ -261,7 +265,7 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 @media (max-width: 600px) { .gallery img.wide { width: 86vw; } }
 
 /* Store descriptions written as headed bullet groups (Hearscape: 雷達, 頻譜, 分貝計…) */
-.hl-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 48px; }
+.hl-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px,100%), 1fr)); gap: 28px 48px; }
 .hl-group h3 { font-size: 1.08rem; margin: 0 0 4px; }
 .hl-group .highlights { columns: 1; }
 .features + .highlights, .features + .hl-groups { margin-top: 32px; }
@@ -318,12 +322,48 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .article .exam-links { padding-left: 1.35em; }
 .article .exam-links a { text-decoration: underline; text-underline-offset: .2em; }
 #exam-score output { margin-top: 12px; }
-.stick-quiz { background: var(--surface); margin: 1.5rem 0; padding: clamp(16px, 4vw, 28px); border-radius: var(--radius); }
+.stick-quiz { --action: #005ebd; background: var(--surface); margin: 1.5rem 0; padding: clamp(16px, 4vw, 28px); border-radius: var(--radius); }
+@media (prefers-color-scheme: dark) { .stick-quiz { --action: #81baff; } }
 .stick-quiz strong { font-size: 1.2rem; }
+.stick-quiz select { display: block; margin-top: 12px; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--action); height: 44px; border-radius: 10px; padding: 0 10px; width: 100%; }
+.stick-quiz [data-best]:not([hidden]) { display: block; margin-top: 8px; }
+.stick-quiz summary { cursor: pointer; padding: 11px 0; min-height: 44px; font-size: .95rem; color: var(--action); }
+.stick-quiz details svg { display: block; width: min(100%,400px); margin: 0 auto; }
+.stick-quiz output.incorrect { color: #a42d19; }
+@media (prefers-color-scheme: dark) { .stick-quiz output.incorrect { color: #ff978c; } }
 .article .stick-quiz p { font-weight: 600; margin: .6rem 0; }
 .stick-quiz div { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .stick-quiz button { min-height: 48px; padding: 8px; font: inherit; font-weight: 600; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
+.stick-quiz button:enabled { color: var(--action); background: color-mix(in srgb,var(--action) 8%,var(--surface)); border-color: color-mix(in srgb,var(--action) 45%,var(--surface)); }
 .stick-quiz button:disabled { cursor: default; }
 .stick-quiz button.right { border: 2px solid var(--accent); }
-.stick-quiz output:not(:empty) { display: block; margin: 14px 0; }
-.stick-quiz > button { background: #0071e3; color: var(--accent-ink); border: 0; width: 100%; }
+.stick-quiz button.miss { border-color: #b23420; color: #a42d19; }
+@media (prefers-color-scheme: dark) { .stick-quiz button.miss { border-color: #ff978c; color: #ff978c; } }
+.stick-quiz output:not(:empty) { display: block; margin: 14px 0; text-wrap: balance; }
+.stick-quiz > button:enabled { background: #0066cc; color: #fff; border: 0; width: 100%; }
+.stick-quiz aside:not([hidden]) { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.stick-quiz aside button { flex: 1 1 155px; }
+.stick-quiz aside :is(ul,textarea,small) { flex: 1 1 100%; width: 100%; margin: 0; font: inherit; }
+.stick-quiz aside textarea { min-height: min(33vh,200px); }
+.result-actions { display: flex; flex-wrap: wrap; gap: 8px; flex: 1 1 100%; width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; }
+.result-actions legend { padding: 0 0 8px; font-size: .91rem; line-height: 1.45; }
+.result-actions button { flex: 1 1 auto; }
+.result-actions small { flex: 1 1 100%; }
+.result-actions small:empty, .result-actions[hidden] { display: none; }
+
+#online-tools, #stick-quiz, #exam-score, #area-tool { scroll-margin-top: 64px; }
+.bar nav a.quick-tools { color: color-mix(in srgb, var(--accent) 85%, var(--ink)); font-weight: 600; }
+.tool-menu { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+.tool-menu a { display: flex; align-items: center; gap: 12px; padding: 14px; min-height: 66px; background: var(--surface); border-radius: 17px; font-size: 1rem; font-weight: 600; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
+.tool-menu a:hover { color: var(--accent); box-shadow: var(--lift-hover); }
+.tool-menu img { width: 36px; height: 36px; border-radius: 9px; flex: none; }
+.tool-menu span { text-wrap: balance; }
+@media (max-width: 810px) { .tool-menu { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 550px) {
+  .tool-menu { gap: 8px; }
+  .tool-menu a { padding: 10px; font-size: .91rem; gap: 8px; }
+  .tool-menu img { width: 28px; height: 28px; border-radius: 7px; }
+  .front .sec-head { gap: 12px; }
+  .front .sec-head a { font-size: .91rem; }
+}
+@media (max-width: 355px) { .tool-menu { grid-template-columns: 1fr; } .tool-menu a { min-height: 50px; } }

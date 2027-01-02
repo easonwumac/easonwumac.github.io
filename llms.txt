@@ -1,8 +1,40 @@
 # AgentMesh
 
-> AI news, iPhone guides and iOS apps by AgentMesh. Each app has a page in Traditional Chinese, one in English, plus pages in the other languages its App Store listing ships in; facts come from the live App Store text.
+> AI news, free online tools, iPhone guides and iOS apps by AgentMesh. App details come from the live App Store listings.
 Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French and German: [llms-full.txt](https://agentmesh.uk/llms-full.txt)
 
+
+## Free tools and quizzes / 免費線上工具與測驗
+- [Excavator controls quiz](https://agentmesh.uk/guides/excavator-controls-iso-sae/en/#stick-quiz)
+- [Excavator exam score](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/en/#exam-score)
+- [Taiwanese mahjong calculator](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/en/#tool)
+- [Furniture layout planner](https://agentmesh.uk/guides/furniture-layout-plan/en/#tool)
+- [Microphone level comparison](https://agentmesh.uk/guides/measure-noise-with-iphone/en/#tool)
+- [Used iPhone checklist](https://agentmesh.uk/guides/used-iphone-checklist/en/#tool)
+- [Warranty date calculator](https://agentmesh.uk/guides/warranty-receipts-reminder/en/#tool)
+- [Screenshot sorter](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/en/#tool)
+- [Moon phase and meteor calendar](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/en/#tool)
+- [Puzzle edge calculator](https://agentmesh.uk/guides/jigsaw-puzzle-edge-pieces-tips/en/#tool)
+- [Chore planner](https://agentmesh.uk/guides/household-chores-fair-split/en/#tool)
+- [Shift tip-out calculator](https://agentmesh.uk/guides/tip-out-calculator-for-servers/en/#tool)
+- [Taiwan driving test quiz](https://agentmesh.uk/guides/car-road-test-items-taiwan/en/#tool)
+- [Area converter](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/en/#area-tool)
+- [Room area calculator](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/en/#area-tool)
+- [挖掘機操作測驗](https://agentmesh.uk/guides/excavator-controls-iso-sae/#stick-quiz)
+- [挖掘機學科試算](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/#exam-score)
+- [台灣麻將台數計算機](https://agentmesh.uk/guides/taiwan-mahjong-tai-calculation/#tool)
+- [家具擺放模擬器](https://agentmesh.uk/guides/furniture-layout-plan/#tool)
+- [線上音量比較器](https://agentmesh.uk/guides/measure-noise-with-iphone/#tool)
+- [二手 iPhone 驗機清單](https://agentmesh.uk/guides/used-iphone-checklist/#tool)
+- [保固到期日試算](https://agentmesh.uk/guides/warranty-receipts-reminder/#tool)
+- [截圖快速分類](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/#tool)
+- [今晚月相與流星雨日曆](https://agentmesh.uk/guides/moon-phases-when-to-view-stargazing/#tool)
+- [拼圖邊框片數計算機](https://agentmesh.uk/guides/jigsaw-puzzle-edge-pieces-tips/#tool)
+- [家事分配產生器](https://agentmesh.uk/guides/household-chores-fair-split/#tool)
+- [班次小費分配試算](https://agentmesh.uk/guides/tip-out-calculator-for-servers/#tool)
+- [小型車路考小測驗](https://agentmesh.uk/guides/car-road-test-items-taiwan/#tool)
+- [坪數換算](https://agentmesh.uk/guides/ping-square-meter-conversion-taiwan/#area-tool)
+- [房間坪數計算](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/#area-tool)
 
 ## Dirtwork: Excavator Jobs / 土方人生：挖土機接案
 - [Page](https://agentmesh.uk/dirtwork/en/)
@@ -476,10 +508,10 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/precision-parking-3d/support.html)
 - A whole city of parking lots, one space at a time.
 - 一整座城市的停車場，等你一格一格停進去。
-- Q: Is there a phone game for practising parking? A: Precision Parking 3D has nine driving-school lessons and 18 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
+- Q: Is there a phone game for practising parking? A: Precision Parking 3D has nine driving-school lessons and 19 city car parks to practise steering, reversing into a bay, ramps and car lifts, playable offline.
 - Q: Can Precision Parking 3D be played offline? A: All levels work offline, and progress stays on your device; advertising and privacy services need a connection.
 - Q: Is there a parking game with a steering wheel control? A: Precision Parking 3D drives with a thumb stick and one gear lever by default; in Settings you can change to left/right buttons or a steering wheel, and you can switch between chase, overhead and driver’s-seat views.
-- Q: How many levels does Precision Parking 3D have? A: The driving school has nine lessons and the city has 18 car parks. Each has three difficulties, played entering and leaving, for 108 challenges, with 351 stars in all; the licence also opens three hell-tier car parks.
+- Q: How many levels does Precision Parking 3D have? A: The driving school has nine lessons and the city has 19 car parks. Each has three difficulties, played entering and leaving, for 114 challenges, with 369 stars in all; the licence also opens three hell-tier car parks.
 - Q: How do the three stars work in Precision Parking 3D? A: Each challenge has three stars: park, park without a collision, and the level’s extra challenge. Hit a car and the attempt is over.
 - Q: Which languages does Precision Parking 3D support? A: Traditional and Simplified Chinese, English, Japanese, Korean, Spanish, French and German.
 - [简体中文: 极限停车场：都市挑战](https://agentmesh.uk/precision-parking-3d/zh-Hans/)
@@ -844,3 +876,4 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Dirtwork demolition guide: breaker, shear or magnet?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/en/) / [土方人生拆除攻略：破碎錘、拆除剪和電磁鐵怎麼選？](https://agentmesh.uk/guides/dirtwork-demolition-attachments/)
 - [How to earn cash in Dirtwork: stars, bonuses and inspections](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/en/) / [土方人生怎麼賺錢？三星、精準獎金、合約和驗收尾款](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/)
 - [Taiwan excavator test 07002: where to find questions and calculate your score](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/en/) / [挖掘機學科題庫去哪找？07002 怪手證照及格分數試算](https://agentmesh.uk/guides/excavator-written-test-07002-taiwan/)
+- [Tip out calculator for servers and bartenders](https://agentmesh.uk/guides/tip-out-calculator-for-servers/en/) / [小費怎麼分？用班次小費計算機算出每小時實拿](https://agentmesh.uk/guides/tip-out-calculator-for-servers/)

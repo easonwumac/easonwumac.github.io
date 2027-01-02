@@ -1,0 +1,75 @@
+import {copyButton, resultActions} from './copy.js';
+export const root = document.querySelector('#tool .controls');
+export const lang = document.documentElement.lang;
+export const t = (zh, en) => lang === 'zh-Hant' ? zh : en;
+export const fmt = (n, digits = 2) => n.toLocaleString(lang, {maximumFractionDigits: digits});
+export const $ = selector => root.querySelector(selector);
+export const field = id => $('#' + id);
+export const num = id => field(id).valueAsNumber;
+export const line = (title, value) => `<div class="readout"><span>${title}</span><b>${value}</b></div>`;
+export const number = (id, title, value, min, max, step = 1) =>
+  `<label>${title}<input type="number" id="${id}" inputmode="${step === 1 ? 'numeric' : 'decimal'}" min="${min}" max="${max}" step="${step}" value="${value}" required></label>`;
+export const select = (id, title, options, index = 0) =>
+  `<label>${title}<select id="${id}">${options.map((x,i) => `<option${i === index ? ' selected' : ''}>${x}</option>`).join('')}</select></label>`;
+
+export function valid() {
+  const invalid = [...root.querySelectorAll(':invalid')];
+  for (const el of root.querySelectorAll('input, textarea')) el.setAttribute('aria-invalid', !el.validity.valid);
+  if (invalid.length) {
+    const el = invalid[0];
+    const range = el.min && el.max ? ` (${el.min}–${el.max})` : '';
+    $('output').textContent = el.step === '1' ? t('請輸入範圍內的整數', 'Enter a whole number in range') + range
+      : t('請檢查標示欄位', 'Check the highlighted fields') + range;
+  }
+  return !invalid.length;
+}
+
+const toolURL = document.querySelector('link[rel="canonical"]').href + '#tool';
+const copied = t('已複製','Copied');
+const heading = document.getElementById('tool-title');
+const share = document.createElement('div');
+share.className = 'tool-head';
+heading.replaceWith(share);
+share.append(heading);
+copyButton(share, () => toolURL, t('只複製工具網址','Copy link only'), copied, root.parentElement,
+  t('連結只會開啟工具，不含你的資料。','The link opens the tool without your data.'));
+
+export function copyResult(getText, label = t('複製結果與連結','Copy result and link')) {
+  return resultActions(root, () => getText() + '\n' + toolURL, label, copied, root.parentElement);
+}
+
+export function rememberFields(key, ids, update) {
+  const fields = ids.map(field);
+  const note = document.createElement('small');
+  note.textContent = t('輸入只在裝置上處理，暫存在這個分頁。','Inputs are processed on your device and saved in this tab.');
+  root.append(note);
+  const unavailable = () => note.textContent = t('無法暫存，離開前請複製結果。','Saving unavailable. Copy your result before leaving.');
+  try {
+    const v = JSON.parse(sessionStorage.getItem(key));
+    for (const el of fields) {
+      const value = v?.[el.id];
+      if (el.tagName === 'SELECT') {
+        if (Number.isInteger(value) && el[value]) el.selectedIndex = value;
+      } else if (typeof value === 'string' && value.length <= (el.maxLength > 0 ? el.maxLength : 60)) el.value = value;
+    }
+  } catch { unavailable(); }
+  root.addEventListener('input', () => {
+    try {
+      sessionStorage.setItem(key, JSON.stringify(Object.fromEntries(fields.map(el => [el.id, el.selectedIndex ?? el.value]))));
+    } catch { unavailable(); }
+    update();
+  });
+  update();
+}
+
+export function download(content, type, name) {
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([content], {type}));
+  link.download = name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+}
+
+export function localDay(date = new Date()) {
+  return [date.getFullYear(), String(date.getMonth()+1).padStart(2,'0'), String(date.getDate()).padStart(2,'0')].join('-');
+}
