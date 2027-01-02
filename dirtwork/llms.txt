@@ -10,11 +10,11 @@
 
 ## FAQ
 
-### Is there an excavator game for iPhone?
-Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
+### Is there an excavator game with demolition on iPhone?
+Dirtwork has 76 jobs on iPhone and iPad. The 25 digging jobs include trenches, tree pits and driveways. The 51 special jobs include demolishing houses, sorting scrap and burying pipes.
 
-### 有沒有開挖土機（怪手）的手機遊戲？
-有。土方人生是 iPhone 和 iPad 上的挖土機遊戲，有 42 個小工程，包括水溝、梯田、樹穴、儲水槽和車道。土會裝進挖斗、從斗邊滑落、在卸土的地方堆高，坑壁太陡還會垮。
+### 有沒有可以開怪手、拆房子的手機遊戲？
+土方人生在 iPhone 和 iPad 上有 76 個工程。25 個挖土工程包括水溝、樹穴和車道，另有 51 個特殊工程，可以拆房子、分揀廢鐵或埋水管。
 
 ### Does Dirtwork use ISO or SAE controls?
 Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
@@ -28,20 +28,26 @@ Start with easy controls, which move the bucket for you. A coach line tells you 
 ### 沒開過挖土機，會不會很難上手？
 可以先用簡易操作直接移動挖斗，畫面會提示下一步，把土送到土堆也可以交給遊戲自動做。熟悉後再換成擬真操作。
 
-### Do I have to pay to finish Dirtwork?
-No. Every job can be finished with three stars without paying. The game is free to download, and purchases are optional: diamonds, machines, helpers, packs, Free Site, a monthly pass and removing ads.
+### Can I earn three stars in Dirtwork without paying?
+Yes. Every job can be completed with three stars for free. Buy machines, buckets and upgrades with cash earned on jobs or with diamonds.
 
-### 土方人生要花錢才能過關嗎？
-不用。每一案不花錢都能拿滿三星。遊戲免費下載，購買都是選擇性的，包括鑽石、機器、輔助功能、套裝、自由工地、月通行證和移除廣告。
+### 土方人生不課金能拿三星嗎？
+可以。每一案都能免費拿三星。機器、挖斗和升級可以用工程賺的現金或鑽石購買。
 
-### Which excavators are in Dirtwork?
-There are four, from 1.8 to 22 tons, to rent for a job or to own, with eight buckets from 22 to 120 cm, eleven upgrades and a hydraulic breaker for concrete.
+### What is the biggest excavator in Dirtwork?
+Rent or buy four construction excavators from 1.8 to 22 tons. There are also three mining machines, the largest weighing 90 tons.
 
-### 土方人生有哪些挖土機？
-有四台，從 1.8 噸到 22 噸，可以租一天，也可以買下。另有八種 22 到 120 公分的挖斗、十一項升級，以及敲碎水泥用的破碎錘。
+### 土方人生最大的挖土機有幾噸？
+四台工程用挖土機從 1.8 噸到 22 噸，可以租或買。另有三台礦用機，最大 90 噸。
 
-### What is there to do in Dirtwork after the 42 jobs?
-Contracts never run out: size, weather and soil change every time, with a bonus for doing it the client's way. As the company grows you can hire operators for spare machines. Free Site has no goal and lets you pick any lot and machine.
+### Can I mine without a timer in Dirtwork?
+The mine outside your yard has no timer or set goal. Load the truck with ore and haul it to the depot to sell it.
 
-### 42 個工程做完之後還能玩什麼？
-可以繼續接合約，大小、天氣和土質每次不同，照屋主的要求做還有獎金。公司做大後，多出來的機器可以雇操作手幫你賺。自由工地則沒有目標，工地和機器都任選。
+### 土方人生有不限時間的挖礦模式嗎？
+機廠外的礦場沒有指定目標，也不計時。把礦石裝上卡車，載到賣礦站出售。
+
+### How long is Free Site free?
+Pick any lot and machine for five minutes free. After that you need the Monthly Pass.
+
+### 自由工地可以免費玩多久？
+前五分鐘免費，可以任選工地和機器。之後需要月通行證。

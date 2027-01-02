@@ -11,12 +11,13 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [Support and FAQ](https://agentmesh.uk/dirtwork/support.html)
 - Take the seat of an excavator and work through 76 small jobs: a drain for a flooded yard, a pit for a maple, a pond bank somebody else left half done.
 - 坐上挖土機，接 76 個小工程：一下雨就積水的院子要挖溝、要種楓樹的前院要挖樹穴，還有上一個師傅沒收尾的池塘。
-- Q: Is there an excavator game for iPhone? A: Yes. Dirtwork is an excavator game for iPhone and iPad with 42 small jobs, including trenches, terraces, tree pits, tanks and driveways. The soil fills the bucket, slides off its edge, piles up where you dump it and slumps when a wall is too steep.
+- Q: Is there an excavator game with demolition on iPhone? A: Dirtwork has 76 jobs on iPhone and iPad. The 25 digging jobs include trenches, tree pits and driveways. The 51 special jobs include demolishing houses, sorting scrap and burying pipes.
 - Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
 - Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
-- Q: Do I have to pay to finish Dirtwork? A: No. Every job can be finished with three stars without paying. The game is free to download, and purchases are optional: diamonds, machines, helpers, packs, Free Site, a monthly pass and removing ads.
-- Q: Which excavators are in Dirtwork? A: There are four, from 1.8 to 22 tons, to rent for a job or to own, with eight buckets from 22 to 120 cm, eleven upgrades and a hydraulic breaker for concrete.
-- Q: What is there to do in Dirtwork after the 42 jobs? A: Contracts never run out: size, weather and soil change every time, with a bonus for doing it the client's way. As the company grows you can hire operators for spare machines. Free Site has no goal and lets you pick any lot and machine.
+- Q: Can I earn three stars in Dirtwork without paying? A: Yes. Every job can be completed with three stars for free. Buy machines, buckets and upgrades with cash earned on jobs or with diamonds.
+- Q: What is the biggest excavator in Dirtwork? A: Rent or buy four construction excavators from 1.8 to 22 tons. There are also three mining machines, the largest weighing 90 tons.
+- Q: Can I mine without a timer in Dirtwork? A: The mine outside your yard has no timer or set goal. Load the truck with ore and haul it to the depot to sell it.
+- Q: How long is Free Site free? A: Pick any lot and machine for five minutes free. After that you need the Monthly Pass.
 - [简体中文: 土方人生：挖掘机接案](https://agentmesh.uk/dirtwork/zh-Hans/)
 - [日本語: Dirtwork: 油圧ショベルの仕事](https://agentmesh.uk/dirtwork/ja/)
 - [한국어: Dirtwork: 굴삭기 작업](https://agentmesh.uk/dirtwork/ko/)
@@ -839,3 +840,6 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - [How to add subtitles to a video on iPhone: generate, check and export](https://agentmesh.uk/guides/add-subtitles-to-iphone-video/en/) / [iPhone 影片怎麼上字幕？自動產生、檢查與匯出](https://agentmesh.uk/guides/add-subtitles-to-iphone-video/)
 - [Turn a floor plan photo or PDF into a 3D layout on iPhone](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/en/) / [格局圖怎麼變 3D？用 iPhone 匯入照片、截圖或 PDF](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/)
 - [How to sort iPhone screenshots in batches and find them later](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/en/) / [iPhone 截圖太多怎麼整理？批次挑出收據、訂位和想去的店](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/)
+- [Dirtwork mining guide: load trucks, sell ore and build your yard](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/en/) / [土方人生怎麼挖礦賣錢？礦場裝車、機廠與稀有收藏](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/)
+- [Dirtwork demolition guide: breaker, shear or magnet?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/en/) / [土方人生拆除攻略：破碎錘、拆除剪和電磁鐵怎麼選？](https://agentmesh.uk/guides/dirtwork-demolition-attachments/)
+- [How to earn cash in Dirtwork: stars, bonuses and inspections](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/en/) / [土方人生怎麼賺錢？三星、精準獎金、合約和驗收尾款](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/)
