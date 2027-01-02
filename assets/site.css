@@ -77,9 +77,9 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 .hero .cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .fan { position: relative; height: 520px; }
 .fan img { position: absolute; width: 228px; height: auto; border-radius: 34px; box-shadow: var(--shadow); background: var(--surface); }
-.fan img:nth-child(1) { left: 4%; top: 64px; transform: rotate(-6deg); }
-.fan img:nth-child(2) { left: 32%; top: 0; z-index: 2; }
-.fan img:nth-child(3) { left: 60%; top: 64px; transform: rotate(6deg); }
+.fan > img:nth-child(1), .fan picture:nth-child(1) img { left: 4%; top: 64px; transform: rotate(-6deg); }
+.fan > img:nth-child(2), .fan picture:nth-child(2) img { left: 32%; top: 0; z-index: 2; }
+.fan > img:nth-child(3), .fan picture:nth-child(3) img { left: 60%; top: 64px; transform: rotate(6deg); }
 
 /* Sections */
 .sec { padding: 64px 0; }
@@ -314,6 +314,7 @@ main:lang(de) { hyphens: auto; }
   .article .stick-quiz { margin-top: 14px; }
 }
 .article picture { display: block; }
+picture.store-shot { display: contents; }
 .game-peek { margin: 1.6rem 0 2rem; }
 .game-peek .gallery { gap: 12px; padding: 4px 0 16px; scroll-padding-left: 0; }
 .game-peek .gallery img { width: 168px; height: auto; border-radius: 20px; box-shadow: none; }
