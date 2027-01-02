@@ -286,7 +286,7 @@ function restore() {
 if(!restore()) field('reset').click();
 save();
 window.addEventListener('pagehide',save);
-root.addEventListener('change',save);
+root.addEventListener('input',save);
 root.addEventListener('click',save);
 root.addEventListener('pointerup',save);
 root.addEventListener('keyup',save);
