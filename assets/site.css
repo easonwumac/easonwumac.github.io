@@ -87,6 +87,9 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 .sec h2 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); letter-spacing: -.03em; line-height: 1.1; margin: 0; }
 .sec-head a { color: var(--accent); font-size: 1rem; text-decoration: none; }
 .sec-head a:hover { text-decoration: underline; }
+.game-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 18px; }
+.game-links a, .stick-quiz aside > a { display: inline-flex; align-items: center; min-height: 44px; }
+.stick-quiz aside > a { color: var(--action); margin-inline-start: auto; }
 
 /* App cards */
 .apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -177,7 +180,8 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 .app-note img { width: 64px; height: 64px; border-radius: 15px; flex: none; }
 .app-note p { margin: 0 0 12px; color: var(--ink); }
 .article .app-note .app-link { display: block; margin: 0 0 6px; font-weight: 600; }
-.sources { font-size: .85rem; color: var(--muted) !important; margin-top: 2.4rem; overflow-wrap: anywhere; }
+.sources { font-size: .85rem; color: var(--muted) !important; margin-top: 2.4rem; hyphens: none; overflow-wrap: anywhere; }
+.sources a { word-break: break-all; }
 .app-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .app-list a { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: 18px; background: var(--surface); text-decoration: none; font-weight: 600; transition: transform .3s ease; }
 .app-list a:hover { transform: scale(1.02); }
@@ -234,6 +238,9 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
   .stats { gap: 24px; }
 }
 @media (max-width: 375px) {
+  .hero h1 { font-size: clamp(2.2rem, 11.4vw, 2.8rem); }
+  .hero .cta { gap: 10px; }
+  .hero .btn { padding-inline: 16px; }
   .bar .wrap { gap: 12px; padding-inline: 14px; }
   .bar nav { gap: 14px; }
 }
@@ -291,8 +298,21 @@ h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "
 
 /* No lone last character on short card and article text (2026-12-06). */
 p, li, h1, h2, h3, b { text-wrap: pretty; }
+main, footer { overflow-wrap: anywhere; }
+main:lang(de) { hyphens: auto; }
 .article .byline { color: var(--muted, #6b6b6b); font-size: .9rem; margin: -4px 0 18px; }
 .article .byline a { color: inherit; }
+.article .jump a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 650; font-size: 1rem; }
+.article .byline:has(.jump) { display: flex; flex-wrap: wrap; gap: 0 .3em; align-items: center; }
+.article .jump { margin-inline-start: auto; }
+@media (max-width: 600px) {
+  .article:has(.stick-quiz) { padding-top: 16px; }
+  .article:has(.stick-quiz) :is(.crumb, h1, .byline) { margin-bottom: 8px; }
+  .article:has(.stick-quiz) h1 { font-size: clamp(1.72rem, 7.4vw, 2.2rem); line-height: 1.18; }
+  .article:has(.stick-quiz) .lead { font-size: 1.08rem; line-height: 1.52; }
+  .article .jump { margin-inline-start: 0; }
+  .article .stick-quiz { margin-top: 14px; }
+}
 .article picture { display: block; }
 .game-peek { margin: 1.6rem 0 2rem; }
 .game-peek .gallery { gap: 12px; padding: 4px 0 16px; scroll-padding-left: 0; }
@@ -333,7 +353,8 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .stick-quiz { --action: #005ebd; background: var(--surface); margin: 1.5rem 0; padding: clamp(16px, 4vw, 28px); border-radius: var(--radius); }
 @media (prefers-color-scheme: dark) { .stick-quiz { --action: #81baff; } }
 .stick-quiz strong { font-size: 1.2rem; }
-.stick-quiz select { display: block; margin-top: 12px; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--action); height: 44px; border-radius: 10px; padding: 0 10px; width: 100%; }
+.stick-quiz label { display: block; margin-top: 8px; font-size: .9rem; }
+.stick-quiz select { display: block; margin-top: 4px; font: inherit; font-size: 1rem; color: var(--ink); background: var(--surface); border: 1px solid var(--action); height: 44px; border-radius: 10px; padding: 0 10px; width: 100%; }
 .stick-quiz [data-best]:not([hidden]) { display: block; margin-top: 8px; }
 .stick-quiz .practice:not([hidden]) { display: block; margin-top: 10px; color: var(--action); font-weight: 600; }
 .stick-quiz summary { cursor: pointer; padding: 11px 0; min-height: 44px; font-size: .95rem; color: var(--action); }
@@ -370,9 +391,12 @@ p, li, h1, h2, h3, b { text-wrap: pretty; }
 .stick-quiz > button:enabled { background: #0066cc; color: #fff; border: 0; width: 100%; }
 .stick-quiz aside:not([hidden]) { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
 .stick-quiz aside button { flex: 1 1 155px; }
-.stick-quiz .opponent:not([hidden]) { display: block; margin-top: 10px; color: var(--action); font-weight: 600; }
+.stick-quiz :is(.opponent,.invite-note):not([hidden]) { display: block; margin-top: 10px; color: var(--action); font-weight: 600; }
 .stick-quiz .comparison:not(:empty) { display: block; margin: 10px 0 16px; font-size: 1.08rem; text-wrap: balance; }
-.stick-quiz aside .result-actions button { flex: 1 1 115px; overflow-wrap: anywhere; text-wrap: balance; }
+.stick-quiz .start-round:not(:empty) { margin-top: 12px; }
+.stick-quiz .start-round textarea { width: 100%; min-height: 108px; font: inherit; }
+.stick-quiz .copy-round:enabled { background: transparent; border-color: var(--line); font-size: .95rem; }
+.stick-quiz aside .result-actions button { flex: 1 1 115px; overflow-wrap: anywhere; hyphens: auto; text-wrap: balance; }
 .stick-quiz aside .result-actions { scroll-margin-bottom: max(12px, env(safe-area-inset-bottom)); }
 .stick-quiz aside :is(.share-challenge,.copy-challenge:only-of-type):enabled { color: white; background: #0066cc; }
 .stick-quiz aside fieldset + fieldset { margin-top: 8px; }

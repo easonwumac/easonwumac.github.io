@@ -1,4 +1,4 @@
-import {root,t,$,field,num,number,select,line,fmt,copyResult,rememberFields} from './common.js';
+import {root,t,$,field,num,number,select,line,fmt,copyResult,rememberFields} from './common.js?v=2';
 
 root.innerHTML = `<small>${t('適用每列、每行片數相同的長方形拼圖。數最上排和最左排，角片兩邊都要算。','For a rectangular grid with the same number of pieces in every row. Count the top row and the left column, including the corners in each count.')}</small>
   <div class="pair">${number('cols',t('橫向片數','Pieces across'),40,2,1000)}
@@ -56,14 +56,14 @@ function draw() {
     const n = field('pieces').validity.valid ? fmt(num('pieces')) : '';
     $('output').textContent = !n ? t('請檢查總片數。','Check the total piece count.')
       : field('options').children.length
-        ? t(`請先選擇 ${n} 片的排列，再計算邊框。`, `Choose a grid for ${n} pieces to calculate the border.`)
-        : t(`${n} 片無符合的排列，請直接數橫向和直向片數。`, `No grid for ${n} pieces. Count the pieces across and down instead.`);
+        ? t('請先選擇 {0} 片的排列，再計算邊框。', 'Choose a grid for {0} pieces to calculate the border.', n)
+        : t('{0} 片無符合的排列，請直接數橫向和直向片數。', 'No grid for {0} pieces. Count the pieces across and down instead.', n);
     return;
   }
   const inside = (c-2)*(r-2);
   const edges = c*r-inside;
-  $('output').innerHTML = `<strong>${t(`邊框共 ${fmt(edges)} 片`,`${fmt(edges)} border pieces`)}</strong>
-    <small>${t(`含 4 角，另有 ${fmt(edges-4)} 片直邊`,`4 corners and ${fmt(edges-4)} other edges`)}</small>
+  $('output').innerHTML = `<strong>${t('邊框共 {0} 片', '{0} border pieces', fmt(edges))}</strong>
+    <small>${t('含 4 角，另有 {0} 片直邊', '4 corners and {0} other edges', fmt(edges-4))}</small>
     ${line(t('內部','Interior'),fmt(inside))}${line(t('全部','Total'),fmt(r*c))}`;
   board.style.setProperty('--c',c);
   board.style.setProperty('--r',r);

@@ -31,7 +31,7 @@ hands.className = 'hands';
 diagram.append(hands);
 const play = game?.querySelector('p a:not(.btn)');
 const mode = document.createElement('select');
-mode.setAttribute('aria-label', 'ISO / SAE');
+mode.id = 'stick-mode';
 const sets = {'': all, ISO: all.filter(q => q.mode === 'ISO'), SAE: all.filter(q => q.mode === 'SAE')};
 if (rows.length === 8) sets.side = rows.slice(4).map(row => ({
   mode: both, action: row.cells[1].textContent, answer: row.cells[0].textContent
@@ -63,17 +63,48 @@ if (review) {
   list.replaceWith(details);
   details.append(errorsTitle,list);
 }
-quiz.querySelector('strong').after(mode);
+quiz.querySelector('label').after(mode);
 const [invite, copyLink, hint, rival, me, tie, won, lost] = ({
-  'zh-Hant': ['邀朋友挑戰', '複製挑戰連結', '同一組題目。連結含分數和題序，沒有答案。', '朋友', '本局', '平手', '你贏了', '朋友勝出'],
-  'zh-Hans': ['邀朋友挑战', '复制挑战链接', '同一组题目。链接含分数和题序，不含答案。', '朋友', '本局', '平局', '你赢了', '朋友胜出'],
-  en: ['Challenge a friend', 'Copy challenge link', 'Same questions. The link includes your score and question order, without answers.', 'Friend', 'You', 'Tie', 'You win', 'Friend wins'],
-  ja: ['友達に挑戦', '挑戦リンクをコピー', '同じ問題で勝負。リンクには得点と出題順だけが含まれます。', '友達', '今回', '引き分け', 'あなたの勝ち', '友達の勝ち'],
-  ko: ['친구에게 도전하기', '도전 링크 복사', '같은 문제로 겨뤄 보세요. 링크에는 점수와 문제 순서만 포함됩니다.', '친구', '내 점수', '무승부', '내가 이겼어요', '친구가 이겼어요'],
-  es: ['Retar a un amigo', 'Copiar enlace del reto', 'Mismas preguntas. El enlace incluye tu puntuación y el orden, sin las respuestas.', 'Tu amigo', 'Tú', 'Empate', 'Ganaste', 'Ganó tu amigo'],
-  de: ['Freunde herausfordern', 'Duell-Link kopieren', 'Gleiche Fragen. Der Link enthält Punktzahl und Reihenfolge, keine Antworten.', 'Gegenüber', 'Du', 'Unentschieden', 'Du gewinnst', 'Dein Gegenüber gewinnt'],
-  fr: ['Défier un ami', 'Copier le lien du défi', 'Mêmes questions. Le lien contient votre score et l’ordre des questions, sans les réponses.', 'Votre ami', 'Vous', 'Égalité', 'Vous gagnez', 'Votre ami gagne']
+  'zh-Hant': ['邀朋友挑戰', '複製挑戰連結', '只比這一局。連結只含本局分數和題序，不含答案。', '朋友', '本局', '平手', '你贏了', '朋友勝出'],
+  'zh-Hans': ['邀朋友挑战', '复制挑战链接', '只比这一局。链接只含本局分数和题序，不含答案。', '朋友', '本局', '平局', '你赢了', '朋友胜出'],
+  en: ['Challenge a friend', 'Copy challenge link', 'Compare this round only. The link keeps this score and question order, without answers.', 'Friend', 'You', 'Tie', 'You win', 'Friend wins'],
+  ja: ['友達に挑戦', '挑戦リンクをコピー', '今回の得点で勝負。リンクにはこの回の得点と出題順だけが残ります。', '友達', '今回', '引き分け', 'あなたの勝ち', '友達の勝ち'],
+  ko: ['친구에게 도전하기', '도전 링크 복사', '이번 판으로 겨뤄요. 링크에는 이번 점수와 문제 순서만 저장돼요.', '친구', '내 점수', '무승부', '내가 이겼어요', '친구가 이겼어요'],
+  es: ['Retar a un amigo', 'Copiar enlace del reto', 'Compara solo esta ronda. El enlace guarda esta puntuación y el orden, sin respuestas.', 'Tu amigo', 'Tú', 'Empate', 'Ganaste', 'Ganó tu amigo'],
+  de: ['Duell starten', 'Duell-Link kopieren', 'Nur diese Runde zählt. Der Link enthält nur diesen Punktestand und die Fragenfolge.', 'Gegenüber', 'Du', 'Unentschieden', 'Du gewinnst', 'Dein Gegenüber gewinnt'],
+  fr: ['Défier un ami', 'Copier le lien du défi', 'Comparez cette manche. Le lien garde uniquement ce score et l’ordre des questions.', 'Votre ami', 'Vous', 'Égalité', 'Vous gagnez', 'Votre ami gagne']
 })[document.documentElement.lang] || [];
+const [copyRound, sameRound, saeHint] = ({
+  'zh-Hant': ['複製同題邀請連結', '與朋友同一組題目', '前後換手，左右跟 ISO 一樣。'],
+  'zh-Hans': ['复制同题邀请链接', '和朋友做同一组题', '前后换手，左右和 ISO 一样。'],
+  en: ['Copy link to play the same round', 'Same round as your friend', 'Swap hands for push and pull. Sideways moves stay the same as ISO.'],
+  ja: ['同じ問題の招待リンクをコピー', '友達と同じ問題', '前後操作は左右の手を入れ替えます。左右操作は ISO と同じです。'],
+  ko: ['같은 문제 초대 링크 복사', '친구와 같은 문제', '앞뒤 조작만 손을 바꿔요. 좌우 조작은 ISO와 같아요.'],
+  es: ['Copiar enlace a esta ronda', 'Misma ronda que tu amigo', 'Cambia de mano para empujar y tirar. Los movimientos laterales son iguales que en ISO.'],
+  de: ['Link zur Runde kopieren', 'Dieselbe Runde wie dein Gegenüber', 'Beim Drücken und Ziehen die Hand wechseln. Seitlich bleibt es wie bei ISO.'],
+  fr: ['Copier le lien de cette manche', 'Même manche que votre ami', 'Inversez les mains pour pousser et tirer. Les mouvements latéraux restent ceux du mode ISO.']
+})[document.documentElement.lang];
+const opening = document.createElement('fieldset');
+opening.className = 'result-actions start-round';
+opening.hidden = true;
+const setLabel = document.createElement('legend');
+opening.append(setLabel);
+quiz.append(opening);
+const switched = document.createElement('small');
+switched.className = 'invite-note';
+switched.setAttribute('role','status');
+switched.hidden = true;
+switched.textContent = ({
+  'zh-Hant':'原邀請仍是上一種模式。想玩這組題目，請再複製一次邀請。',
+  'zh-Hans':'原邀请仍是之前的模式。想玩这组题，请重新复制邀请。',
+  en:'The old link keeps the previous mode. Copy a new invite for this round.',
+  ja:'前のリンクは元のモードのままです。今回は新しい招待リンクをコピーしてください。',
+  ko:'기존 링크는 이전 모드로 열려요. 이번 문제의 초대 링크를 다시 복사하세요.',
+  de:'Der alte Link bleibt im vorherigen Modus. Kopiere für diese Runde einen neuen Link.',
+  fr:'Le premier lien garde le mode précédent. Copiez un nouveau lien pour cette manche.',
+  es:'El enlace anterior conserva el otro modo. Copia una nueva invitación para esta ronda.'
+})[document.documentElement.lang];
+mode.after(switched);
 const opponent = document.createElement('small');
 opponent.className = 'opponent';
 opponent.hidden = true;
@@ -85,6 +116,12 @@ result.after(comparison);
 const progress = new Map();
 const targets = {'':'#stick-quiz-mixed', ISO:'#stick-quiz-iso', SAE:'#stick-quiz-sae', side:'#stick-quiz-side'};
 let round, report, invitation, challenge;
+function roundLink() {
+  return document.querySelector('link[rel=canonical]').href + targets[mode.value];
+}
+function orderCode() {
+  return round.questions.map(q => sets[mode.value].indexOf(q)).join('');
+}
 function showRecord(attempt) {
   if (!record) return;
   const total = sets[mode.value].length;
@@ -98,8 +135,16 @@ function showRecord(attempt) {
   } catch {record.hidden=true;}
 }
 if (review) {
-  import('./tools/copy.js?v=2').then(({resultActions}) => {
-    challenge = resultActions(review, () => invitation, copyLink, review.dataset.copied, quiz, {kind:'challenge', send:invite, hint});
+  import('./tools/copy.js?v=2').then(({resultActions,copyButton}) => {
+    copyButton(opening, () => {
+      round.invited = true;
+      switched.hidden = true;
+      return roundLink() + '-play-' + orderCode();
+    }, copyRound, review.dataset.copied, quiz).className = 'copy-round';
+    challenge = resultActions(review, () => {
+      round.invited = true;
+      return invitation;
+    }, copyLink, review.dataset.copied, quiz, {kind:'challenge', send:invite, hint});
     challenge.hidden = !!round?.practice;
     const reportHint = ({
       'zh-Hant':'傳送完整成績單，含錯題和正解。', 'zh-Hans':'发送完整成绩单，含错题和正确答案。',
@@ -131,11 +176,11 @@ function finish() {
   errorsTitle.textContent = corrections+' · '+missed.length;
   const heading = quiz.querySelector('strong').textContent + ' · ' + (mode.value === 'side' ? both + ' ↔' : mode.value || both)
       + (round.practice ? ' · ' + retryLabel.textContent : '') + ' · ' + score + ' / ' + questions.length;
-  const link = document.querySelector('link[rel=canonical]').href + targets[mode.value];
+  const link = roundLink();
   report = [heading, ...Array.from(list.children, li => li.textContent), link].join('\n');
   if (challenge) challenge.hidden = round.practice;
-  invitation = round.practice ? '' : heading + '\n' + link + '-vs-' + questions.map(q => full.indexOf(q)).join('') + '-' + score;
-  if (round.duel) {
+  invitation = round.practice ? '' : heading + '\n' + link + '-vs-' + orderCode() + '-' + score;
+  if (round.duel?.score !== undefined) {
     const other = Number(round.duel.score);
     const outcome = score === other ? tie : score > other ? won : lost;
     comparison.textContent = `${outcome} · ${me} ${score}/${full.length} · ${rival} ${other}/${full.length}`;
@@ -147,6 +192,8 @@ function finish() {
 }
 
 function feedback() {
+  switched.hidden = true;
+  opening.hidden = true;
   const {index,questions,score,pick} = round;
   const q = questions[index];
   const right = pick === q.answer;
@@ -177,6 +224,7 @@ function feedback() {
 }
 
 function ask() {
+  switched.hidden = true;
   choices.hidden = false;
   delete diagram.dataset.move;
   if (review) review.hidden = true;
@@ -185,11 +233,14 @@ function ask() {
   retryLabel.hidden = !round.practice;
   comparison.textContent = '';
   opponent.hidden = !round.duel;
-  if (round.duel) opponent.textContent = rival + ' · ' + round.duel.score + ' / ' + round.questions.length;
+  if (round.duel) opponent.textContent = round.duel.score === undefined ? sameRound : rival + ' · ' + round.duel.score + ' / ' + round.questions.length;
   for (const link of document.querySelectorAll('a[hreflang]')) {
     if (link.pathname.includes('/excavator-controls-iso-sae/')) link.hash = round.duel?.hash || (location.hash.startsWith('#stick-quiz') ? targets[mode.value] : '');
   }
   const {questions,index} = round;
+  opening.hidden = index !== 0 || round.practice || !!round.duel || !!round.pick;
+  setLabel.textContent = mode.selectedOptions[0].textContent;
+  if (jump) jump.querySelector('a').hash = round.duel?.hash || targets[mode.value];
   const q = questions[index];
   hands.hidden = mode.value === 'side' || mode.value === '';
   sample.hidden = index !== 0 || mode.value !== 'ISO' || round.practice || !!round.duel;
@@ -200,6 +251,7 @@ function ask() {
   const left = moves[0].cells[0].textContent.replace('↑','↕');
   const right = moves[2].cells[0].textContent.replace('↑','↕');
   hands.textContent = mode.value === 'SAE' ? `${left} ${boom}　·　${right} ${stick}` : `${left} ${stick}　·　${right} ${boom}`;
+  if (mode.value === 'SAE' && !index && !round.practice) hands.append(document.createElement('br'), saeHint);
   promptLine.textContent = (index + 1) + ' / ' + questions.length + ' · ' + q.mode + ' · ' + q.action;
   result.value = '';
   next.hidden = true;
@@ -242,7 +294,12 @@ function updateLink() {
   const target = round.duel?.hash || targets[mode.value];
   if (location.hash !== target) history.replaceState(history.state, '', target);
 }
-mode.onchange = () => { changeMode(); updateLink(); };
+mode.onchange = () => {
+  const hadLink = round.duel || round.invited;
+  changeMode();
+  updateLink();
+  switched.hidden = !hadLink || opening.hidden;
+};
 next.onclick = () => {
   if (++round.index === round.questions.length) {
     start();
@@ -260,17 +317,29 @@ if (retry) retry.onclick = () => {
 };
 function followChallenge() {
   const hash = location.hash === '#stick-quiz' ? targets.ISO : location.hash.replace(/^#stick-quiz-vs-/, targets['']+'-vs-');
-  const key = Object.keys(sets).find(name => targets[name] === hash || hash.startsWith(targets[name] + '-vs-'));
+  const key = Object.keys(sets).find(name => targets[name] === hash || hash.startsWith(targets[name] + '-vs-') || hash.startsWith(targets[name] + '-play-'));
   if (key === undefined) return false;
   mode.value = key;
-  const [,order,score] = /^-vs-(\d{4}|\d{8})-(\d)$/.exec(hash.slice(targets[key].length)) || [];
+  const suffix = hash.slice(targets[key].length);
+  const [,order,score] = /^-vs-(\d{4}|\d{8})-(\d)$/.exec(suffix) || /^-play-(\d{4}|\d{8})$/.exec(suffix) || [];
   const full = sets[key];
-  const valid = order && [...order].sort().join('') === full.map((_,i) => i).join('') && Number(score) <= full.length;
+  const valid = order && [...order].sort().join('') === full.map((_,i) => i).join('') && (score === undefined || Number(score) <= full.length);
+  if (!valid && progress.get(key)?.duel) progress.delete(key);
   changeMode(valid ? {order,score,hash} : null);
   quiz.scrollIntoView({block:'start', behavior:'instant'});
   return true;
 }
 quiz.hidden = false;
+const jump = document.querySelector('.byline .jump');
+if (jump) {
+  jump.hidden = false;
+  jump.querySelector('a').onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    quiz.scrollIntoView({block:'start',behavior:'instant'});
+    mode.focus({preventScroll:true});
+  };
+}
 mode.value = 'ISO';
 if (!followChallenge()) changeMode();
 window.addEventListener('hashchange', followChallenge);

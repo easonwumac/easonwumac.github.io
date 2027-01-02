@@ -1,4 +1,4 @@
-import {root,t,$,field,num,number,select,valid,fmt,copyResult,download} from './common.js';
+import {root,t,$,field,num,number,select,valid,fmt,copyResult,download} from './common.js?v=2';
 
 const sets = [
   [[t('沙發','Sofa'),210,95,70,0], [t('茶几','Table'),110,60,120,140]],
@@ -121,8 +121,7 @@ function draw() {
     const hint = document.createElement('small');
     const horizontal = length(a.w+b.w)+' × '+length(Math.max(a.h,b.h));
     const vertical = length(Math.max(a.w,b.w))+' × '+length(a.h+b.h);
-    hint.textContent = t(`目前方向放不下。並排至少需 ${horizontal}，前後排需 ${vertical}。可試轉向。`,
-      `Try rotating a piece. At this angle you need ${horizontal} side by side or ${vertical} front to back.`);
+    hint.textContent = t('目前方向放不下。並排至少需 {0}，前後排需 {1}。可試轉向。', 'Try rotating a piece. At this angle you need {0} side by side or {1} front to back.', horizontal, vertical);
     $('output').append(hint);
   }
   summary = [t('房間 ', 'Room ') + length(width) + ' × ' + length(depth),

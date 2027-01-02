@@ -1,4 +1,4 @@
-import {root,t,field,$,copyResult} from './common.js';
+import {root,t,field,$,copyResult} from './common.js?v=2';
 
 const items = t([
   '啟用時不需前任機主帳號','型號與容量符合約定','外觀、按鍵及充電孔','零件與維修紀錄','電池健康度與充電','螢幕顯色、邊角觸控','前後鏡頭、對焦與錄影','麥克風錄音和喇叭播放','Wi-Fi、藍牙與行動網路','Face ID 或 Touch ID'
@@ -44,7 +44,7 @@ $('.row').prepend(copy);
 function draw() {
   const n = marks.filter(Boolean).length;
   const flagged = marks.filter(x=>x===2).length;
-  const status = t(`已檢查 ${n}/${items.length} 項，${flagged} 項待確認`,`${n}/${items.length} checked · ${flagged} to review`);
+  const status = t('已檢查 {0}/{1} 項，{2} 項待確認', '{0}/{1} checked · {2} to review', n, items.length, flagged);
   const warning = marks[0] !== 1 ? t('先確認啟用鎖定已解除，再決定是否接手。','Check that Activation Lock is off before accepting the phone.') : '';
   $('output').innerHTML = `<strong>${status}</strong><progress value="${n}" max="${items.length}" aria-label="${status}"></progress><small>${warning}</small>`;
   for (const b of root.querySelectorAll('[data-mark]')) b.setAttribute('aria-pressed', marks[+b.dataset.i] === +b.dataset.mark);

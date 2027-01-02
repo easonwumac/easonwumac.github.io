@@ -1,7 +1,12 @@
 import {copyButton, resultActions} from './copy.js';
 export const root = document.querySelector('#tool .controls');
 export const lang = document.documentElement.lang;
-export const t = (zh, en) => lang === 'zh-Hant' ? zh : en;
+const messages = JSON.parse(root.parentElement.dataset.messages || '{}');
+const translate = value => Array.isArray(value) ? value.map(translate) : typeof value === 'string' ? messages[value] ?? value : value;
+export function t(zh, en, ...values) {
+  const text = lang === 'zh-Hant' ? zh : lang === 'en' ? en : translate(en);
+  return values.length ? text.replace(/\{(\d+)\}/g, (_, i) => values[i]) : text;
+}
 export const fmt = (n, digits = 2) => n.toLocaleString(lang, {maximumFractionDigits: digits});
 export const $ = selector => root.querySelector(selector);
 export const field = id => $('#' + id);
@@ -19,7 +24,8 @@ export function valid() {
     const el = invalid[0];
     const label = el.labels?.[0]?.firstChild?.textContent.trim();
     const range = el.min && el.max ? ` (${el.min}–${el.max}${el.dataset.unit ? ' ' + el.dataset.unit : ''})` : '';
-    const error = el.step === '1' ? t('請輸入範圍內的整數', 'Enter a whole number in range') : t('請檢查輸入值', 'Check the value');
+    const error = el.validity.customError ? el.validationMessage :
+      el.step === '1' ? t('請輸入範圍內的整數', 'Enter a whole number in range') : t('請檢查輸入值', 'Check the value');
     $('output').textContent = (label ? label + ' · ' : '') + error + range;
   }
   return !invalid.length;

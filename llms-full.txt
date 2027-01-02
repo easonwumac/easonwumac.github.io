@@ -3,7 +3,7 @@
 ### 土方人生：挖掘机接案 (简体中文)
 - [Page](https://agentmesh.uk/dirtwork/zh-Hans/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 驾驶挖掘机，完成 76 个小工程：给积水的院子挖排水沟，给枫树挖种植坑，还有别人没做完一半的池塘堤岸。
+- 土方人生在 iPhone 和 iPad 上有 76 个工程，包括挖沟、挖树坑和修车道等 25 个挖土工程，以及拆房子、分拣废铁和埋水管等 51 个特殊工程。
 - Q: 有没有能开挖掘机、拆房子的手机游戏？ A: 土方人生在 iPhone 和 iPad 上有 76 个工程，包括挖沟、挖树坑和修车道等 25 个挖土工程，以及拆房子、分拣废铁和埋水管等 51 个特殊工程。
 - Q: 《土方人生》的操纵杆是 ISO 还是 SAE？ A: 两种都有。拟真操作用两根操纵杆分别控制大臂、小臂、铲斗和回转，可选 ISO 或 SAE；简易操作则直接移动铲斗。
 - Q: 没开过挖掘机，会不会很难上手？ A: 可以先用简易操作直接移动铲斗，画面会提示下一步，把土送到土堆也可以交给游戏自动完成。熟悉后再切换为拟真操作。
@@ -15,7 +15,7 @@
 ### Dirtwork: 油圧ショベルの仕事 (日本語)
 - [Page](https://agentmesh.uk/dirtwork/ja/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- ショベルの運転席に座り、76の小さな案件をこなしていきます。水浸しの庭の排水溝、カエデの植栽用の穴、ほかの人が途中で投げ出した池の土手など。
+- iPhoneとiPadのDirtworkには全76件の工事があります。溝や植え穴、車道などの掘削が25件、家の解体や鉄くずの分別、配管の埋設などの特殊工事が51件です。
 - Q: ショベルカーで家を解体できるスマホゲームは？ A: iPhoneとiPadのDirtworkには全76件の工事があります。溝や植え穴、車道などの掘削が25件、家の解体や鉄くずの分別、配管の埋設などの特殊工事が51件です。
 - Q: 『Dirtwork』の操作レバーはISO方式ですか、SAE方式ですか？ A: 両方に対応しています。本格操作では2本のレバーでブーム、アーム、バケット、旋回を操作でき、ISOまたはSAE方式を選べます。簡単操作ではバケットを自動で動かしてくれます。
 - Q: 油圧ショベルを操作したことがなくても、『Dirtwork』は難しいですか？ A: まずは簡単操作から始められます。簡単操作ではバケットが自動で動き、画面に次の操作のヒントが表示されます。土を土堆まで運ぶ作業も自動で行えます。慣れてきたら本格操作に切り替えてください。
@@ -27,7 +27,7 @@
 ### Dirtwork: 굴삭기 작업 (한국어)
 - [Page](https://agentmesh.uk/dirtwork/ko/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- 굴삭기에 올라타 작은 공사 76개를 완료해 보세요. 물이 고인 마당의 배수로, 단풍나무를 위한 구덩이, 다른 사람이 반쯤 해 놓은 연못 둑까지 다양합니다.
+- iPhone과 iPad용 Dirtwork에는 공사 76개가 있습니다. 도랑과 나무 구덩이, 진입로 등 굴착 공사 25개와 주택 철거, 고철 분류, 배관 매설 등 특수 공사 51개입니다.
 - Q: 굴삭기로 집을 철거하는 모바일 게임이 있나요? A: iPhone과 iPad용 Dirtwork에는 공사 76개가 있습니다. 도랑과 나무 구덩이, 진입로 등 굴착 공사 25개와 주택 철거, 고철 분류, 배관 매설 등 특수 공사 51개입니다.
 - Q: Dirtwork는 ISO 방식인가요, SAE 방식인가요? A: 둘 다 지원합니다. 실제 조작에서는 두 개의 조이스틱으로 붐, 암, 버킷, 선회를 ISO 또는 SAE 방식으로 나눠 조작하고, 쉬움 조작에서는 버킷을 직접 움직여 줍니다.
 - Q: 굴삭기를 한 번도 다뤄 본 적이 없는데 어렵나요? A: 쉬움 조작으로 시작하세요. 버킷을 대신 움직여 주고, 화면에 다음 동작을 알려 주는 코치 안내가 나옵니다. 흙을 흙더미로 옮기는 작업은 게임이 자동으로 진행할 수도 있습니다. 익숙해지면 실제 조작으로 바꾸면 됩니다.
@@ -39,7 +39,7 @@
 ### Dirtwork: Obras con excavadora (Español)
 - [Page](https://agentmesh.uk/dirtwork/es/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Siéntate en la cabina de una excavadora y completa 76 trabajos pequeños: un drenaje para un patio que se inunda, un hoyo para un arce, un bordo de estanque que alguien dejó a medias.
+- Dirtwork tiene 76 trabajos en iPhone y iPad. Hay 25 de excavación, como zanjas, hoyos para árboles y entradas de autos, y 51 especiales, como demoler casas, separar chatarra y enterrar tuberías.
 - Q: ¿Hay un juego de excavadoras y demolición para iPhone? A: Dirtwork tiene 76 trabajos en iPhone y iPad. Hay 25 de excavación, como zanjas, hoyos para árboles y entradas de autos, y 51 especiales, como demoler casas, separar chatarra y enterrar tuberías.
 - Q: ¿Dirtwork: Obras con excavadora usa controles ISO o SAE? A: Ambos. Los controles reales usan dos palancas para controlar la pluma, el brazo, el cucharón y el giro, en ISO o SAE; los controles fáciles mueven el cucharón por ti.
 - Q: ¿Es difícil Dirtwork: Obras con excavadora si nunca he manejado una excavadora? A: Empieza con los controles fáciles, que mueven el cucharón por ti. Un mensaje de ayuda te indica el siguiente movimiento, y llevar la tierra al montón puede hacerse solo. Cambia a los controles reales cuando te sientas listo.
@@ -51,7 +51,7 @@
 ### Dirtwork: Travaux pelleteuse (Français)
 - [Page](https://agentmesh.uk/dirtwork/fr/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Aux commandes d’une pelleteuse, menez 76 petits chantiers : un drain pour une cour inondée, une fosse pour un érable, une berge d’étang qu’un autre n’a pas finie.
+- Sur iPhone et iPad, Dirtwork propose 76 chantiers. Il y a 25 travaux de terrassement (tranchées, fosses de plantation, entrées de garage) et 51 missions spéciales, dont la démolition de maisons, le tri de ferraille et la pose de conduites enterrées.
 - Q: Quel jeu permet de démolir une maison à la pelleteuse sur iPhone ? A: Sur iPhone et iPad, Dirtwork propose 76 chantiers. Il y a 25 travaux de terrassement (tranchées, fosses de plantation, entrées de garage) et 51 missions spéciales, dont la démolition de maisons, le tri de ferraille et la pose de conduites enterrées.
 - Q: Dirtwork utilise-t-il les commandes ISO ou SAE ? A: Les deux. Les commandes réalistes utilisent deux manettes pour la flèche, le bras, le godet et la rotation, en ISO ou SAE ; les commandes simples déplacent le godet à votre place.
 - Q: Est-ce difficile de prendre en main Dirtwork si je n’ai jamais conduit une pelleteuse ? A: Commencez avec les commandes simples, qui déplacent le godet à votre place. Une ligne d’aide indique le prochain geste, et le transport de la terre vers le tas peut se faire tout seul. Passez aux commandes réalistes quand vous vous sentez prêt.
@@ -63,7 +63,7 @@
 ### Dirtwork: Baggerjobs (Deutsch)
 - [Page](https://agentmesh.uk/dirtwork/de/)
 - [App Store](https://apps.apple.com/app/id6850873273?pt=102436810&ct=llms_dirtwork&mt=8)
-- Setz dich in den Bagger und erledige 76 kleine Aufträge: ein Graben für einen überfluteten Hof, eine Grube für einen Ahorn, eine Teichböschung, die jemand halb fertig ließ.
+- Dirtwork bietet auf iPhone und iPad 76 Aufträge. Zu den 25 Erdarbeiten gehören Gräben, Pflanzlöcher und Zufahrten. Bei den 51 Spezialaufträgen kannst du unter anderem Häuser abreißen, Schrott sortieren und Rohre vergraben.
 - Q: Gibt es ein Baggerspiel mit Abrissarbeiten fürs iPhone? A: Dirtwork bietet auf iPhone und iPad 76 Aufträge. Zu den 25 Erdarbeiten gehören Gräben, Pflanzlöcher und Zufahrten. Bei den 51 Spezialaufträgen kannst du unter anderem Häuser abreißen, Schrott sortieren und Rohre vergraben.
 - Q: Verwendet Dirtwork: Baggerjobs die ISO- oder die SAE-Steuerung? A: Beides. Die realistische Steuerung nutzt zwei Steuerhebel für Ausleger, Arm, Löffel und Drehung, wahlweise nach ISO oder SAE; die einfache Steuerung bewegt den Löffel für dich.
 - Q: Ist Dirtwork: Baggerjobs schwer zu lernen, wenn ich noch nie einen Bagger bedient habe? A: Beginne mit der einfachen Steuerung, die den Löffel für dich bewegt. Eine Coach-Leiste zeigt dir den nächsten Schritt, und der Transport der Erde zum Haufen kann von selbst laufen. Wechsle zur realistischen Steuerung, wenn du bereit bist.
@@ -1953,7 +1953,7 @@
 - [한국어: 소파가 들어갈까요? 구매 전에 평면도에서 소파, 침대, 수납장의 배치를 시뮬레이션해 보세요](https://agentmesh.uk/guides/furniture-layout-plan/ko/)
 - [Español: ¿El sofá cabe? Prueba la disposición de sofás, camas y muebles en un plano antes de comprar](https://agentmesh.uk/guides/furniture-layout-plan/es/)
 - [Français: Le canapé rentre-t-il ? Testez les dispositions du canapé, du lit et du meuble sur un plan au sol avant d’acheter](https://agentmesh.uk/guides/furniture-layout-plan/fr/)
-- [Deutsch: Passt das Sofa? Teste Sofa-, Bett- und Schrankanordnungen im Grundriss, bevor du kaufst](https://agentmesh.uk/guides/furniture-layout-plan/de/)
+- [Deutsch: Passt das Sofa? Plane Sofa, Bett und Schrank vor dem Kauf im Grundriss](https://agentmesh.uk/guides/furniture-layout-plan/de/)
 - [简体中文: 装修前怎么规划插座、灯具和水电位置？先画在平面图上](https://agentmesh.uk/guides/renovation-outlets-lighting/zh-Hans/)
 - [日本語: リフォーム前に、コンセント・照明・給排水の位置を平面図で先に計画する](https://agentmesh.uk/guides/renovation-outlets-lighting/ja/)
 - [한국어: 리모델링 전에 콘센트, 조명, 배관 위치를 계획하는 법: 먼저 평면도에 그려 보세요](https://agentmesh.uk/guides/renovation-outlets-lighting/ko/)
@@ -2606,7 +2606,7 @@
 - [한국어: 방 면적 계산: iPhone으로 방 치수를 재고 제곱미터와 평으로 환산하기](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/ko/)
 - [Español: Cálculo del área de la habitación: mide con el iPhone, convierte a metros cuadrados y ping](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/es/)
 - [Français: Calcul de la superficie d’une pièce : mesurez avec votre iPhone, puis convertissez en mètres carrés et en pings](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/fr/)
-- [Deutsch: Raumflächenberechnung: iPhone zum Messen der Raummaße verwenden und in Quadratmeter und Ping umrechnen](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/de/)
+- [Deutsch: Raumfläche berechnen – mit dem iPhone messen und in Quadratmeter und Ping umrechnen](https://agentmesh.uk/guides/room-area-calculation-measure-iphone/de/)
 - [简体中文: 装修施工时间是几点到几点？噪声管制法与公寓大厦的规定](https://agentmesh.uk/guides/renovation-work-hours-taiwan-noise-law/zh-Hans/)
 - [日本語: 台湾では改装工事は何時から何時まで行えるのか？騒音法とマンション規約](https://agentmesh.uk/guides/renovation-work-hours-taiwan-noise-law/ja/)
 - [한국어: 타이완에서 인테리어 공사는 몇 시부터 몇 시까지 할 수 있나요? 소음 관리법과 아파트 관리 규정](https://agentmesh.uk/guides/renovation-work-hours-taiwan-noise-law/ko/)
@@ -2704,12 +2704,12 @@
 - [Español: Prueba de manejo de scooter en Taiwán: los conceptos de calificación para motocicletas ligeras y pesadas comunes](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/es/)
 - [Français: Test de conduite de scooter à Taïwan : les critères de notation pour les motos légères et lourdes ordinaires](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/fr/)
 - [Deutsch: Motorroller-Fahrtest in Taiwan: die Bewertungspunkte für gewöhnliche leichte und schwere Motorräder](https://agentmesh.uk/guides/scooter-road-test-items-taiwan/de/)
-- [简体中文: 汽车路考项目有哪些？小型车场考、道路驾驶考验与及格分数](https://agentmesh.uk/guides/car-road-test-items-taiwan/zh-Hans/)
-- [日本語: 自動車の路上試験にはどのような項目がありますか？小型車の場内試験、道路運転試験、合格点](https://agentmesh.uk/guides/car-road-test-items-taiwan/ja/)
-- [한국어: 자동차 도로 주행 시험의 항목은 무엇인가요? 소형차 코스 시험, 도로 주행 시험 및 합격 점수](https://agentmesh.uk/guides/car-road-test-items-taiwan/ko/)
+- [简体中文: 台湾汽车路考有哪些项目？小型车场考、道路驾驶和及格分数](https://agentmesh.uk/guides/car-road-test-items-taiwan/zh-Hans/)
+- [日本語: 台湾の普通車運転試験には何がある？場内試験・路上試験の内容と合格点](https://agentmesh.uk/guides/car-road-test-items-taiwan/ja/)
+- [한국어: 대만 자동차 실기시험의 장내 코스와 도로 주행 항목, 합격 점수](https://agentmesh.uk/guides/car-road-test-items-taiwan/ko/)
 - [Español: Examen de manejo para automóviles en Taiwán: prueba en pista, examen en vía pública y calificación mínima aprobatoria](https://agentmesh.uk/guides/car-road-test-items-taiwan/es/)
 - [Français: Test de conduite automobile à Taïwan : épreuve sur piste, test de conduite sur route et note de passage](https://agentmesh.uk/guides/car-road-test-items-taiwan/fr/)
-- [Deutsch: Pkw-Fahrprüfung in Taiwan: Gleisprüfung, Straßenfahrprüfung und die Bestehensnote](https://agentmesh.uk/guides/car-road-test-items-taiwan/de/)
+- [Deutsch: Pkw-Fahrprüfung in Taiwan – Platzprüfung, Fahrt auf der Straße und Mindestpunktzahl](https://agentmesh.uk/guides/car-road-test-items-taiwan/de/)
 - [简体中文: 停车罚单怎么缴？30 天内缴纳、陈述意见与不服裁决整理](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/zh-Hans/)
 - [日本語: 台湾の駐車違反切符：支払い、意見陳述、裁決への不服申立て](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ja/)
 - [한국어: 주차 위반 과태료 납부 방법: 30일 이내 납부, 의견 진술, 처분에 불복하는 방법 정리](https://agentmesh.uk/guides/parking-ticket-pay-or-appeal-taiwan/ko/)

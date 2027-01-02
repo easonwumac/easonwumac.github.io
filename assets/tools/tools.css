@@ -50,9 +50,14 @@
 .workbench output strong { display: block; font-weight: 700; font-size: clamp(1.25rem, 5.5vw, 1.65rem); letter-spacing: -.02em; }
 .workbench .readout { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 5px 0; color: var(--ink); }
 .workbench .readout b { text-align: end; }
+.mahjong .readout b { flex: none; max-width: 60%; }
+.mahjong .pair button { align-self: stretch; text-wrap: balance; }
 .workbench .warning { color: var(--warn); }
 .workbench details summary { cursor: pointer; min-height: 44px; padding: 10px 0; color: var(--tone); font-weight: 600; }
 .workbench progress { width: 100%; accent-color: var(--tone); display: block; height: 14px; }
+@media (max-width: 465px) {
+  .mahjong .pair:has(select), .sky .pair:lang(es), .sky .pair:lang(fr) { grid-template-columns: 1fr; }
+}
 @media (max-width: 420px) {
   .article .workbench { margin-inline: -10px; }
   .workbench .pair { gap: 9px; }
@@ -114,8 +119,14 @@
 
 .chores #jobs > div { display: grid; grid-template-columns: minmax(0,1fr) 88px 44px; gap: 8px; align-items: end; }
 .chores #jobs > div+div { margin-top: 8px; }
+.chores #job-error { grid-column: 1 / -1; }
 .chores #jobs button { color: var(--warn); font-size: 1.3rem; padding: 6px; }
-.chores #week { text-align: center; }
+.chores .weeks:not([hidden]) { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; }
+.chores #week { text-align: center; margin: 0; }
+@media (max-width: 520px) {
+  .chores .weeks:not([hidden]) { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .chores #week { grid-column: 1/-1; grid-row: 1; }
+}
 .chores output b { display: block; color: var(--ink); margin-top: 10px; }
 
 .parking #answers { display: grid; gap: 8px; }
@@ -131,7 +142,7 @@
 .sky #showers button { text-align: left; font-size: .92rem; }
 
 .phone #checklist .how { display: flex; align-items: center; justify-content: space-between; gap: 6px; text-align: left; padding: 6px 2px; font-weight: 500; color: var(--ink); background: transparent; }
-.phone #checklist .how::after { content: "›"; color: var(--tone); font-size: 1.2rem; }
+.phone #checklist .how::after { content: "›"; color: var(--tone); font-size: 1.2rem; flex: 0 0 1em; text-align: center; line-height: 1; }
 .phone #checklist .how[aria-expanded=true]::after { transform: rotate(90deg); }
 .phone #checklist small { grid-column: 1 / -1; padding: 4px 0 8px; }
 .sort #confirm small { margin: 8px 0 14px; }

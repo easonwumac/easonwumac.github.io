@@ -1,4 +1,4 @@
-import {root, t, field, $, download} from './common.js';
+import {root, t, field, $, download} from './common.js?v=2';
 
 const zh = ['收好','暫留','可刪除','未分類'];
 const en = ['Keep','Decide later','Discard','Unsorted'];

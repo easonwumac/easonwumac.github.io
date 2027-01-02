@@ -1,4 +1,4 @@
-import {root,t,$,field,select,valid,localDay,copyResult,rememberFields} from './common.js';
+import {root,t,$,field,select,valid,localDay,copyResult,rememberFields} from './common.js?v=2';
 
 const phases=t(['新月','眉月','上弦月','盈凸月','滿月','虧凸月','下弦月','殘月'],['New moon','Waxing crescent','First quarter','Waxing gibbous','Full moon','Waning gibbous','Last quarter','Waning crescent']);
 const showers=JSON.parse(root.parentElement.dataset.showers);
@@ -55,7 +55,7 @@ function draw() {
   const light=Math.round(50*(1-cos));
   const sweep=angle<180?1:0;
   $('path').setAttribute('d',`M50 3 A47 47 0 0 ${sweep} 50 97 A${Math.abs(cos)*47} 47 0 0 ${cos>=0?1-sweep:sweep} 50 3Z`);
-  const desc=t(`亮面約 ${light}%`,`${light}% illuminated`);
+  const desc=t('亮面約 {0}%', '{0}% illuminated', light);
   const event=taiwan && chosen>=0 ? showers[chosen][1]+t('流星雨','') : '';
   const tip=taiwan && chosen===0?t('台灣可看凌晨至天亮前。','In Taiwan, look after midnight and before dawn.'):'';
   $('output').innerHTML=`<strong>${name}</strong><span>${desc}</span><div>${event}</div>${tip}`;

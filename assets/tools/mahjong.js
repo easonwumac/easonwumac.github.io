@@ -1,4 +1,4 @@
-import {root, t, $, field, num, number, select, valid, line, fmt, copyResult, rememberFields} from './common.js';
+import {root, t, $, field, num, number, select, valid, line, fmt, copyResult, rememberFields} from './common.js?v=2';
 
 const tai = t('台', ' tai');
 const points = n => fmt(n) + t('分', n === 1 ? ' point' : ' points');

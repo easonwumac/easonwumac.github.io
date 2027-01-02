@@ -1,4 +1,4 @@
-import {root, t, $, field, copyResult} from './common.js';
+import {root, t, $, field, copyResult} from './common.js?v=2';
 
 const questions = t([
   ['小型車場考沒過，能接著考道路駕駛嗎？',['可以','不可以'],1,'路考有兩段。場考通過後，才能參加道路駕駛考驗。'],
@@ -26,7 +26,7 @@ const copy=copyResult(()=>answer.innerText,t('複製成績與題目連結','Copy
 function render() {
   const done=index===round.length;
   field('answers').replaceChildren();
-  field('count').textContent=done ? t('已完成','Complete') : t(`第 ${index+1} 題，共 ${round.length} 題`,`Question ${index+1} of ${round.length}`);
+  field('count').textContent=done ? t('已完成','Complete') : t('第 {0} 題，共 {1} 題', 'Question {0} of {1}', index+1, round.length);
   $('progress').max=round.length;
   $('progress').value=index;
   copy.hidden=!done;
@@ -38,7 +38,7 @@ function render() {
     next.textContent=t('重做全部 5 題','Try all 5 again');
     answer.replaceChildren();
     const points=document.createElement('strong');
-    points.textContent=t(`答對 ${score} / ${index} 題`,`${score} of ${index} correct`);
+    points.textContent=t('答對 {0} / {1} 題', '{0} of {1} correct', score, index);
     answer.append(points);
     for (const [,,,note] of mistakes) {
       const text=document.createElement('small');

@@ -1,4 +1,4 @@
-import {root,t,$,field,num,number,select,valid,line,copyResult,lang,rememberFields} from './common.js';
+import {root,t,$,field,num,number,select,valid,line,copyResult,lang,rememberFields} from './common.js?v=2';
 
 const bases=t(['銷售額','全部小費','刷卡小費','酒水銷售額'],['Sales','All tips','Card tips','Drink sales']);
 const money=(id,label,amount)=>number(id,label,amount,0,1000000,0.01);

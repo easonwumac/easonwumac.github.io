@@ -1,4 +1,4 @@
-import {root, t, lang, $, field, fmt, copyResult} from './common.js';
+import {root, t, lang, $, field, fmt, copyResult} from './common.js?v=2';
 
 root.innerHTML = `<small>${t('在家中同一位置，先量背景，再量聲音出現時。每次 5 秒，按下才開麥克風，不儲存或上傳音訊。',
   'Stay in one spot at home. Sample the background, then the sound. Each sample lasts 5 seconds. The microphone starts only on request. No audio is saved or uploaded.')}</small>
