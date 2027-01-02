@@ -1,3 +1,5 @@
+import {decimal} from './tools/decimal.js';
+
 const tool = document.querySelector('.area-tool');
 const [first, second] = tool.querySelectorAll('input, select');
 const result = tool.querySelector('output');
@@ -8,10 +10,10 @@ const perMeter = [0.3025, 1, 1 / (0.3048 ** 2)];
 function calculateArea() {
   const index = second.selectedIndex;
   const area = index === undefined
-    ? first.valueAsNumber * second.valueAsNumber
-    : first.valueAsNumber / perMeter[index];
+    ? decimal(first) * decimal(second)
+    : decimal(first) / perMeter[index];
   const values = perMeter.map(factor => area * factor);
-  result.value = first.validity.valid && second.validity.valid && values.every(Number.isFinite)
+  result.value = values.every(Number.isFinite)
     ? values.map((value, i) => i === index ? '' : format.format(value) + ' ' + units[i]).filter(Boolean).join(' ≈ ')
     : '—';
 }

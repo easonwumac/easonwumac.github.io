@@ -34,6 +34,12 @@ Yes. Every job can be completed with three stars for free. Buy machines, buckets
 ### 土方人生不課金能拿三星嗎？
 可以。每一案都能免費拿三星。機器、挖斗和升級可以用工程賺的現金或鑽石購買。
 
+### Can I earn diamonds without buying them?
+Yes. Earn three stars to level up the ten in-game operator licenses and collect diamonds.
+
+### 不買鑽石也能拿到鑽石嗎？
+可以。遊戲內有十張操作證照，累積三星讓證照升級就能領鑽石。
+
 ### What is the biggest excavator in Dirtwork?
 Rent or buy four construction excavators from 1.8 to 22 tons. There are also three mining machines, the largest weighing 90 tons.
 

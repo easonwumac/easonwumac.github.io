@@ -1,4 +1,4 @@
-import {root,t,$,field,num,number,select,line,fmt,copyResult,rememberFields} from './common.js?v=2';
+import {root,t,$,field,num,number,select,line,fmt,copyResult,rememberFields} from './common.js?v=3';
 
 root.innerHTML = `<small>${t('適用每列、每行片數相同的長方形拼圖。數最上排和最左排，角片兩邊都要算。','For a rectangular grid with the same number of pieces in every row. Count the top row and the left column, including the corners in each count.')}</small>
   <div class="pair">${number('cols',t('橫向片數','Pieces across'),40,2,1000)}
@@ -44,7 +44,7 @@ function draw() {
   const board=$('.jigsaw');
   const ok = field('cols').validity.valid && field('rows').validity.valid;
   const match = ok && field('pieces').validity.valid && num('pieces')===r*c;
-  const dims = field('wide').validity.valid && field('high').validity.valid;
+  const dims = [num('wide'),num('high')].every(Number.isFinite);
   copy.disabled = !match || (field('dims').open && !dims);
   board.hidden = !match;
   field('size').textContent = '';

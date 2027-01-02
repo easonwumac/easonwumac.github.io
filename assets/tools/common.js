@@ -1,3 +1,4 @@
+import {decimal} from './decimal.js';
 import {copyButton, resultActions} from './copy.js';
 export const root = document.querySelector('#tool .controls');
 export const lang = document.documentElement.lang;
@@ -10,14 +11,20 @@ export function t(zh, en, ...values) {
 export const fmt = (n, digits = 2) => n.toLocaleString(lang, {maximumFractionDigits: digits});
 export const $ = selector => root.querySelector(selector);
 export const field = id => $('#' + id);
-export const num = id => field(id).valueAsNumber;
+export function num(id) {
+  const input = field(id);
+  return input.inputMode === 'decimal' ? decimal(input) : input.valueAsNumber;
+}
 export const line = (title, value) => `<div class="readout"><span>${title}</span><b>${value}</b></div>`;
 export const number = (id, title, value, min, max, step = 1) =>
-  `<label>${title}<input type="number" id="${id}" inputmode="${step === 1 ? 'numeric' : 'decimal'}" min="${min}" max="${max}" step="${step}" value="${value}" required></label>`;
+  `<label>${title}<input type="${step === 1 ? 'number' : 'text'}" id="${id}" inputmode="${step === 1 ? 'numeric' : 'decimal'}" min="${min}" max="${max}" step="${step}" value="${value}" required></label>`;
 export const select = (id, title, options, index = 0) =>
   `<label>${title}<select id="${id}">${options.map((x,i) => `<option${i === index ? ' selected' : ''}>${x}</option>`).join('')}</select></label>`;
 
 export function valid() {
+  for (const input of root.querySelectorAll('input[inputmode="decimal"]')) {
+    input.setCustomValidity(input.disabled || Number.isFinite(decimal(input)) ? '' : t('請檢查輸入值', 'Check the value'));
+  }
   const invalid = [...root.querySelectorAll(':invalid')];
   for (const el of root.querySelectorAll('input, textarea')) el.setAttribute('aria-invalid', !el.validity.valid);
   if (invalid.length) {

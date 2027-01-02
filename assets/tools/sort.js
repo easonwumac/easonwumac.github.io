@@ -1,8 +1,9 @@
-import {root, t, field, $, download} from './common.js?v=2';
+import {root, t, field, $, download} from './common.js?v=3';
 
 const zh = ['收好','暫留','可刪除','未分類'];
 const en = ['Keep','Decide later','Discard','Unsorted'];
 const labels = t(zh,en).slice(0,3);
+const lists = [zh, en, ...JSON.parse(root.parentElement.dataset.decisions || '[]')];
 root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清單。只在這個分頁預覽，不上傳、不改動相簿，也不會刪除原圖。','Choose up to 50 screenshots, sort them and save the list. Previews stay in this tab. Nothing is uploaded, edited or deleted from your library.')}</small>
   <small id="lifetime">${t('重整或關閉分頁會清除分類。對照表會包含你的截圖，分享前請先確認內容。','Reloading or closing clears the list. The thumbnail sheet contains your images. Review it before sharing.')}</small>
   <details id="restore"><summary>${t('接續上次下載的清單','Resume from a saved list')}</summary>
@@ -18,7 +19,7 @@ root.innerHTML = `<small>${t('選最多 50 張截圖，逐張分類後下載清�
   </div>
   <output hidden></output>
   <div class="row" hidden id="actions">
-    <small>${t('清單只保存檔名和分類，接續時請重選原圖。','The list saves filenames and decisions. Select the original images again to resume.')}</small>
+    <small role="status" aria-atomic="true"><strong id="list-name" hidden>screenshots.txt · </strong>${t('清單只保存檔名和分類，接續時請重選原圖。','The list saves filenames and decisions. Select the original images again to resume.')}</small>
     <button id="undo">${t('上一步','Undo')}</button>
     <button id="save" class="primary">${t('下載清單','Save list')}</button>
     <button id="sheet" hidden>${t('下載含縮圖的對照表（PNG）','Save thumbnail sheet (PNG)')}</button>
@@ -56,7 +57,7 @@ async function readDecisions(list, picked) {
   for (const [i,line] of entries.entries()) {
     const match = /^(\d+)\. \[([^\]]+)\] (.+)$/.exec(line);
     if (!match || +match[1] !== i+1 || !byName.has(match[3])) return;
-    const group = Math.max(zh.indexOf(match[2]),en.indexOf(match[2]));
+    const group = Math.max(...lists.map(list => list.indexOf(match[2])));
     if (group < 0 || (group < 3 && decisions.length !== i)) return;
     if (group < 3) decisions.push(group);
     ordered.push(byName.get(match[3]));
@@ -83,6 +84,7 @@ function thumbnail(ok) {
   return canvas;
 }
 function totals() {
+  field('list-name').hidden = true;
   $('output').textContent = labels.map((label,i)=>label+' '+done.filter(x=>x===i).length).join(' · ');
 }
 function review() {
@@ -143,7 +145,7 @@ function draw() {
   } else review();
   field('undo').disabled = field('save').disabled = !n || !!resume.length;
   $('output').hidden = !files.length;
-  status.textContent = !files.length ? '' : f ? (n+1)+' / '+files.length : t(`已完成 ${n} 張`,n === 1 ? 'Sorted 1 screenshot' : `Sorted all ${n} screenshots`);
+  status.textContent = !files.length ? '' : f ? (n+1)+' / '+files.length : t('已完成 {0} 張',n === 1 ? 'Sorted 1 screenshot' : 'Sorted all {0} screenshots',n);
   field('filename').textContent = f ? f.name : '';
   if (f) {
     img.hidden = true;
@@ -226,6 +228,7 @@ field('erase').onclick = () => {
 field('save').onclick = () => {
   const list = files.map((f,i) => `${i+1}. [${labels[done[i]] ?? t('未分類','Unsorted')}] ${filename(f)}`);
   download(list.join('\n'),'text/plain;charset=utf-8','screenshots.txt');
+  field('list-name').hidden = false;
 };
 window.addEventListener('pagehide',release);
 window.addEventListener('pageshow',e => { if (e.persisted) draw(); });

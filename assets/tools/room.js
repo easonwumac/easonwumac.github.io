@@ -1,4 +1,4 @@
-import {root,t,$,field,num,number,select,valid,fmt,copyResult,download} from './common.js?v=2';
+import {root,t,$,field,num,number,select,valid,fmt,copyResult,download} from './common.js?v=3';
 
 const sets = [
   [[t('沙發','Sofa'),210,95,70,0], [t('茶几','Table'),110,60,120,140]],
@@ -243,7 +243,7 @@ root.oninput = ({target:el}) => {
     unit = el.selectedIndex ? 2.54 : 1;
     roomSize();
     fill();
-  } else if (el.validity.valid) {
+  } else if (Number.isFinite(num(el.id))) {
     const cm = Math.min(2000,num(el.id)*unit);
     if (el.id === 'width') width = cm;
     if (el.id === 'depth') depth = cm;

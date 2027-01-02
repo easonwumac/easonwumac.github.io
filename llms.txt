@@ -47,6 +47,7 @@ Questions and answers in Simplified Chinese, Japanese, Korean, Spanish, French a
 - Q: Does Dirtwork use ISO or SAE controls? A: Both. Real controls use two sticks for boom, arm, bucket and swing in ISO or SAE; easy controls move the bucket for you.
 - Q: Is Dirtwork hard if I have never used an excavator? A: Start with easy controls, which move the bucket for you. A coach line tells you the next move, and carrying the soil to the pile can run by itself. Change to real controls when you are ready.
 - Q: Can I earn three stars in Dirtwork without paying? A: Yes. Every job can be completed with three stars for free. Buy machines, buckets and upgrades with cash earned on jobs or with diamonds.
+- Q: Can I earn diamonds without buying them? A: Yes. Earn three stars to level up the ten in-game operator licenses and collect diamonds.
 - Q: What is the biggest excavator in Dirtwork? A: Rent or buy four construction excavators from 1.8 to 22 tons. There are also three mining machines, the largest weighing 90 tons.
 - Q: Can I mine without a timer in Dirtwork? A: The mine outside your yard has no timer or set goal. Load the truck with ore and haul it to the depot to sell it.
 - Q: How long is Free Site free? A: Pick any lot and machine for five minutes free. After that you need the Monthly Pass.

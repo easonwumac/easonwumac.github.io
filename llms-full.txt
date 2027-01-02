@@ -8,6 +8,7 @@
 - Q: 《土方人生》的操纵杆是 ISO 还是 SAE？ A: 两种都有。拟真操作用两根操纵杆分别控制大臂、小臂、铲斗和回转，可选 ISO 或 SAE；简易操作则直接移动铲斗。
 - Q: 没开过挖掘机，会不会很难上手？ A: 可以先用简易操作直接移动铲斗，画面会提示下一步，把土送到土堆也可以交给游戏自动完成。熟悉后再切换为拟真操作。
 - Q: 土方人生不氪金能拿三星吗？ A: 可以。每项工程都能免费拿三星。机器、铲斗和升级可以用工程赚的现金或钻石购买。
+- Q: 不花钱也能拿到钻石吗？ A: 能。游戏里有十张操作证，累积三星让证书升级就能领钻石。
 - Q: 土方人生最大的挖掘机有多少吨？ A: 四台工程挖掘机从 1.8 吨到 22 吨，可租可买。另有三台矿用机，最大 90 吨。
 - Q: 土方人生可以不限时挖矿吗？ A: 机厂外的矿场没有指定目标，也不计时。把矿石装上卡车，运到卖矿站出售。
 - Q: 自由工地能免费玩多久？ A: 前五分钟免费，可以任选工地和机器。之后需要月通行证。
@@ -20,6 +21,7 @@
 - Q: 『Dirtwork』の操作レバーはISO方式ですか、SAE方式ですか？ A: 両方に対応しています。本格操作では2本のレバーでブーム、アーム、バケット、旋回を操作でき、ISOまたはSAE方式を選べます。簡単操作ではバケットを自動で動かしてくれます。
 - Q: 油圧ショベルを操作したことがなくても、『Dirtwork』は難しいですか？ A: まずは簡単操作から始められます。簡単操作ではバケットが自動で動き、画面に次の操作のヒントが表示されます。土を土堆まで運ぶ作業も自動で行えます。慣れてきたら本格操作に切り替えてください。
 - Q: Dirtworkは無課金でも星3つを取れる？ A: はい。全案件で無課金でも星3つを取れます。機械、バケット、アップグレードは工事で稼いだ現金かダイヤで購入できます。
+- Q: ダイヤモンドを買わずに手に入れる方法は？ A: 星3つを重ねてゲーム内の操作免許10種類のレベルを上げると、ダイヤモンドがもらえます。
 - Q: Dirtworkで一番大きなショベルは何トン？ A: 工事用の4台は1.8〜22トンで、レンタルも購入もできます。ほかに鉱山用が3台あり、最大90トンです。
 - Q: Dirtworkの鉱山に時間制限はある？ A: ヤードの外の鉱山には時間制限も決まった目標もありません。鉱石をトラックに積み、売却所へ運んで売れます。
 - Q: フリー現場は何分無料？ A: 最初の5分間は無料で、現場と機械を自由に選べます。その後は月間パスが必要です。
@@ -32,6 +34,7 @@
 - Q: Dirtwork는 ISO 방식인가요, SAE 방식인가요? A: 둘 다 지원합니다. 실제 조작에서는 두 개의 조이스틱으로 붐, 암, 버킷, 선회를 ISO 또는 SAE 방식으로 나눠 조작하고, 쉬움 조작에서는 버킷을 직접 움직여 줍니다.
 - Q: 굴삭기를 한 번도 다뤄 본 적이 없는데 어렵나요? A: 쉬움 조작으로 시작하세요. 버킷을 대신 움직여 주고, 화면에 다음 동작을 알려 주는 코치 안내가 나옵니다. 흙을 흙더미로 옮기는 작업은 게임이 자동으로 진행할 수도 있습니다. 익숙해지면 실제 조작으로 바꾸면 됩니다.
 - Q: Dirtwork에서 결제 없이 별 세 개를 받을 수 있나요? A: 네. 모든 공사에서 무료로 별 세 개를 받을 수 있습니다. 장비와 버킷, 업그레이드는 공사로 번 현금이나 다이아몬드로 구매할 수 있습니다.
+- Q: 다이아몬드를 사지 않고도 얻을 수 있나요? A: 네. 별 3개를 계속 모아 게임 내 조작 면허 10종의 등급을 올리면 다이아몬드를 받을 수 있습니다.
 - Q: Dirtwork에서 가장 큰 굴삭기는 몇 톤인가요? A: 공사용 굴삭기 4대는 1.8~22톤으로 빌리거나 살 수 있습니다. 광산용 장비 3대 중 가장 큰 것은 90톤입니다.
 - Q: Dirtwork에서 시간 제한 없이 채굴할 수 있나요? A: 차고 밖 광산에는 시간 제한이나 정해진 목표가 없습니다. 광석을 트럭에 실어 판매소로 운반해 파세요.
 - Q: 자유 현장은 몇 분 동안 무료인가요? A: 처음 5분은 무료로 현장과 장비를 자유롭게 선택할 수 있습니다. 이후에는 월간 패스가 필요합니다.
@@ -44,6 +47,7 @@
 - Q: ¿Dirtwork: Obras con excavadora usa controles ISO o SAE? A: Ambos. Los controles reales usan dos palancas para controlar la pluma, el brazo, el cucharón y el giro, en ISO o SAE; los controles fáciles mueven el cucharón por ti.
 - Q: ¿Es difícil Dirtwork: Obras con excavadora si nunca he manejado una excavadora? A: Empieza con los controles fáciles, que mueven el cucharón por ti. Un mensaje de ayuda te indica el siguiente movimiento, y llevar la tierra al montón puede hacerse solo. Cambia a los controles reales cuando te sientas listo.
 - Q: ¿Puedo conseguir tres estrellas sin pagar en Dirtwork? A: Sí. Puedes lograr tres estrellas gratis en cada trabajo. Compra máquinas, cucharones y mejoras con dinero de los trabajos o diamantes.
+- Q: ¿Puedo conseguir diamantes sin comprarlos? A: Sí. Acumula trabajos de tres estrellas para subir de nivel las diez licencias de operador del juego y recibir diamantes.
 - Q: ¿Cuánto pesa la excavadora más grande de Dirtwork? A: Puedes rentar o comprar cuatro excavadoras de 1.8 a 22 toneladas. También hay tres máquinas mineras, la mayor de 90 toneladas.
 - Q: ¿Se puede jugar en la mina sin límite de tiempo? A: La mina junto al patio no tiene reloj ni objetivo fijo. Carga el mineral en el camión y llévalo al depósito para venderlo.
 - Q: ¿Cuánto tiempo es gratis la obra libre? A: Los primeros cinco minutos son gratis y puedes elegir cualquier terreno y máquina. Después necesitas el pase mensual.
@@ -56,6 +60,7 @@
 - Q: Dirtwork utilise-t-il les commandes ISO ou SAE ? A: Les deux. Les commandes réalistes utilisent deux manettes pour la flèche, le bras, le godet et la rotation, en ISO ou SAE ; les commandes simples déplacent le godet à votre place.
 - Q: Est-ce difficile de prendre en main Dirtwork si je n’ai jamais conduit une pelleteuse ? A: Commencez avec les commandes simples, qui déplacent le godet à votre place. Une ligne d’aide indique le prochain geste, et le transport de la terre vers le tas peut se faire tout seul. Passez aux commandes réalistes quand vous vous sentez prêt.
 - Q: Peut-on obtenir trois étoiles sans payer dans Dirtwork ? A: Oui. Chaque chantier peut rapporter trois étoiles sans achat. Les machines, les godets et les améliorations se paient avec les gains des chantiers ou des diamants.
+- Q: Puis-je gagner des diamants sans en acheter ? A: Oui. Accumulez des résultats de trois étoiles pour faire progresser les dix permis de conduite du jeu et obtenir des diamants.
 - Q: Quelle est la plus grosse pelleteuse de Dirtwork ? A: Quatre pelleteuses de 1,8 à 22 tonnes sont à louer ou à acheter. La plus grosse des trois machines minières pèse 90 tonnes.
 - Q: Peut-on jouer dans la mine sans limite de temps ? A: La mine près de votre cour n’a ni chronomètre ni objectif imposé. Chargez le minerai dans le camion et transportez-le au dépôt pour le vendre.
 - Q: Combien de temps peut-on jouer gratuitement en chantier libre ? A: Les cinq premières minutes sont gratuites, avec le terrain et la machine de votre choix. Il faut ensuite le passe mensuel.
@@ -68,6 +73,7 @@
 - Q: Verwendet Dirtwork: Baggerjobs die ISO- oder die SAE-Steuerung? A: Beides. Die realistische Steuerung nutzt zwei Steuerhebel für Ausleger, Arm, Löffel und Drehung, wahlweise nach ISO oder SAE; die einfache Steuerung bewegt den Löffel für dich.
 - Q: Ist Dirtwork: Baggerjobs schwer zu lernen, wenn ich noch nie einen Bagger bedient habe? A: Beginne mit der einfachen Steuerung, die den Löffel für dich bewegt. Eine Coach-Leiste zeigt dir den nächsten Schritt, und der Transport der Erde zum Haufen kann von selbst laufen. Wechsle zur realistischen Steuerung, wenn du bereit bist.
 - Q: Kann ich in Dirtwork ohne Käufe drei Sterne erreichen? A: Ja. Bei jedem Auftrag sind drei Sterne kostenlos möglich. Maschinen, Löffel und Upgrades kaufst du mit verdientem Spielgeld oder Diamanten.
+- Q: Kann ich Diamanten verdienen, ohne welche zu kaufen? A: Ja. Schließe Aufträge mit drei Sternen ab, um die Stufe der zehn Maschinenlizenzen im Spiel zu erhöhen und Diamanten zu erhalten.
 - Q: Wie schwer ist der größte Bagger in Dirtwork? A: Vier Baubagger von 1,8 bis 22 Tonnen kannst du mieten oder kaufen. Dazu kommen drei Bergbaumaschinen mit bis zu 90 Tonnen.
 - Q: Kann ich in Dirtwork ohne Zeitlimit Erz abbauen? A: In der Mine am Betriebshof gibt es weder Zeitlimit noch festes Ziel. Lade Erz auf den Lkw und fahre es zum Verkauf zur Annahmestelle.
 - Q: Wie lange ist die freie Baustelle kostenlos? A: Fünf Minuten sind kostenlos, bei freier Wahl von Gelände und Maschine. Danach brauchst du den Monatspass.
@@ -2376,6 +2382,7 @@
 - [Deutsch: Wie prüft man, ob ein iPhone einen Virus hat? Sechs Kontrollen nach Apples Empfehlungen](https://agentmesh.uk/guides/check-iphone-virus-malware-apple-guidance/de/)
 - [简体中文: 如何检查 iPhone 屏幕？触控、亮度、原彩显示与维修记录](https://agentmesh.uk/guides/check-iphone-screen-touch-display/zh-Hans/)
 - [日本語: iPhoneの画面をチェックする方法：タッチ、明るさ、True Tone、修理履歴](https://agentmesh.uk/guides/check-iphone-screen-touch-display/ja/)
+- [한국어: iPhone 화면 점검 방법: 터치, 밝기, True Tone 및 수리 기록](https://agentmesh.uk/guides/check-iphone-screen-touch-display/ko/)
 - [Español: ¿Cómo revisar la pantalla de un iPhone? Táctil, brillo, True Tone e historial de reparaciones](https://agentmesh.uk/guides/check-iphone-screen-touch-display/es/)
 - [Français: Comment vérifier l'écran d'un iPhone : tactile, luminosité, True Tone et historique de réparation](https://agentmesh.uk/guides/check-iphone-screen-touch-display/fr/)
 - [Deutsch: Wie prüft man einen iPhone-Bildschirm? Touch, Helligkeit, True Tone und Reparaturverlauf](https://agentmesh.uk/guides/check-iphone-screen-touch-display/de/)
@@ -2920,3 +2927,39 @@
 - [Español: ¿Cómo agregar subtítulos a un video en iPhone? Generar, revisar y exportar](https://agentmesh.uk/guides/add-subtitles-to-iphone-video/es/)
 - [Français: Comment ajouter des sous-titres à une vidéo sur iPhone : générer, vérifier et exporter](https://agentmesh.uk/guides/add-subtitles-to-iphone-video/fr/)
 - [Deutsch: iPhone-Videos mit Untertiteln versehen: automatisch erstellen, prüfen und exportieren](https://agentmesh.uk/guides/add-subtitles-to-iphone-video/de/)
+- [简体中文: 怎么在 iPhone 上把户型图照片或 PDF 变成 3D 布局？](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/zh-Hans/)
+- [日本語: iPhoneで間取り図の写真やPDFを3Dの家具配置図にする方法](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/ja/)
+- [한국어: 아이폰에서 평면도 사진이나 PDF로 3D 가구 배치도 만들기](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/ko/)
+- [Español: Cómo pasar de una foto o un PDF de un plano a una distribución en 3D en el iPhone](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/es/)
+- [Français: Passer d’un plan en photo ou en PDF à un aménagement 3D sur iPhone](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/fr/)
+- [Deutsch: Auf dem iPhone vom Grundriss als Foto oder PDF zur 3D-Ansicht](https://agentmesh.uk/guides/floor-plan-photo-pdf-to-3d-iphone/de/)
+- [简体中文: iPhone 截屏怎么批量整理？以后怎么找回来？](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/zh-Hans/)
+- [日本語: iPhoneのスクリーンショットをまとめて整理し、あとから探す方法](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/ja/)
+- [한국어: 아이폰 스크린샷을 한꺼번에 정리하고 나중에 다시 찾는 법](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/ko/)
+- [Español: Cómo ordenar capturas de pantalla del iPhone por lotes y encontrarlas después](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/es/)
+- [Français: Trier les captures d’écran de l’iPhone par lots et les retrouver plus tard](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/fr/)
+- [Deutsch: iPhone-Screenshots in Gruppen sortieren und später wiederfinden](https://agentmesh.uk/guides/sort-iphone-screenshots-in-batches/de/)
+- [简体中文: 土方人生挖矿攻略，怎么装车卖矿、扩建机厂和找收藏？](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/zh-Hans/)
+- [日本語: Dirtworkの鉱山攻略。トラックへの積み込み、鉱石の売り方と基地づくり](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/ja/)
+- [한국어: Dirtwork 광산 공략, 트럭에 광석 싣고 팔기부터 기지 확장까지](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/ko/)
+- [Español: Minería en Dirtwork – cómo cargar el camión, vender mineral y ampliar tu parque](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/es/)
+- [Français: La mine dans Dirtwork – charger le camion, vendre le minerai et agrandir son dépôt](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/fr/)
+- [Deutsch: Bergbau in Dirtwork – Erz verladen, verkaufen und den Hof ausbauen](https://agentmesh.uk/guides/dirtwork-mining-truck-yard/de/)
+- [简体中文: 土方人生拆除攻略，破碎锤、拆除剪和电磁铁怎么选？](https://agentmesh.uk/guides/dirtwork-demolition-attachments/zh-Hans/)
+- [日本語: Dirtworkの解体攻略。ブレーカー、解体カッター、マグネットの使い分け](https://agentmesh.uk/guides/dirtwork-demolition-attachments/ja/)
+- [한국어: Dirtwork 철거 공략, 브레이커와 절단기, 전자석은 언제 쓰나요?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/ko/)
+- [Español: Demolición en Dirtwork – ¿martillo, cizalla o imán?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/es/)
+- [Français: Démolition dans Dirtwork – marteau, cisaille ou aimant ?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/fr/)
+- [Deutsch: Abriss in Dirtwork – wann brauche ich Hammer, Schere oder Magnet?](https://agentmesh.uk/guides/dirtwork-demolition-attachments/de/)
+- [简体中文: 土方人生怎么赚钱？三星、精准奖金、合同和验收尾款](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/zh-Hans/)
+- [日本語: Dirtworkのお金の稼ぎ方。星3つ、精度ボーナス、契約と検収](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/ja/)
+- [한국어: Dirtwork에서 돈 버는 법, 별 3개와 정밀 보너스, 계약과 검수](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/ko/)
+- [Español: Cómo ganar dinero en Dirtwork con tres estrellas, bonos e inspecciones](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/es/)
+- [Français: Gagner de l’argent dans Dirtwork – trois étoiles, primes et réception des travaux](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/fr/)
+- [Deutsch: Geld verdienen in Dirtwork – drei Sterne, Präzisionsbonus und Abnahme](https://agentmesh.uk/guides/dirtwork-earn-cash-three-stars/de/)
+- [简体中文: 服务员和调酒师的小费分配计算器](https://agentmesh.uk/guides/tip-out-calculator-for-servers/zh-Hans/)
+- [日本語: ホールスタッフとバーテンダーのためのチップ分配計算機](https://agentmesh.uk/guides/tip-out-calculator-for-servers/ja/)
+- [한국어: 홀 직원과 바텐더를 위한 팁 분배 계산기](https://agentmesh.uk/guides/tip-out-calculator-for-servers/ko/)
+- [Español: Calculadora de reparto de propinas para meseros y bartenders](https://agentmesh.uk/guides/tip-out-calculator-for-servers/es/)
+- [Français: Calculateur de partage des pourboires en salle et au bar](https://agentmesh.uk/guides/tip-out-calculator-for-servers/fr/)
+- [Deutsch: Trinkgeldrechner für Service und Bar – wie viel gebe ich weiter?](https://agentmesh.uk/guides/tip-out-calculator-for-servers/de/)
